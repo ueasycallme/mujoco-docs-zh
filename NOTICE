@@ -1,0 +1,14 @@
+MuJoCo 文档非官方中文翻译
+
+本仓库内容译自 MuJoCo 官方文档（https://mujoco.readthedocs.io/en/stable/），
+原文源码位于 https://github.com/google-deepmind/mujoco/tree/main/doc 。
+
+原文 Copyright DeepMind Technologies Limited，依 Apache License 2.0 发布（见 LICENSE）。
+
+修改说明：本仓库对原文做了以下修改——
+- 将正文翻译为简体中文（zh/），由机器翻译生成并经规则校验；
+- 去除了第三方统计/托管脚本，加入语言切换按钮、页末声明与中文站内搜索；
+- 图片与下载文件直接引用官方站点地址。
+英文对照版（en/）为官方页面的副本，仅做上述页面级修改。
+
+本项目与 Google DeepMind 无关，不代表官方立场；内容以官方原文为准。

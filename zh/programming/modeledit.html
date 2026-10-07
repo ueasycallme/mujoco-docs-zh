@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html class="no-js" data-content_root="../" lang="zh-CN">
+<head><meta content="noindex, nofollow" name="robots"/><meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="light dark" name="color-scheme"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="../_static/favicons/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="../_static/favicons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="../_static/favicons/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180" type="image/png"/>
+<link href="../_static/favicons/favicon-180x180.png" rel="icon" sizes="180x180" type="image/png"/>
+<link href="../_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="../genindex.html" rel="index" title="Index"/><link href="../search.html" rel="search" title="Search"/><link href="samples.html" rel="next" title="Code samples"/><link href="ui.html" rel="prev" title="User Interface"/>
+<!-- Generated with Sphinx 7.4.7 and Furo 2024.08.06 -->
+<title>模型编辑 - MuJoCo 文档</title>
+<link href="../_static/pygments.css@v=b86133f3.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo.css@v=354aac6f.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/copybutton.css@v=76b2166b.css" rel="stylesheet" type="text/css"/>
+<link href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/katex-math.css@v=91adb8b6.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/sphinx-design.min.css@v=95c83b7e.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo-extensions.css@v=302659d7.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/theme_overrides.css@v=9b8f763b.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/theme_overrides_mjwarp.css@v=e08d3b36.css" rel="stylesheet" type="text/css"/>
+<style>
+  body {
+    --color-code-background: #f8f8f8;
+  --color-code-foreground: black;
+  --color-brand-visited: var(--color-brand-content);
+  --font-stack--monospace: Inconsolata,Consolas,ui-monospace,monospace;
+  --at-color: #830b2b;
+  --at-val-color: #bc103e;
+  --body-color: #14234b;
+  --color-highlight-on-target: #e5e8ed;
+  --primary-header-color: #0053d6;
+  --row-odd-background-color: #f0f3f7;
+  --rst-content-a-color: #2980b9;
+  --secondary-header-color: #123693;
+  --wy-menu-vertical-background-color: #0053d6;
+  --wy-menu-vertical-color: white;
+  --wy-nav-side-background-color: #0053d6;
+  --admonition-font-size: 1rem;
+  --admonition-title-font-size: 1rem;
+  --sidebar-item-font-size: 130%;
+  
+  }
+  @media not print {
+    body[data-theme="dark"] {
+      --color-code-background: #272822;
+  --color-code-foreground: #f8f8f2;
+  --color-brand-visited: var(--color-brand-content);
+  --at-color: #ffaab7;
+  --at-val-color: #ff95a6;
+  --body-color: #14234b;
+  --color-admonition-background: #1e1e21;
+  --color-highlight-on-target: #3d4045;
+  --primary-header-color: #a8caff;
+  --row-odd-background-color: #222326;
+  --rst-content-a-color: #2980b9;
+  --secondary-header-color: #458dff;
+  --wy-menu-vertical-background-color: #0053d6;
+  --wy-menu-vertical-color: white;
+  --wy-nav-side-background-color: #0053d6;
+  --admonition-font-size: 1rem;
+  --admonition-title-font-size: 1rem;
+  --sidebar-item-font-size: 130%;
+  
+    }
+    @media (prefers-color-scheme: dark) {
+      body:not([data-theme="light"]) {
+        --color-code-background: #272822;
+  --color-code-foreground: #f8f8f2;
+  --color-brand-visited: var(--color-brand-content);
+  --at-color: #ffaab7;
+  --at-val-color: #ff95a6;
+  --body-color: #14234b;
+  --color-admonition-background: #1e1e21;
+  --color-highlight-on-target: #3d4045;
+  --primary-header-color: #a8caff;
+  --row-odd-background-color: #222326;
+  --rst-content-a-color: #2980b9;
+  --secondary-header-color: #458dff;
+  --wy-menu-vertical-background-color: #0053d6;
+  --wy-menu-vertical-color: white;
+  --wy-nav-side-background-color: #0053d6;
+  --admonition-font-size: 1rem;
+  --admonition-title-font-size: 1rem;
+  --sidebar-item-font-size: 130%;
+  
+      }
+    }
+  }
+</style><meta content="mujoco" name="readthedocs-project-slug"/><meta content="stable" name="readthedocs-version-slug"/><meta content="/programming/modeledit.html" name="readthedocs-resolver-filename"/><meta content="200" name="readthedocs-http-status"/></head>
+<body>
+<script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+<svg style="display: none;" xmlns="http://www.w3.org/2000/svg">
+<symbol id="svg-toc" viewbox="0 0 24 24">
+<title>Contents</title>
+<svg fill="currentColor" stroke="currentColor" stroke-width="0" viewbox="0 0 1024 1024">
+<path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"></path>
+</svg>
+</symbol>
+<symbol id="svg-menu" viewbox="0 0 24 24">
+<title>Menu</title>
+<svg class="feather-menu" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<line x1="3" x2="21" y1="12" y2="12"></line>
+<line x1="3" x2="21" y1="6" y2="6"></line>
+<line x1="3" x2="21" y1="18" y2="18"></line>
+</svg>
+</symbol>
+<symbol id="svg-arrow-right" viewbox="0 0 24 24">
+<title>Expand</title>
+<svg class="feather-chevron-right" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<polyline points="9 18 15 12 9 6"></polyline>
+</svg>
+</symbol>
+<symbol id="svg-sun" viewbox="0 0 24 24">
+<title>Light mode</title>
+<svg class="feather-sun" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<circle cx="12" cy="12" r="5"></circle>
+<line x1="12" x2="12" y1="1" y2="3"></line>
+<line x1="12" x2="12" y1="21" y2="23"></line>
+<line x1="4.22" x2="5.64" y1="4.22" y2="5.64"></line>
+<line x1="18.36" x2="19.78" y1="18.36" y2="19.78"></line>
+<line x1="1" x2="3" y1="12" y2="12"></line>
+<line x1="21" x2="23" y1="12" y2="12"></line>
+<line x1="4.22" x2="5.64" y1="19.78" y2="18.36"></line>
+<line x1="18.36" x2="19.78" y1="5.64" y2="4.22"></line>
+</svg>
+</symbol>
+<symbol id="svg-moon" viewbox="0 0 24 24">
+<title>Dark mode</title>
+<svg class="icon-tabler-moon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z"></path>
+</svg>
+</symbol>
+<symbol id="svg-sun-with-moon" viewbox="0 0 24 24">
+<title>Auto light/dark, in light mode</title>
+<svg class="icon-custom-derived-from-feather-sun-and-tabler-moon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z" style="opacity: 50%"></path>
+<line x1="14.5" x2="14.5" y1="3.25" y2="1.25"></line>
+<line x1="14.5" x2="14.5" y1="15.85" y2="17.85"></line>
+<line x1="10.044" x2="8.63" y1="5.094" y2="3.68"></line>
+<line x1="19" x2="20.414" y1="14.05" y2="15.464"></line>
+<line x1="8.2" x2="6.2" y1="9.55" y2="9.55"></line>
+<line x1="20.8" x2="22.8" y1="9.55" y2="9.55"></line>
+<line x1="10.044" x2="8.63" y1="14.006" y2="15.42"></line>
+<line x1="19" x2="20.414" y1="5.05" y2="3.636"></line>
+<circle cx="14.5" cy="9.55" r="3.6"></circle>
+</svg>
+</symbol>
+<symbol id="svg-moon-with-sun" viewbox="0 0 24 24">
+<title>Auto light/dark, in dark mode</title>
+<svg class="icon-custom-derived-from-feather-sun-and-tabler-moon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"></path>
+<line style="opacity: 50%" x1="18" x2="18" y1="3.705" y2="2.5"></line>
+<line style="opacity: 50%" x1="18" x2="18" y1="11.295" y2="12.5"></line>
+<line style="opacity: 50%" x1="15.316" x2="14.464" y1="4.816" y2="3.964"></line>
+<line style="opacity: 50%" x1="20.711" x2="21.563" y1="10.212" y2="11.063"></line>
+<line style="opacity: 50%" x1="14.205" x2="13.001" y1="7.5" y2="7.5"></line>
+<line style="opacity: 50%" x1="21.795" x2="23" y1="7.5" y2="7.5"></line>
+<line style="opacity: 50%" x1="15.316" x2="14.464" y1="10.184" y2="11.036"></line>
+<line style="opacity: 50%" x1="20.711" x2="21.563" y1="4.789" y2="3.937"></line>
+<circle cx="18" cy="7.5" r="2.169" style="opacity: 50%"></circle>
+</svg>
+</symbol>
+<symbol id="svg-pencil" viewbox="0 0 24 24">
+<svg class="icon-tabler-pencil-code" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4"></path>
+<path d="M13.5 6.5l4 4"></path>
+<path d="M20 21l2 -2l-2 -2"></path>
+<path d="M17 17l-2 2l2 2"></path>
+</svg>
+</symbol>
+<symbol id="svg-eye" viewbox="0 0 24 24">
+<svg class="icon-tabler-eye-code" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0"></path>
+<path d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008"></path>
+<path d="M20 21l2 -2l-2 -2"></path>
+<path d="M17 17l-2 2l2 2"></path>
+</svg>
+</symbol>
+</svg>
+<input class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
+<input class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
+<label class="overlay sidebar-overlay" for="__navigation"><div class="visually-hidden">隐藏导航侧边栏</div></label>
+<label class="overlay toc-overlay" for="__toc"><div class="visually-hidden">隐藏目录侧边栏</div></label>
+<a class="skip-to-content muted-link" href="modeledit.html#furo-main-content">Skip to content</a>
+<div class="page">
+<header class="mobile-header">
+<div class="header-left">
+<label class="nav-overlay-icon" for="__navigation"><div class="visually-hidden">切换站点导航侧边栏</div> <i class="icon"><svg><use href="#svg-menu"></use></svg></i></label>
+</div>
+<div class="header-center">
+<a href="../index.html"><div class="brand">MuJoCo Documentation</div></a>
+</div>
+<div class="header-right">
+<div class="theme-toggle-container theme-toggle-header">
+<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+</div>
+<label class="toc-overlay-icon toc-header-icon" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+</div>
+</header>
+<aside class="sidebar-drawer">
+<div class="sidebar-container">
+<div class="sidebar-sticky"><a class="sidebar-brand" href="../index.html">
+<div class="sidebar-logo-container">
+<img alt="Logo" class="sidebar-logo" src="../_static/banner.svg"/>
+</div>
+<span class="sidebar-brand-text">MuJoCo Documentation</span>
+</a><form action="../search.html" class="sidebar-search-container" method="get" role="search">
+<input aria-label="Search" class="sidebar-search" name="q" placeholder="Search"/>
+<input name="check_keywords" type="hidden" value="yes"/>
+<input name="area" type="hidden" value="default"/>
+</form>
+<div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../overview.html">概览</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../computation/index.html">计算</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">切换“计算”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../computation/fluid.html">流体力</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../modeling.html">建模</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../XMLreference.html">XML 参考</a></li>
+<li class="toctree-l1 current has-children"><a class="reference internal" href="index.html">编程</a><input checked="" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><div class="visually-hidden">切换“编程”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="simulation.html">仿真</a></li>
+<li class="toctree-l2"><a class="reference internal" href="visualization.html">可视化</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ui.html">用户界面</a></li>
+<li class="toctree-l2 current current-page"><a class="current reference internal" href="modeledit.html#">模型编辑</a></li>
+<li class="toctree-l2"><a class="reference internal" href="samples.html">代码示例</a></li>
+<li class="toctree-l2"><a class="reference internal" href="extension.html">扩展</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../APIreference/index.html">API 参考</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">切换“API 参考”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../APIreference/APItypes.html">类型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../APIreference/APIfunctions.html">函数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../APIreference/APIglobals.html">全局变量</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../python.html">Python</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjx.html">MuJoCo XLA</a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">切换“MuJoCo XLA”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../mjx_api.html">API</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjwarp/index.html">MuJoCo Warp</a><input class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><div class="visually-hidden">切换“MuJoCo Warp”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../mjwarp/api.html">API</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../unity.html">Unity 插件</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../OpenUSD/index.html">OpenUSD</a><input class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><div class="visually-hidden">切换“OpenUSD”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../OpenUSD/building.html">构建</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcPhysics.html">mjcPhysics</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcf_file_format_plugin.html">文件格式插件</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../OpenUSD/importing.html">导入</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../OpenUSD/exporting.html">导出</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../models.html">模型库</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../changelog.html">更新日志</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">链接</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/google-deepmind/mujoco">GitHub</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</aside>
+<div class="main">
+<div class="content">
+<div class="article-container">
+<a class="back-to-top muted-link" href="modeledit.html#">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+</svg>
+<span>Back to top</span>
+</a>
+<div class="content-icon-container">
+<div class="view-this-page">
+<a class="muted-link" href="https://mujoco.readthedocs.io/en/stable/_sources/programming/modeledit.rst.txt" title="View this page">
+<svg><use href="#svg-eye"></use></svg>
+<span class="visually-hidden">View this page</span>
+</a>
+</div>
+<div class="theme-toggle-container theme-toggle-content">
+<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+</div>
+<label class="toc-overlay-icon toc-content-icon" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+</div>
+<article id="furo-main-content" role="main">
+<section id="model-editing">
+<h1>模型编辑<a class="headerlink" href="modeledit.html#model-editing" title="Link to this heading">#</a></h1>
+<p>可以使用 <a class="reference internal" href="../APIreference/APItypes.html#mjspec"><span class="std std-ref">mjSpec</span></a> 结构体及相关 API 来创建和修改模型。该数据结构与 MJCF 一一对应，事实上，MuJoCo 自带的 XML 解析器（包括 MJCF 和 URDF）在加载模型时用的就是这套 API。</p>
+<section id="overview">
+<span id="meoverview"></span><h2>概述<a class="headerlink" href="modeledit.html#overview" title="Link to this heading">#</a></h2>
+<p>该 API 对传统的通过 XML 文件创建和编辑模型的工作流做了扩展，将<em>解析</em>和<em>编译</em>两个步骤拆分开来。正如<a class="reference internal" href="../overview.html#instance"><span class="std std-ref">概述章节</span></a>中所总结的，传统工作流如下：</p>
+<blockquote>
+<div><ol class="arabic simple">
+<li><p>创建 XML 模型描述文件（MJCF 或 URDF）及相关资源文件。<br/></p></li>
+<li><p>调用 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-loadxml"><span class="std std-ref">mj_loadXML</span></a>，获得一个 <a class="reference internal" href="../APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a> 实例。</p></li>
+</ol>
+</div></blockquote>
+<p>使用 <a class="reference internal" href="../APIreference/APItypes.html#mjspec"><span class="std std-ref">mjSpec</span></a> 的工作流如下：</p>
+<blockquote>
+<div><ol class="arabic simple">
+<li><p>使用 <a class="reference internal" href="../APIreference/APItypes.html#mjspec"><span class="std std-ref">mj_makeSpec</span></a> 创建一个空的 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-makespec"><span class="std std-ref">mjSpec</span></a>，或使用 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-parsexml"><span class="std std-ref">mj_parseXML</span></a> 解析一个已有的 XML 文件。</p></li>
+<li><p>通过添加、修改和删除元素，以编程方式编辑 <a class="reference internal" href="../APIreference/APItypes.html#mjspec"><span class="std std-ref">mjSpec</span></a> 数据结构。</p></li>
+<li><p>使用 <a class="reference internal" href="../APIreference/APItypes.html#mjspec"><span class="std std-ref">mj_compile</span></a> 将 <a class="reference internal" href="../APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjSpec</span></a> 编译为 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-compile"><span class="std std-ref">mjModel</span></a> 实例。</p></li>
+</ol>
+<p>编译之后，<a class="reference internal" href="../APIreference/APItypes.html#mjspec"><span class="std std-ref">mjSpec</span></a> 仍然可以编辑，因此第 2 步和第 3 步可以互换。</p>
+</div></blockquote>
+</section>
+<section id="model-parsing-loading">
+<span id="meloading"></span><span id="load"></span><h2>模型解析与加载<a class="headerlink" href="modeledit.html#model-parsing-loading" title="Link to this heading">#</a></h2>
+<p>如<a class="reference internal" href="../overview.html#instance"><span class="std std-ref">模型实例</span></a>中所述，模型描述文件（MJCF、MJZ、URDF、USD）通过 <a class="reference internal" href="../APIreference/APItypes.html#mjspec"><span class="std std-ref">mj_parse</span></a>（在 Python 中为 <code class="docutils literal notranslate"><span class="pre">mjSpec.from_file()</span></code> / <code class="docutils literal notranslate"><span class="pre">mjSpec.from_string()</span></code>）解析为 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-parse"><span class="std std-ref">mjSpec</span></a>。模型格式根据内容类型或文件扩展名推断，而解析为 <a class="reference internal" href="../APIreference/APItypes.html#mjspec"><span class="std std-ref">mjSpec</span></a> 的工作则委托给相应的<a class="reference internal" href="extension.html#exdecoder"><span class="std std-ref">解码器</span></a>插件。</p>
+<div class="highlight-C notranslate"><div class="highlight"><pre><span></span><span class="kt">char</span><span class="w"> </span><span class="n">error</span><span class="p">[</span><span class="mi">1000</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">""</span><span class="p">;</span>
+<span class="n">mjSpec</span><span class="o">*</span><span class="w"> </span><span class="n">spec</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mj_parse</span><span class="p">(</span><span class="n">vfs</span><span class="p">,</span><span class="w"> </span><span class="s">"robot.xml"</span><span class="p">,</span><span class="w"> </span><span class="nb">NULL</span><span class="p">,</span><span class="w"> </span><span class="nb">NULL</span><span class="p">,</span><span class="w"> </span><span class="n">error</span><span class="p">,</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">error</span><span class="p">));</span>
+</pre></div>
+</div>
+<p>为方便起见，<a class="reference internal" href="../APIreference/APIfunctions.html#mj-loadxml"><span class="std std-ref">mj_loadXML</span></a>（在 Python 中为 <code class="docutils literal notranslate"><span class="pre">MjModel.from_xml_path()</span></code>）将解析和编译合并为一步，直接从 XML 文件或 <code class="docutils literal notranslate"><span class="pre">.mjz</span></code> 压缩包返回编译后的 <a class="reference internal" href="../APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a>。</p>
+<p>或者，也可以使用 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-loadmodel"><span class="std std-ref">mj_loadModel</span></a>（在 Python 中为 <code class="docutils literal notranslate"><span class="pre">MjModel.from_binary_path()</span></code>）直接从二进制 MJB 文件加载预编译的 <a class="reference internal" href="../APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a>。</p>
+</section>
+<section id="model-compilation">
+<span id="mecompilation"></span><span id="compile"></span><h2>模型编译<a class="headerlink" href="modeledit.html#model-compilation" title="Link to this heading">#</a></h2>
+<p>一旦创建了高层级的 <a class="reference internal" href="../APIreference/APItypes.html#mjspec"><span class="std std-ref">mjSpec</span></a>（无论是通过解析文件、加载归档，还是以编程方式构建），就可以使用 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-compile"><span class="std std-ref">mj_compile</span></a> 将其编译为 <a class="reference internal" href="../APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a>。</p>
+<p>编译与加载相互独立，无论 <a class="reference internal" href="../APIreference/APItypes.html#mjspec"><span class="std std-ref">mjSpec</span></a> 是如何构建的，编译的工作方式都完全相同。解析器和编译器都会执行大量错误检查，并在遇到第一个错误时中止。解析器使用自定义模式（schema）来验证文件结构、元素和属性，而编译器则进行语义检查，并执行一次测试仿真步以捕获运行时错误。</p>
+<p>解析和编译都极其迅速（通常不到一秒），使交互式模型设计、实时编辑和快速重新加载都能顺畅进行。</p>
+</section>
+<section id="model-encoding-saving">
+<span id="mesaving"></span><span id="save"></span><h2>模型编码与保存<a class="headerlink" href="modeledit.html#model-encoding-saving" title="Link to this heading">#</a></h2>
+<p>模型规格（spec）和已编译的模型可以使用 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-encode"><span class="std std-ref">mj_encode</span></a> 序列化为文件，也可以使用 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-savexmlstring"><span class="std std-ref">mj_saveXMLString</span></a> 或 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-savexml"><span class="std std-ref">mj_saveXML</span></a> 直接保存为 XML 字符串。</p>
+<p><a class="reference internal" href="../APIreference/APIfunctions.html#mj-encode"><span class="std std-ref">mj_encode</span></a> 函数为模型序列化提供了统一的入口：</p>
+<div class="highlight-C notranslate"><div class="highlight"><pre><span></span><span class="kt">char</span><span class="w"> </span><span class="n">error</span><span class="p">[</span><span class="mi">1024</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">""</span><span class="p">;</span>
+<span class="n">mjtSize</span><span class="w"> </span><span class="n">bytes_written</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mj_encode</span><span class="p">(</span><span class="n">spec</span><span class="p">,</span><span class="w"> </span><span class="n">model</span><span class="p">,</span><span class="w"> </span><span class="s">"robot.mjz"</span><span class="p">,</span><span class="w"> </span><span class="nb">NULL</span><span class="p">,</span><span class="w"> </span><span class="n">vfs</span><span class="p">,</span><span class="w"> </span><span class="n">error</span><span class="p">,</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">error</span><span class="p">));</span>
+</pre></div>
+</div>
+<p>输出格式会根据文件扩展名（不区分大小写）或显式指定的 <code class="docutils literal notranslate"><span class="pre">content_type</span></code> 自动选择：</p>
+<ul class="simple">
+<li><p><strong>MJCF XML</strong>（<code class="docutils literal notranslate"><span class="pre">.xml</span></code>）：使用 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-savexml"><span class="std std-ref">mj_saveXML</span></a> 将规格展平为单个 MJCF XML 文件。如果显式传入了 <a class="reference internal" href="../APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a> 参数，<a class="reference internal" href="../APIreference/APIfunctions.html#mj-encode"><span class="std std-ref">mj_encode</span></a> 会在保存之前把修改过的值从 <code class="docutils literal notranslate"><span class="pre">mjModel</span></code> 复制回规格中。在“计算”一章中，我们给出了一个 MJCF 文件<a class="reference external" href="https://mujoco.readthedocs.io/en/stable/programming/_static/example.xml">示例</a>及其对应的<a class="reference external" href="https://mujoco.readthedocs.io/en/stable/programming/_static/example_saved.xml">保存结果示例</a>。</p></li>
+<li><p><strong>MJZ 归档</strong>（<code class="docutils literal notranslate"><span class="pre">.mjz</span></code> 或 <code class="docutils literal notranslate"><span class="pre">.zip</span></code>）：通过内置的 <code class="docutils literal notranslate"><span class="pre">mjz_encoder</span></code>，将规格及所有关联的外部资源（网格、纹理、被包含的 XML）打包为一个自包含的 Zip 归档。</p></li>
+<li><p><strong>MJB 二进制</strong>（<code class="docutils literal notranslate"><span class="pre">.mjb</span></code>）：通过 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-savemodel"><span class="std std-ref">mj_saveModel</span></a> 以 MuJoCo 二进制格式序列化已编译的 <a class="reference internal" href="../APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a>。MJB 文件是独立的，不引用外部文件，加载速度比 XML 更快，但与版本绑定，且无法反编译回 XML。需要已编译的 <code class="docutils literal notranslate"><span class="pre">model</span></code>；<strong>不会</strong>序列化 <code class="docutils literal notranslate"><span class="pre">spec</span></code> 中的任何内容。</p></li>
+<li><p><strong>TXT</strong>（<code class="docutils literal notranslate"><span class="pre">.txt</span></code>）：通过 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-printmodel"><span class="std std-ref">mj_printModel</span></a> 写出人类可读的文本转储。适用于差异比较和调试。需要已编译的 <code class="docutils literal notranslate"><span class="pre">model</span></code>；<strong>不会</strong>序列化 <code class="docutils literal notranslate"><span class="pre">spec</span></code> 中的任何内容。</p></li>
+</ul>
+<p>需要注意的是，保存的 XML 会考虑所有已定义的默认值。当模型中存在大量重复值时，这一点很有用，例如从不支持默认值的 URDF 加载的模型。此时可以添加默认类（default class），为相关元素设置类，然后保存；生成的 XML 将使用这些默认值，可读性更高。</p>
+</section>
+<section id="mjz-archives">
+<span id="mjzarchives"></span><h2>MJZ 归档<a class="headerlink" href="modeledit.html#mjz-archives" title="Link to this heading">#</a></h2>
+<p>复杂的 MuJoCo 模型通常由多个文件组成：一个主 MJCF XML 文件、被包含的 XML 子树，以及外部资源文件（网格、纹理、高度场）。<strong>MJZ</strong> 格式（扩展名为 <code class="docutils literal notranslate"><span class="pre">.mjz</span></code> 或 <code class="docutils literal notranslate"><span class="pre">.zip</span></code>）提供了一种便捷的方式，可将整个模型及其引用的所有资源打包成单个 <strong>Zip 归档</strong>。</p>
+<section id="root-xml-discovery">
+<h3>根 XML 的查找<a class="headerlink" href="modeledit.html#root-xml-discovery" title="Link to this heading">#</a></h3>
+<p>解码 <code class="docutils literal notranslate"><span class="pre">.mjz</span></code> 归档时，MuJoCo 按以下顺序查找根模型 XML 文件：</p>
+<ol class="arabic simple">
+<li><p>归档根目录下的 <code class="docutils literal notranslate"><span class="pre">model.xml</span></code>。这是 <strong>MJZ</strong> <a class="reference internal" href="extension.html#exencoder"><span class="std std-ref">编码器</span></a>生成的默认格式，也是可移植性最好的选项。</p></li>
+<li><p>归档根目录下的 <code class="docutils literal notranslate"><span class="pre">&lt;archive_stem&gt;.xml</span></code>（例如 <code class="docutils literal notranslate"><span class="pre">my_model.mjz</span></code> 内的 <code class="docutils literal notranslate"><span class="pre">my_model.xml</span></code>）。</p></li>
+<li><p>位于与归档同名的顶层目录内的 <code class="docutils literal notranslate"><span class="pre">&lt;archive_stem&gt;/&lt;archive_stem&gt;.xml</span></code>（例如 <code class="docutils literal notranslate"><span class="pre">my_model/my_model.xml</span></code>）。</p></li>
+<li><p>位于与归档同名的顶层目录内的 <code class="docutils literal notranslate"><span class="pre">&lt;archive_stem&gt;/model.xml</span></code>（例如 <code class="docutils literal notranslate"><span class="pre">my_model/model.xml</span></code>）。</p></li>
+</ol>
+<p>选项 2-4 是为了兼容旧版归档和常见的 zip 打包布局而存在的，但如果归档文件被重命名，就可能失败。</p>
+</section>
+</section>
+<section id="custom-formats">
+<span id="mecustomformats"></span><h2>自定义格式<a class="headerlink" href="modeledit.html#custom-formats" title="Link to this heading">#</a></h2>
+<p>可以使用 <a class="reference internal" href="../APIreference/APIfunctions.html#mjp-registerdecoder"><span class="std std-ref">mjp_registerDecoder</span></a> 和 <a class="reference internal" href="../APIreference/APIfunctions.html#mjp-registerencoder"><span class="std std-ref">mjp_registerEncoder</span></a> 添加对新文件格式的支持。当对非原生扩展名或内容类型调用 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-parse"><span class="std std-ref">mj_parse</span></a> 和 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-encode"><span class="std std-ref">mj_encode</span></a> 时，会通过 <a class="reference internal" href="../APIreference/APIfunctions.html#mjp-finddecoder"><span class="std std-ref">mjp_findDecoder</span></a> 和 <a class="reference internal" href="../APIreference/APIfunctions.html#mjp-findencoder"><span class="std std-ref">mjp_findEncoder</span></a> 找到相应的插件。有关编写自定义格式插件的更多详情，请参阅<a class="reference internal" href="extension.html#exdecoder"><span class="std std-ref">解码器</span></a>和<a class="reference internal" href="extension.html#exencoder"><span class="std std-ref">编码器</span></a>。</p>
+</section>
+<section id="usage">
+<span id="meusage"></span><h2>用法<a class="headerlink" href="modeledit.html#usage" title="Link to this heading">#</a></h2>
+<p>这里我们介绍用于程序化模型编辑的 C API，它同样也在 <a class="reference internal" href="../python.html#pymodeledit"><span class="std std-ref">Python 绑定</span></a>中提供。高级用户可以参考 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/test/user/user_api_test.cc">user_api_test.cc</a> 和 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/src/xml/xml_native_reader.cc">xml_native_reader.cc</a> 中的 MJCF 解析器获取更多用法示例。在创建新的 <a class="reference internal" href="../APIreference/APItypes.html#mjspec"><span class="std std-ref">mjSpec</span></a> 或将现有 XML 文件解析为 <a class="reference internal" href="../APIreference/APItypes.html#mjspec"><span class="std std-ref">mjSpec</span></a> 之后，程序化编辑就对应于设置属性。例如，要更改时间步长，可以这样做：</p>
+<div class="highlight-C notranslate"><div class="highlight"><pre><span></span><span class="n">mjSpec</span><span class="o">*</span><span class="w"> </span><span class="n">spec</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mj_makeSpec</span><span class="p">();</span>
+<span class="n">spec</span><span class="o">-&gt;</span><span class="n">opt</span><span class="p">.</span><span class="n">timestep</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0.01</span><span class="p">;</span>
+<span class="p">...</span>
+<span class="n">mjModel</span><span class="o">*</span><span class="w"> </span><span class="n">model</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mj_compile</span><span class="p">(</span><span class="n">spec</span><span class="p">,</span><span class="w"> </span><span class="nb">NULL</span><span class="p">);</span>
+</pre></div>
+</div>
+<p>变长属性是 C++ 的 vector 和字符串，它们<a class="reference internal" href="../APIreference/APItypes.html#arrayhandles"><span class="std std-ref">以不透明类型的形式暴露给 C</span></a>。在 C 中需要使用提供的 <a class="reference internal" href="../APIreference/APIfunctions.html#attributegetters"><span class="std std-ref">getter 函数</span></a>和 <a class="reference internal" href="../APIreference/APIfunctions.html#attributesetters"><span class="std std-ref">setter 函数</span></a>：</p>
+<div class="highlight-C notranslate"><div class="highlight"><pre><span></span><span class="n">mjs_setString</span><span class="p">(</span><span class="n">spec</span><span class="o">-&gt;</span><span class="n">modelname</span><span class="p">,</span><span class="w"> </span><span class="s">"my_model"</span><span class="p">);</span>
+</pre></div>
+</div>
+<p>在 C++ 中，可以直接使用 vector 和字符串：</p>
+<div class="highlight-C++ notranslate"><div class="highlight"><pre><span></span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="n">modelname</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"my_model"</span><span class="p">;</span>
+<span class="o">*</span><span class="n">spec</span><span class="o">-&gt;</span><span class="n">modelname</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">modelname</span><span class="p">;</span>
+</pre></div>
+</div>
+<section id="model-elements">
+<span id="memjselements"></span><h3>模型元素<a class="headerlink" href="modeledit.html#model-elements" title="Link to this heading">#</a></h3>
+<p>与 MJCF 对应的模型元素以带有 <code class="docutils literal notranslate"><span class="pre">mjs</span></code> 前缀的 C 结构体形式提供给用户。其定义列在结构体参考的<a class="reference internal" href="../APIreference/APItypes.html#tyspecstructure"><span class="std std-ref">模型编辑</span></a>一节中。例如，MJCF 的 <a class="reference internal" href="../XMLreference.html#body-geom"><span class="std std-ref">geom</span></a> 对应于 <a class="reference internal" href="../APIreference/APItypes.html#mjsgeom"><span class="std std-ref">mjsGeom</span></a>。</p>
+<p>所有元素的全局默认值由 <a class="reference internal" href="../APIreference/APIfunctions.html#elementinitialization"><span class="std std-ref">初始化函数</span></a>设置，例如 <a class="reference internal" href="../APIreference/APIfunctions.html#mjs-defaultgeom"><span class="std std-ref">mjs_defaultGeom</span></a>。这些函数定义在 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/src/user/user_init.c">user_init.c</a> 中，是所有默认值的权威来源。</p>
+<p>元素不能直接创建，而是由相应的构造函数返回给用户，例如 <a class="reference internal" href="../APIreference/APIfunctions.html#mjs-addgeom"><span class="std std-ref">mjs_addGeom</span></a>。例如，要向世界刚体中添加一个盒状几何体，可以这样做：</p>
+<div class="highlight-C notranslate"><div class="highlight"><pre><span></span><span class="n">mjSpec</span><span class="o">*</span><span class="w"> </span><span class="n">spec</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mj_makeSpec</span><span class="p">();</span><span class="w">                                  </span><span class="c1">// make an empty spec</span>
+<span class="n">mjsBody</span><span class="o">*</span><span class="w"> </span><span class="n">world</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mjs_findBody</span><span class="p">(</span><span class="n">spec</span><span class="p">,</span><span class="w"> </span><span class="s">"world"</span><span class="p">);</span><span class="w">                  </span><span class="c1">// find the world body</span>
+<span class="n">mjsGeom</span><span class="o">*</span><span class="w"> </span><span class="n">my_geom</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mjs_addGeom</span><span class="p">(</span><span class="n">world</span><span class="p">,</span><span class="w"> </span><span class="nb">NULL</span><span class="p">);</span><span class="w">                   </span><span class="c1">// add a geom to the world</span>
+<span class="n">my_geom</span><span class="o">-&gt;</span><span class="n">type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mjGEOM_BOX</span><span class="p">;</span><span class="w">                                    </span><span class="c1">// set geom type</span>
+<span class="n">my_geom</span><span class="o">-&gt;</span><span class="n">size</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">my_geom</span><span class="o">-&gt;</span><span class="n">size</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">my_geom</span><span class="o">-&gt;</span><span class="n">size</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0.5</span><span class="p">;</span><span class="w">  </span><span class="c1">// set box size</span>
+<span class="n">mjModel</span><span class="o">*</span><span class="w"> </span><span class="n">model</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mj_compile</span><span class="p">(</span><span class="n">spec</span><span class="p">,</span><span class="w"> </span><span class="nb">NULL</span><span class="p">);</span><span class="w">                       </span><span class="c1">// compile to mjModel</span>
+<span class="p">...</span>
+<span class="n">mj_deleteModel</span><span class="p">(</span><span class="n">model</span><span class="p">);</span><span class="w">                                         </span><span class="c1">// free model</span>
+<span class="n">mj_deleteSpec</span><span class="p">(</span><span class="n">spec</span><span class="p">);</span><span class="w">                                           </span><span class="c1">// free spec</span>
+</pre></div>
+</div>
+<p>传给 <a class="reference internal" href="../APIreference/APIfunctions.html#mjs-addgeom"><span class="std std-ref">mjs_addGeom</span></a> 的第二个参数 <code class="docutils literal notranslate"><span class="pre">NULL</span></code> 是可选的默认类指针。以程序化方式使用默认值时，默认类需要显式传入元素构造函数。所有元素的全局默认值（未传入默认类时使用）可在 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/src/user/user_init.c">user_init.c</a> 中查看。</p>
+</section>
+<section id="memory-management">
+<span id="mememory"></span><h3>内存管理<a class="headerlink" href="modeledit.html#memory-management" title="Link to this heading">#</a></h3>
+<p>如上述示例所示，模型元素从不由用户直接分配，而是由构造函数返回。库拥有所有元素的所有权，并在父级 <a class="reference internal" href="../APIreference/APItypes.html#mjspec"><span class="std std-ref">mjSpec</span></a> 通过 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-deletespec"><span class="std std-ref">mj_deleteSpec</span></a> 删除时将其释放。用户只需负责释放 <a class="reference internal" href="../APIreference/APItypes.html#mjspec"><span class="std std-ref">mjSpec</span></a> 结构体。</p>
+</section>
+<section id="attachment">
+<span id="meattachment"></span><h3>附着<a class="headerlink" href="modeledit.html#attachment" title="Link to this heading">#</a></h3>
+<p>该框架引入了一项强大的新功能：附加和删除模型子树。这项功能已用于实现 MJCF 中的 <a class="reference internal" href="../XMLreference.html#body-attach"><span class="std std-ref">attach</span></a> 和 <a class="reference internal" href="../XMLreference.html#replicate"><span class="std std-ref">replicate</span></a> 元元素。附加允许用户将一个模型中的子树移动或复制到另一个模型中，同时复制或移动相关的被引用资源，以及来自运动学树之外的引用元素（例如执行器和传感器）。类似地，删除子树会从模型中移除所有相关联的元素。默认行为（“浅拷贝”）是在附加时将子级移入父级，因此之后对子级的修改也会改变父级。或者，用户可以在附加时通过 <a class="reference internal" href="../APIreference/APIfunctions.html#mjs-setdeepcopy"><span class="std std-ref">mjs_setDeepCopy</span></a> 选择生成一份完全独立的副本。解析 XML 时，该标志会被临时设为 true。可以<a class="reference internal" href="../APIreference/APIfunctions.html#mjs-attach"><span class="std std-ref">将刚体或 mjSpec 附加到坐标系</span></a>：</p>
+<div class="highlight-C notranslate"><div class="highlight"><pre><span></span><span class="n">mjSpec</span><span class="o">*</span><span class="w"> </span><span class="n">parent</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mj_makeSpec</span><span class="p">();</span>
+<span class="n">mjSpec</span><span class="o">*</span><span class="w"> </span><span class="n">child</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mj_makeSpec</span><span class="p">();</span>
+<span class="n">parent</span><span class="o">-&gt;</span><span class="n">compiler</span><span class="p">.</span><span class="n">degree</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="n">child</span><span class="o">-&gt;</span><span class="n">compiler</span><span class="p">.</span><span class="n">degree</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+<span class="n">mjsElement</span><span class="o">*</span><span class="w"> </span><span class="n">frame</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mjs_addFrame</span><span class="p">(</span><span class="n">mjs_findBody</span><span class="p">(</span><span class="n">parent</span><span class="p">,</span><span class="w"> </span><span class="s">"world"</span><span class="p">),</span><span class="w"> </span><span class="nb">NULL</span><span class="p">)</span><span class="o">-&gt;</span><span class="n">element</span><span class="p">;</span>
+<span class="n">mjsElement</span><span class="o">*</span><span class="w"> </span><span class="n">body</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mjs_addBody</span><span class="p">(</span><span class="n">mjs_findBody</span><span class="p">(</span><span class="n">child</span><span class="p">,</span><span class="w"> </span><span class="s">"world"</span><span class="p">),</span><span class="w"> </span><span class="nb">NULL</span><span class="p">)</span><span class="o">-&gt;</span><span class="n">element</span><span class="p">;</span>
+<span class="n">mjsBody</span><span class="o">*</span><span class="w"> </span><span class="n">attached_body_1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mjs_asBody</span><span class="p">(</span><span class="n">mjs_attach</span><span class="p">(</span><span class="n">frame</span><span class="p">,</span><span class="w"> </span><span class="n">body</span><span class="p">,</span><span class="w"> </span><span class="s">"attached-"</span><span class="p">,</span><span class="w"> </span><span class="s">"-1"</span><span class="p">));</span>
+</pre></div>
+</div>
+<p>或者<a class="reference internal" href="../APIreference/APIfunctions.html#mjs-attach"><span class="std std-ref">将刚体或 mjSpec 附加到站点</span></a>：</p>
+<div class="highlight-C notranslate"><div class="highlight"><pre><span></span><span class="n">mjSpec</span><span class="o">*</span><span class="w"> </span><span class="n">parent</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mj_makeSpec</span><span class="p">();</span>
+<span class="n">mjSpec</span><span class="o">*</span><span class="w"> </span><span class="n">child</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mj_makeSpec</span><span class="p">();</span>
+<span class="n">mjsElement</span><span class="o">*</span><span class="w"> </span><span class="n">site</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mjs_addSite</span><span class="p">(</span><span class="n">mjs_findBody</span><span class="p">(</span><span class="n">parent</span><span class="p">,</span><span class="w"> </span><span class="s">"world"</span><span class="p">),</span><span class="w"> </span><span class="nb">NULL</span><span class="p">)</span><span class="o">-&gt;</span><span class="n">element</span><span class="p">;</span>
+<span class="n">mjsElement</span><span class="o">*</span><span class="w"> </span><span class="n">body</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mjs_addBody</span><span class="p">(</span><span class="n">mjs_findBody</span><span class="p">(</span><span class="n">child</span><span class="p">,</span><span class="w"> </span><span class="s">"world"</span><span class="p">),</span><span class="w"> </span><span class="nb">NULL</span><span class="p">)</span><span class="o">-&gt;</span><span class="n">element</span><span class="p">;</span>
+<span class="n">mjsBody</span><span class="o">*</span><span class="w"> </span><span class="n">attached_body_2</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mjs_asBody</span><span class="p">(</span><span class="n">mjs_attach</span><span class="p">(</span><span class="n">site</span><span class="p">,</span><span class="w"> </span><span class="n">body</span><span class="p">,</span><span class="w"> </span><span class="s">"attached-"</span><span class="p">,</span><span class="w"> </span><span class="s">"-2"</span><span class="p">));</span>
+</pre></div>
+</div>
+<p>或者<a class="reference internal" href="../APIreference/APIfunctions.html#mjs-attach"><span class="std std-ref">将坐标系或 mjSpec 附加到刚体</span></a>：</p>
+<div class="highlight-C notranslate"><div class="highlight"><pre><span></span><span class="n">mjSpec</span><span class="o">*</span><span class="w"> </span><span class="n">parent</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mj_makeSpec</span><span class="p">();</span>
+<span class="n">mjSpec</span><span class="o">*</span><span class="w"> </span><span class="n">child</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mj_makeSpec</span><span class="p">();</span>
+<span class="n">mjsElement</span><span class="o">*</span><span class="w"> </span><span class="n">body</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mjs_addBody</span><span class="p">(</span><span class="n">mjs_findBody</span><span class="p">(</span><span class="n">parent</span><span class="p">,</span><span class="w"> </span><span class="s">"world"</span><span class="p">),</span><span class="w"> </span><span class="nb">NULL</span><span class="p">)</span><span class="o">-&gt;</span><span class="n">element</span><span class="p">;</span>
+<span class="n">mjsElement</span><span class="o">*</span><span class="w"> </span><span class="n">frame</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mjs_addFrame</span><span class="p">(</span><span class="n">mjs_findBody</span><span class="p">(</span><span class="n">child</span><span class="p">,</span><span class="w"> </span><span class="s">"world"</span><span class="p">),</span><span class="w"> </span><span class="nb">NULL</span><span class="p">)</span><span class="o">-&gt;</span><span class="n">element</span><span class="p">;</span>
+<span class="n">mjsFrame</span><span class="o">*</span><span class="w"> </span><span class="n">attached_frame</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mjs_asFrame</span><span class="p">(</span><span class="n">mjs_attach</span><span class="p">(</span><span class="n">body</span><span class="p">,</span><span class="w"> </span><span class="n">frame</span><span class="p">,</span><span class="w"> </span><span class="s">"attached-"</span><span class="p">,</span><span class="w"> </span><span class="s">"-1"</span><span class="p">));</span>
+</pre></div>
+</div>
+<p>请注意，在上述示例中，父模型和子模型的 <code class="docutils literal notranslate"><span class="pre">compiler.degree</span></code> 取值不同，它对应 <a class="reference internal" href="../XMLreference.html#compiler-angle"><span class="std std-ref">compiler/angle</span></a> 属性，用于指定角度的解释单位。编译器标志会在附加时保留，因此子模型将使用子级标志编译，而父模型将使用父级标志编译。</p>
+<p>另请注意，一旦子级以引用方式附加到父级，子级就无法再单独编译。</p>
+<div class="note admonition">
+<p class="admonition-title">已知问题</p>
+<p>存在以下已知限制：</p>
+<ul class="simple">
+<li><p>如果父级和子级不是同一个 mjSpec，则无论子模型中的资源是否被引用，都会被全部复制过来。</p></li>
+<li><p>不会检查循环引用，循环引用将导致无限循环。</p></li>
+<li><p>附加带有<a class="reference internal" href="../XMLreference.html#keyframe"><span class="std std-ref">关键帧</span></a>的模型时，需要对模型进行编译才能完成重新索引。如果在未编译的情况下执行第二次附加，则第一次附加的关键帧将会丢失。</p></li>
+</ul>
+</div>
+</section>
+<section id="attribute-merging">
+<span id="meattributemerging"></span><h3>属性合并<a class="headerlink" href="modeledit.html#attribute-merging" title="Link to this heading">#</a></h3>
+<p>使用 <a class="reference internal" href="../APIreference/APIfunctions.html#mjs-attach"><span class="std std-ref">mjs_attach</span></a> 将子 spec（或子 spec 中的某个元素）附加到父 spec 时，子级的全局属性可能与父级的属性冲突。当父级和子级都为同一字段指定了显式设置的值且这些值不同时，就会发生冲突。请注意，对于基于 XML 的模型，显式写出某个值（即使与默认值相同）也算作显式设置，并可能触发冲突。<a class="reference internal" href="../XMLreference.html#compiler-conflict"><span class="std std-ref">compiler/conflict</span></a> 属性控制如何解决此类冲突。仅有一方指定了显式设置值的字段不会产生冲突。</p>
+<dl class="simple">
+<dt><span class="at-val">warning</span>（默认）</dt><dd><p>以父级的值为准。每当检测到冲突时，会发出警告，但不会修改父级的值。这保留了此前已有的附加行为。</p>
+</dd>
+<dt><span class="at-val">merge</span></dt><dd><p>属性值按下表所述的逐字段策略进行合并。当只有子级指定了显式设置的值时，父级会采用该值。</p>
+</dd>
+<dt><span class="at-val">error</span></dt><dd><p>任何冲突都会导致编译错误。不会修改任何值。</p>
+</dd>
+</dl>
+<p>下表描述了 <span class="at-val">merge</span> 模式下使用的逐字段合并策略。</p>
+<div class="table-wrapper colwidths-given docutils container" id="meattributemergingtable">
+<table class="docutils align-default" id="meattributemergingtable">
+<caption><span class="caption-text">属性合并行为（<span class="at-val">merge</span> 模式）</span><a class="headerlink" href="modeledit.html#meattributemergingtable" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 15.0%"/>
+<col style="width: 60.0%"/>
+<col style="width: 25.0%"/>
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>行为</p></th>
+<th class="head"><p>字段</p></th>
+<th class="head"><p>理由</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>最小值</strong></p></td>
+<td><p><strong>option</strong>：<a class="reference internal" href="../XMLreference.html#option-timestep"><span class="std std-ref">timestep</span></a>、<a class="reference internal" href="../XMLreference.html#option-tolerance"><span class="std std-ref">tolerance</span></a>、<a class="reference internal" href="../XMLreference.html#option-ls-tolerance"><span class="std std-ref">ls_tolerance</span></a>、<a class="reference internal" href="../XMLreference.html#option-noslip-tolerance"><span class="std std-ref">noslip_tolerance</span></a>、<a class="reference internal" href="../XMLreference.html#option-ccd-tolerance"><span class="std std-ref">ccd_tolerance</span></a>、<a class="reference internal" href="../XMLreference.html#option-sleep-tolerance"><span class="std std-ref">sleep_tolerance</span></a>、<br/> <strong>visual</strong>：<a class="reference internal" href="../XMLreference.html#visual-map-znear"><span class="std std-ref">znear</span></a>、<a class="reference internal" href="../XMLreference.html#visual-global-realtime"><span class="std std-ref">realtime</span></a></p></td>
+<td><p>保持精度和稳定性。</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>最大值</strong></p></td>
+<td><p><strong>option</strong>：<a class="reference internal" href="../XMLreference.html#option-iterations"><span class="std std-ref">iterations</span></a>、<a class="reference internal" href="../XMLreference.html#option-ls-iterations"><span class="std std-ref">ls_iterations</span></a>、<a class="reference internal" href="../XMLreference.html#option-noslip-iterations"><span class="std std-ref">noslip_iterations</span></a>、<a class="reference internal" href="../XMLreference.html#option-ccd-iterations"><span class="std std-ref">ccd_iterations</span></a>、<a class="reference internal" href="../XMLreference.html#option-sdf-iterations"><span class="std std-ref">sdf_iterations</span></a>、<a class="reference internal" href="../XMLreference.html#option-sdf-initpoints"><span class="std std-ref">sdf_initpoints</span></a>、<br/> <strong>size</strong>：<a class="reference internal" href="../XMLreference.html#size-memory"><span class="std std-ref">memory</span></a>、<a class="reference internal" href="../XMLreference.html#size-nkey"><span class="std std-ref">nkey</span></a>、<a class="reference internal" href="../XMLreference.html#size-nuserdata"><span class="std std-ref">nuserdata</span></a>、<a class="reference internal" href="../XMLreference.html#size-nuser-body"><span class="std std-ref">nuser_body</span></a>、<a class="reference internal" href="../XMLreference.html#size-nuser-jnt"><span class="std std-ref">nuser_jnt</span></a>、<a class="reference internal" href="../XMLreference.html#size-nuser-geom"><span class="std std-ref">nuser_geom</span></a>、<a class="reference internal" href="../XMLreference.html#size-nuser-site"><span class="std std-ref">nuser_site</span></a>、<a class="reference internal" href="../XMLreference.html#size-nuser-cam"><span class="std std-ref">nuser_cam</span></a>、<a class="reference internal" href="../XMLreference.html#size-nuser-tendon"><span class="std std-ref">nuser_tendon</span></a>、<a class="reference internal" href="../XMLreference.html#size-nuser-actuator"><span class="std std-ref">nuser_actuator</span></a>、<a class="reference internal" href="../XMLreference.html#size-nuser-sensor"><span class="std std-ref">nuser_sensor</span></a> <br/> <strong>visual</strong>：<a class="reference internal" href="../XMLreference.html#visual-map-zfar"><span class="std std-ref">zfar</span></a></p></td>
+<td><p>确保有足够的资源并限制其上限。</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>或（并集）</strong></p></td>
+<td><p><strong>option</strong>：<a class="reference internal" href="../XMLreference.html#option-flag"><span class="std std-ref">disableflags</span></a>、<a class="reference internal" href="../XMLreference.html#option-flag"><span class="std std-ref">enableflags</span></a>、<a class="reference internal" href="../XMLreference.html#option-actuatorgroupdisable"><span class="std std-ref">disableactuator</span></a></p></td>
+<td><p>合并两个模型中的标志。</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>错误</strong></p></td>
+<td><p><strong>option</strong>: <a class="reference internal" href="../XMLreference.html#option-gravity"><span class="std std-ref">gravity</span></a>, <a class="reference internal" href="../XMLreference.html#option-wind"><span class="std std-ref">wind</span></a>, <a class="reference internal" href="../XMLreference.html#option-magnetic"><span class="std std-ref">magnetic</span></a>, <a class="reference internal" href="../XMLreference.html#option-density"><span class="std std-ref">density</span></a>, <a class="reference internal" href="../XMLreference.html#option-viscosity"><span class="std std-ref">viscosity</span></a>, <a class="reference internal" href="../XMLreference.html#option-integrator"><span class="std std-ref">integrator</span></a>, <a class="reference internal" href="../XMLreference.html#option-cone"><span class="std std-ref">cone</span></a>, <a class="reference internal" href="../XMLreference.html#option-jacobian"><span class="std std-ref">jacobian</span></a>, <a class="reference internal" href="../XMLreference.html#option-solver"><span class="std std-ref">solver</span></a>, <a class="reference internal" href="../XMLreference.html#option-impratio"><span class="std std-ref">impratio</span></a>, <a class="reference internal" href="../XMLreference.html#option-o-margin"><span class="std std-ref">o_margin</span></a>, <a class="reference internal" href="../XMLreference.html#option-o-solref"><span class="std std-ref">o_solref</span></a>, <a class="reference internal" href="../XMLreference.html#option-o-solimp"><span class="std std-ref">o_solimp</span></a>, <a class="reference internal" href="../XMLreference.html#option-o-friction"><span class="std std-ref">o_friction</span></a></p></td>
+<td><p>当非默认值发生冲突时抛出。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="default-classes">
+<span id="medefault"></span><h3>默认类<a class="headerlink" href="modeledit.html#default-classes" title="Link to this heading">#</a></h3>
+<p>新 API 完全支持默认类，但使用它们需要先理解默认值的实现方式。如<a class="reference internal" href="../modeling.html#cdefault"><span class="std std-ref">默认设置</span></a>一节所述，默认类首先作为一棵虚拟元素树加载，然后用于初始化引用它们的元素。在编辑带有默认值的模型时，这一初始化过程是显式的：</p>
+<div class="highlight-C notranslate"><div class="highlight"><pre><span></span><span class="n">mjSpec</span><span class="o">*</span><span class="w"> </span><span class="n">spec</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mj_makeSpec</span><span class="p">();</span>
+<span class="n">mjsDefault</span><span class="o">*</span><span class="w"> </span><span class="n">main</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mjs_getSpecDefault</span><span class="p">(</span><span class="n">spec</span><span class="p">);</span>
+<span class="n">main</span><span class="o">-&gt;</span><span class="n">geom</span><span class="p">.</span><span class="n">type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mjGEOM_BOX</span><span class="p">;</span>
+<span class="n">mjsGeom</span><span class="o">*</span><span class="w"> </span><span class="n">geom</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mjs_addGeom</span><span class="p">(</span><span class="n">mjs_findBody</span><span class="p">(</span><span class="n">spec</span><span class="p">,</span><span class="w"> </span><span class="s">"world"</span><span class="p">),</span><span class="w"> </span><span class="n">main</span><span class="p">);</span>
+</pre></div>
+</div>
+<p>需要注意的是，在默认类已被用于初始化元素之后再修改它，不会改变已初始化元素的属性。</p>
+<div class="note admonition">
+<p class="admonition-title">未来可能的变更</p>
+<p>上述行为（默认值仅在初始化时应用）是旧的、仅支持 XML 的加载流程遗留下来的。未来的 API 变更可能允许在初始化之后修改并应用默认值。如果您认为此功能对您很重要，请在 GitHub 上告诉我们。</p>
+</div>
+</section>
+<section id="in-place-recompilation">
+<span id="merecompilation"></span><h3>原地重新编译<a class="headerlink" href="modeledit.html#in-place-recompilation" title="Link to this heading">#</a></h3>
+<p>可以在任意时刻调用 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-compile"><span class="std std-ref">mj_compile</span></a> 进行编译，以获得一个新的 mjModel 实例。相比之下，<a class="reference internal" href="../APIreference/APIfunctions.html#mj-recompile"><span class="std std-ref">mj_recompile</span></a> 会原地更新已有的 mjModel 和 mjData，同时保留仿真状态。这使得模型编辑可以在<strong>仿真过程中</strong>进行，例如添加或移除刚体。</p>
+</section>
+</section>
+</section>
+<p class="i18n-notice" style="margin:2.5rem 0 1rem;padding:.5rem .8rem;border-left:3px solid var(--color-brand-primary,#0a4bff);font-size:.85rem;opacity:.8">本页为 MuJoCo 官方文档的非官方中文翻译，内容以<a href="https://mujoco.readthedocs.io/en/stable/programming/modeledit.html" rel="noopener" target="_blank">官方原文</a>为准。 原文 © DeepMind Technologies Limited，依 <a href="https://www.apache.org/licenses/LICENSE-2.0" rel="noopener" target="_blank">Apache License 2.0</a> 发布；本页为翻译修改后的版本。</p></article>
+</div>
+<footer>
+<div class="related-pages">
+<a class="next-page" href="samples.html">
+<div class="page-info">
+<div class="context">
+<span>Next</span>
+</div>
+<div class="title">Code samples</div>
+</div>
+<svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+</a>
+<a class="prev-page" href="ui.html">
+<svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+<div class="page-info">
+<div class="context">
+<span>Previous</span>
+</div>
+<div class="title">User Interface</div>
+</div>
+</a>
+</div>
+<div class="bottom-of-page">
+<div class="left-details">
+<div class="copyright">
+                Copyright © DeepMind Technologies Limited
+            </div>
+            Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a class="muted-link" href="https://pradyunsg.me">@pradyunsg</a>'s
+            
+            <a href="https://github.com/pradyunsg/furo">Furo</a>
+</div>
+<div class="right-details">
+</div>
+</div>
+</footer>
+</div>
+<aside class="toc-drawer">
+<div class="toc-sticky toc-scroll">
+<div class="toc-title-container">
+<span class="toc-title">
+            On this page
+          </span>
+</div>
+<div class="toc-tree-container">
+<div class="toc-tree">
+<ul>
+<li><a class="reference internal" href="modeledit.html#">模型编辑</a><ul>
+<li><a class="reference internal" href="modeledit.html#overview">概览</a></li>
+<li><a class="reference internal" href="modeledit.html#model-parsing-loading">模型解析与加载</a></li>
+<li><a class="reference internal" href="modeledit.html#model-compilation">模型编译</a></li>
+<li><a class="reference internal" href="modeledit.html#model-encoding-saving">模型编码与保存</a></li>
+<li><a class="reference internal" href="modeledit.html#mjz-archives">MJZ 归档文件</a><ul>
+<li><a class="reference internal" href="modeledit.html#root-xml-discovery">根 XML 发现</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="modeledit.html#custom-formats">自定义格式</a></li>
+<li><a class="reference internal" href="modeledit.html#usage">用法</a><ul>
+<li><a class="reference internal" href="modeledit.html#model-elements">模型元素</a></li>
+<li><a class="reference internal" href="modeledit.html#memory-management">内存管理</a></li>
+<li><a class="reference internal" href="modeledit.html#attachment">附着</a></li>
+<li><a class="reference internal" href="modeledit.html#attribute-merging">属性合并</a></li>
+<li><a class="reference internal" href="modeledit.html#default-classes">默认类</a></li>
+<li><a class="reference internal" href="modeledit.html#in-place-recompilation">原地重新编译</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</div><script src="../_static/documentation_options.js@v=5929fcd5"></script>
+<script src="../_static/doctools.js@v=9a2dae69"></script>
+<script src="../_static/sphinx_highlight.js@v=dc90522c"></script>
+<script src="../_static/scripts/furo.js@v=5fa4622c"></script>
+<script src="../_static/clipboard.min.js@v=a7894cd8"></script>
+<script src="../_static/copybutton.js@v=f281be69"></script>
+<script src="../_static/katex.min.js@v=1ff01101"></script>
+<script src="../_static/auto-render.min.js@v=8b9f325c"></script>
+<script src="../_static/katex_autorenderer.js@v=ae454eff"></script>
+<script src="../_static/design-tabs.js@v=f930bc37"></script>
+<script src="../_static/linenumbers.js@v=0c413467"></script>
+<script src="../_static/onthispage_mjwarp.js@v=7109a5a0"></script>
+
+<div id="i18n-fab" style="position:fixed;right:16px;bottom:16px;z-index:9999;font:14px/1.4 sans-serif">
+<div id="i18n-menu" role="menu" hidden style="position:absolute;min-width:150px;padding:4px;border-radius:8px;
+ background:var(--color-background-primary,var(--pst-color-surface,#fff));color:var(--color-foreground-primary,var(--pst-color-text-base,#222));
+ box-shadow:0 4px 16px rgba(0,0,0,.25);border:1px solid var(--color-background-border,var(--pst-color-border,#ddd))">
+<a id="i18n-toggle" role="menuitem" href="#" style="display:block;padding:6px 10px;border-radius:6px;color:inherit;text-decoration:none">切换到英文</a>
+<a id="i18n-src" role="menuitem" href="https://mujoco.readthedocs.io/en/stable/programming/modeledit.html" target="_blank" rel="noopener" style="display:block;padding:6px 10px;border-radius:6px;color:inherit;text-decoration:none">查看官方原文</a></div>
+<button id="i18n-fab-btn" type="button" title="语言 / 官方原文（可拖动）" aria-haspopup="menu" aria-expanded="false"
+ style="width:44px;height:44px;border-radius:50%;border:none;background:var(--color-brand-primary,#0a4bff);color:#fff;font-weight:600;
+ box-shadow:0 2px 8px rgba(0,0,0,.3);cursor:grab;touch-action:none;user-select:none;opacity:.85">中</button>
+</div>
+<style>#i18n-menu a:hover{background:var(--color-background-hover,rgba(128,128,128,.15))} #i18n-fab-btn:hover{opacity:1}</style><script>(function(){
+var fab=document.getElementById("i18n-fab"), btn=document.getElementById("i18n-fab-btn"),
+    menu=document.getElementById("i18n-menu"), STORE="i18n-fab-pos", M=8;
+if(!fab||!btn) return;
+function clamp(v,lo,hi){return Math.max(lo,Math.min(hi,v));}
+function place(x,y){  /* x,y 为左上角像素，限制在视口内 */
+  var w=fab.offsetWidth, h=fab.offsetHeight;
+  x=clamp(x,M,window.innerWidth-w-M); y=clamp(y,M,window.innerHeight-h-M);
+  fab.style.left=x+"px"; fab.style.top=y+"px"; fab.style.right="auto"; fab.style.bottom="auto";
+}
+function save(){try{var r=fab.getBoundingClientRect();
+  localStorage.setItem(STORE,JSON.stringify({xr:r.left/Math.max(1,window.innerWidth-r.width),
+                                             yr:r.top/Math.max(1,window.innerHeight-r.height)}));}catch(e){}}
+function restore(){try{var p=JSON.parse(localStorage.getItem(STORE)||"null");
+  if(p) place(p.xr*(window.innerWidth-fab.offsetWidth), p.yr*(window.innerHeight-fab.offsetHeight));}catch(e){}}
+restore();
+window.addEventListener("resize",function(){if(fab.style.left){var r=fab.getBoundingClientRect(); place(r.left,r.top);}});
+/* 拖动：移动超过 5px 才算拖动，否则算点击 */
+var sx,sy,ox,oy,dragging=false,pressed=false,suppress=false;
+btn.addEventListener("pointerdown",function(e){if(e.button!==0)return; pressed=true; dragging=false;
+  var r=fab.getBoundingClientRect(); sx=e.clientX; sy=e.clientY; ox=r.left; oy=r.top; btn.setPointerCapture(e.pointerId);});
+btn.addEventListener("pointermove",function(e){if(!pressed)return;
+  var dx=e.clientX-sx, dy=e.clientY-sy;
+  if(!dragging&&Math.abs(dx)+Math.abs(dy)>5){dragging=true; close(); btn.style.cursor="grabbing";}
+  if(dragging) place(ox+dx,oy+dy);});
+btn.addEventListener("pointerup",function(){if(!pressed)return; pressed=false; btn.style.cursor="grab";
+  if(dragging){suppress=true; save();}});
+/* 菜单：朝有空间的方向展开 */
+function open(){var r=btn.getBoundingClientRect(); menu.hidden=false; btn.setAttribute("aria-expanded","true");
+  var up=r.top>window.innerHeight/2, right=r.left>window.innerWidth/2;
+  menu.style.top=up?"auto":"52px"; menu.style.bottom=up?"52px":"auto";
+  menu.style.left=right?"auto":"0"; menu.style.right=right?"0":"auto";}
+function close(){menu.hidden=true; btn.setAttribute("aria-expanded","false");}
+btn.addEventListener("click",function(){if(suppress){suppress=false;return;} menu.hidden?open():close();});
+document.addEventListener("click",function(e){if(!fab.contains(e.target))close();});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")close();});
+})();</script><script>(function(){
+var OFF=90, KEY="_pos", link=document.getElementById("i18n-toggle");
+if(!link) return;
+function target(){
+  /* 当前屏幕顶部所在的锚点：小节 / API 条目 / 标签。中英文页面锚点一致 */
+  var els=document.querySelectorAll("article section[id],article dt[id],article span[id]") /* ADAPTER: 正文锚点选择器 */, best=null, ratio=0;
+  for(var i=0;i<els.length;i++){var r=els[i].getBoundingClientRect(); if(r.top<=OFF){best=els[i];}}
+  if(best){var r=best.getBoundingClientRect(); ratio=r.height>0?Math.min(1,Math.max(0,(OFF-r.top)/r.height)):0;}
+  var q=new URLSearchParams(location.search); q.delete(KEY);
+  if(best) q.set(KEY, ratio.toFixed(3));
+  var qs=q.toString();
+  return location.pathname.replace("/zh/","/en/")+(qs?"?"+qs:"")+(best?"#"+encodeURIComponent(best.id):"");
+}
+link.href=location.pathname.replace("/zh/","/en/");
+link.addEventListener("mousedown",function(){link.href=target();});
+link.addEventListener("click",function(){link.href=target();});
+/* 从另一种语言切过来：定位到同一锚点，再按比例滚到节内相同位置 */
+var q=new URLSearchParams(location.search), pos=parseFloat(q.get(KEY));
+if(!isNaN(pos)&&location.hash){
+  var go=function(){var el=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if(el){var r=el.getBoundingClientRect(); window.scrollTo(0, window.scrollY+r.top+pos*r.height-OFF+1);}};
+  window.addEventListener("load",function(){go(); setTimeout(go,300);});
+  q.delete(KEY); var qs=q.toString();
+  history.replaceState(null,"",location.pathname+(qs?"?"+qs:"")+location.hash);
+}
+})();</script></body>
+</html>

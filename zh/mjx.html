@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html class="no-js" data-content_root="./" lang="zh-CN">
+<head><meta content="noindex, nofollow" name="robots"/><meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="light dark" name="color-scheme"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="_static/favicons/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="_static/favicons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="_static/favicons/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180" type="image/png"/>
+<link href="_static/favicons/favicon-180x180.png" rel="icon" sizes="180x180" type="image/png"/>
+<link href="_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="genindex.html" rel="index" title="Index"/><link href="search.html" rel="search" title="Search"/><link href="mjx_api.html" rel="next" title="MJX API"/><link href="python.html" rel="prev" title="Python"/>
+<!-- Generated with Sphinx 7.4.7 and Furo 2024.08.06 -->
+<title>MuJoCo XLA (MJX) - MuJoCo 文档</title>
+<link href="_static/pygments.css@v=b86133f3.css" rel="stylesheet" type="text/css"/>
+<link href="_static/styles/furo.css@v=354aac6f.css" rel="stylesheet" type="text/css"/>
+<link href="_static/copybutton.css@v=76b2166b.css" rel="stylesheet" type="text/css"/>
+<link href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css" rel="stylesheet" type="text/css"/>
+<link href="_static/katex-math.css@v=91adb8b6.css" rel="stylesheet" type="text/css"/>
+<link href="_static/sphinx-design.min.css@v=95c83b7e.css" rel="stylesheet" type="text/css"/>
+<link href="_static/styles/furo-extensions.css@v=302659d7.css" rel="stylesheet" type="text/css"/>
+<link href="_static/theme_overrides.css@v=9b8f763b.css" rel="stylesheet" type="text/css"/>
+<link href="_static/theme_overrides_mjwarp.css@v=e08d3b36.css" rel="stylesheet" type="text/css"/>
+<style>
+  body {
+    --color-code-background: #f8f8f8;
+  --color-code-foreground: black;
+  --color-brand-visited: var(--color-brand-content);
+  --font-stack--monospace: Inconsolata,Consolas,ui-monospace,monospace;
+  --at-color: #830b2b;
+  --at-val-color: #bc103e;
+  --body-color: #14234b;
+  --color-highlight-on-target: #e5e8ed;
+  --primary-header-color: #0053d6;
+  --row-odd-background-color: #f0f3f7;
+  --rst-content-a-color: #2980b9;
+  --secondary-header-color: #123693;
+  --wy-menu-vertical-background-color: #0053d6;
+  --wy-menu-vertical-color: white;
+  --wy-nav-side-background-color: #0053d6;
+  --admonition-font-size: 1rem;
+  --admonition-title-font-size: 1rem;
+  --sidebar-item-font-size: 130%;
+  
+  }
+  @media not print {
+    body[data-theme="dark"] {
+      --color-code-background: #272822;
+  --color-code-foreground: #f8f8f2;
+  --color-brand-visited: var(--color-brand-content);
+  --at-color: #ffaab7;
+  --at-val-color: #ff95a6;
+  --body-color: #14234b;
+  --color-admonition-background: #1e1e21;
+  --color-highlight-on-target: #3d4045;
+  --primary-header-color: #a8caff;
+  --row-odd-background-color: #222326;
+  --rst-content-a-color: #2980b9;
+  --secondary-header-color: #458dff;
+  --wy-menu-vertical-background-color: #0053d6;
+  --wy-menu-vertical-color: white;
+  --wy-nav-side-background-color: #0053d6;
+  --admonition-font-size: 1rem;
+  --admonition-title-font-size: 1rem;
+  --sidebar-item-font-size: 130%;
+  
+    }
+    @media (prefers-color-scheme: dark) {
+      body:not([data-theme="light"]) {
+        --color-code-background: #272822;
+  --color-code-foreground: #f8f8f2;
+  --color-brand-visited: var(--color-brand-content);
+  --at-color: #ffaab7;
+  --at-val-color: #ff95a6;
+  --body-color: #14234b;
+  --color-admonition-background: #1e1e21;
+  --color-highlight-on-target: #3d4045;
+  --primary-header-color: #a8caff;
+  --row-odd-background-color: #222326;
+  --rst-content-a-color: #2980b9;
+  --secondary-header-color: #458dff;
+  --wy-menu-vertical-background-color: #0053d6;
+  --wy-menu-vertical-color: white;
+  --wy-nav-side-background-color: #0053d6;
+  --admonition-font-size: 1rem;
+  --admonition-title-font-size: 1rem;
+  --sidebar-item-font-size: 130%;
+  
+      }
+    }
+  }
+</style><meta content="mujoco" name="readthedocs-project-slug"/><meta content="stable" name="readthedocs-version-slug"/><meta content="/mjx.html" name="readthedocs-resolver-filename"/><meta content="200" name="readthedocs-http-status"/></head>
+<body>
+<script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+<svg style="display: none;" xmlns="http://www.w3.org/2000/svg">
+<symbol id="svg-toc" viewbox="0 0 24 24">
+<title>Contents</title>
+<svg fill="currentColor" stroke="currentColor" stroke-width="0" viewbox="0 0 1024 1024">
+<path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"></path>
+</svg>
+</symbol>
+<symbol id="svg-menu" viewbox="0 0 24 24">
+<title>Menu</title>
+<svg class="feather-menu" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<line x1="3" x2="21" y1="12" y2="12"></line>
+<line x1="3" x2="21" y1="6" y2="6"></line>
+<line x1="3" x2="21" y1="18" y2="18"></line>
+</svg>
+</symbol>
+<symbol id="svg-arrow-right" viewbox="0 0 24 24">
+<title>Expand</title>
+<svg class="feather-chevron-right" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<polyline points="9 18 15 12 9 6"></polyline>
+</svg>
+</symbol>
+<symbol id="svg-sun" viewbox="0 0 24 24">
+<title>Light mode</title>
+<svg class="feather-sun" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<circle cx="12" cy="12" r="5"></circle>
+<line x1="12" x2="12" y1="1" y2="3"></line>
+<line x1="12" x2="12" y1="21" y2="23"></line>
+<line x1="4.22" x2="5.64" y1="4.22" y2="5.64"></line>
+<line x1="18.36" x2="19.78" y1="18.36" y2="19.78"></line>
+<line x1="1" x2="3" y1="12" y2="12"></line>
+<line x1="21" x2="23" y1="12" y2="12"></line>
+<line x1="4.22" x2="5.64" y1="19.78" y2="18.36"></line>
+<line x1="18.36" x2="19.78" y1="5.64" y2="4.22"></line>
+</svg>
+</symbol>
+<symbol id="svg-moon" viewbox="0 0 24 24">
+<title>Dark mode</title>
+<svg class="icon-tabler-moon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z"></path>
+</svg>
+</symbol>
+<symbol id="svg-sun-with-moon" viewbox="0 0 24 24">
+<title>Auto light/dark, in light mode</title>
+<svg class="icon-custom-derived-from-feather-sun-and-tabler-moon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z" style="opacity: 50%"></path>
+<line x1="14.5" x2="14.5" y1="3.25" y2="1.25"></line>
+<line x1="14.5" x2="14.5" y1="15.85" y2="17.85"></line>
+<line x1="10.044" x2="8.63" y1="5.094" y2="3.68"></line>
+<line x1="19" x2="20.414" y1="14.05" y2="15.464"></line>
+<line x1="8.2" x2="6.2" y1="9.55" y2="9.55"></line>
+<line x1="20.8" x2="22.8" y1="9.55" y2="9.55"></line>
+<line x1="10.044" x2="8.63" y1="14.006" y2="15.42"></line>
+<line x1="19" x2="20.414" y1="5.05" y2="3.636"></line>
+<circle cx="14.5" cy="9.55" r="3.6"></circle>
+</svg>
+</symbol>
+<symbol id="svg-moon-with-sun" viewbox="0 0 24 24">
+<title>Auto light/dark, in dark mode</title>
+<svg class="icon-custom-derived-from-feather-sun-and-tabler-moon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"></path>
+<line style="opacity: 50%" x1="18" x2="18" y1="3.705" y2="2.5"></line>
+<line style="opacity: 50%" x1="18" x2="18" y1="11.295" y2="12.5"></line>
+<line style="opacity: 50%" x1="15.316" x2="14.464" y1="4.816" y2="3.964"></line>
+<line style="opacity: 50%" x1="20.711" x2="21.563" y1="10.212" y2="11.063"></line>
+<line style="opacity: 50%" x1="14.205" x2="13.001" y1="7.5" y2="7.5"></line>
+<line style="opacity: 50%" x1="21.795" x2="23" y1="7.5" y2="7.5"></line>
+<line style="opacity: 50%" x1="15.316" x2="14.464" y1="10.184" y2="11.036"></line>
+<line style="opacity: 50%" x1="20.711" x2="21.563" y1="4.789" y2="3.937"></line>
+<circle cx="18" cy="7.5" r="2.169" style="opacity: 50%"></circle>
+</svg>
+</symbol>
+<symbol id="svg-pencil" viewbox="0 0 24 24">
+<svg class="icon-tabler-pencil-code" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4"></path>
+<path d="M13.5 6.5l4 4"></path>
+<path d="M20 21l2 -2l-2 -2"></path>
+<path d="M17 17l-2 2l2 2"></path>
+</svg>
+</symbol>
+<symbol id="svg-eye" viewbox="0 0 24 24">
+<svg class="icon-tabler-eye-code" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0"></path>
+<path d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008"></path>
+<path d="M20 21l2 -2l-2 -2"></path>
+<path d="M17 17l-2 2l2 2"></path>
+</svg>
+</symbol>
+</svg>
+<input class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
+<input class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
+<label class="overlay sidebar-overlay" for="__navigation"><div class="visually-hidden">隐藏导航侧边栏</div></label>
+<label class="overlay toc-overlay" for="__toc"><div class="visually-hidden">隐藏目录侧边栏</div></label>
+<a class="skip-to-content muted-link" href="mjx.html#furo-main-content">Skip to content</a>
+<div class="page">
+<header class="mobile-header">
+<div class="header-left">
+<label class="nav-overlay-icon" for="__navigation"><div class="visually-hidden">切换站点导航侧边栏</div> <i class="icon"><svg><use href="#svg-menu"></use></svg></i></label>
+</div>
+<div class="header-center">
+<a href="index.html"><div class="brand">MuJoCo Documentation</div></a>
+</div>
+<div class="header-right">
+<div class="theme-toggle-container theme-toggle-header">
+<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+</div>
+<label class="toc-overlay-icon toc-header-icon" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+</div>
+</header>
+<aside class="sidebar-drawer">
+<div class="sidebar-container">
+<div class="sidebar-sticky"><a class="sidebar-brand" href="index.html">
+<div class="sidebar-logo-container">
+<img alt="Logo" class="sidebar-logo" src="_static/banner.svg"/>
+</div>
+<span class="sidebar-brand-text">MuJoCo Documentation</span>
+</a><form action="search.html" class="sidebar-search-container" method="get" role="search">
+<input aria-label="Search" class="sidebar-search" name="q" placeholder="Search"/>
+<input name="check_keywords" type="hidden" value="yes"/>
+<input name="area" type="hidden" value="default"/>
+</form>
+<div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="overview.html">概览</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="computation/index.html">计算</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">切换“计算”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="computation/fluid.html">流体力</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="modeling.html">建模</a></li>
+<li class="toctree-l1"><a class="reference internal" href="XMLreference.html">XML 参考</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="programming/index.html">编程</a><input class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><div class="visually-hidden">切换“编程”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="programming/simulation.html">仿真</a></li>
+<li class="toctree-l2"><a class="reference internal" href="programming/visualization.html">可视化</a></li>
+<li class="toctree-l2"><a class="reference internal" href="programming/ui.html">用户界面</a></li>
+<li class="toctree-l2"><a class="reference internal" href="programming/modeledit.html">模型编辑</a></li>
+<li class="toctree-l2"><a class="reference internal" href="programming/samples.html">代码示例</a></li>
+<li class="toctree-l2"><a class="reference internal" href="programming/extension.html">扩展</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="APIreference/index.html">API 参考</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">切换“API 参考”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="APIreference/APItypes.html">类型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="APIreference/APIfunctions.html">函数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="APIreference/APIglobals.html">全局变量</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="python.html">Python</a></li>
+<li class="toctree-l1 current has-children current-page"><a class="current reference internal" href="mjx.html#">MuJoCo XLA</a><input checked="" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">切换“MuJoCo XLA”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="mjx_api.html">API</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="mjwarp/index.html">MuJoCo Warp</a><input class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><div class="visually-hidden">切换“MuJoCo Warp”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="mjwarp/api.html">API</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="unity.html">Unity 插件</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="OpenUSD/index.html">OpenUSD</a><input class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><div class="visually-hidden">切换“OpenUSD”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="OpenUSD/building.html">构建</a></li>
+<li class="toctree-l2"><a class="reference internal" href="OpenUSD/mjcPhysics.html">mjcPhysics</a></li>
+<li class="toctree-l2"><a class="reference internal" href="OpenUSD/mjcf_file_format_plugin.html">文件格式插件</a></li>
+<li class="toctree-l2"><a class="reference internal" href="OpenUSD/importing.html">导入</a></li>
+<li class="toctree-l2"><a class="reference internal" href="OpenUSD/exporting.html">导出</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="models.html">模型库</a></li>
+<li class="toctree-l1"><a class="reference internal" href="changelog.html">更新日志</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">链接</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/google-deepmind/mujoco">GitHub</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</aside>
+<div class="main">
+<div class="content">
+<div class="article-container">
+<a class="back-to-top muted-link" href="mjx.html#">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+</svg>
+<span>Back to top</span>
+</a>
+<div class="content-icon-container">
+<div class="view-this-page">
+<a class="muted-link" href="https://mujoco.readthedocs.io/en/stable/_sources/mjx.rst.txt" title="View this page">
+<svg><use href="#svg-eye"></use></svg>
+<span class="visually-hidden">View this page</span>
+</a>
+</div>
+<div class="theme-toggle-container theme-toggle-content">
+<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+</div>
+<label class="toc-overlay-icon toc-content-icon" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+</div>
+<article id="furo-main-content" role="main">
+<section id="mujoco-xla-mjx">
+<span id="mjx"></span><h1>MuJoCo XLA (MJX)<a class="headerlink" href="mjx.html#mujoco-xla-mjx" title="Link to this heading">#</a></h1>
+<div class="toctree-wrapper compound">
+</div>
+<p>MuJoCo XLA (MJX) 为 MuJoCo 的多种实现提供了 <a class="reference external" href="https://github.com/jax-ml/jax#readme">JAX</a> API。MJX 位于 MuJoCo 仓库的 <a class="reference external" href="https://github.com/google-deepmind/mujoco/tree/main/mjx">mjx</a> 目录下。</p>
+<p>MJX 允许用户在 <a class="reference external" href="https://www.tensorflow.org/xla">XLA</a> 编译器支持的所有计算硬件上运行 MuJoCo。目前提供 MuJoCo 的 JAX 重新实现（<a class="reference internal" href="mjx.html#mjxjax"><span class="std std-ref">MJX-JAX</span></a>）。MJX-JAX 可<a class="reference external" href="https://jax.readthedocs.io/en/latest/installation.html#supported-platforms">运行于</a>：Nvidia 和 AMD GPU、Apple Silicon 以及 <a class="reference external" href="https://cloud.google.com/tpu">Google Cloud TPU</a>。MuJoCo 的 Warp 实现（<a class="reference internal" href="mjx.html#mjxwarp"><span class="std std-ref">MJX-Warp</span></a>）专门针对 NVIDIA GPU 优化性能，解决了 MJX-JAX 中存在的若干性能瓶颈。</p>
+<p>MJX 作为名为 <code class="docutils literal notranslate"><span class="pre">mujoco-mjx</span></code> 的独立软件包发布在 <a class="reference external" href="https://pypi.org/project/mujoco-mjx">PyPI</a> 上。它依赖主 <code class="docutils literal notranslate"><span class="pre">mujoco</span></code> 包进行模型编译和可视化，并依赖 <a class="reference internal" href="mjwarp/index.html#mjw"><span class="std std-ref">MuJoCo Warp</span></a> 提供 MuJoCo 的 Warp 实现。</p>
+<section id="installation">
+<span id="mjxinstallation"></span><h2>安装<a class="headerlink" href="mjx.html#installation" title="Link to this heading">#</a></h2>
+<p>推荐通过 <a class="reference external" href="https://pypi.org/project/mujoco-mjx/">PyPI</a> 安装此软件包：</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span>mujoco-mjx
+</pre></div>
+</div>
+<p>要在 MJX 中使用 <a class="reference internal" href="mjwarp/index.html#mjw"><span class="std std-ref">MuJoCo Warp</span></a>，请通过以下方式安装：</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span>mujoco-mjx<span class="o">[</span>warp<span class="o">]</span>
+</pre></div>
+</div>
+<p>MuJoCo 库的副本已作为本软件包的依赖项提供，<strong>无需</strong>单独下载或安装。</p>
+</section>
+<section id="minimal-example">
+<span id="mjxexample"></span><h2>最小示例<a class="headerlink" href="mjx.html#minimal-example" title="Link to this heading">#</a></h2>
+<p>安装完成后，导入 <code class="docutils literal notranslate"><span class="pre">mujoco.mjx</span></code> 包即可使用 MJX。调用 <code class="docutils literal notranslate"><span class="pre">mjx.put_model</span></code> 将 MuJoCo 模型放置到设备上，调用 <code class="docutils literal notranslate"><span class="pre">mjx.make_data</span></code> 在设备上创建 MuJoCo 数据。然后即可使用 <code class="docutils literal notranslate"><span class="pre">mjx.step</span></code> 推进仿真。</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># Throw a ball at 100 different velocities.</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">jax</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">mujoco</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">mujoco</span><span class="w"> </span><span class="kn">import</span> <span class="n">mjx</span>
+
+<span class="n">XML</span><span class="o">=</span><span class="sa">r</span><span class="s2">"""</span>
+<span class="s2">&lt;mujoco&gt;</span>
+<span class="s2">  &lt;worldbody&gt;</span>
+<span class="s2">    &lt;body&gt;</span>
+<span class="s2">      &lt;freejoint/&gt;</span>
+<span class="s2">      &lt;geom size=".15" mass="1" type="sphere"/&gt;</span>
+<span class="s2">    &lt;/body&gt;</span>
+<span class="s2">  &lt;/worldbody&gt;</span>
+<span class="s2">&lt;/mujoco&gt;</span>
+<span class="s2">"""</span>
+
+<span class="n">model</span> <span class="o">=</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">MjModel</span><span class="o">.</span><span class="n">from_xml_string</span><span class="p">(</span><span class="n">XML</span><span class="p">)</span>
+<span class="n">mjx_model</span> <span class="o">=</span> <span class="n">mjx</span><span class="o">.</span><span class="n">put_model</span><span class="p">(</span><span class="n">model</span><span class="p">)</span>
+
+<span class="nd">@jax</span><span class="o">.</span><span class="n">vmap</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">batched_step</span><span class="p">(</span><span class="n">vel</span><span class="p">):</span>
+  <span class="n">mjx_data</span> <span class="o">=</span> <span class="n">mjx</span><span class="o">.</span><span class="n">make_data</span><span class="p">(</span><span class="n">mjx_model</span><span class="p">)</span>
+  <span class="n">qvel</span> <span class="o">=</span> <span class="n">mjx_data</span><span class="o">.</span><span class="n">qvel</span><span class="o">.</span><span class="n">at</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="n">vel</span><span class="p">)</span>
+  <span class="n">mjx_data</span> <span class="o">=</span> <span class="n">mjx_data</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="n">qvel</span><span class="o">=</span><span class="n">qvel</span><span class="p">)</span>
+  <span class="n">pos</span> <span class="o">=</span> <span class="n">mjx</span><span class="o">.</span><span class="n">step</span><span class="p">(</span><span class="n">mjx_model</span><span class="p">,</span> <span class="n">mjx_data</span><span class="p">)</span><span class="o">.</span><span class="n">qpos</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+  <span class="k">return</span> <span class="n">pos</span>
+
+<span class="n">vel</span> <span class="o">=</span> <span class="n">jax</span><span class="o">.</span><span class="n">numpy</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">,</span> <span class="mf">0.01</span><span class="p">)</span>
+<span class="n">pos</span> <span class="o">=</span> <span class="n">jax</span><span class="o">.</span><span class="n">jit</span><span class="p">(</span><span class="n">batched_step</span><span class="p">)(</span><span class="n">vel</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">pos</span><span class="p">)</span>
+</pre></div>
+</div>
+</section>
+<section id="mjx-implementations">
+<h2>MJX 实现<a class="headerlink" href="mjx.html#mjx-implementations" title="Link to this heading">#</a></h2>
+<p>MJX 目前支持两种 MuJoCo 实现：纯 <a class="reference internal" href="mjx.html#mjxjax"><span class="std std-ref">JAX</span></a> 实现和 <a class="reference internal" href="mjx.html#mjxwarp"><span class="std std-ref">Warp</span></a> 实现。</p>
+<section id="mjx-warp">
+<span id="mjxwarp"></span><h3>MJX-Warp<a class="headerlink" href="mjx.html#mjx-warp" title="Link to this heading">#</a></h3>
+<p>MJX-Warp 使用 <a class="reference internal" href="mjwarp/index.html#mjw"><span class="std std-ref">MuJoCo Warp</span></a>，这是 MuJoCo 在硬件加速设备上功能最完整的实现。MJX-Warp 解决了 MJX-JAX 在接触和约束方面存在的关键性能瓶颈。</p>
+<p>请注意，与 MJX-JAX 不同，MJX-Warp 不支持自动微分，目前也没有支持自动微分的近期计划。</p>
+<section id="basic-usage">
+<h4>基本用法<a class="headerlink" href="mjx.html#basic-usage" title="Link to this heading">#</a></h4>
+<p>我们通过向 <code class="docutils literal notranslate"><span class="pre">impl='warp'</span></code> 传入 <code class="docutils literal notranslate"><span class="pre">mjx.put_model</span></code> 和 <code class="docutils literal notranslate"><span class="pre">mjx.make_data</span></code> 函数来创建模型和数据：</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">mj_model</span> <span class="o">=</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">MjModel</span><span class="o">.</span><span class="n">from_xml_path</span><span class="p">(</span><span class="o">...</span><span class="p">)</span>
+<span class="n">model</span> <span class="o">=</span> <span class="n">mjx</span><span class="o">.</span><span class="n">put_model</span><span class="p">(</span><span class="n">mj_model</span><span class="p">,</span> <span class="n">impl</span><span class="o">=</span><span class="s1">'warp'</span><span class="p">)</span>
+<span class="n">data</span> <span class="o">=</span> <span class="n">mjx</span><span class="o">.</span><span class="n">make_data</span><span class="p">(</span><span class="n">mj_model</span><span class="p">,</span> <span class="n">impl</span><span class="o">=</span><span class="s1">'warp'</span><span class="p">,</span> <span class="n">naconmax</span><span class="o">=</span><span class="n">naconmax</span><span class="p">,</span> <span class="n">njmax</span><span class="o">=</span><span class="n">njmax</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>请注意，我们向 <code class="docutils literal notranslate"><span class="pre">mjx.make_data</span></code> 额外传入了两个参数：</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">naconmax</span></code> 定义所有世界合计的最大接触数。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">njmax</span></code> 定义每个世界的最大约束数。如果你正在开发新场景，应在<a class="reference internal" href="mjwarp/index.html#mjwviewer"><span class="std std-ref">查看器</span></a>中加载场景，并在出现溢出时相应增大这些参数。请将 <code class="docutils literal notranslate"><span class="pre">naconmax</span></code> 乘以你最终在 <code class="docutils literal notranslate"><span class="pre">jax.vmap</span></code> 中所需的环境数量！</p></li>
+</ul>
+</section>
+<section id="contacts">
+<h4>接触<a class="headerlink" href="mjx.html#contacts" title="Link to this heading">#</a></h4>
+<p>由于 JAX 和 Warp 在接触缓冲区的实现上存在差异，接触位于私有的 <code class="docutils literal notranslate"><span class="pre">mjx.Data._impl</span></code> 中，而不是 <code class="docutils literal notranslate"><span class="pre">mjx.Data.contact</span></code>。我们建议用户仅通过<a class="reference internal" href="XMLreference.html#sensor-contact"><span class="std std-ref">接触传感器</span></a>读取接触。</p>
+<p>有关在实际中使用 MJX-Warp 的更多细节和示例，请参阅 MuJoCo Playground 中的公告：<a class="reference external" href="https://github.com/google-deepmind/mujoco_playground/discussions/197">此处</a>。</p>
+</section>
+<section id="batched-data-updates">
+<h4>批量化的 <code class="docutils literal notranslate"><span class="pre">Data</span></code> 更新<a class="headerlink" href="mjx.html#batched-data-updates" title="Link to this heading">#</a></h4>
+<p>使用 MJX-JAX 时，可以通过 <code class="docutils literal notranslate"><span class="pre">jax.tree.map(jax.numpy.where,</span> <span class="pre">done,</span> <span class="pre">reset_data,</span> <span class="pre">data)</span></code> 重置一批环境中的某个子集。但由于内部实现细节，这种方法无法直接用于 MJX-Warp。</p>
+<p>为了让两种实现都支持批量 <code class="docutils literal notranslate"><span class="pre">Data</span></code> 更新，MJX 在 <code class="docutils literal notranslate"><span class="pre">Data</span></code> 对象上提供了统一的 <code class="docutils literal notranslate"><span class="pre">where</span></code> 方法：</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">data</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">done</span><span class="p">,</span> <span class="n">reset_data</span><span class="p">)</span>
+</pre></div>
+</div>
+</section>
+<section id="graph-modes">
+<span id="mjxwarpgraphmodes"></span><h4>图模式<a class="headerlink" href="mjx.html#graph-modes" title="Link to this heading">#</a></h4>
+<p><code class="docutils literal notranslate"><span class="pre">mjx.put_model</span></code> 函数接受 <code class="docutils literal notranslate"><span class="pre">graph_mode</span></code> 参数，用于配置 CUDA 图的捕获行为，该参数由 <code class="docutils literal notranslate"><span class="pre">mjx.warp.GraphMode</span></code> 枚举提供。从 JAX 调用时，CUDA 图由 Warp 外部函数接口（Foreign Function interface）捕获并缓存，以提升运行时性能。详情请参阅 <a class="reference external" href="https://nvidia.github.io/warp/stable/user_guide/interoperability/jax.html">Warp JAX 互操作文档</a>。图模式可按如下方式配置：</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">mujoco.mjx.warp</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">mjxw</span>
+
+<span class="n">model</span> <span class="o">=</span> <span class="n">mjx</span><span class="o">.</span><span class="n">put_model</span><span class="p">(</span><span class="n">mj_model</span><span class="p">,</span> <span class="n">impl</span><span class="o">=</span><span class="s1">'warp'</span><span class="p">,</span> <span class="n">graph_mode</span><span class="o">=</span><span class="n">mjxw</span><span class="o">.</span><span class="n">GraphMode</span><span class="o">.</span><span class="n">WARP_STAGED</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>不同的图模式在性能上各有取舍：</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">JAX</span></code>：不适用于 MuJoCo Warp，因为 Warp 实现会创建子图节点，而这些节点无法合并到 XLA 图中。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">WARP</span></code>：（默认）Warp 在内部捕获 CUDA 图，并使用来自 XLA 的缓冲区指针对其进行缓存。JAX 和 XLA 常常以出人意料的方式优化内存布局，并可能在两次调用 Warp 之间更改缓冲区指针。由于 Warp/CUDA 需要稳定的指针，如果输入和输出缓冲区指针发生变化，CUDA 图就会被重新捕获。图捕获的开销通常很大，因此 JAX 提供的指针不稳定而导致过多的图重新捕获时，会降低性能。如果你的 JAX 程序因过多的图捕获而成为性能瓶颈，可以考虑使用 <code class="docutils literal notranslate"><span class="pre">WARP_STAGED</span></code> 或 <code class="docutils literal notranslate"><span class="pre">WARP_STAGED_EX</span></code>。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">WARP_STAGED</span></code>：会创建暂存缓冲区（因此会增加内存占用），并将 XLA 缓冲区复制到暂存缓冲区中或从中复制出来，使 CUDA 图获得一致的内存指针。CUDA 图只会捕获一次。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">WARP_STAGED_EX</span></code>：与 <code class="docutils literal notranslate"><span class="pre">WARP_STAGED</span></code> 类似，但复制操作被移到了初始图捕获之外。</p></li>
+</ul>
+<p>根据 JAX 程序处理内存的方式，你可能需要使用 <code class="docutils literal notranslate"><span class="pre">WARP_STAGED</span></code> 或 <code class="docutils literal notranslate"><span class="pre">WARP_STAGED_EX</span></code> 来避免过多的图捕获。</p>
+<p>下表展示了不同图模式之间的性能取舍示例。我们报告了 Humanoid 和 Aloha Pot 场景下不同配置的每秒步数（Steps per Second，SPS）。请注意，如果强制每一步都重新捕获图，性能会显著下降：</p>
+<div class="table-wrapper colwidths-given docutils container" id="id9">
+<table class="docutils align-default" id="id9">
+<caption><span class="caption-text">MJX-Warp 各图模式的每秒步数（Steps per Second，SPS）</span><a class="headerlink" href="mjx.html#id9" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 50.0%"/>
+<col style="width: 25.0%"/>
+<col style="width: 25.0%"/>
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>配置</p></th>
+<th class="head"><p>人形机器人</p></th>
+<th class="head"><p>Aloha Pot</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>纯 Warp（无 JAX FFI）</p></td>
+<td><p>3.35M</p></td>
+<td><p>2.45M</p></td>
+</tr>
+<tr class="row-odd"><td><p>JAX FFI（<code class="docutils literal notranslate"><span class="pre">WARP</span></code>）</p></td>
+<td><p>2.96M</p></td>
+<td><p>2.33M</p></td>
+</tr>
+<tr class="row-even"><td><p>JAX FFI（<code class="docutils literal notranslate"><span class="pre">WARP</span></code>，每一步都强制重新捕获）</p></td>
+<td><p>0.80M</p></td>
+<td><p>0.65M</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>为了减少重新捕获，可以使用 <code class="docutils literal notranslate"><span class="pre">WARP_STAGED</span></code> 或 <code class="docutils literal notranslate"><span class="pre">WARP_STAGED_EX</span></code>。由于这些模式引入了暂存缓冲区，其性能可能低于 <code class="docutils literal notranslate"><span class="pre">WARP</span></code>；但如果 JAX-Warp FFI 层存在过多的图捕获，它们的性能会显著优于 <code class="docutils literal notranslate"><span class="pre">WARP</span></code>。</p>
+<div class="table-wrapper colwidths-given docutils container" id="id10">
+<table class="docutils align-default" id="id10">
+<caption><span class="caption-text">MJX-Warp 各图模式的每秒步数（Steps per Second，SPS）</span><a class="headerlink" href="mjx.html#id10" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 50.0%"/>
+<col style="width: 25.0%"/>
+<col style="width: 25.0%"/>
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>配置</p></th>
+<th class="head"><p>人形机器人</p></th>
+<th class="head"><p>Aloha Pot</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>JAX FFI（<code class="docutils literal notranslate"><span class="pre">WARP_STAGED</span></code>）</p></td>
+<td><p>2.67M</p></td>
+<td><p>1.96M</p></td>
+</tr>
+<tr class="row-odd"><td><p>JAX FFI（<code class="docutils literal notranslate"><span class="pre">WARP</span></code>，每一步都强制重新捕获）</p></td>
+<td><p>0.80M</p></td>
+<td><p>0.65M</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="batch-rendering">
+<span id="mjxwarpbatchrendering"></span><h4>批量渲染<a class="headerlink" href="mjx.html#batch-rendering" title="Link to this heading">#</a></h4>
+<p>MJX-Warp 包含一个硬件加速的批量渲染器，可在多个并行环境中生成像素观测（如 RGB 和深度）。</p>
+<p>要使用批量渲染器，必须先创建一个渲染上下文来分配所需的缓冲区。请注意，并行世界的数量（<code class="docutils literal notranslate"><span class="pre">nworld</span></code>）在创建上下文时就已固定。<code class="docutils literal notranslate"><span class="pre">create_render_context</span></code> 返回一个渲染上下文对象，可直接访问缓冲区元数据（相机分辨率、地址等）。调用 <code class="docutils literal notranslate"><span class="pre">.pytree()</span></code> 可获得轻量级的 JAX pytree，应将其传入经 <code class="docutils literal notranslate"><span class="pre">jit</span></code>/<code class="docutils literal notranslate"><span class="pre">vmap</span></code> 编译的函数：</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">mujoco.mjx</span><span class="w"> </span><span class="kn">import</span> <span class="n">create_render_context</span>
+
+<span class="n">rc</span> <span class="o">=</span> <span class="n">create_render_context</span><span class="p">(</span>
+    <span class="n">mjm</span><span class="o">=</span><span class="n">m</span><span class="p">,</span>
+    <span class="n">nworld</span><span class="o">=</span><span class="n">nworld</span><span class="p">,</span>
+    <span class="n">cam_res</span><span class="o">=</span><span class="p">(</span><span class="n">width</span><span class="p">,</span> <span class="n">height</span><span class="p">),</span>
+    <span class="n">use_textures</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+    <span class="n">use_shadows</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+    <span class="n">render_rgb</span><span class="o">=</span><span class="p">[</span><span class="kc">True</span><span class="p">]</span> <span class="o">*</span> <span class="n">ncam</span><span class="p">,</span>
+    <span class="n">render_depth</span><span class="o">=</span><span class="p">[</span><span class="kc">False</span><span class="p">]</span> <span class="o">*</span> <span class="n">ncam</span><span class="p">,</span>
+    <span class="n">enabled_geom_groups</span><span class="o">=</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">],</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<p>在程序的整个生命周期内都要持有对 <code class="docutils literal notranslate"><span class="pre">rc</span></code> 的引用，并将 <code class="docutils literal notranslate"><span class="pre">rc.pytree()</span></code> 传给下游的 JAX 函数。该 pytree 是一个轻量级句柄，通过内部注册表指回渲染上下文。</p>
+<p>创建上下文之后，即可在经过编译的 JAX 函数中渲染图像。这包括更新包围体层次结构（BVH）并执行光线投射器：</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">mujoco.mjx</span><span class="w"> </span><span class="kn">import</span> <span class="n">get_rgb</span>
+
+<span class="nd">@jax</span><span class="o">.</span><span class="n">jit</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">render_fn</span><span class="p">(</span><span class="n">mx</span><span class="p">,</span> <span class="n">d</span><span class="p">,</span> <span class="n">rc_pytree</span><span class="p">):</span>
+    <span class="c1"># 1. Update the BVH for the current scene state</span>
+    <span class="n">d</span> <span class="o">=</span> <span class="n">mjx</span><span class="o">.</span><span class="n">refit_bvh</span><span class="p">(</span><span class="n">mx</span><span class="p">,</span> <span class="n">d</span><span class="p">,</span> <span class="n">rc_pytree</span><span class="p">)</span>
+
+    <span class="c1"># 2. Render all configured cameras</span>
+    <span class="n">pixels</span><span class="p">,</span> <span class="n">_</span><span class="p">,</span> <span class="n">d</span> <span class="o">=</span> <span class="n">mjx</span><span class="o">.</span><span class="n">render</span><span class="p">(</span><span class="n">mx</span><span class="p">,</span> <span class="n">d</span><span class="p">,</span> <span class="n">rc_pytree</span><span class="p">)</span>
+
+    <span class="c1"># 3. Extract the RGB tensor for the first camera (index 0)</span>
+    <span class="n">rgb</span> <span class="o">=</span> <span class="n">get_rgb</span><span class="p">(</span><span class="n">rc_pytree</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">pixels</span><span class="p">)</span>
+
+    <span class="k">return</span> <span class="n">rgb</span><span class="p">,</span> <span class="n">d</span>
+
+<span class="n">rgb</span><span class="p">,</span> <span class="n">d</span> <span class="o">=</span> <span class="n">render_fn</span><span class="p">(</span><span class="n">mx</span><span class="p">,</span> <span class="n">d</span><span class="p">,</span> <span class="n">rc</span><span class="o">.</span><span class="n">pytree</span><span class="p">())</span>
+</pre></div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">注意</p>
+<p><a class="reference internal" href="mjx_api.html#mujoco.mjx.refit_bvh" title="mujoco.mjx.refit_bvh"><code class="xref py py-func docutils literal notranslate"><span class="pre">refit_bvh()</span></code></a> 和 <a class="reference internal" href="mjx_api.html#mujoco.mjx.render" title="mujoco.mjx.render"><code class="xref py py-func docutils literal notranslate"><span class="pre">render()</span></code></a> 会更新 <a class="reference internal" href="mjx_api.html#mujoco.mjx.Data" title="mujoco.mjx.Data"><code class="xref py py-class docutils literal notranslate"><span class="pre">Data</span></code></a> 内部的执行令牌（<code class="docutils literal notranslate"><span class="pre">d._impl._jax_token</span></code>）。将 <code class="docutils literal notranslate"><span class="pre">d</span></code> 依次传入 <code class="docutils literal notranslate"><span class="pre">refit_bvh</span></code> 和 <code class="docutils literal notranslate"><span class="pre">render</span></code>，会建立显式的数据依赖，从而防止 XLA 在多次迭代或展开的循环之间对 BVH 更新和光线投射过程重新排序。</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>批处理维度 <code class="docutils literal notranslate"><span class="pre">nworld</span></code> 在通过 <a class="reference internal" href="mjx_api.html#mujoco.mjx.create_render_context" title="mujoco.mjx.create_render_context"><code class="xref py py-func docutils literal notranslate"><span class="pre">create_render_context()</span></code></a> 创建渲染上下文时即已固定，因为底层的 Warp 渲染上下文会为 <code class="docutils literal notranslate"><span class="pre">nworld</span></code> 个环境分配 JAX 不可见的缓冲区。<a class="reference internal" href="mjx_api.html#mujoco.mjx.render" title="mujoco.mjx.render"><code class="xref py py-func docutils literal notranslate"><span class="pre">render()</span></code></a> 返回的输出始终带有大小为 <code class="docutils literal notranslate"><span class="pre">nworld</span></code> 的前导批处理维度。因此存在一个已知问题：<a class="reference internal" href="mjx_api.html#mujoco.mjx.render" title="mujoco.mjx.render"><code class="xref py py-func docutils literal notranslate"><span class="pre">render()</span></code></a> 与 <code class="docutils literal notranslate"><span class="pre">jax.vmap(jax.lax.scan)</span></code> 无法良好配合使用。</p>
+</div>
+<section id="multi-gpu-with-pmap">
+<h5>使用 <code class="docutils literal notranslate"><span class="pre">pmap</span></code> 实现多 GPU<a class="headerlink" href="mjx.html#multi-gpu-with-pmap" title="Link to this heading">#</a></h5>
+<p>要在多个 GPU 上渲染，请向 <a class="reference internal" href="mjx_api.html#mujoco.mjx.create_render_context" title="mujoco.mjx.create_render_context"><code class="xref py py-func docutils literal notranslate"><span class="pre">create_render_context</span></code></a> 传入 <code class="docutils literal notranslate"><span class="pre">devices</span></code>，为<strong>每个设备</strong>创建一个渲染上下文。</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">ndevices</span> <span class="o">=</span> <span class="n">jax</span><span class="o">.</span><span class="n">local_device_count</span><span class="p">()</span>
+<span class="n">nworld_per_device</span> <span class="o">=</span> <span class="n">nworld</span> <span class="o">//</span> <span class="n">ndevices</span>
+
+<span class="c1"># Create one render context for all devices</span>
+<span class="n">rc</span> <span class="o">=</span> <span class="n">create_render_context</span><span class="p">(</span>
+    <span class="n">mjm</span><span class="o">=</span><span class="n">m</span><span class="p">,</span>
+    <span class="n">nworld</span><span class="o">=</span><span class="n">nworld_per_device</span><span class="p">,</span>
+    <span class="n">devices</span><span class="o">=</span><span class="p">[</span><span class="sa">f</span><span class="s1">'cuda:</span><span class="si">{</span><span class="n">i</span><span class="si">}</span><span class="s1">'</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">ndevices</span><span class="p">)],</span>
+    <span class="n">cam_res</span><span class="o">=</span><span class="p">(</span><span class="n">width</span><span class="p">,</span> <span class="n">height</span><span class="p">),</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<p>然后使用 <code class="docutils literal notranslate"><span class="pre">jax.pmap</span></code> 在各设备间并行渲染。完整示例请参见 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/mjx/mujoco/mjx/warp/visualize_render.py">visualize_render.py</a>。</p>
+</section>
+</section>
+</section>
+<section id="mjx-jax">
+<span id="mjxjax"></span><h3>MJX-JAX<a class="headerlink" href="mjx.html#mjx-jax" title="Link to this heading">#</a></h3>
+<p>MJX-JAX 是 MuJoCo 的重新实现，使用与 MuJoCo 实现相同的算法。不过，为了充分利用 JAX，MJX 在少数地方刻意与 MuJoCo API 有所不同（见下文）。对于需要在小型场景中性能出色、并大致支持梯度的模拟器的用户，MJX-JAX 是一个不错的选择；除此之外，我们建议用户使用 <a class="reference internal" href="mjx.html#mjxwarp"><span class="std std-ref">MJX-Warp</span></a>。</p>
+<p>MJX-JAX 通过 <a class="reference external" href="https://github.com/jax-ml/jax#readme">JAX</a> 框架，使 MuJoCo 能够在 <a class="reference external" href="https://www.tensorflow.org/xla">XLA</a> 编译器<a class="reference external" href="https://jax.readthedocs.io/en/latest/installation.html#supported-platforms">支持的</a>所有计算硬件上运行（AMD GPU、Apple Silicon 以及 <a class="reference external" href="https://cloud.google.com/tpu">Google Cloud TPU</a>）。</p>
+<p>MJX-JAX API 与 MuJoCo API 中的主要模拟函数保持一致，但缺少部分功能。虽然 <a class="reference internal" href="APIreference/APIfunctions.html#mainsimulation"><span class="std std-ref">API 文档</span></a>同时适用于两个库，但我们会在下方的<a class="reference internal" href="mjx.html#mjxfeatureparity"><span class="std std-ref">注释</span></a>中标明 MJX-JAX 不支持的功能。</p>
+<p>MJX-JAX 是 Google <a class="reference external" href="https://github.com/google/brax">Brax</a> 物理与强化学习库中<a class="reference external" href="https://github.com/google/brax/tree/main/brax/generalized">通用物理管线</a>的后继者。MJX-JAX 由 MuJoCo 和 Brax 的核心贡献者共同构建。Brax 依赖 <code class="docutils literal notranslate"><span class="pre">mujoco-mjx</span></code> 包，而 Brax 现有的<a class="reference external" href="https://github.com/google/brax/tree/main/brax/generalized">通用管线</a>已不再维护。</p>
+</section>
+</section>
+<section id="tutorial-notebook">
+<span id="mjxnotebook"></span><h2>教程 Notebook<a class="headerlink" href="mjx.html#tutorial-notebook" title="Link to this heading">#</a></h2>
+<p>下面的 IPython notebook 演示了如何结合使用 MJX 与强化学习，训练人形机器人和四足机器人的运动：<a class="reference external" href="https://colab.research.google.com/github/google-deepmind/mujoco/blob/main/mjx/tutorial.ipynb"><img alt="colab" src="https://colab.research.google.com/assets/colab-badge.png"/></a>。</p>
+</section>
+<section id="in-depth-usage">
+<span id="mjxusage"></span><h2>深入使用<a class="headerlink" href="mjx.html#in-depth-usage" title="Link to this heading">#</a></h2>
+<section id="structs">
+<span id="mjxstructs"></span><h3>结构体<a class="headerlink" href="mjx.html#structs" title="Link to this heading">#</a></h3>
+<p>在加速器设备上运行 MJX 函数之前，必须先通过 <code class="docutils literal notranslate"><span class="pre">mjx.put_model</span></code> 和 <code class="docutils literal notranslate"><span class="pre">mjx.put_data</span></code> 函数将结构体复制到设备上。将 <a class="reference internal" href="APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a> 放到设备上会得到 <code class="docutils literal notranslate"><span class="pre">mjx.Model</span></code>，将 <a class="reference internal" href="APIreference/APItypes.html#mjdata"><span class="std std-ref">mjData</span></a> 放到设备上会得到 <code class="docutils literal notranslate"><span class="pre">mjx.Data</span></code>：</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">model</span> <span class="o">=</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">MjModel</span><span class="o">.</span><span class="n">from_xml_string</span><span class="p">(</span><span class="s2">"..."</span><span class="p">)</span>
+<span class="n">data</span> <span class="o">=</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">MjData</span><span class="p">(</span><span class="n">model</span><span class="p">)</span>
+<span class="n">mjx_model</span> <span class="o">=</span> <span class="n">mjx</span><span class="o">.</span><span class="n">put_model</span><span class="p">(</span><span class="n">model</span><span class="p">)</span>
+<span class="n">mjx_data</span> <span class="o">=</span> <span class="n">mjx</span><span class="o">.</span><span class="n">put_data</span><span class="p">(</span><span class="n">model</span><span class="p">,</span> <span class="n">data</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>这些 MJX 变体与对应的 MuJoCo 结构体相对应，但有几处关键差异：</p>
+<ol class="arabic simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">mjx.Model</span></code> 和 <code class="docutils literal notranslate"><span class="pre">mjx.Data</span></code> 包含被复制到设备上的 JAX 数组。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">mjx.Model</span></code> 和 <code class="docutils literal notranslate"><span class="pre">mjx.Data</span></code> 中缺少一些字段，这些字段对应的是 MuJoCo 某个特定实现私有的功能，或是<a class="reference internal" href="mjx.html#mjxfeatureparity"><span class="std std-ref">不受支持</span></a>的功能。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">mjx.Model</span></code> 和 <code class="docutils literal notranslate"><span class="pre">mjx.Data</span></code> 中的 JAX 数组支持添加批处理维度。批处理维度是表达域随机化（对 <code class="docutils literal notranslate"><span class="pre">mjx.Model</span></code> 而言）或强化学习高吞吐模拟（对 <code class="docutils literal notranslate"><span class="pre">mjx.Data</span></code> 而言）的自然方式。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">mjx.Model</span></code> 和 <code class="docutils literal notranslate"><span class="pre">mjx.Data</span></code> 中的 Numpy 数组是控制 JIT 编译输出的结构性字段。修改这些数组会迫使 JAX 重新编译 MJX 函数。例如，<code class="docutils literal notranslate"><span class="pre">jnt_limited</span></code> 是从 <a class="reference internal" href="APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a> 按引用传递的 numpy 数组，用于决定是否应用关节限位约束。如果修改了 <code class="docutils literal notranslate"><span class="pre">jnt_limited</span></code>，JAX 将重新编译 MJX 函数。相反，<code class="docutils literal notranslate"><span class="pre">jnt_range</span></code> 是可在运行时修改的 JAX 数组，并且仅对 <code class="docutils literal notranslate"><span class="pre">jnt_limited</span></code> 字段所指定的有限位关节生效。</p></li>
+</ol>
+<p><code class="docutils literal notranslate"><span class="pre">mjx.Model</span></code> 和 <code class="docutils literal notranslate"><span class="pre">mjx.Data</span></code> 都不应手动构造。可以通过调用 <code class="docutils literal notranslate"><span class="pre">mjx.make_data</span></code> 来创建 <code class="docutils literal notranslate"><span class="pre">mjx.Data</span></code>，它对应 MuJoCo 中的 <a class="reference internal" href="APIreference/APIfunctions.html#mj-makedata"><span class="std std-ref">mj_makeData</span></a> 函数：</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">model</span> <span class="o">=</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">MjModel</span><span class="o">.</span><span class="n">from_xml_string</span><span class="p">(</span><span class="s2">"..."</span><span class="p">)</span>
+<span class="n">mjx_model</span> <span class="o">=</span> <span class="n">mjx</span><span class="o">.</span><span class="n">put_model</span><span class="p">(</span><span class="n">model</span><span class="p">)</span>
+<span class="n">mjx_data</span> <span class="o">=</span> <span class="n">mjx</span><span class="o">.</span><span class="n">make_data</span><span class="p">(</span><span class="n">model</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>在 <code class="docutils literal notranslate"><span class="pre">vmap</span></code> 内部构造批处理的 <code class="docutils literal notranslate"><span class="pre">mjx.Data</span></code> 结构时，使用 <code class="docutils literal notranslate"><span class="pre">mjx.make_data</span></code> 可能更合适。</p>
+</section>
+<section id="functions">
+<span id="mjxfunctions"></span><h3>函数<a class="headerlink" href="mjx.html#functions" title="Link to this heading">#</a></h3>
+<p>MuJoCo 函数以同名的 MJX 函数形式提供，但名称遵循 <a class="reference external" href="https://peps.python.org/pep-0008/">PEP 8</a> 规范。大部分<a class="reference internal" href="APIreference/APIfunctions.html#mainsimulation"><span class="std std-ref">主要模拟</span></a>函数以及部分正向模拟的<a class="reference internal" href="APIreference/APIfunctions.html#subcomponents"><span class="std std-ref">子组件</span></a>可从顶层 <code class="docutils literal notranslate"><span class="pre">mjx</span></code> 模块中获取。</p>
+<p>MJX 函数默认不会进行 <a class="reference external" href="https://jax.readthedocs.io/en/latest/jax-101/02-jitting.html">JIT 编译</a>——我们把 JIT 编译 MJX 函数（或编译引用了 MJX 函数的用户自定义函数）留给用户自行处理。请参阅下方的<a class="reference internal" href="mjx.html#mjxexample"><span class="std std-ref">最小示例</span></a>。</p>
+</section>
+<section id="enums-and-constants">
+<span id="mjxenums"></span><h3>枚举与常量<a class="headerlink" href="mjx.html#enums-and-constants" title="Link to this heading">#</a></h3>
+<p>MJX 枚举以 <code class="docutils literal notranslate"><span class="pre">mjx.EnumType.ENUM_VALUE</span></code> 的形式提供，例如 <code class="docutils literal notranslate"><span class="pre">mjx.JointType.FREE</span></code>。MJX 不支持的功能所对应的枚举会从 MJX 枚举声明中省略。MJX 不声明任何常量，而是直接引用 MuJoCo 的常量。</p>
+</section>
+<section id="helpful-command-line-scripts">
+<span id="mjxcli"></span><h3>实用命令行脚本<a class="headerlink" href="mjx.html#helpful-command-line-scripts" title="Link to this heading">#</a></h3>
+<p><code class="docutils literal notranslate"><span class="pre">mujoco-mjx</span></code> 包提供了两个命令行脚本：</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>mjx-testspeed<span class="w"> </span>--mjcf<span class="o">=</span>/PATH/TO/MJCF/<span class="w"> </span>--base_path<span class="o">=</span>.
+</pre></div>
+</div>
+<p>该命令接受一个 MJCF 文件的路径以及可选参数（更多信息请使用 <code class="docutils literal notranslate"><span class="pre">--help</span></code>），并计算用于性能调优的有用指标。该命令会输出总仿真时间、总每秒步数和总实时因子等信息（此处的总量是指所有可用设备的总和）。</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>mjx-viewer<span class="w"> </span>--help
+</pre></div>
+</div>
+<p>该命令会在 simulate 查看器中启动 MJX 模型，让你可以对模型进行可视化和交互。请注意，它使用 MJX 物理（而非 C 版 MuJoCo）来推进仿真，因此在调试求解器参数等场景中会很有帮助。</p>
+</section>
+</section>
+<section id="feature-parity">
+<span id="mjxfeatureparity"></span><h2>功能对等<a class="headerlink" href="mjx.html#feature-parity" title="Link to this heading">#</a></h2>
+<p>MJX 支持 MuJoCo 的大部分主要仿真功能，可在硬件加速设备上执行。如果要将引用了不受支持功能的 <a class="reference internal" href="APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a> 复制到设备上，MJX 会抛出异常。</p>
+<p>下表对比了 MJX-Warp 和 MJX-JAX 相对于 MuJoCo 的功能支持情况：</p>
+<div class="table-wrapper colwidths-given docutils container">
+<table class="docutils align-left" style="width: 100%">
+<colgroup>
+<col style="width: 20.0%"/>
+<col style="width: 40.0%"/>
+<col style="width: 40.0%"/>
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>类别</p></th>
+<th class="head"><p>MJX-Warp</p></th>
+<th class="head"><p>MJX-JAX</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>动力学</p></td>
+<td><p><a class="reference internal" href="APIreference/APIfunctions.html#mj-forward"><span class="std std-ref">正向</span></a>、<a class="reference internal" href="APIreference/APIfunctions.html#mj-inverse"><span class="std std-ref">逆向</span></a></p></td>
+<td><p><a class="reference internal" href="APIreference/APIfunctions.html#mj-forward"><span class="std std-ref">正向</span></a>、<a class="reference internal" href="APIreference/APIfunctions.html#mj-inverse"><span class="std std-ref">逆向</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p>可微分性 <a class="footnote-reference brackets" href="mjx.html#id4" id="id1" role="doc-noteref"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></a></p></td>
+<td><p>✗</p></td>
+<td><p>✓</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="APIreference/APItypes.html#mjtjoint"><span class="std std-ref">关节</span></a></p></td>
+<td><p>全部</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">FREE</span></code>, <code class="docutils literal notranslate"><span class="pre">BALL</span></code>, <code class="docutils literal notranslate"><span class="pre">SLIDE</span></code>, <code class="docutils literal notranslate"><span class="pre">HINGE</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="APIreference/APItypes.html#mjttrn"><span class="std std-ref">传动</span></a></p></td>
+<td><p>全部</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">JOINT</span></code>, <code class="docutils literal notranslate"><span class="pre">JOINTINPARENT</span></code>, <code class="docutils literal notranslate"><span class="pre">SITE</span></code>, <code class="docutils literal notranslate"><span class="pre">TENDON</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="APIreference/APItypes.html#mjtdyn"><span class="std std-ref">执行器动力学</span></a></p></td>
+<td><p>全部</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">NONE</span></code>, <code class="docutils literal notranslate"><span class="pre">INTEGRATOR</span></code>, <code class="docutils literal notranslate"><span class="pre">FILTER</span></code>, <code class="docutils literal notranslate"><span class="pre">FILTEREXACT</span></code>, <code class="docutils literal notranslate"><span class="pre">MUSCLE</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="APIreference/APItypes.html#mjtgain"><span class="std std-ref">执行器增益</span></a></p></td>
+<td><p>全部</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">FIXED</span></code>, <code class="docutils literal notranslate"><span class="pre">AFFINE</span></code>, <code class="docutils literal notranslate"><span class="pre">MUSCLE</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="APIreference/APItypes.html#mjtbias"><span class="std std-ref">执行器偏置</span></a></p></td>
+<td><p>全部</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">NONE</span></code>, <code class="docutils literal notranslate"><span class="pre">AFFINE</span></code>, <code class="docutils literal notranslate"><span class="pre">MUSCLE</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="APIreference/APItypes.html#mjtgeom"><span class="std std-ref">几何体</span></a></p></td>
+<td><p>全部</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">PLANE</span></code>、<code class="docutils literal notranslate"><span class="pre">HFIELD</span></code>、<code class="docutils literal notranslate"><span class="pre">SPHERE</span></code>、<code class="docutils literal notranslate"><span class="pre">CAPSULE</span></code>、<code class="docutils literal notranslate"><span class="pre">BOX</span></code>、<code class="docutils literal notranslate"><span class="pre">MESH</span></code> 已完整实现。<code class="docutils literal notranslate"><span class="pre">ELLIPSOID</span></code> 和 <code class="docutils literal notranslate"><span class="pre">CYLINDER</span></code> 已实现，但只能与其他基本几何体发生碰撞 <a class="footnote-reference brackets" href="mjx.html#id6" id="id2" role="doc-noteref"><span class="fn-bracket">[</span>3<span class="fn-bracket">]</span></a>，请注意 <code class="docutils literal notranslate"><span class="pre">BOX</span></code> 是以网格形式实现的。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="APIreference/APItypes.html#mjtconstraint"><span class="std std-ref">约束</span></a></p></td>
+<td><p>全部</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">EQUALITY</span></code>, <code class="docutils literal notranslate"><span class="pre">LIMIT_JOINT</span></code>, <code class="docutils literal notranslate"><span class="pre">CONTACT_FRICTIONLESS</span></code>, <code class="docutils literal notranslate"><span class="pre">CONTACT_PYRAMIDAL</span></code>, <code class="docutils literal notranslate"><span class="pre">CONTACT_ELLIPTIC</span></code>,
+<code class="docutils literal notranslate"><span class="pre">FRICTION_DOF</span></code>, <code class="docutils literal notranslate"><span class="pre">FRICTION_TENDON</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="APIreference/APItypes.html#mjteq"><span class="std std-ref">等式</span></a></p></td>
+<td><p>全部</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">CONNECT</span></code>, <code class="docutils literal notranslate"><span class="pre">WELD</span></code>, <code class="docutils literal notranslate"><span class="pre">JOINT</span></code>, <code class="docutils literal notranslate"><span class="pre">TENDON</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="APIreference/APItypes.html#mjtintegrator"><span class="std std-ref">积分器</span></a></p></td>
+<td><p>除 <code class="docutils literal notranslate"><span class="pre">IMPLICITFAST</span></code> 中点积分器功能外全部支持</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">EULER</span></code>、<code class="docutils literal notranslate"><span class="pre">RK4</span></code>、<code class="docutils literal notranslate"><span class="pre">IMPLICITFAST</span></code>（<code class="docutils literal notranslate"><span class="pre">IMPLICITFAST</span></code> 不支持与<a class="reference internal" href="computation/fluid.html"><span class="doc">流体阻力</span></a>一起使用）</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="APIreference/APItypes.html#mjtcone"><span class="std std-ref">锥</span></a></p></td>
+<td><p>全部</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">PYRAMIDAL</span></code>, <code class="docutils literal notranslate"><span class="pre">ELLIPTIC</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="computation/index.html#cocontact"><span class="std std-ref">Condim</span></a></p></td>
+<td><p>全部</p></td>
+<td><p>1、3、4、6（<code class="docutils literal notranslate"><span class="pre">ELLIPTIC</span></code> 不支持 1）</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="APIreference/APItypes.html#mjtsolver"><span class="std std-ref">求解器</span></a></p></td>
+<td><p>除 <code class="docutils literal notranslate"><span class="pre">PGS</span></code>、<code class="docutils literal notranslate"><span class="pre">noslip</span></code> 外全部支持</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">CG</span></code>, <code class="docutils literal notranslate"><span class="pre">NEWTON</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p>流体模型</p></td>
+<td><p>全部</p></td>
+<td><p>仅支持<a class="reference internal" href="computation/fluid.html#flinertia"><span class="std std-ref">惯性模型</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="APIreference/APItypes.html#mjtwrap"><span class="std std-ref">肌腱缠绕</span></a></p></td>
+<td><p>全部</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">JOINT</span></code>, <code class="docutils literal notranslate"><span class="pre">SITE</span></code>, <code class="docutils literal notranslate"><span class="pre">PULLEY</span></code>, <code class="docutils literal notranslate"><span class="pre">SPHERE</span></code>, <code class="docutils literal notranslate"><span class="pre">CYLINDER</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="XMLreference.html#tendon"><span class="std std-ref">肌腱</span></a></p></td>
+<td><p>全部</p></td>
+<td><p><a class="reference internal" href="XMLreference.html#tendon-fixed"><span class="std std-ref">固定</span></a>、<a class="reference internal" href="XMLreference.html#tendon-spatial"><span class="std std-ref">空间</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="APIreference/APItypes.html#mjtsensor"><span class="std std-ref">传感器</span></a></p></td>
+<td><p>除 <code class="docutils literal notranslate"><span class="pre">PLUGIN</span></code> 外全部支持</p></td>
+<td><p>参见下方注释 <a class="footnote-reference brackets" href="mjx.html#id5" id="id3" role="doc-noteref"><span class="fn-bracket">[</span>2<span class="fn-bracket">]</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p>Flex</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">VERTCOLLIDE</span></code>, <code class="docutils literal notranslate"><span class="pre">ELASTICITY</span></code></p></td>
+<td><p>不支持。</p></td>
+</tr>
+<tr class="row-odd"><td><p>质量矩阵格式</p></td>
+<td><p>稀疏与稠密</p></td>
+<td><p>稀疏与稠密</p></td>
+</tr>
+<tr class="row-even"><td><p>雅可比矩阵格式</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">DENSE</span></code> 和 <code class="docutils literal notranslate"><span class="pre">SPARSE</span></code></p></td>
+<td><p>仅支持 <code class="docutils literal notranslate"><span class="pre">DENSE</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p>灯光</p></td>
+<td><p>✓</p></td>
+<td><p>位置和方向</p></td>
+</tr>
+<tr class="row-even"><td><p>射线</p></td>
+<td><p>全部支持，网格、高度场和 flex 使用 BVH</p></td>
+<td><p>网格和高度场较慢，flex 未实现</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<aside class="footnote-list brackets">
+<aside class="footnote brackets" id="id4" role="doc-footnote">
+<span class="label"><span class="fn-bracket">[</span><a href="mjx.html#id1" role="doc-backlink">1</a><span class="fn-bracket">]</span></span>
+<p>MJX-JAX <a class="reference external" href="https://github.com/google-deepmind/mujoco/issues/2259">基本支持</a>可微分性，但 MJX-Warp 目前<strong>不</strong>支持。更多详情请参阅 <a class="reference external" href="https://nvidia.github.io/warp/stable/user_guide/differentiability.html">Warp 可微分性</a>。</p>
+</aside>
+<aside class="footnote brackets" id="id5" role="doc-footnote">
+<span class="label"><span class="fn-bracket">[</span><a href="mjx.html#id3" role="doc-backlink">2</a><span class="fn-bracket">]</span></span>
+<p><strong>传感器</strong>：<code class="docutils literal notranslate"><span class="pre">MAGNETOMETER</span></code>、<code class="docutils literal notranslate"><span class="pre">CAMPROJECTION</span></code>、<code class="docutils literal notranslate"><span class="pre">RANGEFINDER</span></code>、<code class="docutils literal notranslate"><span class="pre">JOINTPOS</span></code>、<code class="docutils literal notranslate"><span class="pre">TENDONPOS</span></code>、<code class="docutils literal notranslate"><span class="pre">ACTUATORPOS</span></code>、<code class="docutils literal notranslate"><span class="pre">BALLQUAT</span></code>、<code class="docutils literal notranslate"><span class="pre">FRAMEPOS</span></code>、<code class="docutils literal notranslate"><span class="pre">FRAMEXAXIS</span></code>、<code class="docutils literal notranslate"><span class="pre">FRAMEYAXIS</span></code>、<code class="docutils literal notranslate"><span class="pre">FRAMEZAXIS</span></code>、<code class="docutils literal notranslate"><span class="pre">FRAMEQUAT</span></code>、<code class="docutils literal notranslate"><span class="pre">SUBTREECOM</span></code>、<code class="docutils literal notranslate"><span class="pre">CLOCK</span></code>、<code class="docutils literal notranslate"><span class="pre">VELOCIMETER</span></code>、<code class="docutils literal notranslate"><span class="pre">GYRO</span></code>、<code class="docutils literal notranslate"><span class="pre">JOINTVEL</span></code>、<code class="docutils literal notranslate"><span class="pre">TENDONVEL</span></code>、<code class="docutils literal notranslate"><span class="pre">ACTUATORVEL</span></code>、<code class="docutils literal notranslate"><span class="pre">BALLANGVEL</span></code>、<code class="docutils literal notranslate"><span class="pre">FRAMELINVEL</span></code>、<code class="docutils literal notranslate"><span class="pre">FRAMEANGVEL</span></code>、<code class="docutils literal notranslate"><span class="pre">SUBTREELINVEL</span></code>、<code class="docutils literal notranslate"><span class="pre">SUBTREEANGMOM</span></code>、<code class="docutils literal notranslate"><span class="pre">TOUCH</span></code>、<code class="docutils literal notranslate"><span class="pre">CONTACT</span></code>、<code class="docutils literal notranslate"><span class="pre">ACCELEROMETER</span></code>、<code class="docutils literal notranslate"><span class="pre">FORCE</span></code>、<code class="docutils literal notranslate"><span class="pre">TORQUE</span></code>、<code class="docutils literal notranslate"><span class="pre">ACTUATORFRC</span></code>、<code class="docutils literal notranslate"><span class="pre">JOINTACTFRC</span></code>、<code class="docutils literal notranslate"><span class="pre">TENDONACTFRC</span></code>、<code class="docutils literal notranslate"><span class="pre">FRAMELINACC</span></code>、<code class="docutils literal notranslate"><span class="pre">FRAMEANGACC</span></code>（<code class="docutils literal notranslate"><span class="pre">CONTACT</span></code>：匹配 <code class="docutils literal notranslate"><span class="pre">none-none</span></code>、<code class="docutils literal notranslate"><span class="pre">geom-geom</span></code>；归约方式 <code class="docutils literal notranslate"><span class="pre">mindist</span></code>、<code class="docutils literal notranslate"><span class="pre">maxforce</span></code>；数据 <code class="docutils literal notranslate"><span class="pre">all</span></code>）</p>
+</aside>
+<aside class="footnote brackets" id="id6" role="doc-footnote">
+<span class="label"><span class="fn-bracket">[</span><a href="mjx.html#id2" role="doc-backlink">3</a><span class="fn-bracket">]</span></span>
+<p><strong>不支持的几何体</strong>：<code class="docutils literal notranslate"><span class="pre">SDF</span></code>。(<code class="docutils literal notranslate"><span class="pre">SPHERE</span></code>、<code class="docutils literal notranslate"><span class="pre">BOX</span></code>、<code class="docutils literal notranslate"><span class="pre">MESH</span></code>、<code class="docutils literal notranslate"><span class="pre">HFIELD</span></code>) 与 <code class="docutils literal notranslate"><span class="pre">CYLINDER</span></code> 之间的碰撞，以及 (<code class="docutils literal notranslate"><span class="pre">BOX</span></code>、<code class="docutils literal notranslate"><span class="pre">MESH</span></code>、<code class="docutils literal notranslate"><span class="pre">HFIELD</span></code>) 与 <code class="docutils literal notranslate"><span class="pre">ELLIPSOID</span></code> 之间的碰撞。</p>
+</aside>
+</aside>
+</section>
+<section id="performance-tuning">
+<span id="mjxperformance"></span><h2>性能调优<a class="headerlink" href="mjx.html#performance-tuning" title="Link to this heading">#</a></h2>
+<section id="mjxperformancewarp">
+<span id="id7"></span><h3>MJX-Warp<a class="headerlink" href="mjx.html#mjxperformancewarp" title="Link to this heading">#</a></h3>
+<p><a class="reference internal" href="mjx.html#mjxwarp"><span class="std std-ref">MJX-Warp</span></a> 缓解了 <a class="reference internal" href="mjx.html#mjxsharpbits"><span class="std std-ref">MJX-JAX</span></a> 在接触和约束数量扩展方面的性能问题，并且完整支持网格碰撞。关于 MuJoCo Warp 性能调优，请参阅<a class="reference external" href="mjwarp/index.html#performance-tuning">此处</a>的相关章节。</p>
+</section>
+<section id="mjxperformancejax">
+<span id="id8"></span><h3>MJX-JAX<a class="headerlink" href="mjx.html#mjxperformancejax" title="Link to this heading">#</a></h3>
+<div class="admonition note">
+<p class="admonition-title">注意</p>
+<p><a class="reference internal" href="mjx.html#mjxwarp"><span class="std std-ref">MJX-Warp</span></a> 缓解了 MJX-JAX 的许多性能问题！</p>
+</div>
+<p>为使 MJX-JAX 获得良好性能，应将部分配置参数从 MuJoCo 的默认值调整为其他值：</p>
+<dl class="simple">
+<dt><a class="reference internal" href="XMLreference.html#option-iterations"><span class="std std-ref">option/iterations</span></a> 和 <a class="reference internal" href="XMLreference.html#option-ls-iterations"><span class="std std-ref">option/ls_iterations</span></a></dt><dd><p><a class="reference internal" href="XMLreference.html#option-iterations"><span class="std std-ref">iterations</span></a> 和 <a class="reference internal" href="XMLreference.html#option-ls-iterations"><span class="std std-ref">ls_iterations</span></a> 属性分别控制求解器迭代次数和线搜索迭代次数，应将它们降低到刚好能让仿真保持稳定的程度。在强化学习中，精确的求解器力并不那么重要，因为通常会使用域随机化向物理仿真中加入噪声，以实现 sim-to-real。<code class="docutils literal notranslate"><span class="pre">NEWTON</span></code> <a class="reference internal" href="APIreference/APItypes.html#mjtsolver"><span class="std std-ref">求解器</span></a>只需很少的求解器迭代次数（通常仅需一次）即可获得出色的收敛效果，并且在 GPU 上表现良好。目前，对于 TPU，<code class="docutils literal notranslate"><span class="pre">CG</span></code> 是更好的选择。</p>
+</dd>
+<dt><a class="reference internal" href="XMLreference.html#contact-pair"><span class="std std-ref">contact/pair</span></a></dt><dd><p>可考虑显式标记需要进行碰撞检测的几何体，以减少 MJX-JAX 在每一步中必须考虑的接触数量。仅启用一份明确的有效接触列表，可以大幅提升 MJX-JAX 的仿真性能。要做好这一点，通常需要理解具体任务——例如，<a class="reference external" href="https://github.com/openai/gym/blob/master/gym/envs/mujoco/humanoid_v4.py">OpenAI Gym Humanoid</a> 任务在人形机器人开始摔倒时就会重置，因此不需要与地面进行完整的接触。</p>
+</dd>
+<dt><a class="reference internal" href="XMLreference.html#asset-mesh-maxhullvert"><span class="std std-ref">maxhullvert</span></a></dt><dd><p>将 <a class="reference internal" href="XMLreference.html#asset-mesh-maxhullvert"><span class="std std-ref">maxhullvert</span></a> 设为 <code class="docutils literal notranslate"><span class="pre">64</span></code> 或更小，可获得更好的凸网格碰撞性能。</p>
+</dd>
+<dt><a class="reference internal" href="XMLreference.html#option-flag-eulerdamp"><span class="std std-ref">option/flag/eulerdamp</span></a></dt><dd><p>禁用 <code class="docutils literal notranslate"><span class="pre">eulerdamp</span></code> 有助于提升性能，而且通常并不影响稳定性。有关该标志语义的详细信息，请阅读<a class="reference internal" href="computation/index.html#geintegration"><span class="std std-ref">数值积分</span></a>一节。</p>
+</dd>
+<dt><a class="reference internal" href="XMLreference.html#option-jacobian"><span class="std std-ref">option/jacobian</span></a></dt><dd><p>显式设置为 “dense” 或 “sparse” 可能会根据设备的不同而加快仿真速度。现代 TPU 具有专门用于快速处理稀疏矩阵的硬件，而 GPU 只要稠密矩阵能放入设备内存，通常处理稠密矩阵更快。因此，MJX-JAX 中默认 “auto” 设置的行为是：如果 <code class="docutils literal notranslate"><span class="pre">nv</span> <span class="pre">&gt;=</span> <span class="pre">60</span></code>（即 60 个或更多自由度），或者 MJX-JAX 检测到默认后端为 TPU，则使用 sparse，否则使用 “dense”。对于 TPU，在 Newton 求解器中使用 “sparse” 可将仿真速度提升 2 到 3 倍。对于 GPU，只要稠密矩阵能放入设备内存，选择 “dense” 可带来相对有限的 10% 到 20% 的速度提升。</p>
+</dd>
+<dt>宽相位检测</dt><dd><p>MuJoCo 开箱即用地处理宽相位剔除，而 MJX-JAX 则需要额外的参数。若要使用近似版本的宽相位，请使用实验性的自定义数值参数 <code class="docutils literal notranslate"><span class="pre">max_contact_points</span></code> 和 <code class="docutils literal notranslate"><span class="pre">max_geom_pairs</span></code>。<code class="docutils literal notranslate"><span class="pre">max_contact_points</span></code> 限制针对每种 condim 类型发送给求解器的接触点数量。<code class="docutils literal notranslate"><span class="pre">max_geom_pairs</span></code> 限制针对每种几何体类型对发送给相应碰撞函数的几何体对总数。例如，<a class="reference external" href="https://github.com/google-deepmind/mujoco/tree/main/mjx/mujoco/mjx/test_data/shadow_hand">shadow hand</a> 环境就使用了这些参数。</p>
+</dd>
+</dl>
+<section id="gpu-performance">
+<h4>GPU 性能<a class="headerlink" href="mjx.html#gpu-performance" title="Link to this heading">#</a></h4>
+<p>应设置以下环境变量：</p>
+<dl class="simple">
+<dt><code class="docutils literal notranslate"><span class="pre">XLA_FLAGS=--xla_gpu_triton_gemm_any=true</span></code></dt><dd><p>这会为所有受支持的 GEMM 启用基于 Triton 的 GEMM（矩阵乘法）发射器，在 NVIDIA GPU 上可带来约 30% 的加速。如果你有多块 GPU，还可以启用与 <a class="reference external" href="https://jax.readthedocs.io/en/latest/gpu_performance_tips.html">GPU 间通信</a>相关的标志以获得额外收益。</p>
+</dd>
+</dl>
+</section>
+</section>
+</section>
+<section id="mjx-jax-the-sharp-bits">
+<span id="mjxsharpbits"></span><h2>🔪 MJX-JAX - 锋利的边角 🔪<a class="headerlink" href="mjx.html#mjx-jax-the-sharp-bits" title="Link to this heading">#</a></h2>
+<div class="admonition note">
+<p class="admonition-title">注意</p>
+<p><a class="reference internal" href="mjx.html#mjxwarp"><span class="std std-ref">MJX-Warp</span></a> 缓解了 MJX-JAX 的许多棘手问题！</p>
+</div>
+<p>GPU 和 TPU 具有独特的性能权衡，MJX-JAX 也受其影响。MJX-JAX 专门用于模拟大批量并行的相同物理场景，所采用的算法可在 <a class="reference external" href="https://en.wikipedia.org/wiki/Single_instruction,_multiple_data">SIMD 硬件</a>上高效向量化。这种特化对于<a class="reference external" href="https://en.wikipedia.org/wiki/Reinforcement_learning">强化学习</a>等需要海量数据吞吐的机器学习工作负载非常有用。</p>
+<p>有些工作流并不适合 MJX-JAX（而 MJX-Warp 可以完全解决这些问题）：</p>
+<dl>
+<dt>单场景仿真</dt><dd><p>在模拟单个场景（1 个 <a class="reference internal" href="APIreference/APItypes.html#mjdata"><span class="std std-ref">mjData</span></a> 实例）时，MJX-JAX 可能比针对 CPU 精心优化过的 MuJoCo 慢 <strong>10 倍</strong>。MJX-JAX 在并行模拟成千上万个场景时表现最佳。</p>
+</dd>
+<dt>大型网格之间的碰撞</dt><dd><p>MJX-JAX 支持凸网格几何体之间的碰撞。但是，MJX-JAX 中凸碰撞算法的实现方式与 MuJoCo 不同。MJX-JAX 使用无分支版本的<a class="reference external" href="https://ubm-twvideo01.s3.amazonaws.com/o1/vault/gdc2013/slides/822403Gregorius_Dirk_TheSeparatingAxisTest.pdf">分离轴测试</a>（SAT）来判断几何体是否与凸网格发生碰撞，而 MuJoCo 使用 MPR 或 GJK/EPA，详见<a class="reference internal" href="computation/index.html#cochecking"><span class="std std-ref">碰撞检测</span></a>。SAT 对较小的网格效果良好，但对于较大的网格，其运行时间和内存占用都会变差。</p>
+<p>对于与凸网格和基本几何体的碰撞，为获得合理的性能，网格的凸分解应具有大约<strong>不超过 200 个顶点</strong>。对于凸体与凸体之间的碰撞，凸网格应具有大约<strong>少于 32 个顶点</strong>。我们建议在 MuJoCo 编译器中使用 <a class="reference internal" href="XMLreference.html#asset-mesh-maxhullvert"><span class="std std-ref">maxhullvert</span></a> 来获得所需的凸网格属性。经过仔细调优，MJX-JAX 可以模拟带有网格碰撞的场景——示例请参见 MJX-JAX 的 <a class="reference external" href="https://github.com/google-deepmind/mujoco/tree/main/mjx/mujoco/mjx/test_data/shadow_hand">shadow hand</a> 配置。加速网格碰撞检测是 MJX-JAX 的一个活跃开发方向。</p>
+</dd>
+<dt>包含大量接触的大型复杂场景</dt><dd><p>加速器在<a class="reference external" href="https://aschrein.github.io/jekyll/update/2019/06/13/whatsup-with-my-branches-on-gpu.html#tldr">分支代码</a>上表现不佳。在宽相位碰撞检测中，当需要在场景中的大量刚体之间识别潜在碰撞时，就会用到分支。MJX-JAX 自带一个简单的无分支宽相位算法（参见性能调优），但其能力不及 MuJoCo 中的算法。</p>
+<p>为了观察这对仿真有何影响，我们考虑一个物理场景，其中人形刚体的数量从 1 个增加到 10 个。我们在 Apple M3 Max 和 64 核 AMD 3995WX 上使用 CPU 版 MuJoCo 模拟该场景，并使用 <a class="reference internal" href="programming/samples.html#satestspeed"><span class="std std-ref">testspeed</span></a> 计时，线程数为 <code class="docutils literal notranslate"><span class="pre">2</span> <span class="pre">x</span> <span class="pre">numcore</span></code>。我们在 Nvidia A100 GPU 上以 8192 的批大小对 MJX-JAX 仿真计时，并在 8 芯片的 <a class="reference external" href="https://cloud.google.com/blog/products/compute/announcing-cloud-tpu-v5e-and-a3-gpus-in-ga">v5 TPU</a> 机器上以 16384 的批大小计时。注意纵轴为对数刻度。</p>
+<figure class="align-center">
+<a class="reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/SPS.svg"><img alt="_images/SPS.svg" src="https://mujoco.readthedocs.io/en/stable/_images/SPS.svg" style="width: 95%;"/>
+</a>
+</figure>
+<p>这四种计时架构在单个人形（最左侧数据点）时的数值分别为每秒 <strong>650K</strong>、<strong>1.8M</strong>、<strong>950K</strong> 和 <strong>2.7M</strong> 步。请注意，随着人形数量的增加（这会增加场景中潜在接触的数量），MJX-JAX 的吞吐量比 MuJoCo 下降得更快。</p>
+</dd>
+</dl>
+</section>
+</section>
+<p class="i18n-notice" style="margin:2.5rem 0 1rem;padding:.5rem .8rem;border-left:3px solid var(--color-brand-primary,#0a4bff);font-size:.85rem;opacity:.8">本页为 MuJoCo 官方文档的非官方中文翻译，内容以<a href="https://mujoco.readthedocs.io/en/stable/mjx.html" rel="noopener" target="_blank">官方原文</a>为准。 原文 © DeepMind Technologies Limited，依 <a href="https://www.apache.org/licenses/LICENSE-2.0" rel="noopener" target="_blank">Apache License 2.0</a> 发布；本页为翻译修改后的版本。</p></article>
+</div>
+<footer>
+<div class="related-pages">
+<a class="next-page" href="mjx_api.html">
+<div class="page-info">
+<div class="context">
+<span>Next</span>
+</div>
+<div class="title">MJX API</div>
+</div>
+<svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+</a>
+<a class="prev-page" href="python.html">
+<svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+<div class="page-info">
+<div class="context">
+<span>Previous</span>
+</div>
+<div class="title">Python</div>
+</div>
+</a>
+</div>
+<div class="bottom-of-page">
+<div class="left-details">
+<div class="copyright">
+                Copyright © DeepMind Technologies Limited
+            </div>
+            Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a class="muted-link" href="https://pradyunsg.me">@pradyunsg</a>'s
+            
+            <a href="https://github.com/pradyunsg/furo">Furo</a>
+</div>
+<div class="right-details">
+</div>
+</div>
+</footer>
+</div>
+<aside class="toc-drawer">
+<div class="toc-sticky toc-scroll">
+<div class="toc-title-container">
+<span class="toc-title">
+            On this page
+          </span>
+</div>
+<div class="toc-tree-container">
+<div class="toc-tree">
+<ul>
+<li><a class="reference internal" href="mjx.html#">MuJoCo XLA (MJX)</a><ul>
+<li><a class="reference internal" href="mjx.html#installation">安装</a></li>
+<li><a class="reference internal" href="mjx.html#minimal-example">最小示例</a></li>
+<li><a class="reference internal" href="mjx.html#mjx-implementations">MJX 实现</a><ul>
+<li><a class="reference internal" href="mjx.html#mjx-warp">MJX-Warp</a><ul>
+<li><a class="reference internal" href="mjx.html#basic-usage">基本用法</a></li>
+<li><a class="reference internal" href="mjx.html#contacts">接触</a></li>
+<li><a class="reference internal" href="mjx.html#batched-data-updates">批量 <code class="docutils literal notranslate"><span class="pre">Data</span></code> 更新</a></li>
+<li><a class="reference internal" href="mjx.html#graph-modes">图模式</a></li>
+<li><a class="reference internal" href="mjx.html#batch-rendering">批量渲染</a><ul>
+<li><a class="reference internal" href="mjx.html#multi-gpu-with-pmap">使用 <code class="docutils literal notranslate"><span class="pre">pmap</span></code> 的多 GPU</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="mjx.html#mjx-jax">MJX-JAX</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="mjx.html#tutorial-notebook">教程 Notebook</a></li>
+<li><a class="reference internal" href="mjx.html#in-depth-usage">深入使用</a><ul>
+<li><a class="reference internal" href="mjx.html#structs">结构体</a></li>
+<li><a class="reference internal" href="mjx.html#functions">函数</a></li>
+<li><a class="reference internal" href="mjx.html#enums-and-constants">枚举与常量</a></li>
+<li><a class="reference internal" href="mjx.html#helpful-command-line-scripts">实用命令行脚本</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="mjx.html#feature-parity">功能对等</a></li>
+<li><a class="reference internal" href="mjx.html#performance-tuning">性能调优</a><ul>
+<li><a class="reference internal" href="mjx.html#mjxperformancewarp">MJX-Warp</a></li>
+<li><a class="reference internal" href="mjx.html#mjxperformancejax">MJX-JAX</a><ul>
+<li><a class="reference internal" href="mjx.html#gpu-performance">GPU 性能</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="mjx.html#mjx-jax-the-sharp-bits">🔪 MJX-JAX - 锋利的边角 🔪</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</div><script src="_static/documentation_options.js@v=5929fcd5"></script>
+<script src="_static/doctools.js@v=9a2dae69"></script>
+<script src="_static/sphinx_highlight.js@v=dc90522c"></script>
+<script src="_static/scripts/furo.js@v=5fa4622c"></script>
+<script src="_static/clipboard.min.js@v=a7894cd8"></script>
+<script src="_static/copybutton.js@v=f281be69"></script>
+<script src="_static/katex.min.js@v=1ff01101"></script>
+<script src="_static/auto-render.min.js@v=8b9f325c"></script>
+<script src="_static/katex_autorenderer.js@v=ae454eff"></script>
+<script src="_static/design-tabs.js@v=f930bc37"></script>
+<script src="_static/linenumbers.js@v=0c413467"></script>
+<script src="_static/onthispage_mjwarp.js@v=7109a5a0"></script>
+
+<div id="i18n-fab" style="position:fixed;right:16px;bottom:16px;z-index:9999;font:14px/1.4 sans-serif">
+<div id="i18n-menu" role="menu" hidden style="position:absolute;min-width:150px;padding:4px;border-radius:8px;
+ background:var(--color-background-primary,var(--pst-color-surface,#fff));color:var(--color-foreground-primary,var(--pst-color-text-base,#222));
+ box-shadow:0 4px 16px rgba(0,0,0,.25);border:1px solid var(--color-background-border,var(--pst-color-border,#ddd))">
+<a id="i18n-toggle" role="menuitem" href="#" style="display:block;padding:6px 10px;border-radius:6px;color:inherit;text-decoration:none">切换到英文</a>
+<a id="i18n-src" role="menuitem" href="https://mujoco.readthedocs.io/en/stable/mjx.html" target="_blank" rel="noopener" style="display:block;padding:6px 10px;border-radius:6px;color:inherit;text-decoration:none">查看官方原文</a></div>
+<button id="i18n-fab-btn" type="button" title="语言 / 官方原文（可拖动）" aria-haspopup="menu" aria-expanded="false"
+ style="width:44px;height:44px;border-radius:50%;border:none;background:var(--color-brand-primary,#0a4bff);color:#fff;font-weight:600;
+ box-shadow:0 2px 8px rgba(0,0,0,.3);cursor:grab;touch-action:none;user-select:none;opacity:.85">中</button>
+</div>
+<style>#i18n-menu a:hover{background:var(--color-background-hover,rgba(128,128,128,.15))} #i18n-fab-btn:hover{opacity:1}</style><script>(function(){
+var fab=document.getElementById("i18n-fab"), btn=document.getElementById("i18n-fab-btn"),
+    menu=document.getElementById("i18n-menu"), STORE="i18n-fab-pos", M=8;
+if(!fab||!btn) return;
+function clamp(v,lo,hi){return Math.max(lo,Math.min(hi,v));}
+function place(x,y){  /* x,y 为左上角像素，限制在视口内 */
+  var w=fab.offsetWidth, h=fab.offsetHeight;
+  x=clamp(x,M,window.innerWidth-w-M); y=clamp(y,M,window.innerHeight-h-M);
+  fab.style.left=x+"px"; fab.style.top=y+"px"; fab.style.right="auto"; fab.style.bottom="auto";
+}
+function save(){try{var r=fab.getBoundingClientRect();
+  localStorage.setItem(STORE,JSON.stringify({xr:r.left/Math.max(1,window.innerWidth-r.width),
+                                             yr:r.top/Math.max(1,window.innerHeight-r.height)}));}catch(e){}}
+function restore(){try{var p=JSON.parse(localStorage.getItem(STORE)||"null");
+  if(p) place(p.xr*(window.innerWidth-fab.offsetWidth), p.yr*(window.innerHeight-fab.offsetHeight));}catch(e){}}
+restore();
+window.addEventListener("resize",function(){if(fab.style.left){var r=fab.getBoundingClientRect(); place(r.left,r.top);}});
+/* 拖动：移动超过 5px 才算拖动，否则算点击 */
+var sx,sy,ox,oy,dragging=false,pressed=false,suppress=false;
+btn.addEventListener("pointerdown",function(e){if(e.button!==0)return; pressed=true; dragging=false;
+  var r=fab.getBoundingClientRect(); sx=e.clientX; sy=e.clientY; ox=r.left; oy=r.top; btn.setPointerCapture(e.pointerId);});
+btn.addEventListener("pointermove",function(e){if(!pressed)return;
+  var dx=e.clientX-sx, dy=e.clientY-sy;
+  if(!dragging&&Math.abs(dx)+Math.abs(dy)>5){dragging=true; close(); btn.style.cursor="grabbing";}
+  if(dragging) place(ox+dx,oy+dy);});
+btn.addEventListener("pointerup",function(){if(!pressed)return; pressed=false; btn.style.cursor="grab";
+  if(dragging){suppress=true; save();}});
+/* 菜单：朝有空间的方向展开 */
+function open(){var r=btn.getBoundingClientRect(); menu.hidden=false; btn.setAttribute("aria-expanded","true");
+  var up=r.top>window.innerHeight/2, right=r.left>window.innerWidth/2;
+  menu.style.top=up?"auto":"52px"; menu.style.bottom=up?"52px":"auto";
+  menu.style.left=right?"auto":"0"; menu.style.right=right?"0":"auto";}
+function close(){menu.hidden=true; btn.setAttribute("aria-expanded","false");}
+btn.addEventListener("click",function(){if(suppress){suppress=false;return;} menu.hidden?open():close();});
+document.addEventListener("click",function(e){if(!fab.contains(e.target))close();});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")close();});
+})();</script><script>(function(){
+var OFF=90, KEY="_pos", link=document.getElementById("i18n-toggle");
+if(!link) return;
+function target(){
+  /* 当前屏幕顶部所在的锚点：小节 / API 条目 / 标签。中英文页面锚点一致 */
+  var els=document.querySelectorAll("article section[id],article dt[id],article span[id]") /* ADAPTER: 正文锚点选择器 */, best=null, ratio=0;
+  for(var i=0;i<els.length;i++){var r=els[i].getBoundingClientRect(); if(r.top<=OFF){best=els[i];}}
+  if(best){var r=best.getBoundingClientRect(); ratio=r.height>0?Math.min(1,Math.max(0,(OFF-r.top)/r.height)):0;}
+  var q=new URLSearchParams(location.search); q.delete(KEY);
+  if(best) q.set(KEY, ratio.toFixed(3));
+  var qs=q.toString();
+  return location.pathname.replace("/zh/","/en/")+(qs?"?"+qs:"")+(best?"#"+encodeURIComponent(best.id):"");
+}
+link.href=location.pathname.replace("/zh/","/en/");
+link.addEventListener("mousedown",function(){link.href=target();});
+link.addEventListener("click",function(){link.href=target();});
+/* 从另一种语言切过来：定位到同一锚点，再按比例滚到节内相同位置 */
+var q=new URLSearchParams(location.search), pos=parseFloat(q.get(KEY));
+if(!isNaN(pos)&&location.hash){
+  var go=function(){var el=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if(el){var r=el.getBoundingClientRect(); window.scrollTo(0, window.scrollY+r.top+pos*r.height-OFF+1);}};
+  window.addEventListener("load",function(){go(); setTimeout(go,300);});
+  q.delete(KEY); var qs=q.toString();
+  history.replaceState(null,"",location.pathname+(qs?"?"+qs:"")+location.hash);
+}
+})();</script></body>
+</html>

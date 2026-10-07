@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html class="no-js" data-content_root="../" lang="zh-CN">
+<head><meta content="noindex, nofollow" name="robots"/><meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="light dark" name="color-scheme"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="../_static/favicons/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="../_static/favicons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="../_static/favicons/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180" type="image/png"/>
+<link href="../_static/favicons/favicon-180x180.png" rel="icon" sizes="180x180" type="image/png"/>
+<link href="../_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="../genindex.html" rel="index" title="Index"/><link href="../search.html" rel="search" title="Search"/><link href="extension.html" rel="next" title="Extensions"/><link href="modeledit.html" rel="prev" title="Model Editing"/>
+<!-- Generated with Sphinx 7.4.7 and Furo 2024.08.06 -->
+<title>代码示例 - MuJoCo 文档</title>
+<link href="../_static/pygments.css@v=b86133f3.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo.css@v=354aac6f.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/copybutton.css@v=76b2166b.css" rel="stylesheet" type="text/css"/>
+<link href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/katex-math.css@v=91adb8b6.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/sphinx-design.min.css@v=95c83b7e.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo-extensions.css@v=302659d7.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/theme_overrides.css@v=9b8f763b.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/theme_overrides_mjwarp.css@v=e08d3b36.css" rel="stylesheet" type="text/css"/>
+<style>
+  body {
+    --color-code-background: #f8f8f8;
+  --color-code-foreground: black;
+  --color-brand-visited: var(--color-brand-content);
+  --font-stack--monospace: Inconsolata,Consolas,ui-monospace,monospace;
+  --at-color: #830b2b;
+  --at-val-color: #bc103e;
+  --body-color: #14234b;
+  --color-highlight-on-target: #e5e8ed;
+  --primary-header-color: #0053d6;
+  --row-odd-background-color: #f0f3f7;
+  --rst-content-a-color: #2980b9;
+  --secondary-header-color: #123693;
+  --wy-menu-vertical-background-color: #0053d6;
+  --wy-menu-vertical-color: white;
+  --wy-nav-side-background-color: #0053d6;
+  --admonition-font-size: 1rem;
+  --admonition-title-font-size: 1rem;
+  --sidebar-item-font-size: 130%;
+  
+  }
+  @media not print {
+    body[data-theme="dark"] {
+      --color-code-background: #272822;
+  --color-code-foreground: #f8f8f2;
+  --color-brand-visited: var(--color-brand-content);
+  --at-color: #ffaab7;
+  --at-val-color: #ff95a6;
+  --body-color: #14234b;
+  --color-admonition-background: #1e1e21;
+  --color-highlight-on-target: #3d4045;
+  --primary-header-color: #a8caff;
+  --row-odd-background-color: #222326;
+  --rst-content-a-color: #2980b9;
+  --secondary-header-color: #458dff;
+  --wy-menu-vertical-background-color: #0053d6;
+  --wy-menu-vertical-color: white;
+  --wy-nav-side-background-color: #0053d6;
+  --admonition-font-size: 1rem;
+  --admonition-title-font-size: 1rem;
+  --sidebar-item-font-size: 130%;
+  
+    }
+    @media (prefers-color-scheme: dark) {
+      body:not([data-theme="light"]) {
+        --color-code-background: #272822;
+  --color-code-foreground: #f8f8f2;
+  --color-brand-visited: var(--color-brand-content);
+  --at-color: #ffaab7;
+  --at-val-color: #ff95a6;
+  --body-color: #14234b;
+  --color-admonition-background: #1e1e21;
+  --color-highlight-on-target: #3d4045;
+  --primary-header-color: #a8caff;
+  --row-odd-background-color: #222326;
+  --rst-content-a-color: #2980b9;
+  --secondary-header-color: #458dff;
+  --wy-menu-vertical-background-color: #0053d6;
+  --wy-menu-vertical-color: white;
+  --wy-nav-side-background-color: #0053d6;
+  --admonition-font-size: 1rem;
+  --admonition-title-font-size: 1rem;
+  --sidebar-item-font-size: 130%;
+  
+      }
+    }
+  }
+</style><meta content="mujoco" name="readthedocs-project-slug"/><meta content="stable" name="readthedocs-version-slug"/><meta content="/programming/samples.html" name="readthedocs-resolver-filename"/><meta content="200" name="readthedocs-http-status"/></head>
+<body>
+<script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+<svg style="display: none;" xmlns="http://www.w3.org/2000/svg">
+<symbol id="svg-toc" viewbox="0 0 24 24">
+<title>Contents</title>
+<svg fill="currentColor" stroke="currentColor" stroke-width="0" viewbox="0 0 1024 1024">
+<path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"></path>
+</svg>
+</symbol>
+<symbol id="svg-menu" viewbox="0 0 24 24">
+<title>Menu</title>
+<svg class="feather-menu" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<line x1="3" x2="21" y1="12" y2="12"></line>
+<line x1="3" x2="21" y1="6" y2="6"></line>
+<line x1="3" x2="21" y1="18" y2="18"></line>
+</svg>
+</symbol>
+<symbol id="svg-arrow-right" viewbox="0 0 24 24">
+<title>Expand</title>
+<svg class="feather-chevron-right" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<polyline points="9 18 15 12 9 6"></polyline>
+</svg>
+</symbol>
+<symbol id="svg-sun" viewbox="0 0 24 24">
+<title>Light mode</title>
+<svg class="feather-sun" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<circle cx="12" cy="12" r="5"></circle>
+<line x1="12" x2="12" y1="1" y2="3"></line>
+<line x1="12" x2="12" y1="21" y2="23"></line>
+<line x1="4.22" x2="5.64" y1="4.22" y2="5.64"></line>
+<line x1="18.36" x2="19.78" y1="18.36" y2="19.78"></line>
+<line x1="1" x2="3" y1="12" y2="12"></line>
+<line x1="21" x2="23" y1="12" y2="12"></line>
+<line x1="4.22" x2="5.64" y1="19.78" y2="18.36"></line>
+<line x1="18.36" x2="19.78" y1="5.64" y2="4.22"></line>
+</svg>
+</symbol>
+<symbol id="svg-moon" viewbox="0 0 24 24">
+<title>Dark mode</title>
+<svg class="icon-tabler-moon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z"></path>
+</svg>
+</symbol>
+<symbol id="svg-sun-with-moon" viewbox="0 0 24 24">
+<title>Auto light/dark, in light mode</title>
+<svg class="icon-custom-derived-from-feather-sun-and-tabler-moon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z" style="opacity: 50%"></path>
+<line x1="14.5" x2="14.5" y1="3.25" y2="1.25"></line>
+<line x1="14.5" x2="14.5" y1="15.85" y2="17.85"></line>
+<line x1="10.044" x2="8.63" y1="5.094" y2="3.68"></line>
+<line x1="19" x2="20.414" y1="14.05" y2="15.464"></line>
+<line x1="8.2" x2="6.2" y1="9.55" y2="9.55"></line>
+<line x1="20.8" x2="22.8" y1="9.55" y2="9.55"></line>
+<line x1="10.044" x2="8.63" y1="14.006" y2="15.42"></line>
+<line x1="19" x2="20.414" y1="5.05" y2="3.636"></line>
+<circle cx="14.5" cy="9.55" r="3.6"></circle>
+</svg>
+</symbol>
+<symbol id="svg-moon-with-sun" viewbox="0 0 24 24">
+<title>Auto light/dark, in dark mode</title>
+<svg class="icon-custom-derived-from-feather-sun-and-tabler-moon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"></path>
+<line style="opacity: 50%" x1="18" x2="18" y1="3.705" y2="2.5"></line>
+<line style="opacity: 50%" x1="18" x2="18" y1="11.295" y2="12.5"></line>
+<line style="opacity: 50%" x1="15.316" x2="14.464" y1="4.816" y2="3.964"></line>
+<line style="opacity: 50%" x1="20.711" x2="21.563" y1="10.212" y2="11.063"></line>
+<line style="opacity: 50%" x1="14.205" x2="13.001" y1="7.5" y2="7.5"></line>
+<line style="opacity: 50%" x1="21.795" x2="23" y1="7.5" y2="7.5"></line>
+<line style="opacity: 50%" x1="15.316" x2="14.464" y1="10.184" y2="11.036"></line>
+<line style="opacity: 50%" x1="20.711" x2="21.563" y1="4.789" y2="3.937"></line>
+<circle cx="18" cy="7.5" r="2.169" style="opacity: 50%"></circle>
+</svg>
+</symbol>
+<symbol id="svg-pencil" viewbox="0 0 24 24">
+<svg class="icon-tabler-pencil-code" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4"></path>
+<path d="M13.5 6.5l4 4"></path>
+<path d="M20 21l2 -2l-2 -2"></path>
+<path d="M17 17l-2 2l2 2"></path>
+</svg>
+</symbol>
+<symbol id="svg-eye" viewbox="0 0 24 24">
+<svg class="icon-tabler-eye-code" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0"></path>
+<path d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008"></path>
+<path d="M20 21l2 -2l-2 -2"></path>
+<path d="M17 17l-2 2l2 2"></path>
+</svg>
+</symbol>
+</svg>
+<input class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
+<input class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
+<label class="overlay sidebar-overlay" for="__navigation"><div class="visually-hidden">隐藏导航侧边栏</div></label>
+<label class="overlay toc-overlay" for="__toc"><div class="visually-hidden">隐藏目录侧边栏</div></label>
+<a class="skip-to-content muted-link" href="samples.html#furo-main-content">Skip to content</a>
+<div class="page">
+<header class="mobile-header">
+<div class="header-left">
+<label class="nav-overlay-icon" for="__navigation"><div class="visually-hidden">切换站点导航侧边栏</div> <i class="icon"><svg><use href="#svg-menu"></use></svg></i></label>
+</div>
+<div class="header-center">
+<a href="../index.html"><div class="brand">MuJoCo Documentation</div></a>
+</div>
+<div class="header-right">
+<div class="theme-toggle-container theme-toggle-header">
+<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+</div>
+<label class="toc-overlay-icon toc-header-icon" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+</div>
+</header>
+<aside class="sidebar-drawer">
+<div class="sidebar-container">
+<div class="sidebar-sticky"><a class="sidebar-brand" href="../index.html">
+<div class="sidebar-logo-container">
+<img alt="Logo" class="sidebar-logo" src="../_static/banner.svg"/>
+</div>
+<span class="sidebar-brand-text">MuJoCo Documentation</span>
+</a><form action="../search.html" class="sidebar-search-container" method="get" role="search">
+<input aria-label="Search" class="sidebar-search" name="q" placeholder="Search"/>
+<input name="check_keywords" type="hidden" value="yes"/>
+<input name="area" type="hidden" value="default"/>
+</form>
+<div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../overview.html">概览</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../computation/index.html">计算</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">切换“计算”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../computation/fluid.html">流体力</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../modeling.html">建模</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../XMLreference.html">XML 参考</a></li>
+<li class="toctree-l1 current has-children"><a class="reference internal" href="index.html">编程</a><input checked="" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><div class="visually-hidden">切换“编程”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="simulation.html">仿真</a></li>
+<li class="toctree-l2"><a class="reference internal" href="visualization.html">可视化</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ui.html">用户界面</a></li>
+<li class="toctree-l2"><a class="reference internal" href="modeledit.html">模型编辑</a></li>
+<li class="toctree-l2 current current-page"><a class="current reference internal" href="samples.html#">代码示例</a></li>
+<li class="toctree-l2"><a class="reference internal" href="extension.html">扩展</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../APIreference/index.html">API 参考</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">切换“API 参考”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../APIreference/APItypes.html">类型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../APIreference/APIfunctions.html">函数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../APIreference/APIglobals.html">全局变量</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../python.html">Python</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjx.html">MuJoCo XLA</a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">切换“MuJoCo XLA”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../mjx_api.html">API</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjwarp/index.html">MuJoCo Warp</a><input class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><div class="visually-hidden">切换“MuJoCo Warp”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../mjwarp/api.html">API</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../unity.html">Unity 插件</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../OpenUSD/index.html">OpenUSD</a><input class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><div class="visually-hidden">切换“OpenUSD”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../OpenUSD/building.html">构建</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcPhysics.html">mjcPhysics</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcf_file_format_plugin.html">文件格式插件</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../OpenUSD/importing.html">导入</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../OpenUSD/exporting.html">导出</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../models.html">模型库</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../changelog.html">更新日志</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">链接</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/google-deepmind/mujoco">GitHub</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</aside>
+<div class="main">
+<div class="content">
+<div class="article-container">
+<a class="back-to-top muted-link" href="samples.html#">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+</svg>
+<span>Back to top</span>
+</a>
+<div class="content-icon-container">
+<div class="view-this-page">
+<a class="muted-link" href="https://mujoco.readthedocs.io/en/stable/_sources/programming/samples.rst.txt" title="View this page">
+<svg><use href="#svg-eye"></use></svg>
+<span class="visually-hidden">View this page</span>
+</a>
+</div>
+<div class="theme-toggle-container theme-toggle-content">
+<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+</div>
+<label class="toc-overlay-icon toc-content-icon" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+</div>
+<article id="furo-main-content" role="main">
+<section id="code-samples">
+<span id="sample"></span><h1>代码示例（Code samples）<a class="headerlink" href="samples.html#code-samples" title="Link to this heading">#</a></h1>
+<p>MuJoCo 附带了若干代码示例，提供了有用的功能。其中一些相当复杂（尤其是 <a class="reference internal" href="samples.html#sasimulate"><span class="std std-ref">simulate.cc</span></a>），但我们仍希望它们能帮助用户学习如何使用该库编程。</p>
+<section id="satestspeed">
+<span id="id1"></span><h2><a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/sample/testspeed.cc">testspeed</a><a class="headerlink" href="samples.html#satestspeed" title="Link to this heading">#</a></h2>
+<p>此代码示例对给定模型的仿真进行计时。计时方式很直接：对被动动力学（可选加入控制噪声）的仿真按指定步数进行轨迹推演，同时从内部性能分析中收集接触数量、标量约束数量和 CPU 时间的统计数据，然后将结果打印到控制台。若要仿真受控动力学而非被动动力学，可以安装控制回调 <a class="reference internal" href="../APIreference/APIglobals.html#mjcb-control"><span class="std std-ref">mjcb_control</span></a>，也可以修改代码以显式设置控制信号，详见下文的<a class="reference internal" href="simulation.html#sisimulation"><span class="std std-ref">仿真循环</span></a>一节。这个命令行工具的运行方式为</p>
+<div class="highlight-Shell notranslate"><div class="highlight"><pre><span></span>testspeed<span class="w"> </span><span class="o">[</span>options<span class="o">]</span><span class="w"> </span>model
+</pre></div>
+</div>
+<p>其中命令行选项和参数为</p>
+<div class="table-wrapper colwidths-given docutils container">
+<table class="docutils align-left" style="width: 95%">
+<colgroup>
+<col style="width: 28.6%"/>
+<col style="width: 14.3%"/>
+<col style="width: 57.1%"/>
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>选项</p></th>
+<th class="head"><p>默认值</p></th>
+<th class="head"><p>含义</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">model</span></code></p></td>
+<td><p>（必填）</p></td>
+<td><p>模型路径（位置参数）</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--nstep=N</span></code></p></td>
+<td><p>10000</p></td>
+<td><p>每次轨迹推演的步数</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--nthread=N</span></code></p></td>
+<td><p>1</p></td>
+<td><p>运行并行轨迹推演的线程数</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--noisestd=X</span></code></p></td>
+<td><p>0.01</p></td>
+<td><p>注入执行器的伪随机噪声的幅度</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--noiserate=X</span></code></p></td>
+<td><p>0.1</p></td>
+<td><p>向 ctrl 关键帧/中点收敛的速率</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--nenginethread=N</span></code></p></td>
+<td><p>0</p></td>
+<td><p>引擎内部线程池中的线程数</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--solver=S</span></code></p></td>
+<td><p>Newton</p></td>
+<td><p>覆盖约束求解器算法（PGS、CG、Newton）</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--cone=C</span></code></p></td>
+<td><p>Pyramidal</p></td>
+<td><p>覆盖摩擦锥类型（Pyramidal、Elliptic）</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--jacobian=J</span></code></p></td>
+<td><p>Auto</p></td>
+<td><p>覆盖约束 Jacobian 类型（Dense、Sparse、Auto）</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--integrator=I</span></code></p></td>
+<td><p>Euler</p></td>
+<td><p>覆盖积分模式（Euler、RK4、Implicit、ImplicitFast）</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--iterations=N</span></code></p></td>
+<td><p>100</p></td>
+<td><p>覆盖求解器迭代次数上限</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--tolerance=X</span></code></p></td>
+<td><p>1e-8</p></td>
+<td><p>覆盖求解器收敛容差</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--sleep_tolerance=X</span></code></p></td>
+<td><p>1e-4</p></td>
+<td><p>覆盖休眠容差</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--noslip_iterations=N</span></code></p></td>
+<td><p>0</p></td>
+<td><p>覆盖 noslip 求解器迭代次数上限</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>注意：</strong></p>
+<ul class="simple">
+<li><p>当指定 <code class="docutils literal notranslate"><span class="pre">nthread</span> <span class="pre">&gt;</span> <span class="pre">1</span></code> 时，代码会分配单个 mjModel 和每线程独立的 mjData，并并行运行 <code class="docutils literal notranslate"><span class="pre">nthread</span></code> 个相同的仿真。这会在所有核心都处于活跃状态下测试性能，就像在并行收集样本的强化学习场景中那样。最优的 <code class="docutils literal notranslate"><span class="pre">nthread</span></code> 通常等于逻辑核心数。</p></li>
+<li><p>默认情况下，仿真从模型的参考配置出发，速度为零。但是，如果模型中存在名为“test”的关键帧，则将其用作初始状态。</p></li>
+<li><p>物理选项覆盖标志（例如 <code class="docutils literal notranslate"><span class="pre">--solver</span></code>）仅在命令行中显式指定时才会覆盖模型设置；否则，将保留 XML 文件中配置的模型选项。</p></li>
+<li><p>控制噪声参数（<code class="docutils literal notranslate"><span class="pre">noisestd</span></code> 和 <code class="docutils literal notranslate"><span class="pre">noiserate</span></code>）可防止模型稳定到静止状态；在静止状态下，由于热启动的缘故，测得的仿真速度会被人为地拉高。</p></li>
+<li><p>当指定 <code class="docutils literal notranslate"><span class="pre">nenginethread</span> <span class="pre">&gt;</span> <span class="pre">1</span></code> 时，会创建一个具有指定线程数的引擎内部线程池，以加速大型场景的仿真。请注意，虽然可以同时使用 <code class="docutils literal notranslate"><span class="pre">nthread</span></code> 和 <code class="docutils literal notranslate"><span class="pre">nenginethread</span></code>，但需要这两种不同多线程方式的场景通常是互斥的。</p></li>
+<li><p>为了获得更可重复的性能统计数据，请在 Linux 上使用 <code class="docutils literal notranslate"><span class="pre">performance</span></code> <a class="reference external" href="https://www.kernel.org/doc/Documentation/cpu-freq/governors.txt">调节器（governor）</a>运行该工具，或在 Windows 上使用 <code class="docutils literal notranslate"><span class="pre">High</span> <span class="pre">Performance</span></code> 电源计划，以减少 CPU 频率调节带来的噪声。</p></li>
+<li><p>许多现代 CPU 同时包含“性能”核心和“能效”核心。为了获得更易于解读的性能统计数据，用户应考虑限制进程只在同一类型的核心上运行。在 Linux 上可以通过 <a class="reference external" href="https://man7.org/linux/man-pages/man1/taskset.1.html">taskset</a> 命令实现，在 Windows 上可以使用 <a class="reference external" href="https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/start">start /affinity</a> 命令（macOS 上无法通过有文档记载的 API 指定处理器亲和性）。</p></li>
+</ul>
+</section>
+<section id="sasimulate">
+<span id="id2"></span><h2><a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/simulate">simulate</a><a class="headerlink" href="samples.html#sasimulate" title="Link to this heading">#</a></h2>
+<p>这个代码示例是一个功能完备的交互式模拟器。它使用跨平台的 GLFW 库打开一个 OpenGL 窗口，并在其中渲染仿真状态。它内置了帮助、仿真统计信息、性能分析器（profiler）和传感器数据曲线图。模型文件可以通过命令行参数指定，也可以在运行时通过拖放加载。该代码示例使用原生 UI 来渲染各种控件，并演示了新 UI 框架的预期用法。下面是 <code class="docutils literal notranslate"><span class="pre">simulate</span></code> 运行时的屏幕录制：</p>
+<div class="video_wrapper align-center" style="padding-bottom: 53.437500%; padding-top: 30px; position: relative; text-align: center; width: 95%">
+<iframe allowfullscreen="true" src="https://www.youtube.com/embed/P83tKA1iz2Y" style="border: 0; height: 100%; left: 0; position: absolute; top: 0; width: 100%">
+</iframe></div><p>交互通过鼠标完成；按 <code class="docutils literal notranslate"><span class="pre">F1</span></code> 键可以打开内置帮助，其中汇总了可用的命令。简单来说，左键双击可以选中一个物体。之后按住 Ctrl 并拖动鼠标，即可对选中的物体施加力和力矩。单独拖动鼠标（不按 Ctrl）则移动相机。此外还有用于暂停仿真、重置和重新加载模型文件的键盘快捷键。后者在 XML 编辑器中编辑模型时非常有用。完整的快捷键列表见下方的 <a class="reference internal" href="samples.html#sasimulateshortcuts"><span class="std std-ref">快捷键</span></a>。</p>
+<section id="shortcuts">
+<span id="sasimulateshortcuts"></span><h3>快捷方式<a class="headerlink" href="samples.html#shortcuts" title="Link to this heading">#</a></h3>
+<p><code class="docutils literal notranslate"><span class="pre">F1</span></code> 帮助浮层列出了最常用的命令。下面的表格是完整的参考，同样适用于通过 <a class="reference internal" href="../python.html#pyviewer"><span class="std std-ref">mujoco.viewer</span></a> 启动的 Python 查看器，它基于同一套 <code class="docutils literal notranslate"><span class="pre">Simulate</span></code> UI 构建。用于单步执行或暂停仿真的快捷键在被动模式下无效，因为该模式下的步进由用户代码驱动。</p>
+<p>除了这里列出的快捷键之外，将鼠标右键按住并悬停在 UI 面板上时，每个 UI 控件都会显示各自的快捷键。</p>
+<section id="simulation-and-camera">
+<h4>仿真与相机<a class="headerlink" href="samples.html#simulation-and-camera" title="Link to this heading">#</a></h4>
+<div class="table-wrapper colwidths-given docutils container">
+<table class="docutils align-left" style="width: 95%">
+<colgroup>
+<col style="width: 25.0%"/>
+<col style="width: 75.0%"/>
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>键</p></th>
+<th class="head"><p>动作</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">Space</span></code></p></td>
+<td><p>播放 / 暂停</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">Right</span> <span class="pre">arrow</span></code></p></td>
+<td><p>向前步进</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">Left</span> <span class="pre">arrow</span></code></p></td>
+<td><p>通过历史缓冲区向后步进</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">+</span></code>（实际为 <code class="docutils literal notranslate"><span class="pre">=</span></code>）</p></td>
+<td><p>加速</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">-</span></code></p></td>
+<td><p>减速</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">Backspace</span></code></p></td>
+<td><p>重置</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">Ctrl</span> <span class="pre">C</span></code></p></td>
+<td><p>将状态复制到剪贴板</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">Ctrl</span> <span class="pre">L</span></code></p></td>
+<td><p>重新加载模型</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">Ctrl</span> <span class="pre">A</span></code></p></td>
+<td><p>对齐自由相机</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">Esc</span></code></p></td>
+<td><p>切换到自由相机</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">[</span></code> / <code class="docutils literal notranslate"><span class="pre">]</span></code></p></td>
+<td><p>在模型中定义的固定相机之间向下 / 向上循环切换</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">Page</span> <span class="pre">Up</span></code></p></td>
+<td><p>选中当前所选刚体的父刚体</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">Tab</span></code> / <code class="docutils literal notranslate"><span class="pre">Shift</span> <span class="pre">Tab</span></code></p></td>
+<td><p>切换左 / 右 UI 面板</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="panels-and-files">
+<h4>面板与文件<a class="headerlink" href="samples.html#panels-and-files" title="Link to this heading">#</a></h4>
+<div class="table-wrapper colwidths-given docutils container">
+<table class="docutils align-left" style="width: 95%">
+<colgroup>
+<col style="width: 25.0%"/>
+<col style="width: 75.0%"/>
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>键</p></th>
+<th class="head"><p>动作</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">F1</span></code></p></td>
+<td><p>切换帮助浮层</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">F2</span></code></p></td>
+<td><p>切换信息浮层</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">F3</span></code></p></td>
+<td><p>切换性能分析器（profiler）</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">F4</span></code></p></td>
+<td><p>切换传感器曲线图</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">F5</span></code></p></td>
+<td><p>切换全屏</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">F6</span></code></p></td>
+<td><p>循环切换坐标系可视化</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">F7</span></code></p></td>
+<td><p>循环切换标签可视化</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">Ctrl</span> <span class="pre">M</span></code></p></td>
+<td><p>将模型打印到 <code class="docutils literal notranslate"><span class="pre">MJMODEL.TXT</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">Ctrl</span> <span class="pre">D</span></code></p></td>
+<td><p>将数据打印到 <code class="docutils literal notranslate"><span class="pre">MJDATA.TXT</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">Ctrl</span> <span class="pre">P</span></code></p></td>
+<td><p>保存截图</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">Ctrl</span> <span class="pre">Q</span></code></p></td>
+<td><p>退出</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">Alt</span></code> + 字母</p></td>
+<td><p>展开 / 折叠 UI 分区：<code class="docutils literal notranslate"><span class="pre">F</span></code> File、<code class="docutils literal notranslate"><span class="pre">O</span></code> Option、<code class="docutils literal notranslate"><span class="pre">S</span></code> Simulation、<code class="docutils literal notranslate"><span class="pre">W</span></code> Watch、<code class="docutils literal notranslate"><span class="pre">P</span></code> Physics、<code class="docutils literal notranslate"><span class="pre">R</span></code> Rendering、<code class="docutils literal notranslate"><span class="pre">V</span></code> Visualization、<code class="docutils literal notranslate"><span class="pre">G</span></code> Group enable、<code class="docutils literal notranslate"><span class="pre">L</span></code> Logging、<code class="docutils literal notranslate"><span class="pre">J</span></code> Joint、<code class="docutils literal notranslate"><span class="pre">C</span></code> Control、<code class="docutils literal notranslate"><span class="pre">E</span></code> Equality</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="visibility-groups">
+<h4>可见性分组<a class="headerlink" href="samples.html#visibility-groups" title="Link to this heading">#</a></h4>
+<div class="table-wrapper colwidths-given docutils container">
+<table class="docutils align-left" style="width: 95%">
+<colgroup>
+<col style="width: 25.0%"/>
+<col style="width: 75.0%"/>
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>键</p></th>
+<th class="head"><p>动作</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">0</span></code> … <code class="docutils literal notranslate"><span class="pre">5</span></code></p></td>
+<td><p>切换几何体组 0 … 5 的可见性</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">Shift</span> <span class="pre">0</span></code> … <code class="docutils literal notranslate"><span class="pre">Shift</span> <span class="pre">5</span></code></p></td>
+<td><p>切换站点组 0 … 5 的可见性</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="visualization-flags">
+<h4>可视化标志<a class="headerlink" href="samples.html#visualization-flags" title="Link to this heading">#</a></h4>
+<p>这些快捷键用于切换 Rendering 分区中的抽象可视化标志，与 <code class="docutils literal notranslate"><span class="pre">mjVISSTRING</span></code> 中声明的快捷键一一对应。未分配快捷键的标志（Select Point、Flex 系列标志和 SDF iters）已省略。</p>
+<div class="table-wrapper colwidths-given docutils container">
+<table class="docutils align-left" style="width: 95%">
+<colgroup>
+<col style="width: 12.5%"/>
+<col style="width: 37.5%"/>
+<col style="width: 12.5%"/>
+<col style="width: 37.5%"/>
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>键</p></th>
+<th class="head"><p>标志</p></th>
+<th class="head"><p>键</p></th>
+<th class="head"><p>标志</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">H</span></code></p></td>
+<td><p>Convex Hull</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">X</span></code></p></td>
+<td><p>Texture</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">J</span></code></p></td>
+<td><p>关节</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">Q</span></code></p></td>
+<td><p>Camera</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">U</span></code></p></td>
+<td><p>执行器</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">,</span></code></p></td>
+<td><p>Activation</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">Z</span></code></p></td>
+<td><p>Light</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">V</span></code></p></td>
+<td><p>Tendon</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">Y</span></code></p></td>
+<td><p>Range Finder</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">E</span></code></p></td>
+<td><p>Equality</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">I</span></code></p></td>
+<td><p>Inertia</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'</span></code></p></td>
+<td><p>Scale Inertia</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">B</span></code></p></td>
+<td><p>Perturb Force</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">O</span></code></p></td>
+<td><p>Perturb Object</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">C</span></code></p></td>
+<td><p>Contact Point</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">N</span></code></p></td>
+<td><p>Island</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">F</span></code></p></td>
+<td><p>Contact Force</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">P</span></code></p></td>
+<td><p>Contact Split</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">T</span></code></p></td>
+<td><p>Transparent</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">A</span></code></p></td>
+<td><p>Auto Connect</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">M</span></code></p></td>
+<td><p>Center of Mass</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">D</span></code></p></td>
+<td><p>Static Body</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">;</span></code></p></td>
+<td><p>Skin</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">`</span></code></p></td>
+<td><p>Body Tree</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">\</span></code></p></td>
+<td><p>Mesh Tree</p></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="rendering-flags">
+<h4>渲染标志<a class="headerlink" href="samples.html#rendering-flags" title="Link to this heading">#</a></h4>
+<p>这些快捷键用于切换 Rendering 分区中的 OpenGL 效果，与 <code class="docutils literal notranslate"><span class="pre">mjRNDSTRING</span></code> 中声明的快捷键一一对应。未分配快捷键的标志（Depth、Id Color 和 Cull Face）已省略。</p>
+<div class="table-wrapper colwidths-given docutils container">
+<table class="docutils align-left" style="width: 95%">
+<colgroup>
+<col style="width: 12.5%"/>
+<col style="width: 37.5%"/>
+<col style="width: 12.5%"/>
+<col style="width: 37.5%"/>
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>键</p></th>
+<th class="head"><p>标志</p></th>
+<th class="head"><p>键</p></th>
+<th class="head"><p>标志</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">S</span></code></p></td>
+<td><p>Shadow</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">W</span></code></p></td>
+<td><p>Wireframe</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">R</span></code></p></td>
+<td><p>Reflection</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">L</span></code></p></td>
+<td><p>Additive</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">K</span></code></p></td>
+<td><p>Skybox</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">G</span></code></p></td>
+<td><p>Fog</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">/</span></code></p></td>
+<td><p>Haze</p></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="mouse">
+<h4>鼠标<a class="headerlink" href="samples.html#mouse" title="Link to this heading">#</a></h4>
+<div class="table-wrapper colwidths-given docutils container">
+<table class="docutils align-left" style="width: 95%">
+<colgroup>
+<col style="width: 40.0%"/>
+<col style="width: 60.0%"/>
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>动作</p></th>
+<th class="head"><p>效果</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>左键拖动</p></td>
+<td><p>绕目标旋转相机</p></td>
+</tr>
+<tr class="row-odd"><td><p>右键拖动</p></td>
+<td><p>在垂直平面内平移相机</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">Shift</span></code> 右键拖动</p></td>
+<td><p>在水平平面内平移相机</p></td>
+</tr>
+<tr class="row-odd"><td><p>滚轮滚动，或中键拖动</p></td>
+<td><p>缩放</p></td>
+</tr>
+<tr class="row-even"><td><p>双击</p></td>
+<td><p>选中物体</p></td>
+</tr>
+<tr class="row-odd"><td><p>右键双击</p></td>
+<td><p>将相机对准点击位置</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">Ctrl</span></code> 右键双击</p></td>
+<td><p>跟踪选中的刚体</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">Ctrl</span></code> 拖动</p></td>
+<td><p>旋转选中的物体</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">Ctrl</span></code> 右键拖动</p></td>
+<td><p>在垂直平面内平移物体</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">Ctrl</span></code> <code class="docutils literal notranslate"><span class="pre">Shift</span></code> 右键拖动</p></td>
+<td><p>在水平平面内平移物体</p></td>
+</tr>
+<tr class="row-even"><td><p>在 UI 上按住右键</p></td>
+<td><p>显示每个 UI 控件的快捷键</p></td>
+</tr>
+<tr class="row-odd"><td><p>双击 UI 分区标题</p></td>
+<td><p>展开 / 折叠所有分区</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>代码较长，但注释相当充分，因此最好直接阅读。这里只提供一个高层概览。<code class="docutils literal notranslate"><span class="pre">main()</span></code> 函数会初始化 MuJoCo 和 GLFW，打开一个窗口，并安装用于处理鼠标和键盘的 GLFW 回调。注意，这里没有渲染回调；GLFW 把控制权交给用户，而不是在幕后运行渲染循环。主循环负责处理 UI 事件和渲染。仿真在后台线程中处理，并与主线程保持同步。</p>
+<p>鼠标和键盘回调函数负责执行所需的各种操作。其中许多操作会调用 MuJoCo 的<a class="reference internal" href="visualization.html#abstract"><span class="std std-ref">抽象可视化</span></a>机制所提供的功能。事实上，该机制在设计上就是要或多或少直接挂接到鼠标和键盘事件上，并提供相机控制以及扰动控制。</p>
+<p>性能分析器和传感器数据图展示了 <a class="reference internal" href="../APIreference/APIfunctions.html#mjr-figure"><span class="std std-ref">mjr_figure</span></a> 函数的用法，该函数可以绘制带有网格、标注和坐标轴缩放等功能的复杂二维图形。性能分析器中显示的信息取自 mjData 的诊断字段，是调节约束求解器算法参数时非常有用的工具。模型中定义的传感器的输出则以条形图的形式显示。</p>
+<p>请注意，性能分析器显示的是使用高分辨率计时器收集的计时信息。在 Windows 上，根据电源设置的不同，操作系统可能会降低 CPU 频率；这是因为 <a class="reference internal" href="samples.html#sasimulate"><span class="std std-ref">simulate.cc</span></a> 大部分时间都在休眠，以便将速度降到实时。这会导致计时不准确。要避免此问题，请更改 Windows 电源计划，使最小处理器状态为 100%。</p>
+</section>
+</section>
+</section>
+<section id="sacompile">
+<span id="id3"></span><h2><a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/sample/compile.cc">compile</a><a class="headerlink" href="samples.html#sacompile" title="Link to this heading">#</a></h2>
+<p>此代码示例调用内置的解析器和编译器，实现了从 (MJCF, URDF, MJB) 格式到 (MJCF, MJB, TXT) 格式的所有可能的模型转换。保存为 MJCF 的模型使用我们格式的规范子集，如<a class="reference internal" href="../modeling.html"><span class="doc">建模</span></a>一章所述，因此 MJCF 到 MJCF 的转换通常会得到一个不同的文件。TXT 格式是模型的人类可读“路线图”，MuJoCo 无法加载它，但它在模型开发过程中可以提供很大帮助，并且与编译后的 mjModel 一一对应。另请注意，可以使用函数 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-printdata"><span class="std std-ref">mj_printData</span></a> 创建与 mjData 一一对应的文本文件，不过该代码示例并未这样做。</p>
+<p>如果输入文件是 MJCF 或 URDF 且输出文件为空，则会执行两次编译，以衡量编译器的<a class="reference internal" href="../APIreference/APIfunctions.html#assetcache"><span class="std std-ref">资源缓存</span></a>的影响。每次编译都会打印详细的耗时明细，包括总耗时、资源处理耗时（墙钟时间），以及网格和纹理各类别的 CPU 耗时。这些计时数据通过 <a class="reference internal" href="../APIreference/APIfunctions.html#mjs-gettimer"><span class="std std-ref">mjs_getTimer</span></a> 从 <a class="reference internal" href="../APIreference/APItypes.html#mjtctimer"><span class="std std-ref">mjtCTimer</span></a> 字段中读取，在任意一次调用 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-compile"><span class="std std-ref">mj_compile</span></a> 之后都可以通过编程方式读取。</p>
+</section>
+<section id="sabasic">
+<span id="id4"></span><h2><a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/sample/basic.cc">basic</a><a class="headerlink" href="samples.html#sabasic" title="Link to this heading">#</a></h2>
+<p>此代码示例是一个最小化的交互式模拟器。模型文件必须作为命令行参数提供。它使用与平台无关的 GLFW 库打开一个 OpenGL 窗口，以 60 fps 渲染模拟状态，同时以实时速度推进模拟。按 Backspace 键可重置模拟。可以使用鼠标控制相机：左键拖动旋转，右键拖动在垂直平面内平移，Shift + 右键拖动在水平面内平移，滚动滚轮或中键拖动缩放。</p>
+<p>下方的<a class="reference internal" href="visualization.html#visualization"><span class="std std-ref">可视化</span></a>编程指南解释了可视化的工作原理。此代码示例是对该指南中各概念的最小化演示。</p>
+</section>
+<section id="sarecord">
+<span id="id5"></span><h2><a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/sample/record.cc">record</a><a class="headerlink" href="samples.html#sarecord" title="Link to this heading">#</a></h2>
+<p>此代码示例模拟给定模型的被动动力学，进行离屏渲染，读取颜色和深度像素值，并将其保存为原始数据文件，随后可使用 ffmpeg 等工具将其转换为视频文件。与 <a class="reference internal" href="samples.html#sasimulate"><span class="std std-ref">simulate.cc</span></a> 相比，这里的渲染有所简化，因为没有用户交互、可视化选项或计时；我们只是使用默认设置尽可能快地渲染。离屏缓冲区的尺寸和多重采样数在 MuJoCo 模型中通过 visual/global/{<a class="reference external" href="../XMLreference.html#visual-global-offwidth">offwidth</a>, <a class="reference external" href="../XMLreference.html#visual-global-offheight">offheight</a>} 和 visual/quality/<a class="reference external" href="../XMLreference.html#visual-quality-offsamples">offsamples</a> 属性指定，而模拟时长、渲染的帧率（通常远低于物理模拟速率）和输出文件名则通过命令行参数指定。</p>
+<div class="highlight-Shell notranslate"><div class="highlight"><pre><span></span>record<span class="w"> </span>modelfile<span class="w"> </span>duration<span class="w"> </span>fps<span class="w"> </span>rgbfile<span class="w"> </span><span class="o">[</span>adddepth<span class="o">]</span>
+</pre></div>
+</div>
+<p>命令行参数如下</p>
+<div class="table-wrapper colwidths-given docutils container">
+<table class="docutils align-left" style="width: 95%">
+<colgroup>
+<col style="width: 14.3%"/>
+<col style="width: 14.3%"/>
+<col style="width: 71.4%"/>
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>默认值</p></th>
+<th class="head"><p>含义</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">modelfile</span></code></p></td>
+<td><p>（必填）</p></td>
+<td><p>模型路径</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">duration</span></code></p></td>
+<td><p>（必填）</p></td>
+<td><p>录制时长，单位为秒</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">fps</span></code></p></td>
+<td><p>（必填）</p></td>
+<td><p>每秒帧数</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">rgbfile</span></code></p></td>
+<td><p>（必填）</p></td>
+<td><p>原始录制文件的路径</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">adddepth</span></code></p></td>
+<td><p>1</p></td>
+<td><p>在左下角叠加深度图像（0：不叠加）</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>例如，以每秒 60 帧创建一段 5 秒的动画：</p>
+<div class="highlight-Shell notranslate"><div class="highlight"><pre><span></span>record<span class="w"> </span>humanoid.xml<span class="w"> </span><span class="m">5</span><span class="w"> </span><span class="m">60</span><span class="w"> </span>rgb.out
+</pre></div>
+</div>
+<p>默认的 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/model/humanoid/humanoid.xml">humanoid.xml</a> 模型指定了 2560x1440 分辨率的离屏渲染。有了这些信息，我们就可以将（体积很大的）原始数据文件压缩为可播放的视频文件：</p>
+<div class="highlight-Shell notranslate"><div class="highlight"><pre><span></span>ffmpeg<span class="w"> </span>-f<span class="w"> </span>rawvideo<span class="w"> </span>-pixel_format<span class="w"> </span>rgb24<span class="w"> </span>-video_size<span class="w"> </span>2560x1440
+<span class="w">       </span>-framerate<span class="w"> </span><span class="m">60</span><span class="w"> </span>-i<span class="w"> </span>rgb.out<span class="w"> </span>-vf<span class="w"> </span><span class="s2">"vflip,format=yuv420p"</span><span class="w"> </span>video.mp4
+</pre></div>
+</div>
+<p>请注意，模型的离屏渲染分辨率与 ffmpeg 的 video_size 必须一致。</p>
+<p>此示例可以通过三种方式编译，区别在于 OpenGL 上下文的创建方式：使用带隐藏窗口的 GLFW、使用 OSMesa，或使用 EGL。后两种选项仅在 Linux 上可用，在编译 record.cc 时通过定义符号 MJ_OSMESA 或 MJ_EGL 来启用。函数 <code class="docutils literal notranslate"><span class="pre">initOpenGL</span></code> 和 <code class="docutils literal notranslate"><span class="pre">closeOpenGL</span></code> 会根据上述哪个符号被定义，以三种不同的方式创建和关闭 OpenGL 上下文。</p>
+<p>请注意，MuJoCo 的渲染代码并不依赖 OpenGL 上下文的创建方式。这正是 OpenGL 的精妙之处：它把上下文创建交给平台处理，而实际渲染则是标准化的，在所有平台上的工作方式都相同。回过头看，标准中不包含上下文创建的决定导致了大量功能重叠的技术不必要地泛滥，这些技术不仅在不同平台之间各不相同，在 Linux 这一个平台内部也是如此。如果多加几个函数（例如 OSMesa 提供的那些），本可以避免很多混乱。EGL 是 Khronos 推出的较新标准，旨在解决这一问题，并且正越来越受欢迎。但我们目前还不能假定所有用户都已安装它。</p>
+</section>
+<section id="sarender">
+<span id="id6"></span><h2><a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/sample/render.cc">render</a><a class="headerlink" href="samples.html#sarender" title="Link to this heading">#</a></h2>
+<p>此代码示例以离屏方式渲染模型配置，并将结果直接保存为 PNG 图像文件。它既支持采用基于物理的渲染（PBR）的现代 Filament 渲染后端（<a class="reference internal" href="../APIreference/APIfunctions.html#filamentrenderingapi"><span class="std std-ref">mjrf</span></a>），也支持经典的 OpenGL 渲染器（<a class="reference internal" href="../APIreference/APItypes.html#mjrcontext"><span class="std std-ref">mjrContext</span></a>）。渲染以无头方式运行，不会创建交互式窗口。</p>
+<div class="highlight-Shell notranslate"><div class="highlight"><pre><span></span>render<span class="w"> </span>model<span class="w"> </span><span class="o">[</span>output<span class="o">]</span><span class="w"> </span><span class="o">[</span>options<span class="o">]</span>
+</pre></div>
+</div>
+<p>其中命令行参数和选项如下</p>
+<div class="table-wrapper colwidths-given docutils container">
+<table class="docutils align-left" style="width: 95%">
+<colgroup>
+<col style="width: 28.6%"/>
+<col style="width: 14.3%"/>
+<col style="width: 57.1%"/>
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>选项</p></th>
+<th class="head"><p>默认值</p></th>
+<th class="head"><p>含义</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">model</span></code></p></td>
+<td><p>（必填）</p></td>
+<td><p>模型路径（位置参数）</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">output</span></code></p></td>
+<td><p>（默认）</p></td>
+<td><p>输出图像文件的路径（位置参数，默认值：<code class="docutils literal notranslate"><span class="pre">&lt;model&gt;.png</span></code>）</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--backend=B</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">filament</span></code></p></td>
+<td><p>渲染后端（<code class="docutils literal notranslate"><span class="pre">filament</span></code>、<code class="docutils literal notranslate"><span class="pre">classic</span></code>）</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--width=N</span></code></p></td>
+<td><p>640</p></td>
+<td><p>图像宽度（像素）</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--height=N</span></code></p></td>
+<td><p>480</p></td>
+<td><p>图像高度（像素）</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--camera=C</span></code></p></td>
+<td><p>（free）</p></td>
+<td><p>相机名称或整数索引（默认值：自由相机）</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--lookat=X,Y,Z</span></code></p></td>
+<td><p>（center）</p></td>
+<td><p>自由相机的注视点位置</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--distance=D</span></code></p></td>
+<td><p>（fit）</p></td>
+<td><p>自由相机的距离</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--azimuth=A</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">90</span></code></p></td>
+<td><p>自由相机的方位角（单位：度）</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--elevation=E</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">-45</span></code></p></td>
+<td><p>自由相机的仰角（单位：度）</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--key=K</span></code></p></td>
+<td><p>（无）</p></td>
+<td><p>渲染前要加载的关键帧名称或整数索引</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--steps=N</span></code></p></td>
+<td><p>0</p></td>
+<td><p>渲染前推进的仿真步数</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--geomgroup=G</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">111000</span></code></p></td>
+<td><p>6 个字符的字符串，用于启用/禁用几何体组 0-5（例如 <code class="docutils literal notranslate"><span class="pre">111111</span></code>）</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--sitegroup=S</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">111000</span></code></p></td>
+<td><p>6 个字符的字符串，用于启用/禁用站点组 0-5</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--label=L</span></code></p></td>
+<td><p>（无）</p></td>
+<td><p>标签类型（例如 <code class="docutils literal notranslate"><span class="pre">--label=geom</span></code>、<code class="docutils literal notranslate"><span class="pre">--label=body</span></code>、<code class="docutils literal notranslate"><span class="pre">--label=site</span></code>）</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--frame=F</span></code></p></td>
+<td><p>（无）</p></td>
+<td><p>坐标系类型（例如 <code class="docutils literal notranslate"><span class="pre">--frame=geom</span></code>、<code class="docutils literal notranslate"><span class="pre">--frame=body</span></code>、<code class="docutils literal notranslate"><span class="pre">--frame=site</span></code>）</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--&lt;visflag&gt;=0|1</span></code></p></td>
+<td><p>（默认）</p></td>
+<td><p>切换 <a class="reference internal" href="../APIreference/APIglobals.html#mjvisstring"><span class="std std-ref">mjVISSTRING</span></a> 中声明的可视化标志（例如 <code class="docutils literal notranslate"><span class="pre">--joint=1</span></code>、<code class="docutils literal notranslate"><span class="pre">--contactpoint=1</span></code>）</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--&lt;rndflag&gt;=0|1</span></code></p></td>
+<td><p>（默认）</p></td>
+<td><p>切换 <a class="reference internal" href="../APIreference/APIglobals.html#mjrndstring"><span class="std std-ref">mjRNDSTRING</span></a> 中声明的渲染标志（例如 <code class="docutils literal notranslate"><span class="pre">--shadow=0</span></code>、<code class="docutils literal notranslate"><span class="pre">--wireframe=1</span></code>）</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>注意：</strong></p>
+<ul class="simple">
+<li><p>不带参数运行 <code class="docutils literal notranslate"><span class="pre">render</span></code>（或带 <code class="docutils literal notranslate"><span class="pre">--help</span></code> / <code class="docutils literal notranslate"><span class="pre">-h</span></code>）会打印帮助信息。</p></li>
+<li><p>必需的 <code class="docutils literal notranslate"><span class="pre">model</span></code> 路径和可选的 <code class="docutils literal notranslate"><span class="pre">output</span></code> 路径都是位置参数。如果省略 <code class="docutils literal notranslate"><span class="pre">output</span></code>，则输出文件名由模型文件名加上 <code class="docutils literal notranslate"><span class="pre">.png</span></code> 扩展名得到（例如 <code class="docutils literal notranslate"><span class="pre">humanoid.xml</span></code> 变为 <code class="docutils literal notranslate"><span class="pre">humanoid.png</span></code>）。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">--backend=filament</span></code> 使用 MuJoCo 的 Filament C API 根据模型配置场景，设置光照、材质和纹理，并通过 Filament 的离屏管线进行渲染。<code class="docutils literal notranslate"><span class="pre">--backend=classic</span></code> 使用带 EGL 上下文的标准 OpenGL 离屏渲染。</p></li>
+<li><p>默认相机是注视场景中心的模型自由相机。指定 <code class="docutils literal notranslate"><span class="pre">--camera=name</span></code> 会选择模型 XML 中定义的具名相机，而整数索引 <code class="docutils literal notranslate"><span class="pre">0,</span> <span class="pre">1,</span> <span class="pre">...</span></code> 则按定义顺序选择固定相机。使用自由相机时，可以通过 <code class="docutils literal notranslate"><span class="pre">--lookat=x,y,z</span></code>、<code class="docutils literal notranslate"><span class="pre">--distance=d</span></code>、<code class="docutils literal notranslate"><span class="pre">--azimuth=a</span></code> 和 <code class="docutils literal notranslate"><span class="pre">--elevation=e</span></code> 调整其视角。</p></li>
+<li><p>如果通过 <code class="docutils literal notranslate"><span class="pre">--key</span></code> 指定了关键帧，则在计算运动学和渲染之前，模型状态会重置为该关键帧。如果未指定关键帧，而模型中存在名为 <code class="docutils literal notranslate"><span class="pre">test</span></code> 的关键帧，则默认使用该关键帧。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">--steps=N</span></code> 会在渲染之前（在任何关键帧重置之后）将仿真推进 <code class="docutils literal notranslate"><span class="pre">N</span></code> 步，这样就可以捕获通过仿真到达的状态，而不仅限于初始姿态或关键帧姿态。</p></li>
+<li><p>可以使用 <a class="reference internal" href="../APIreference/APIglobals.html#mjvisstring"><span class="std std-ref">mjVISSTRING</span></a> 和 <a class="reference internal" href="../APIreference/APIglobals.html#mjrndstring"><span class="std std-ref">mjRNDSTRING</span></a> 中的规范化标志名称，单独切换可视化和渲染标志。</p></li>
+<li><p>可以使用 <code class="docutils literal notranslate"><span class="pre">--label=L</span></code> 启用标签，其中 <code class="docutils literal notranslate"><span class="pre">L</span></code> 是 <a class="reference internal" href="../APIreference/APIglobals.html#mjlabelstring"><span class="std std-ref">mjLABELSTRING</span></a> 中的标签类型名称（例如 <code class="docutils literal notranslate"><span class="pre">geom</span></code>、<code class="docutils literal notranslate"><span class="pre">body</span></code>、<code class="docutils literal notranslate"><span class="pre">joint</span></code>），或整数索引。</p></li>
+<li><p>可以使用 <code class="docutils literal notranslate"><span class="pre">--frame=F</span></code> 渲染坐标系，其中 <code class="docutils literal notranslate"><span class="pre">F</span></code> 是 <a class="reference internal" href="../APIreference/APIglobals.html#mjframestring"><span class="std std-ref">mjFRAMESTRING</span></a> 中的坐标系类型名称（例如 <code class="docutils literal notranslate"><span class="pre">geom</span></code>、<code class="docutils literal notranslate"><span class="pre">body</span></code>、<code class="docutils literal notranslate"><span class="pre">site</span></code>、<code class="docutils literal notranslate"><span class="pre">world</span></code>）或整数索引。</p></li>
+</ul>
+</section>
+</section>
+<p class="i18n-notice" style="margin:2.5rem 0 1rem;padding:.5rem .8rem;border-left:3px solid var(--color-brand-primary,#0a4bff);font-size:.85rem;opacity:.8">本页为 MuJoCo 官方文档的非官方中文翻译，内容以<a href="https://mujoco.readthedocs.io/en/stable/programming/samples.html" rel="noopener" target="_blank">官方原文</a>为准。 原文 © DeepMind Technologies Limited，依 <a href="https://www.apache.org/licenses/LICENSE-2.0" rel="noopener" target="_blank">Apache License 2.0</a> 发布；本页为翻译修改后的版本。</p></article>
+</div>
+<footer>
+<div class="related-pages">
+<a class="next-page" href="extension.html">
+<div class="page-info">
+<div class="context">
+<span>Next</span>
+</div>
+<div class="title">Extensions</div>
+</div>
+<svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+</a>
+<a class="prev-page" href="modeledit.html">
+<svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+<div class="page-info">
+<div class="context">
+<span>Previous</span>
+</div>
+<div class="title">Model Editing</div>
+</div>
+</a>
+</div>
+<div class="bottom-of-page">
+<div class="left-details">
+<div class="copyright">
+                Copyright © DeepMind Technologies Limited
+            </div>
+            Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a class="muted-link" href="https://pradyunsg.me">@pradyunsg</a>'s
+            
+            <a href="https://github.com/pradyunsg/furo">Furo</a>
+</div>
+<div class="right-details">
+</div>
+</div>
+</footer>
+</div>
+<aside class="toc-drawer">
+<div class="toc-sticky toc-scroll">
+<div class="toc-title-container">
+<span class="toc-title">
+            On this page
+          </span>
+</div>
+<div class="toc-tree-container">
+<div class="toc-tree">
+<ul>
+<li><a class="reference internal" href="samples.html#">代码示例</a><ul>
+<li><a class="reference internal" href="samples.html#satestspeed">testspeed</a></li>
+<li><a class="reference internal" href="samples.html#sasimulate">simulate</a><ul>
+<li><a class="reference internal" href="samples.html#shortcuts">快捷键</a><ul>
+<li><a class="reference internal" href="samples.html#simulation-and-camera">仿真与相机</a></li>
+<li><a class="reference internal" href="samples.html#panels-and-files">面板与文件</a></li>
+<li><a class="reference internal" href="samples.html#visibility-groups">可见性组</a></li>
+<li><a class="reference internal" href="samples.html#visualization-flags">可视化标志</a></li>
+<li><a class="reference internal" href="samples.html#rendering-flags">渲染标志</a></li>
+<li><a class="reference internal" href="samples.html#mouse">鼠标</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="samples.html#sacompile">compile</a></li>
+<li><a class="reference internal" href="samples.html#sabasic">basic</a></li>
+<li><a class="reference internal" href="samples.html#sarecord">record</a></li>
+<li><a class="reference internal" href="samples.html#sarender">render</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</div><script src="../_static/documentation_options.js@v=5929fcd5"></script>
+<script src="../_static/doctools.js@v=9a2dae69"></script>
+<script src="../_static/sphinx_highlight.js@v=dc90522c"></script>
+<script src="../_static/scripts/furo.js@v=5fa4622c"></script>
+<script src="../_static/clipboard.min.js@v=a7894cd8"></script>
+<script src="../_static/copybutton.js@v=f281be69"></script>
+<script src="../_static/katex.min.js@v=1ff01101"></script>
+<script src="../_static/auto-render.min.js@v=8b9f325c"></script>
+<script src="../_static/katex_autorenderer.js@v=ae454eff"></script>
+<script src="../_static/design-tabs.js@v=f930bc37"></script>
+<script src="../_static/linenumbers.js@v=0c413467"></script>
+<script src="../_static/onthispage_mjwarp.js@v=7109a5a0"></script>
+
+<div id="i18n-fab" style="position:fixed;right:16px;bottom:16px;z-index:9999;font:14px/1.4 sans-serif">
+<div id="i18n-menu" role="menu" hidden style="position:absolute;min-width:150px;padding:4px;border-radius:8px;
+ background:var(--color-background-primary,var(--pst-color-surface,#fff));color:var(--color-foreground-primary,var(--pst-color-text-base,#222));
+ box-shadow:0 4px 16px rgba(0,0,0,.25);border:1px solid var(--color-background-border,var(--pst-color-border,#ddd))">
+<a id="i18n-toggle" role="menuitem" href="#" style="display:block;padding:6px 10px;border-radius:6px;color:inherit;text-decoration:none">切换到英文</a>
+<a id="i18n-src" role="menuitem" href="https://mujoco.readthedocs.io/en/stable/programming/samples.html" target="_blank" rel="noopener" style="display:block;padding:6px 10px;border-radius:6px;color:inherit;text-decoration:none">查看官方原文</a></div>
+<button id="i18n-fab-btn" type="button" title="语言 / 官方原文（可拖动）" aria-haspopup="menu" aria-expanded="false"
+ style="width:44px;height:44px;border-radius:50%;border:none;background:var(--color-brand-primary,#0a4bff);color:#fff;font-weight:600;
+ box-shadow:0 2px 8px rgba(0,0,0,.3);cursor:grab;touch-action:none;user-select:none;opacity:.85">中</button>
+</div>
+<style>#i18n-menu a:hover{background:var(--color-background-hover,rgba(128,128,128,.15))} #i18n-fab-btn:hover{opacity:1}</style><script>(function(){
+var fab=document.getElementById("i18n-fab"), btn=document.getElementById("i18n-fab-btn"),
+    menu=document.getElementById("i18n-menu"), STORE="i18n-fab-pos", M=8;
+if(!fab||!btn) return;
+function clamp(v,lo,hi){return Math.max(lo,Math.min(hi,v));}
+function place(x,y){  /* x,y 为左上角像素，限制在视口内 */
+  var w=fab.offsetWidth, h=fab.offsetHeight;
+  x=clamp(x,M,window.innerWidth-w-M); y=clamp(y,M,window.innerHeight-h-M);
+  fab.style.left=x+"px"; fab.style.top=y+"px"; fab.style.right="auto"; fab.style.bottom="auto";
+}
+function save(){try{var r=fab.getBoundingClientRect();
+  localStorage.setItem(STORE,JSON.stringify({xr:r.left/Math.max(1,window.innerWidth-r.width),
+                                             yr:r.top/Math.max(1,window.innerHeight-r.height)}));}catch(e){}}
+function restore(){try{var p=JSON.parse(localStorage.getItem(STORE)||"null");
+  if(p) place(p.xr*(window.innerWidth-fab.offsetWidth), p.yr*(window.innerHeight-fab.offsetHeight));}catch(e){}}
+restore();
+window.addEventListener("resize",function(){if(fab.style.left){var r=fab.getBoundingClientRect(); place(r.left,r.top);}});
+/* 拖动：移动超过 5px 才算拖动，否则算点击 */
+var sx,sy,ox,oy,dragging=false,pressed=false,suppress=false;
+btn.addEventListener("pointerdown",function(e){if(e.button!==0)return; pressed=true; dragging=false;
+  var r=fab.getBoundingClientRect(); sx=e.clientX; sy=e.clientY; ox=r.left; oy=r.top; btn.setPointerCapture(e.pointerId);});
+btn.addEventListener("pointermove",function(e){if(!pressed)return;
+  var dx=e.clientX-sx, dy=e.clientY-sy;
+  if(!dragging&&Math.abs(dx)+Math.abs(dy)>5){dragging=true; close(); btn.style.cursor="grabbing";}
+  if(dragging) place(ox+dx,oy+dy);});
+btn.addEventListener("pointerup",function(){if(!pressed)return; pressed=false; btn.style.cursor="grab";
+  if(dragging){suppress=true; save();}});
+/* 菜单：朝有空间的方向展开 */
+function open(){var r=btn.getBoundingClientRect(); menu.hidden=false; btn.setAttribute("aria-expanded","true");
+  var up=r.top>window.innerHeight/2, right=r.left>window.innerWidth/2;
+  menu.style.top=up?"auto":"52px"; menu.style.bottom=up?"52px":"auto";
+  menu.style.left=right?"auto":"0"; menu.style.right=right?"0":"auto";}
+function close(){menu.hidden=true; btn.setAttribute("aria-expanded","false");}
+btn.addEventListener("click",function(){if(suppress){suppress=false;return;} menu.hidden?open():close();});
+document.addEventListener("click",function(e){if(!fab.contains(e.target))close();});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")close();});
+})();</script><script>(function(){
+var OFF=90, KEY="_pos", link=document.getElementById("i18n-toggle");
+if(!link) return;
+function target(){
+  /* 当前屏幕顶部所在的锚点：小节 / API 条目 / 标签。中英文页面锚点一致 */
+  var els=document.querySelectorAll("article section[id],article dt[id],article span[id]") /* ADAPTER: 正文锚点选择器 */, best=null, ratio=0;
+  for(var i=0;i<els.length;i++){var r=els[i].getBoundingClientRect(); if(r.top<=OFF){best=els[i];}}
+  if(best){var r=best.getBoundingClientRect(); ratio=r.height>0?Math.min(1,Math.max(0,(OFF-r.top)/r.height)):0;}
+  var q=new URLSearchParams(location.search); q.delete(KEY);
+  if(best) q.set(KEY, ratio.toFixed(3));
+  var qs=q.toString();
+  return location.pathname.replace("/zh/","/en/")+(qs?"?"+qs:"")+(best?"#"+encodeURIComponent(best.id):"");
+}
+link.href=location.pathname.replace("/zh/","/en/");
+link.addEventListener("mousedown",function(){link.href=target();});
+link.addEventListener("click",function(){link.href=target();});
+/* 从另一种语言切过来：定位到同一锚点，再按比例滚到节内相同位置 */
+var q=new URLSearchParams(location.search), pos=parseFloat(q.get(KEY));
+if(!isNaN(pos)&&location.hash){
+  var go=function(){var el=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if(el){var r=el.getBoundingClientRect(); window.scrollTo(0, window.scrollY+r.top+pos*r.height-OFF+1);}};
+  window.addEventListener("load",function(){go(); setTimeout(go,300);});
+  q.delete(KEY); var qs=q.toString();
+  history.replaceState(null,"",location.pathname+(qs?"?"+qs:"")+location.hash);
+}
+})();</script></body>
+</html>

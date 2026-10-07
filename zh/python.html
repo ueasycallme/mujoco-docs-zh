@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html class="no-js" data-content_root="./" lang="zh-CN">
+<head><meta content="noindex, nofollow" name="robots"/><meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="light dark" name="color-scheme"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="_static/favicons/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="_static/favicons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="_static/favicons/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180" type="image/png"/>
+<link href="_static/favicons/favicon-180x180.png" rel="icon" sizes="180x180" type="image/png"/>
+<link href="_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="genindex.html" rel="index" title="Index"/><link href="search.html" rel="search" title="Search"/><link href="mjx.html" rel="next" title="MuJoCo XLA (MJX)"/><link href="APIreference/APIglobals.html" rel="prev" title="Globals"/>
+<!-- Generated with Sphinx 7.4.7 and Furo 2024.08.06 -->
+<title>Python - MuJoCo 文档</title>
+<link href="_static/pygments.css@v=b86133f3.css" rel="stylesheet" type="text/css"/>
+<link href="_static/styles/furo.css@v=354aac6f.css" rel="stylesheet" type="text/css"/>
+<link href="_static/copybutton.css@v=76b2166b.css" rel="stylesheet" type="text/css"/>
+<link href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css" rel="stylesheet" type="text/css"/>
+<link href="_static/katex-math.css@v=91adb8b6.css" rel="stylesheet" type="text/css"/>
+<link href="_static/sphinx-design.min.css@v=95c83b7e.css" rel="stylesheet" type="text/css"/>
+<link href="_static/styles/furo-extensions.css@v=302659d7.css" rel="stylesheet" type="text/css"/>
+<link href="_static/theme_overrides.css@v=9b8f763b.css" rel="stylesheet" type="text/css"/>
+<link href="_static/theme_overrides_mjwarp.css@v=e08d3b36.css" rel="stylesheet" type="text/css"/>
+<style>
+  body {
+    --color-code-background: #f8f8f8;
+  --color-code-foreground: black;
+  --color-brand-visited: var(--color-brand-content);
+  --font-stack--monospace: Inconsolata,Consolas,ui-monospace,monospace;
+  --at-color: #830b2b;
+  --at-val-color: #bc103e;
+  --body-color: #14234b;
+  --color-highlight-on-target: #e5e8ed;
+  --primary-header-color: #0053d6;
+  --row-odd-background-color: #f0f3f7;
+  --rst-content-a-color: #2980b9;
+  --secondary-header-color: #123693;
+  --wy-menu-vertical-background-color: #0053d6;
+  --wy-menu-vertical-color: white;
+  --wy-nav-side-background-color: #0053d6;
+  --admonition-font-size: 1rem;
+  --admonition-title-font-size: 1rem;
+  --sidebar-item-font-size: 130%;
+  
+  }
+  @media not print {
+    body[data-theme="dark"] {
+      --color-code-background: #272822;
+  --color-code-foreground: #f8f8f2;
+  --color-brand-visited: var(--color-brand-content);
+  --at-color: #ffaab7;
+  --at-val-color: #ff95a6;
+  --body-color: #14234b;
+  --color-admonition-background: #1e1e21;
+  --color-highlight-on-target: #3d4045;
+  --primary-header-color: #a8caff;
+  --row-odd-background-color: #222326;
+  --rst-content-a-color: #2980b9;
+  --secondary-header-color: #458dff;
+  --wy-menu-vertical-background-color: #0053d6;
+  --wy-menu-vertical-color: white;
+  --wy-nav-side-background-color: #0053d6;
+  --admonition-font-size: 1rem;
+  --admonition-title-font-size: 1rem;
+  --sidebar-item-font-size: 130%;
+  
+    }
+    @media (prefers-color-scheme: dark) {
+      body:not([data-theme="light"]) {
+        --color-code-background: #272822;
+  --color-code-foreground: #f8f8f2;
+  --color-brand-visited: var(--color-brand-content);
+  --at-color: #ffaab7;
+  --at-val-color: #ff95a6;
+  --body-color: #14234b;
+  --color-admonition-background: #1e1e21;
+  --color-highlight-on-target: #3d4045;
+  --primary-header-color: #a8caff;
+  --row-odd-background-color: #222326;
+  --rst-content-a-color: #2980b9;
+  --secondary-header-color: #458dff;
+  --wy-menu-vertical-background-color: #0053d6;
+  --wy-menu-vertical-color: white;
+  --wy-nav-side-background-color: #0053d6;
+  --admonition-font-size: 1rem;
+  --admonition-title-font-size: 1rem;
+  --sidebar-item-font-size: 130%;
+  
+      }
+    }
+  }
+</style><meta content="mujoco" name="readthedocs-project-slug"/><meta content="stable" name="readthedocs-version-slug"/><meta content="/python.html" name="readthedocs-resolver-filename"/><meta content="200" name="readthedocs-http-status"/></head>
+<body>
+<script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+<svg style="display: none;" xmlns="http://www.w3.org/2000/svg">
+<symbol id="svg-toc" viewbox="0 0 24 24">
+<title>Contents</title>
+<svg fill="currentColor" stroke="currentColor" stroke-width="0" viewbox="0 0 1024 1024">
+<path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"></path>
+</svg>
+</symbol>
+<symbol id="svg-menu" viewbox="0 0 24 24">
+<title>Menu</title>
+<svg class="feather-menu" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<line x1="3" x2="21" y1="12" y2="12"></line>
+<line x1="3" x2="21" y1="6" y2="6"></line>
+<line x1="3" x2="21" y1="18" y2="18"></line>
+</svg>
+</symbol>
+<symbol id="svg-arrow-right" viewbox="0 0 24 24">
+<title>Expand</title>
+<svg class="feather-chevron-right" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<polyline points="9 18 15 12 9 6"></polyline>
+</svg>
+</symbol>
+<symbol id="svg-sun" viewbox="0 0 24 24">
+<title>Light mode</title>
+<svg class="feather-sun" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<circle cx="12" cy="12" r="5"></circle>
+<line x1="12" x2="12" y1="1" y2="3"></line>
+<line x1="12" x2="12" y1="21" y2="23"></line>
+<line x1="4.22" x2="5.64" y1="4.22" y2="5.64"></line>
+<line x1="18.36" x2="19.78" y1="18.36" y2="19.78"></line>
+<line x1="1" x2="3" y1="12" y2="12"></line>
+<line x1="21" x2="23" y1="12" y2="12"></line>
+<line x1="4.22" x2="5.64" y1="19.78" y2="18.36"></line>
+<line x1="18.36" x2="19.78" y1="5.64" y2="4.22"></line>
+</svg>
+</symbol>
+<symbol id="svg-moon" viewbox="0 0 24 24">
+<title>Dark mode</title>
+<svg class="icon-tabler-moon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z"></path>
+</svg>
+</symbol>
+<symbol id="svg-sun-with-moon" viewbox="0 0 24 24">
+<title>Auto light/dark, in light mode</title>
+<svg class="icon-custom-derived-from-feather-sun-and-tabler-moon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z" style="opacity: 50%"></path>
+<line x1="14.5" x2="14.5" y1="3.25" y2="1.25"></line>
+<line x1="14.5" x2="14.5" y1="15.85" y2="17.85"></line>
+<line x1="10.044" x2="8.63" y1="5.094" y2="3.68"></line>
+<line x1="19" x2="20.414" y1="14.05" y2="15.464"></line>
+<line x1="8.2" x2="6.2" y1="9.55" y2="9.55"></line>
+<line x1="20.8" x2="22.8" y1="9.55" y2="9.55"></line>
+<line x1="10.044" x2="8.63" y1="14.006" y2="15.42"></line>
+<line x1="19" x2="20.414" y1="5.05" y2="3.636"></line>
+<circle cx="14.5" cy="9.55" r="3.6"></circle>
+</svg>
+</symbol>
+<symbol id="svg-moon-with-sun" viewbox="0 0 24 24">
+<title>Auto light/dark, in dark mode</title>
+<svg class="icon-custom-derived-from-feather-sun-and-tabler-moon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"></path>
+<line style="opacity: 50%" x1="18" x2="18" y1="3.705" y2="2.5"></line>
+<line style="opacity: 50%" x1="18" x2="18" y1="11.295" y2="12.5"></line>
+<line style="opacity: 50%" x1="15.316" x2="14.464" y1="4.816" y2="3.964"></line>
+<line style="opacity: 50%" x1="20.711" x2="21.563" y1="10.212" y2="11.063"></line>
+<line style="opacity: 50%" x1="14.205" x2="13.001" y1="7.5" y2="7.5"></line>
+<line style="opacity: 50%" x1="21.795" x2="23" y1="7.5" y2="7.5"></line>
+<line style="opacity: 50%" x1="15.316" x2="14.464" y1="10.184" y2="11.036"></line>
+<line style="opacity: 50%" x1="20.711" x2="21.563" y1="4.789" y2="3.937"></line>
+<circle cx="18" cy="7.5" r="2.169" style="opacity: 50%"></circle>
+</svg>
+</symbol>
+<symbol id="svg-pencil" viewbox="0 0 24 24">
+<svg class="icon-tabler-pencil-code" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4"></path>
+<path d="M13.5 6.5l4 4"></path>
+<path d="M20 21l2 -2l-2 -2"></path>
+<path d="M17 17l-2 2l2 2"></path>
+</svg>
+</symbol>
+<symbol id="svg-eye" viewbox="0 0 24 24">
+<svg class="icon-tabler-eye-code" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0"></path>
+<path d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008"></path>
+<path d="M20 21l2 -2l-2 -2"></path>
+<path d="M17 17l-2 2l2 2"></path>
+</svg>
+</symbol>
+</svg>
+<input class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
+<input class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
+<label class="overlay sidebar-overlay" for="__navigation"><div class="visually-hidden">隐藏导航侧边栏</div></label>
+<label class="overlay toc-overlay" for="__toc"><div class="visually-hidden">隐藏目录侧边栏</div></label>
+<a class="skip-to-content muted-link" href="python.html#furo-main-content">Skip to content</a>
+<div class="page">
+<header class="mobile-header">
+<div class="header-left">
+<label class="nav-overlay-icon" for="__navigation"><div class="visually-hidden">切换站点导航侧边栏</div> <i class="icon"><svg><use href="#svg-menu"></use></svg></i></label>
+</div>
+<div class="header-center">
+<a href="index.html"><div class="brand">MuJoCo Documentation</div></a>
+</div>
+<div class="header-right">
+<div class="theme-toggle-container theme-toggle-header">
+<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+</div>
+<label class="toc-overlay-icon toc-header-icon" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+</div>
+</header>
+<aside class="sidebar-drawer">
+<div class="sidebar-container">
+<div class="sidebar-sticky"><a class="sidebar-brand" href="index.html">
+<div class="sidebar-logo-container">
+<img alt="Logo" class="sidebar-logo" src="_static/banner.svg"/>
+</div>
+<span class="sidebar-brand-text">MuJoCo Documentation</span>
+</a><form action="search.html" class="sidebar-search-container" method="get" role="search">
+<input aria-label="Search" class="sidebar-search" name="q" placeholder="Search"/>
+<input name="check_keywords" type="hidden" value="yes"/>
+<input name="area" type="hidden" value="default"/>
+</form>
+<div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="overview.html">概览</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="computation/index.html">计算</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">切换“计算”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="computation/fluid.html">流体力</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="modeling.html">建模</a></li>
+<li class="toctree-l1"><a class="reference internal" href="XMLreference.html">XML 参考</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="programming/index.html">编程</a><input class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><div class="visually-hidden">切换“编程”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="programming/simulation.html">仿真</a></li>
+<li class="toctree-l2"><a class="reference internal" href="programming/visualization.html">可视化</a></li>
+<li class="toctree-l2"><a class="reference internal" href="programming/ui.html">用户界面</a></li>
+<li class="toctree-l2"><a class="reference internal" href="programming/modeledit.html">模型编辑</a></li>
+<li class="toctree-l2"><a class="reference internal" href="programming/samples.html">代码示例</a></li>
+<li class="toctree-l2"><a class="reference internal" href="programming/extension.html">扩展</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="APIreference/index.html">API 参考</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">切换“API 参考”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="APIreference/APItypes.html">类型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="APIreference/APIfunctions.html">函数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="APIreference/APIglobals.html">全局变量</a></li>
+</ul>
+</li>
+<li class="toctree-l1 current current-page"><a class="current reference internal" href="python.html#">Python</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="mjx.html">MuJoCo XLA</a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">切换“MuJoCo XLA”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="mjx_api.html">API</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="mjwarp/index.html">MuJoCo Warp</a><input class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><div class="visually-hidden">切换“MuJoCo Warp”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="mjwarp/api.html">API</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="unity.html">Unity 插件</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="OpenUSD/index.html">OpenUSD</a><input class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><div class="visually-hidden">切换“OpenUSD”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="OpenUSD/building.html">构建</a></li>
+<li class="toctree-l2"><a class="reference internal" href="OpenUSD/mjcPhysics.html">mjcPhysics</a></li>
+<li class="toctree-l2"><a class="reference internal" href="OpenUSD/mjcf_file_format_plugin.html">文件格式插件</a></li>
+<li class="toctree-l2"><a class="reference internal" href="OpenUSD/importing.html">导入</a></li>
+<li class="toctree-l2"><a class="reference internal" href="OpenUSD/exporting.html">导出</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="models.html">模型库</a></li>
+<li class="toctree-l1"><a class="reference internal" href="changelog.html">更新日志</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">链接</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/google-deepmind/mujoco">GitHub</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</aside>
+<div class="main">
+<div class="content">
+<div class="article-container">
+<a class="back-to-top muted-link" href="python.html#">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+</svg>
+<span>Back to top</span>
+</a>
+<div class="content-icon-container">
+<div class="view-this-page">
+<a class="muted-link" href="https://mujoco.readthedocs.io/en/stable/_sources/python.rst.txt" title="View this page">
+<svg><use href="#svg-eye"></use></svg>
+<span class="visually-hidden">View this page</span>
+</a>
+</div>
+<div class="theme-toggle-container theme-toggle-content">
+<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+</div>
+<label class="toc-overlay-icon toc-content-icon" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+</div>
+<article id="furo-main-content" role="main">
+<section id="python">
+<h1>Python<a class="headerlink" href="python.html#python" title="Link to this heading">#</a></h1>
+<p>MuJoCo 自带原生 Python 绑定，使用 <a class="reference external" href="https://pybind11.readthedocs.io/">pybind11</a> 以 C++ 开发。Python API 与底层 C API 保持一致。这导致部分代码结构不太符合 Python 风格（例如函数参数的顺序），但好处是 <a class="reference internal" href="APIreference/index.html"><span class="doc">API 文档</span></a>同时适用于两种语言。</p>
+<p>Python 绑定以 <code class="docutils literal notranslate"><span class="pre">mujoco</span></code> 包的形式发布在 <a class="reference external" href="https://pypi.org/project/mujoco">PyPI</a> 上。这些是底层绑定，旨在尽可能直接地访问 MuJoCo 库。不过，为了提供开发者在典型 Python 库中所期望的 API 和语义，这些绑定在若干处有意与原始 MuJoCo API 有所不同，本页各处均有说明。</p>
+<p>Google DeepMind 的 <a class="reference external" href="https://github.com/google-deepmind/dm_control">dm_control</a> 强化学习库依赖于 <code class="docutils literal notranslate"><span class="pre">mujoco</span></code> 包，并将继续由 Google DeepMind 提供支持。对于依赖 1.0.0 之前 dm_control 版本的代码，请参阅<a class="reference external" href="https://github.com/google-deepmind/dm_control/blob/main/migration_guide_1.0.md">迁移指南</a>。</p>
+<p>对于 mujoco-py 用户，我们在下方提供了<a class="reference internal" href="python.html#pymjpy-migration"><span class="std std-ref">迁移说明</span></a>。</p>
+<section id="tutorial-notebook">
+<span id="pynotebook"></span><h2>教程 Notebook<a class="headerlink" href="python.html#tutorial-notebook" title="Link to this heading">#</a></h2>
+<p>此处提供了使用 Python 绑定的 MuJoCo 教程：<a class="reference external" href="https://colab.research.google.com/github/google-deepmind/mujoco/blob/main/python/tutorial.ipynb"><img alt="mjcolab" src="https://colab.research.google.com/assets/colab-badge.png"/></a></p>
+</section>
+<section id="installation">
+<span id="pyinstallation"></span><h2>安装<a class="headerlink" href="python.html#installation" title="Link to this heading">#</a></h2>
+<p>推荐通过 <a class="reference external" href="https://pypi.org/project/mujoco/">PyPI</a> 安装此软件包：</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span>mujoco
+</pre></div>
+</div>
+<p>MuJoCo 库的副本已包含在该包中，<strong>无需</strong>单独下载或安装。</p>
+</section>
+<section id="interactive-viewer">
+<span id="pyviewer"></span><h2>交互式查看器<a class="headerlink" href="python.html#interactive-viewer" title="Link to this heading">#</a></h2>
+<p>Python 包在 <code class="docutils literal notranslate"><span class="pre">mujoco.viewer</span></code> 模块中提供了交互式 GUI 查看器。它与 MuJoCo 二进制发行版附带的 <a class="reference internal" href="programming/samples.html#sasimulate"><span class="std std-ref">simulate</span></a> 应用基于同一套代码。它支持三种不同的使用场景：<a class="reference internal" href="python.html#pyviewermanaged"><span class="std std-ref">托管查看器</span></a>、<a class="reference internal" href="python.html#pyviewerapp"><span class="std std-ref">独立应用</span></a>和<a class="reference internal" href="python.html#pyviewerpassive"><span class="std std-ref">被动查看器</span></a>。</p>
+<section id="managed-viewer">
+<span id="pyviewermanaged"></span><h3>托管查看器<a class="headerlink" href="python.html#managed-viewer" title="Link to this heading">#</a></h3>
+<p><code class="docutils literal notranslate"><span class="pre">viewer.launch</span></code> 函数会启动交互式查看器并<em>阻塞用户代码</em>，这有利于实现物理循环的精确计时。如果用户代码实现为<a class="reference internal" href="programming/extension.html#explugin"><span class="std std-ref">引擎插件</span></a>或<a class="reference internal" href="APIreference/APIglobals.html#glphysics"><span class="std std-ref">物理回调</span></a>，并在 <a class="reference internal" href="APIreference/APIfunctions.html#mj-step"><span class="std std-ref">mj_step</span></a> 期间由 MuJoCo 调用，则应使用此模式。</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">viewer.launch()</span></code> 启动一个空的可视化会话，可通过拖放加载模型。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">viewer.launch(model)</span></code> 为给定的 <code class="docutils literal notranslate"><span class="pre">mjModel</span></code> 启动可视化会话，可视化器会在内部创建自己的 <code class="docutils literal notranslate"><span class="pre">mjData</span></code> 实例。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">viewer.launch(model,</span> <span class="pre">data)</span></code> 与上述相同，区别在于可视化器直接对给定的 <code class="docutils literal notranslate"><span class="pre">mjData</span></code> 实例进行操作——退出后，<code class="docutils literal notranslate"><span class="pre">data</span></code> 对象将已被修改。</p></li>
+</ul>
+</section>
+<section id="standalone-app">
+<span id="pyviewerapp"></span><h3>独立应用<a class="headerlink" href="python.html#standalone-app" title="Link to this heading">#</a></h3>
+<p><code class="docutils literal notranslate"><span class="pre">mujoco.viewer</span></code> Python 包使用 <code class="docutils literal notranslate"><span class="pre">if</span> <span class="pre">__name__</span> <span class="pre">==</span> <span class="pre">'__main__'</span></code> 机制，允许从命令行直接以独立应用的方式调用<a class="reference internal" href="python.html#pyviewermanaged"><span class="std std-ref">托管查看器</span></a>：</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">-m</span> <span class="pre">mujoco.viewer</span></code> 启动一个空的可视化会话，可通过拖放加载模型。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">-m</span> <span class="pre">mujoco.viewer</span> <span class="pre">--mjcf=/path/to/some/mjcf.xml</span></code> 为指定的模型文件启动可视化会话。</p></li>
+</ul>
+</section>
+<section id="passive-viewer">
+<span id="pyviewerpassive"></span><h3>被动查看器<a class="headerlink" href="python.html#passive-viewer" title="Link to this heading">#</a></h3>
+<p><code class="docutils literal notranslate"><span class="pre">viewer.launch_passive</span></code> 函数会以<em>非阻塞</em>方式启动交互式查看器，允许用户代码继续执行。在此模式下，由用户脚本负责计时并推进物理状态，除非用户显式同步传入的事件，否则鼠标拖拽扰动将不起作用。</p>
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>在 MacOS 上，<code class="docutils literal notranslate"><span class="pre">launch_passive</span></code> 要求通过特殊的 <code class="docutils literal notranslate"><span class="pre">mjpython</span></code> 启动器来执行用户脚本，这是为了绕过平台限制——该限制要求由主线程执行渲染。<code class="docutils literal notranslate"><span class="pre">mjpython</span></code> 命令随 <code class="docutils literal notranslate"><span class="pre">mujoco</span></code> 包一同安装，可直接替代常用的 <code class="docutils literal notranslate"><span class="pre">python</span></code> 命令，并支持完全相同的命令行标志和参数。例如，可以通过 <code class="docutils literal notranslate"><span class="pre">mjpython</span> <span class="pre">my_script.py</span></code> 执行脚本，通过 <code class="docutils literal notranslate"><span class="pre">mjpython</span> <span class="pre">-m</span> <span class="pre">IPython</span></code> 启动 IPython shell。</p>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">launch_passive</span></code> 函数返回一个句柄，可用于与查看器交互。该句柄具有以下属性：</p>
+<ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">cam</span></code>、<code class="docutils literal notranslate"><span class="pre">opt</span></code> 和 <code class="docutils literal notranslate"><span class="pre">pert</span></code> 属性：分别对应 <a class="reference internal" href="APIreference/APItypes.html#mjvcamera"><span class="std std-ref">mjvCamera</span></a>、<a class="reference internal" href="APIreference/APItypes.html#mjvoption"><span class="std std-ref">mjvOption</span></a> 和 <a class="reference internal" href="APIreference/APItypes.html#mjvperturb"><span class="std std-ref">mjvPerturb</span></a> 结构体。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">lock()</span></code>：以上下文管理器的形式为查看器提供互斥锁。由于查看器运行在自己的线程中，用户代码在修改任何物理或可视化状态之前，必须确保已持有查看器锁。这些状态包括传给 <code class="docutils literal notranslate"><span class="pre">launch_passive</span></code> 的 <code class="docutils literal notranslate"><span class="pre">mjModel</span></code> 和 <code class="docutils literal notranslate"><span class="pre">mjData</span></code> 实例，以及查看器句柄的 <code class="docutils literal notranslate"><span class="pre">cam</span></code>、<code class="docutils literal notranslate"><span class="pre">opt</span></code> 和 <code class="docutils literal notranslate"><span class="pre">pert</span></code> 属性。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">sync(state_only=False)</span></code>：在用户的 <code class="docutils literal notranslate"><span class="pre">mjModel</span></code>、<code class="docutils literal notranslate"><span class="pre">mjData</span></code> 与 GUI 之间进行同步。为了让用户脚本无需持有查看器锁即可对 <code class="docutils literal notranslate"><span class="pre">mjModel</span></code> 和 <code class="docutils literal notranslate"><span class="pre">mjData</span></code> 做任意修改，被动查看器在 <code class="docutils literal notranslate"><span class="pre">sync</span></code> 调用之外不会访问或修改这些结构体。如果 <code class="docutils literal notranslate"><span class="pre">state_only</span></code> 参数为 <code class="docutils literal notranslate"><span class="pre">True</span></code>，则不会同步全部内容，而是只同步 <code class="docutils literal notranslate"><span class="pre">mjData</span></code> 中与 <a class="reference internal" href="APIreference/APItypes.html#mjtstate"><span class="std std-ref">mjSTATE_INTEGRATION</span></a> 对应的字段，随后调用 <a class="reference internal" href="APIreference/APIfunctions.html#mj-forward"><span class="std std-ref">mj_forward</span></a>。后一种选项要快得多，但不会像默认情况那样获取任意修改。通过 GUI 所做的更改在两种情况下都会被获取，但例如通过代码修改 <code class="docutils literal notranslate"><span class="pre">mjModel.geom_rgba</span></code> 时，在 <code class="docutils literal notranslate"><span class="pre">state_only=False</span></code> 时会被获取，而在 <code class="docutils literal notranslate"><span class="pre">state_only=True</span></code> 时不会。</p>
+<p>用户脚本必须调用 <code class="docutils literal notranslate"><span class="pre">sync</span></code>，查看器才会反映物理状态的变化。<code class="docutils literal notranslate"><span class="pre">sync</span></code> 函数还会把 GUI 中的用户输入传回 <code class="docutils literal notranslate"><span class="pre">mjOption</span></code>（位于 <code class="docutils literal notranslate"><span class="pre">mjModel</span></code> 内）和 <code class="docutils literal notranslate"><span class="pre">mjData</span></code>，包括启用/禁用标志、控制输入和鼠标扰动。</p>
+</li>
+<li><p><code class="docutils literal notranslate"><span class="pre">update_hfield(hfieldid)</span></code>：更新指定 <code class="docutils literal notranslate"><span class="pre">hfieldid</span></code> 处的高度场数据，供后续渲染使用。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">update_mesh(meshid)</span></code>：更新指定 <code class="docutils literal notranslate"><span class="pre">meshid</span></code> 处的网格数据，供后续渲染使用。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">update_texture(texid)</span></code>：更新指定 <code class="docutils literal notranslate"><span class="pre">texid</span></code> 处的纹理数据，供后续渲染使用。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">close()</span></code>：以编程方式关闭查看器窗口。调用此方法无需加锁，是安全的。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">is_running()</span></code>：如果查看器窗口正在运行，则返回 <code class="docutils literal notranslate"><span class="pre">True</span></code>；如果已关闭，则返回 <code class="docutils literal notranslate"><span class="pre">False</span></code>。调用此方法无需加锁，是安全的。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">user_scn</span></code>：一个 <a class="reference internal" href="APIreference/APItypes.html#mjvscene"><span class="std std-ref">mjvScene</span></a> 对象，允许用户修改渲染标志，并向渲染场景中添加自定义的可视化几何体。它独立于查看器内部用于渲染最终场景的 <code class="docutils literal notranslate"><span class="pre">mjvScene</span></code>，完全由用户控制。用户脚本可以调用例如 <a class="reference internal" href="APIreference/APIfunctions.html#mjv-initgeom"><span class="std std-ref">mjv_initGeom</span></a> 或 <a class="reference internal" href="APIreference/APIfunctions.html#mjv-connector"><span class="std std-ref">mjv_connector</span></a> 向 <code class="docutils literal notranslate"><span class="pre">user_scn</span></code> 添加可视化几何体，在下一次调用 <code class="docutils literal notranslate"><span class="pre">sync()</span></code> 时，查看器会把这些几何体纳入后续渲染的图像中。类似地，用户脚本可以修改 <code class="docutils literal notranslate"><span class="pre">user_scn.flags</span></code>，这些修改会在下一次调用 <code class="docutils literal notranslate"><span class="pre">sync()</span></code> 时生效。<code class="docutils literal notranslate"><span class="pre">sync()</span></code> 调用还会把通过 GUI 对渲染标志所做的更改复制回 <code class="docutils literal notranslate"><span class="pre">user_scn</span></code>，以保持一致。例如：</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">viewer</span><span class="o">.</span><span class="n">launch_passive</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="n">d</span><span class="p">,</span> <span class="n">key_callback</span><span class="o">=</span><span class="n">key_callback</span><span class="p">)</span> <span class="k">as</span> <span class="n">viewer</span><span class="p">:</span>
+
+  <span class="c1"># Enable wireframe rendering of the entire scene.</span>
+  <span class="n">viewer</span><span class="o">.</span><span class="n">user_scn</span><span class="o">.</span><span class="n">flags</span><span class="p">[</span><span class="n">mujoco</span><span class="o">.</span><span class="n">mjtRndFlag</span><span class="o">.</span><span class="n">mjRND_WIREFRAME</span><span class="p">]</span> <span class="o">=</span> <span class="mi">1</span>
+  <span class="n">viewer</span><span class="o">.</span><span class="n">sync</span><span class="p">()</span>
+
+  <span class="k">while</span> <span class="n">viewer</span><span class="o">.</span><span class="n">is_running</span><span class="p">():</span>
+    <span class="o">...</span>
+    <span class="c1"># Step the physics.</span>
+    <span class="n">mujoco</span><span class="o">.</span><span class="n">mj_step</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="n">d</span><span class="p">)</span>
+
+    <span class="c1"># Add a 3x3x3 grid of variously colored spheres to the middle of the scene.</span>
+    <span class="n">viewer</span><span class="o">.</span><span class="n">user_scn</span><span class="o">.</span><span class="n">ngeom</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="n">i</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="k">for</span> <span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">,</span> <span class="n">z</span> <span class="ow">in</span> <span class="n">itertools</span><span class="o">.</span><span class="n">product</span><span class="p">(</span><span class="o">*</span><span class="p">((</span><span class="nb">range</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">),)</span> <span class="o">*</span> <span class="mi">3</span><span class="p">)):</span>
+      <span class="n">mujoco</span><span class="o">.</span><span class="n">mjv_initGeom</span><span class="p">(</span>
+          <span class="n">viewer</span><span class="o">.</span><span class="n">user_scn</span><span class="o">.</span><span class="n">geoms</span><span class="p">[</span><span class="n">i</span><span class="p">],</span>
+          <span class="nb">type</span><span class="o">=</span><span class="n">mujoco</span><span class="o">.</span><span class="n">mjtGeom</span><span class="o">.</span><span class="n">mjGEOM_SPHERE</span><span class="p">,</span>
+          <span class="n">size</span><span class="o">=</span><span class="p">[</span><span class="mf">0.02</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">],</span>
+          <span class="n">pos</span><span class="o">=</span><span class="mf">0.1</span><span class="o">*</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">,</span> <span class="n">z</span><span class="p">]),</span>
+          <span class="n">mat</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">eye</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span><span class="o">.</span><span class="n">flatten</span><span class="p">(),</span>
+          <span class="n">rgba</span><span class="o">=</span><span class="mf">0.5</span><span class="o">*</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">x</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span> <span class="n">y</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span> <span class="n">z</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">])</span>
+      <span class="p">)</span>
+      <span class="n">i</span> <span class="o">+=</span> <span class="mi">1</span>
+    <span class="n">viewer</span><span class="o">.</span><span class="n">user_scn</span><span class="o">.</span><span class="n">ngeom</span> <span class="o">=</span> <span class="n">i</span>
+    <span class="n">viewer</span><span class="o">.</span><span class="n">sync</span><span class="p">()</span>
+    <span class="o">...</span>
+</pre></div>
+</div>
+</li>
+</ul>
+<p>查看器句柄也可以用作上下文管理器，在退出时自动调用 <code class="docutils literal notranslate"><span class="pre">close()</span></code>。下面是一个使用 <code class="docutils literal notranslate"><span class="pre">launch_passive</span></code> 的用户脚本的最简示例。（请注意，该示例只是一个简单的示意性示例，<strong>不一定</strong>能让物理仿真以正确的实际时钟速率推进。）</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">time</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">mujoco</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">mujoco.viewer</span>
+
+<span class="n">m</span> <span class="o">=</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">MjModel</span><span class="o">.</span><span class="n">from_xml_path</span><span class="p">(</span><span class="s1">'/path/to/mjcf.xml'</span><span class="p">)</span>
+<span class="n">d</span> <span class="o">=</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">MjData</span><span class="p">(</span><span class="n">m</span><span class="p">)</span>
+
+<span class="k">with</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">viewer</span><span class="o">.</span><span class="n">launch_passive</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="n">d</span><span class="p">)</span> <span class="k">as</span> <span class="n">viewer</span><span class="p">:</span>
+  <span class="c1"># Close the viewer automatically after 30 wall-seconds.</span>
+  <span class="n">start</span> <span class="o">=</span> <span class="n">time</span><span class="o">.</span><span class="n">time</span><span class="p">()</span>
+  <span class="k">while</span> <span class="n">viewer</span><span class="o">.</span><span class="n">is_running</span><span class="p">()</span> <span class="ow">and</span> <span class="n">time</span><span class="o">.</span><span class="n">time</span><span class="p">()</span> <span class="o">-</span> <span class="n">start</span> <span class="o">&lt;</span> <span class="mi">30</span><span class="p">:</span>
+    <span class="n">step_start</span> <span class="o">=</span> <span class="n">time</span><span class="o">.</span><span class="n">time</span><span class="p">()</span>
+
+    <span class="c1"># mj_step can be replaced with code that also evaluates</span>
+    <span class="c1"># a policy and applies a control signal before stepping the physics.</span>
+    <span class="n">mujoco</span><span class="o">.</span><span class="n">mj_step</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="n">d</span><span class="p">)</span>
+
+    <span class="c1"># Example modification of a viewer option: toggle contact points every two seconds.</span>
+    <span class="k">with</span> <span class="n">viewer</span><span class="o">.</span><span class="n">lock</span><span class="p">():</span>
+      <span class="n">viewer</span><span class="o">.</span><span class="n">opt</span><span class="o">.</span><span class="n">flags</span><span class="p">[</span><span class="n">mujoco</span><span class="o">.</span><span class="n">mjtVisFlag</span><span class="o">.</span><span class="n">mjVIS_CONTACTPOINT</span><span class="p">]</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">d</span><span class="o">.</span><span class="n">time</span> <span class="o">%</span> <span class="mi">2</span><span class="p">)</span>
+
+    <span class="c1"># Pick up changes to the physics state, apply perturbations, update options from GUI.</span>
+    <span class="n">viewer</span><span class="o">.</span><span class="n">sync</span><span class="p">()</span>
+
+    <span class="c1"># Rudimentary time keeping, will drift relative to wall clock.</span>
+    <span class="n">time_until_next_step</span> <span class="o">=</span> <span class="n">m</span><span class="o">.</span><span class="n">opt</span><span class="o">.</span><span class="n">timestep</span> <span class="o">-</span> <span class="p">(</span><span class="n">time</span><span class="o">.</span><span class="n">time</span><span class="p">()</span> <span class="o">-</span> <span class="n">step_start</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">time_until_next_step</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+      <span class="n">time</span><span class="o">.</span><span class="n">sleep</span><span class="p">(</span><span class="n">time_until_next_step</span><span class="p">)</span>
+</pre></div>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">viewer.launch_passive</span></code> 还可以选择性地接受以下关键字参数。</p>
+<ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">key_callback</span></code>：一个可调用对象，每当查看器窗口中发生键盘事件时都会被调用。这使得用户脚本可以响应各种按键，例如按下空格键时暂停或恢复运行循环。</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">paused</span> <span class="o">=</span> <span class="kc">False</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">key_callback</span><span class="p">(</span><span class="n">keycode</span><span class="p">):</span>
+  <span class="k">if</span> <span class="nb">chr</span><span class="p">(</span><span class="n">keycode</span><span class="p">)</span> <span class="o">==</span> <span class="s1">' '</span><span class="p">:</span>
+    <span class="k">nonlocal</span> <span class="n">paused</span>
+    <span class="n">paused</span> <span class="o">=</span> <span class="ow">not</span> <span class="n">paused</span>
+
+<span class="o">...</span>
+
+<span class="k">with</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">viewer</span><span class="o">.</span><span class="n">launch_passive</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="n">d</span><span class="p">,</span> <span class="n">key_callback</span><span class="o">=</span><span class="n">key_callback</span><span class="p">)</span> <span class="k">as</span> <span class="n">viewer</span><span class="p">:</span>
+  <span class="k">while</span> <span class="n">viewer</span><span class="o">.</span><span class="n">is_running</span><span class="p">():</span>
+    <span class="o">...</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">paused</span><span class="p">:</span>
+      <span class="n">mujoco</span><span class="o">.</span><span class="n">mj_step</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="n">d</span><span class="p">)</span>
+      <span class="n">viewer</span><span class="o">.</span><span class="n">sync</span><span class="p">()</span>
+    <span class="o">...</span>
+</pre></div>
+</div>
+</li>
+<li><p><code class="docutils literal notranslate"><span class="pre">show_left_ui</span></code> 和 <code class="docutils literal notranslate"><span class="pre">show_right_ui</span></code>：布尔参数，指示查看器启动时界面面板应显示还是隐藏。请注意，无论指定何值，用户在启动后仍可通过按 Tab 或 Shift+Tab 切换这些面板的可见性。</p></li>
+</ul>
+</section>
+</section>
+<section id="basic-usage">
+<span id="pyusage"></span><h2>基本用法<a class="headerlink" href="python.html#basic-usage" title="Link to this heading">#</a></h2>
+<p>安装完成后，可通过 <code class="docutils literal notranslate"><span class="pre">import</span> <span class="pre">mujoco</span></code> 导入该包。结构体、函数、常量和枚举均可直接从顶层 <code class="docutils literal notranslate"><span class="pre">mujoco</span></code> 模块获取。</p>
+<section id="structs">
+<span id="pystructs"></span><h3>结构体<a class="headerlink" href="python.html#structs" title="Link to this heading">#</a></h3>
+<p>这些绑定包含暴露 MuJoCo 数据结构的 Python 类。为了获得最佳性能，这些类提供对 MuJoCo 所用原始内存的访问，不进行复制或缓冲。这意味着某些 MuJoCo 函数（例如 <a class="reference internal" href="APIreference/APIfunctions.html#mj-step"><span class="std std-ref">mj_step</span></a>）会<em>原地</em>修改字段的内容。因此，建议用户在需要时自行创建副本。例如，在记录刚体的位置时，可以这样写：<code class="docutils literal notranslate"><span class="pre">positions.append(data.body('my_body').xpos.copy())</span></code>。如果没有 <code class="docutils literal notranslate"><span class="pre">.copy()</span></code>，列表中将包含全部指向最新值的相同元素。NumPy 切片也是如此。例如，如果创建了局部变量 <code class="docutils literal notranslate"><span class="pre">qpos_slice</span> <span class="pre">=</span> <span class="pre">data.qpos[3:8]</span></code>，然后调用 <a class="reference internal" href="APIreference/APIfunctions.html#mj-step"><span class="std std-ref">mj_step</span></a>，则 <code class="docutils literal notranslate"><span class="pre">qpos_slice</span></code> 中的值将会发生变化。</p>
+<p>为了符合 <a class="reference external" href="https://peps.python.org/pep-0008/">PEP 8</a> 命名规范，结构体名称以大写字母开头，例如 <code class="docutils literal notranslate"><span class="pre">mjData</span></code> 在 Python 中变为 <code class="docutils literal notranslate"><span class="pre">mujoco.MjData</span></code>。</p>
+<p>除 <code class="docutils literal notranslate"><span class="pre">mjModel</span></code> 外，所有结构体在 Python 中都有构造函数。对于具有 <code class="docutils literal notranslate"><span class="pre">mj_defaultFoo</span></code> 风格初始化函数的结构体，Python 构造函数会自动调用该默认初始化函数，因此例如 <code class="docutils literal notranslate"><span class="pre">mujoco.MjOption()</span></code> 会创建一个新的 <code class="docutils literal notranslate"><span class="pre">mjOption</span></code> 实例，并已用 <a class="reference internal" href="APIreference/APIfunctions.html#mj-defaultoption"><span class="std std-ref">mj_defaultOption</span></a> 预先初始化。否则，Python 构造函数会将底层 C 结构体零初始化。</p>
+<p>具有 <code class="docutils literal notranslate"><span class="pre">mj_makeFoo</span></code> 风格初始化函数的结构体，在 Python 中有相应的构造函数重载，例如 Python 中的 <code class="docutils literal notranslate"><span class="pre">mujoco.MjvScene(model,</span> <span class="pre">maxgeom=10)</span></code> 会创建一个新的 <code class="docutils literal notranslate"><span class="pre">mjvScene</span></code> 实例，其初始化方式等同于 C 中的 <code class="docutils literal notranslate"><span class="pre">mjv_makeScene(model,</span> <span class="pre">[the</span> <span class="pre">new</span> <span class="pre">mjvScene</span> <span class="pre">instance],</span> <span class="pre">10)</span></code>。使用这种初始化形式时，Python 对象被删除时会自动调用相应的释放函数 <code class="docutils literal notranslate"><span class="pre">mj_freeFoo/mj_deleteFoo</span></code>。用户无需手动释放资源。</p>
+<p><code class="docutils literal notranslate"><span class="pre">mujoco.MjModel</span></code> 类没有 Python 构造函数。为此，我们提供了三个静态工厂函数来创建新的 <a class="reference internal" href="APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a> 实例：<code class="docutils literal notranslate"><span class="pre">mujoco.MjModel.from_xml_string</span></code>、<code class="docutils literal notranslate"><span class="pre">mujoco.MjModel.from_xml_path</span></code> 和 <code class="docutils literal notranslate"><span class="pre">mujoco.MjModel.from_binary_path</span></code>。第一个函数接受字符串形式的模型 XML，后两个函数接受 XML 或 MJB 模型文件的路径。这三个函数都可以选择接受一个 Python 字典，该字典会被转换为 MuJoCo <a class="reference internal" href="APIreference/APIfunctions.html#virtualfilesystem"><span class="std std-ref">虚拟文件系统</span></a>，供模型编译时使用。</p>
+</section>
+<section id="functions">
+<span id="pyfunctions"></span><h3>函数<a class="headerlink" href="python.html#functions" title="Link to this heading">#</a></h3>
+<p>MuJoCo 函数在 Python 中以同名函数的形式暴露。与结构体不同，我们不会尝试让函数名符合 <a class="reference external" href="https://peps.python.org/pep-0008/">PEP 8</a> 规范，因为 MuJoCo 同时使用了下划线和驼峰命名。在大多数情况下，函数参数与 C 中完全一致，并且支持与 <a class="reference internal" href="programming/index.html#inheader"><span class="std std-ref">mujoco.h</span></a> 中声明相同名称的关键字参数。接受数组输入参数的 C 函数，其 Python 绑定要求传入 NumPy 数组，或可转换为 NumPy 数组的可迭代对象（例如列表）。输出参数（即 MuJoCo 期望向调用者回写数值的数组参数）必须始终是可写的 NumPy 数组。</p>
+<p>在 C API 中，接受动态大小数组作为输入的函数需要一个指向数组的指针参数，以及一个指定数组大小的整数参数。在 Python 中，大小参数被省略，因为可以从 NumPy 数组中自动（而且实际上更安全地）推断出来。调用这些函数时，除数组大小外的所有参数，请按其在 <a class="reference internal" href="programming/index.html#inheader"><span class="std std-ref">mujoco.h</span></a> 中出现的顺序传入，或使用关键字参数。例如，<a class="reference internal" href="APIreference/APIfunctions.html#mj-jac"><span class="std std-ref">mj_jac</span></a> 在 Python 中应这样调用：<code class="docutils literal notranslate"><span class="pre">mujoco.mj_jac(m,</span> <span class="pre">d,</span> <span class="pre">jacp,</span> <span class="pre">jacr,</span> <span class="pre">point,</span> <span class="pre">body)</span></code>。</p>
+<p>在调用底层 MuJoCo 函数之前，这些绑定会<strong>释放 Python 全局解释器锁（GIL）</strong>。这允许一定程度的基于线程的并行，但用户应牢记，GIL 仅在 MuJoCo C 函数本身执行期间被释放，而不是在执行任何其他 Python 代码期间。</p>
+<div class="admonition note">
+<p class="admonition-title">注意</p>
+<p>绑定确实提供了额外功能的一处是顶层的 <a class="reference internal" href="APIreference/APIfunctions.html#mj-step"><span class="std std-ref">mj_step</span></a> 函数。由于它经常在循环中被调用，我们额外增加了一个 <code class="docutils literal notranslate"><span class="pre">nstep</span></code> 参数，用于指定底层 <a class="reference internal" href="APIreference/APIfunctions.html#mj-step"><span class="std std-ref">mj_step</span></a> 应被调用多少次。如果未指定，<code class="docutils literal notranslate"><span class="pre">nstep</span></code> 取默认值 1。以下两段代码执行相同的计算，但第一段在连续的物理步之间不会获取 GIL：</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">mj_step</span><span class="p">(</span><span class="n">model</span><span class="p">,</span> <span class="n">data</span><span class="p">,</span> <span class="n">nstep</span><span class="o">=</span><span class="mi">20</span><span class="p">)</span>
+</pre></div>
+</div>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">20</span><span class="p">):</span>
+  <span class="n">mj_step</span><span class="p">(</span><span class="n">model</span><span class="p">,</span> <span class="n">data</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</section>
+<section id="enums-and-constants">
+<span id="pyenums"></span><h3>枚举与常量<a class="headerlink" href="python.html#enums-and-constants" title="Link to this heading">#</a></h3>
+<p>MuJoCo 枚举可通过 <code class="docutils literal notranslate"><span class="pre">mujoco.mjtEnumType.ENUM_VALUE</span></code> 访问，例如 <code class="docutils literal notranslate"><span class="pre">mujoco.mjtObj.mjOBJ_SITE</span></code>。MuJoCo 常量以相同的名称直接位于 <code class="docutils literal notranslate"><span class="pre">mujoco</span></code> 模块下，例如 <code class="docutils literal notranslate"><span class="pre">mujoco.mjVISSTRING</span></code>。</p>
+</section>
+<section id="minimal-example">
+<span id="pyexample"></span><h3>最小示例<a class="headerlink" href="python.html#minimal-example" title="Link to this heading">#</a></h3>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">mujoco</span>
+
+<span class="n">XML</span><span class="o">=</span><span class="sa">r</span><span class="s2">"""</span>
+<span class="s2">&lt;mujoco&gt;</span>
+<span class="s2">  &lt;asset&gt;</span>
+<span class="s2">    &lt;mesh file="gizmo.stl"/&gt;</span>
+<span class="s2">  &lt;/asset&gt;</span>
+<span class="s2">  &lt;worldbody&gt;</span>
+<span class="s2">    &lt;body&gt;</span>
+<span class="s2">      &lt;freejoint/&gt;</span>
+<span class="s2">      &lt;geom type="mesh" name="gizmo" mesh="gizmo"/&gt;</span>
+<span class="s2">    &lt;/body&gt;</span>
+<span class="s2">  &lt;/worldbody&gt;</span>
+<span class="s2">&lt;/mujoco&gt;</span>
+<span class="s2">"""</span>
+
+<span class="n">ASSETS</span><span class="o">=</span><span class="nb">dict</span><span class="p">()</span>
+<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">'/path/to/gizmo.stl'</span><span class="p">,</span> <span class="s1">'rb'</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+  <span class="n">ASSETS</span><span class="p">[</span><span class="s1">'gizmo.stl'</span><span class="p">]</span> <span class="o">=</span> <span class="n">f</span><span class="o">.</span><span class="n">read</span><span class="p">()</span>
+
+<span class="n">model</span> <span class="o">=</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">MjModel</span><span class="o">.</span><span class="n">from_xml_string</span><span class="p">(</span><span class="n">XML</span><span class="p">,</span> <span class="n">ASSETS</span><span class="p">)</span>
+<span class="n">data</span> <span class="o">=</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">MjData</span><span class="p">(</span><span class="n">model</span><span class="p">)</span>
+<span class="k">while</span> <span class="n">data</span><span class="o">.</span><span class="n">time</span> <span class="o">&lt;</span> <span class="mi">1</span><span class="p">:</span>
+  <span class="n">mujoco</span><span class="o">.</span><span class="n">mj_step</span><span class="p">(</span><span class="n">model</span><span class="p">,</span> <span class="n">data</span><span class="p">)</span>
+  <span class="nb">print</span><span class="p">(</span><span class="n">data</span><span class="o">.</span><span class="n">geom_xpos</span><span class="p">)</span>
+</pre></div>
+</div>
+</section>
+<section id="named-access">
+<span id="pynamed"></span><h3>命名访问<a class="headerlink" href="python.html#named-access" title="Link to this heading">#</a></h3>
+<p>大多数设计良好的 MuJoCo 模型都会为感兴趣的对象（关节、几何体、刚体等）指定名称。当模型被编译为 <code class="docutils literal notranslate"><span class="pre">mjModel</span></code> 实例时，这些名称会与数字 ID 相关联，这些 ID 用于索引各个数组成员。为方便使用并提高代码可读性，Python 绑定在 <code class="docutils literal notranslate"><span class="pre">MjModel</span></code> 和 <code class="docutils literal notranslate"><span class="pre">MjData</span></code> 上提供了“命名访问”API。<code class="docutils literal notranslate"><span class="pre">name_fooadr</span></code> 字段在 <code class="docutils literal notranslate"><span class="pre">mjModel</span></code> 结构体中每定义一个，就对应一个名称类别 <code class="docutils literal notranslate"><span class="pre">foo</span></code>。</p>
+<p>对于每个名称类别 <code class="docutils literal notranslate"><span class="pre">foo</span></code>，<code class="docutils literal notranslate"><span class="pre">mujoco.MjModel</span></code> 和 <code class="docutils literal notranslate"><span class="pre">mujoco.MjData</span></code> 对象都提供一个方法 <code class="docutils literal notranslate"><span class="pre">foo</span></code>，它接受单个字符串参数，并返回一个访问器对象，该对象涵盖与给定名称的实体 <code class="docutils literal notranslate"><span class="pre">foo</span></code> 对应的所有数组。访问器对象包含的属性，其名称对应于 <code class="docutils literal notranslate"><span class="pre">mujoco.MjModel</span></code> 或 <code class="docutils literal notranslate"><span class="pre">mujoco.MjData</span></code> 的字段名去掉下划线之前的部分。此外，访问器对象还提供 <code class="docutils literal notranslate"><span class="pre">id</span></code> 和 <code class="docutils literal notranslate"><span class="pre">name</span></code> 属性，可分别替代 <code class="docutils literal notranslate"><span class="pre">mj_name2id</span></code> 和 <code class="docutils literal notranslate"><span class="pre">mj_id2name</span></code>。例如：</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">m.geom('gizmo')</span></code> 返回一个访问器，用于访问 <code class="docutils literal notranslate"><span class="pre">MjModel</span></code> 对象 <code class="docutils literal notranslate"><span class="pre">m</span></code> 中与名为“gizmo”的几何体相关联的数组。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">m.geom('gizmo').rgba</span></code> 是长度为 4 的 NumPy 数组视图，用于指定该几何体的 RGBA 颜色。具体而言，它对应于 <code class="docutils literal notranslate"><span class="pre">m.geom_rgba[4*i:4*i+4]</span></code> 中的部分，其中 <code class="docutils literal notranslate"><span class="pre">i</span> <span class="pre">=</span> <span class="pre">mujoco.mj_name2id(m,</span> <span class="pre">mujoco.mjtObj.mjOBJ_GEOM,</span> <span class="pre">'gizmo')</span></code>。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">m.geom('gizmo').id</span></code> 与 <code class="docutils literal notranslate"><span class="pre">mujoco.mj_name2id(m,</span> <span class="pre">mujoco.mjtObj.mjOBJ_GEOM,</span> <span class="pre">'gizmo')</span></code> 返回的数值相同。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">m.geom(i).name</span></code> 为 <code class="docutils literal notranslate"><span class="pre">'gizmo'</span></code>，其中 <code class="docutils literal notranslate"><span class="pre">i</span> <span class="pre">=</span> <span class="pre">mujoco.mj_name2id(m,</span> <span class="pre">mujoco.mjtObj.mjOBJ_GEOM,</span> <span class="pre">'gizmo')</span></code>。</p></li>
+</ul>
+<p>此外，Python API 还为部分名称类别定义了一些别名，这些别名对应于 MJCF 模式中定义该类别实体的 XML 元素名称。例如，<code class="docutils literal notranslate"><span class="pre">m.joint('foo')</span></code> 与 <code class="docutils literal notranslate"><span class="pre">m.jnt('foo')</span></code> 等价。下方给出了这些别名的完整列表。</p>
+<p>关节的访问器与其他类别的有所不同。部分 <code class="docutils literal notranslate"><span class="pre">mjModel</span></code> 和 <code class="docutils literal notranslate"><span class="pre">mjData</span></code> 字段（大小为 <code class="docutils literal notranslate"><span class="pre">nq</span></code> 或 <code class="docutils literal notranslate"><span class="pre">nv</span></code> 的字段）是与自由度（DoF）而非关节相关联的，这是因为不同类型的关节具有不同数量的自由度。尽管如此，我们仍将这些字段与其对应的关节相关联，例如通过 <code class="docutils literal notranslate"><span class="pre">d.joint('foo').qpos</span></code> 和 <code class="docutils literal notranslate"><span class="pre">d.joint('foo').qvel</span></code>，不过这些数组的大小会因关节类型的不同而在各访问器之间有所差异。</p>
+<p>命名访问相对于模型中的实体数量保证为 O(1)。换言之，按名称访问实体所需的时间不会随模型中名称或实体数量的增加而增长。</p>
+<p>为完整起见，我们在此列出 MuJoCo 中所有名称类别及其在 Python API 中定义的对应别名。</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">body</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">jnt</span></code> 或 <code class="docutils literal notranslate"><span class="pre">joint</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">geom</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">site</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">cam</span></code> 或 <code class="docutils literal notranslate"><span class="pre">camera</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">light</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">mesh</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">skin</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">hfield</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">tex</span></code> 或 <code class="docutils literal notranslate"><span class="pre">texture</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">mat</span></code> 或 <code class="docutils literal notranslate"><span class="pre">material</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">pair</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">exclude</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">eq</span></code> 或 <code class="docutils literal notranslate"><span class="pre">equality</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">tendon</span></code> 或 <code class="docutils literal notranslate"><span class="pre">ten</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">actuator</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">sensor</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">numeric</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">text</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">tuple</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">key</span></code> 或 <code class="docutils literal notranslate"><span class="pre">keyframe</span></code></p></li>
+</ul>
+</section>
+<section id="rendering">
+<span id="pyrender"></span><h3>渲染<a class="headerlink" href="python.html#rendering" title="Link to this heading">#</a></h3>
+<p>MuJoCo 本身要求用户在调用任何 <code class="docutils literal notranslate"><span class="pre">mjr_</span></code> 渲染函数之前先设置好可用的 OpenGL 上下文。Python 绑定提供了一个基础类 <code class="docutils literal notranslate"><span class="pre">mujoco.GLContext</span></code>，帮助用户为离屏渲染设置这样的上下文。要创建上下文，请调用 <code class="docutils literal notranslate"><span class="pre">ctx</span> <span class="pre">=</span> <span class="pre">mujoco.GLContext(max_width,</span> <span class="pre">max_height)</span></code>。上下文创建后，必须先将其设为当前上下文，才能调用 MuJoCo 的渲染函数，可通过 <code class="docutils literal notranslate"><span class="pre">ctx.make_current()</span></code> 完成。请注意，同一时刻一个上下文只能在一个线程上设为当前上下文，此后所有的渲染调用都必须在同一个线程上进行。</p>
+<p>当 <code class="docutils literal notranslate"><span class="pre">ctx</span></code> 对象被删除时，上下文会自动释放，但在某些多线程场景下，可能需要显式释放底层的 OpenGL 上下文。为此，请调用 <code class="docutils literal notranslate"><span class="pre">ctx.free()</span></code>，此后用户有责任确保不再在该上下文上进行任何渲染调用。</p>
+<p>上下文创建后，用户即可按照 MuJoCo 的标准方式进行渲染，例如 <a class="reference internal" href="programming/visualization.html#visualization"><span class="std std-ref">可视化</span></a> 一节中所述。</p>
+</section>
+<section id="error-handling">
+<span id="pyerror"></span><h3>错误处理<a class="headerlink" href="python.html#error-handling" title="Link to this heading">#</a></h3>
+<p>MuJoCo 通过 <a class="reference internal" href="APIreference/APIfunctions.html#mju-error"><span class="std std-ref">mju_error</span></a> 机制报告不可恢复的错误，该机制会立即终止整个进程。用户可以通过 <a class="reference internal" href="APIreference/APIglobals.html#mju-user-error"><span class="std std-ref">mju_user_error</span></a> 回调安装自定义错误处理函数，但它同样需要终止进程，否则回调返回后 MuJoCo 的行为是未定义的。实际上，只需确保错误回调不会<em>返回到 MuJoCo</em> 即可，但允许使用 <a class="reference external" href="https://en.cppreference.com/w/c/program/longjmp">longjmp</a> 跳过 MuJoCo 的调用栈，回到外部的调用点。</p>
+<p>Python 绑定利用 longjmp 将不可恢复的 MuJoCo 错误转换为 <code class="docutils literal notranslate"><span class="pre">mujoco.FatalError</span></code> 类型的 Python 异常，可以按常规的 Python 方式捕获和处理。此外，它还通过一个目前为私有的 API，以线程局部的方式安装其错误回调，从而允许多个线程并发调用 MuJoCo。</p>
+</section>
+<section id="callbacks">
+<span id="pycallbacks"></span><h3>回调<a class="headerlink" href="python.html#callbacks" title="Link to this heading">#</a></h3>
+<p>MuJoCo 允许用户安装自定义回调函数，以修改其计算流水线的某些部分。例如，<a class="reference internal" href="APIreference/APIglobals.html#mjcb-sensor"><span class="std std-ref">mjcb_sensor</span></a> 可用于实现自定义传感器，<a class="reference internal" href="APIreference/APIglobals.html#mjcb-control"><span class="std std-ref">mjcb_control</span></a> 可用于实现自定义执行器。回调通过 <a class="reference internal" href="programming/index.html#inheader"><span class="std std-ref">mujoco.h</span></a> 中以 <code class="docutils literal notranslate"><span class="pre">mjcb_</span></code> 为前缀的函数指针公开。</p>
+<p>对于每个回调 <code class="docutils literal notranslate"><span class="pre">mjcb_foo</span></code>，用户可以通过 <code class="docutils literal notranslate"><span class="pre">mujoco.set_mjcb_foo(some_callable)</span></code> 将其设置为一个 Python 可调用对象。要重置它，请调用 <code class="docutils literal notranslate"><span class="pre">mujoco.set_mjcb_foo(None)</span></code>。要获取当前已安装的回调，请调用 <code class="docutils literal notranslate"><span class="pre">mujoco.get_mjcb_foo()</span></code>。（如果回调不是通过 Python 绑定安装的，<strong>不应</strong>使用该 getter。）每次进入回调时，绑定会自动获取 GIL，并在重新进入 MuJoCo 之前释放它。由于回调在 MuJoCo 的计算流水线中会被多次触发，这很可能带来严重的性能影响，因此不太适合“生产”用途。不过，预计该功能对复杂模型的原型设计会很有用。</p>
+<p>另外，如果回调是在原生动态库中实现的，用户可以使用 <a class="reference external" href="https://docs.python.org/3/library/ctypes.html">ctypes</a> 获取指向该 C 函数指针的 Python 句柄，并将其传给 <code class="docutils literal notranslate"><span class="pre">mujoco.set_mjcb_foo</span></code>。绑定随后会取出底层函数指针，并将其直接赋给原始回调指针，此时每次进入回调时<strong>不会</strong>获取 GIL。</p>
+</section>
+</section>
+<section id="model-editing">
+<span id="pymodeledit"></span><h2>模型编辑<a class="headerlink" href="python.html#model-editing" title="Link to this heading">#</a></h2>
+<p>用于模型编辑的 C API 记录在<a class="reference internal" href="programming/modeledit.html"><span class="doc">编程</span></a>一章中。该功能在 Python API 中有对应实现，并额外提供了若干便捷方法。下面是一个最简用法示例，更多示例可在模型编辑的 <a class="reference external" href="https://colab.research.google.com/github/google-deepmind/mujoco/blob/main/python/mjspec.ipynb">colab notebook</a> 中找到。</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">mujoco</span>
+<span class="n">spec</span> <span class="o">=</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">MjSpec</span><span class="p">()</span>
+<span class="n">spec</span><span class="o">.</span><span class="n">modelname</span> <span class="o">=</span> <span class="s2">"my model"</span>
+<span class="n">body</span> <span class="o">=</span> <span class="n">spec</span><span class="o">.</span><span class="n">worldbody</span><span class="o">.</span><span class="n">add_body</span><span class="p">(</span>
+    <span class="n">pos</span><span class="o">=</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">],</span>
+    <span class="n">quat</span><span class="o">=</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">],</span>
+<span class="p">)</span>
+<span class="n">geom</span> <span class="o">=</span> <span class="n">body</span><span class="o">.</span><span class="n">add_geom</span><span class="p">(</span>
+    <span class="n">name</span><span class="o">=</span><span class="s1">'my_geom'</span><span class="p">,</span>
+    <span class="nb">type</span><span class="o">=</span><span class="n">mujoco</span><span class="o">.</span><span class="n">mjtGeom</span><span class="o">.</span><span class="n">mjGEOM_SPHERE</span><span class="p">,</span>
+    <span class="n">size</span><span class="o">=</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">],</span>
+    <span class="n">rgba</span><span class="o">=</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">],</span>
+<span class="p">)</span>
+<span class="o">...</span>
+<span class="n">model</span> <span class="o">=</span> <span class="n">spec</span><span class="o">.</span><span class="n">compile</span><span class="p">()</span>
+</pre></div>
+</div>
+<section id="construction">
+<h3>构造<a class="headerlink" href="python.html#construction" title="Link to this heading">#</a></h3>
+<p><code class="docutils literal notranslate"><span class="pre">MjSpec</span></code> 对象封装了 <a class="reference internal" href="APIreference/APItypes.html#mjspec"><span class="std std-ref">mjSpec</span></a> 结构体，可以通过三种方式构造：</p>
+<ol class="arabic simple">
+<li><p>创建一个空的 spec：<code class="docutils literal notranslate"><span class="pre">spec</span> <span class="pre">=</span> <span class="pre">mujoco.MjSpec()</span></code></p></li>
+<li><p>从 XML 字符串加载 spec：<code class="docutils literal notranslate"><span class="pre">spec</span> <span class="pre">=</span> <span class="pre">mujoco.MjSpec.from_string(xml_string)</span></code></p></li>
+<li><p>从 XML 文件加载 spec：<code class="docutils literal notranslate"><span class="pre">spec</span> <span class="pre">=</span> <span class="pre">mujoco.MjSpec.from_file(file_path)</span></code></p></li>
+</ol>
+<p>请注意，<code class="docutils literal notranslate"><span class="pre">from_string()</span></code> 和 <code class="docutils literal notranslate"><span class="pre">from_file()</span></code> 方法只能在构造时调用。</p>
+<section id="assets">
+<span id="pyvfs"></span><h4>资产<a class="headerlink" href="python.html#assets" title="Link to this heading">#</a></h4>
+<p>MuJoCo 可选地使用<a class="reference internal" href="APIreference/APIfunctions.html#virtualfilesystem"><span class="std std-ref">虚拟文件系统</span></a>（VFS）从内存中加载资源（如网格和纹理）。</p>
+<p>Python 绑定提供了 <code class="docutils literal notranslate"><span class="pre">mujoco.MjVfs</span></code>，作为对 <a class="reference internal" href="APIreference/APItypes.html#mjvfs"><span class="std std-ref">mjVFS</span></a> C 结构体的封装类。</p>
+<p><code class="docutils literal notranslate"><span class="pre">MjVfs</span></code> 支持上下文管理器协议，可确保在离开代码块时正确释放资源：</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">MjVfs</span><span class="p">()</span> <span class="k">as</span> <span class="n">vfs</span><span class="p">:</span>
+    <span class="n">vfs</span><span class="p">[</span><span class="s2">"model.xml"</span><span class="p">]</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">"&lt;mujoco/&gt;"</span>
+    <span class="n">spec</span> <span class="o">=</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">MjSpec</span><span class="o">.</span><span class="n">from_string</span><span class="p">(</span><span class="s2">"model.xml"</span><span class="p">,</span> <span class="n">vfs</span><span class="o">=</span><span class="n">vfs</span><span class="p">)</span>
+    <span class="n">spec</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="n">vfs</span><span class="o">=</span><span class="n">vfs</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>您也可以直接创建实例，并在用完后调用 <code class="docutils literal notranslate"><span class="pre">close()</span></code>：</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">vfs</span> <span class="o">=</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">MjVfs</span><span class="p">()</span>
+<span class="n">vfs</span><span class="p">[</span><span class="s2">"model.xml"</span><span class="p">]</span> <span class="o">=</span> <span class="n">some_xml_string</span><span class="o">.</span><span class="n">encode</span><span class="p">(</span><span class="s2">"utf-8"</span><span class="p">)</span>
+<span class="n">spec</span> <span class="o">=</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">MjSpec</span><span class="o">.</span><span class="n">from_file</span><span class="p">(</span><span class="s2">"model.xml"</span><span class="p">,</span> <span class="n">vfs</span><span class="o">=</span><span class="n">vfs</span><span class="p">)</span>
+<span class="n">spec</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="n">vfs</span><span class="o">=</span><span class="n">vfs</span><span class="p">)</span>
+<span class="n">vfs</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>
+</pre></div>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">MjVfs</span></code> 对象支持类字典操作来管理缓冲区：</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">vfs["name"]</span> <span class="pre">=</span> <span class="pre">data</span></code>：向 VFS 添加一个缓冲区。<code class="docutils literal notranslate"><span class="pre">data</span></code> 必须是 <code class="docutils literal notranslate"><span class="pre">bytes</span></code> 类型。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">del</span> <span class="pre">vfs["name"]</span></code>：从 VFS 中删除一个文件。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">"name"</span> <span class="pre">in</span> <span class="pre">vfs</span></code>：检查 VFS 中是否存在某个文件。</p></li>
+</ul>
+<p>静态工厂函数 <code class="docutils literal notranslate"><span class="pre">mujoco.MjModel.from_xml_string</span></code>、<code class="docutils literal notranslate"><span class="pre">mujoco.MjModel.from_xml_path</span></code>、<code class="docutils literal notranslate"><span class="pre">mujoco.MjSpec.from_string</span></code> 和 <code class="docutils literal notranslate"><span class="pre">mujoco.MjSpec.from_file</span></code> 都接受一个可选的 <code class="docutils literal notranslate"><span class="pre">vfs</span></code> 参数。此外，<code class="docutils literal notranslate"><span class="pre">spec.compile()</span></code> 函数也接受一个可选的 <code class="docutils literal notranslate"><span class="pre">vfs</span></code> 参数。</p>
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>此前通过字典（将资源名称映射到 bytes）传递资源的方式已<strong>弃用</strong>，并将在下一个版本中移除。不能同时指定 <code class="docutils literal notranslate"><span class="pre">assets</span></code> 字典和 <code class="docutils literal notranslate"><span class="pre">vfs</span></code> 参数。应使用 <code class="docutils literal notranslate"><span class="pre">MjVfs</span></code> 作为直接替代。</p>
+</div>
+<p>作为参考，已弃用的 <code class="docutils literal notranslate"><span class="pre">assets</span></code> 字典方式如下所示：</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">assets</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'image.png'</span><span class="p">:</span> <span class="sa">b</span><span class="s1">'image_data'</span><span class="p">}</span>
+<span class="n">spec</span> <span class="o">=</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">MjSpec</span><span class="o">.</span><span class="n">from_string</span><span class="p">(</span><span class="n">xml_referencing_image_png</span><span class="p">,</span> <span class="n">assets</span><span class="o">=</span><span class="n">assets</span><span class="p">)</span>
+<span class="n">model</span> <span class="o">=</span> <span class="n">spec</span><span class="o">.</span><span class="n">compile</span><span class="p">()</span>
+
+<span class="c1"># Or</span>
+
+<span class="n">spec</span> <span class="o">=</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">MjSpec</span><span class="o">.</span><span class="n">from_string</span><span class="p">(</span><span class="n">xml_referencing_image_png</span><span class="p">)</span>
+<span class="n">spec</span><span class="o">.</span><span class="n">assets</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'image.png'</span><span class="p">:</span> <span class="sa">b</span><span class="s1">'image_data'</span><span class="p">}</span>
+<span class="n">model</span> <span class="o">=</span> <span class="n">spec</span><span class="o">.</span><span class="n">compile</span><span class="p">()</span>
+</pre></div>
+</div>
+</section>
+</section>
+<section id="save-to-xml">
+<h3>保存为 XML<a class="headerlink" href="python.html#save-to-xml" title="Link to this heading">#</a></h3>
+<p>编译后的 <code class="docutils literal notranslate"><span class="pre">MjSpec</span></code> 对象可以通过 <code class="docutils literal notranslate"><span class="pre">to_xml()</span></code> 方法保存为 XML 字符串：</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="n">spec</span><span class="o">.</span><span class="n">to_xml</span><span class="p">())</span>
+</pre></div>
+</div>
+<div class="highlight-XML notranslate"><div class="highlight"><pre><span></span><span class="nt">&lt;mujoco</span><span class="w"> </span><span class="na">model=</span><span class="s">"my model"</span><span class="nt">&gt;</span>
+<span class="w">  </span><span class="nt">&lt;compiler</span><span class="w"> </span><span class="na">angle=</span><span class="s">"radian"</span><span class="nt">/&gt;</span>
+
+<span class="w">  </span><span class="nt">&lt;worldbody&gt;</span>
+<span class="w">    </span><span class="nt">&lt;body</span><span class="w"> </span><span class="na">pos=</span><span class="s">"1 2 3"</span><span class="w"> </span><span class="na">quat=</span><span class="s">"0 1 0 0"</span><span class="nt">&gt;</span>
+<span class="w">      </span><span class="nt">&lt;geom</span><span class="w"> </span><span class="na">name=</span><span class="s">"my_geom"</span><span class="w"> </span><span class="na">size=</span><span class="s">"1"</span><span class="w"> </span><span class="na">rgba=</span><span class="s">"1 0 0 1"</span><span class="nt">/&gt;</span>
+<span class="w">    </span><span class="nt">&lt;/body&gt;</span>
+<span class="w">  </span><span class="nt">&lt;/worldbody&gt;</span>
+<span class="nt">&lt;/mujoco&gt;</span>
+</pre></div>
+</div>
+<p>或者，也可以使用 <code class="docutils literal notranslate"><span class="pre">encode()</span></code> 将 spec 或已编译的模型序列化到文件：</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># Save spec directly to an MJCF XML file</span>
+<span class="n">spec</span><span class="o">.</span><span class="n">encode</span><span class="p">(</span><span class="s1">'model.xml'</span><span class="p">)</span>
+
+<span class="c1"># Save XML from a compiled model; copies modified model values back to spec prior to saving</span>
+<span class="n">spec</span><span class="o">.</span><span class="n">encode</span><span class="p">(</span><span class="s1">'model.xml'</span><span class="p">,</span> <span class="n">model</span><span class="o">=</span><span class="n">model</span><span class="p">)</span>
+
+<span class="c1"># Save compiled model to binary MJB format (serializes mjModel only, not spec)</span>
+<span class="n">spec</span><span class="o">.</span><span class="n">encode</span><span class="p">(</span><span class="s1">'model.mjb'</span><span class="p">,</span> <span class="n">model</span><span class="o">=</span><span class="n">model</span><span class="p">)</span>
+
+<span class="c1"># Package spec and all referenced external assets (meshes, textures) into an MJZ zip archive</span>
+<span class="n">spec</span><span class="o">.</span><span class="n">encode</span><span class="p">(</span><span class="s1">'robot.mjz'</span><span class="p">,</span> <span class="n">model</span><span class="o">=</span><span class="n">model</span><span class="p">)</span>
+</pre></div>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">encode()</span></code> 方法接受目标文件名、可选的已编译 <code class="docutils literal notranslate"><span class="pre">model</span></code>（<a class="reference internal" href="APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a>）、可选的 <code class="docutils literal notranslate"><span class="pre">vfs</span></code>（<a class="reference internal" href="APIreference/APItypes.html#mjvfs"><span class="std std-ref">mjVFS</span></a>）以及可选的 <code class="docutils literal notranslate"><span class="pre">content_type</span></code>。目标格式会根据文件扩展名（<code class="docutils literal notranslate"><span class="pre">.xml</span></code>、<code class="docutils literal notranslate"><span class="pre">.mjb</span></code>、<code class="docutils literal notranslate"><span class="pre">.txt</span></code>、<code class="docutils literal notranslate"><span class="pre">.mjz</span></code>）或内容类型自动确定。</p>
+</section>
+<section id="attachment">
+<h3>附着<a class="headerlink" href="python.html#attachment" title="Link to this heading">#</a></h3>
+<p>可以通过挂载（attachment）来组合多个 spec。支持以下几种方式：</p>
+<ul class="simple">
+<li><p>将子 spec 中的刚体挂载到父 spec 的坐标系（frame）上：<code class="docutils literal notranslate"><span class="pre">body.attach_body(body,</span> <span class="pre">prefix,</span> <span class="pre">suffix)</span></code>，返回已挂载刚体的引用，该引用应与作为输入的刚体相同。</p></li>
+<li><p>将子 spec 中的坐标系（frame）挂载到父 spec 的刚体上：<code class="docutils literal notranslate"><span class="pre">body.attach_frame(frame,</span> <span class="pre">prefix,</span> <span class="pre">suffix)</span></code>，返回已挂载坐标系的引用，该引用应与作为输入的坐标系相同。</p></li>
+<li><p>将子 spec 挂载到父 spec 的站点上：<code class="docutils literal notranslate"><span class="pre">parent_spec.attach(child_spec,</span> <span class="pre">site=site_name_or_obj)</span></code>，返回一个坐标系（frame）的引用，该坐标系即由被挂载的 worldbody 转换而成。该站点必须属于子 spec。前缀和后缀也可以通过关键字参数指定。</p></li>
+<li><p>将子 spec 挂载到父 spec 的坐标系（frame）上：<code class="docutils literal notranslate"><span class="pre">parent_spec.attach(child_spec,</span> <span class="pre">frame=frame_name_or_obj)</span></code>，返回一个坐标系（frame）的引用，该坐标系即由被挂载的 worldbody 转换而成。该坐标系必须属于子 spec。前缀和后缀也可以通过关键字参数指定。</p></li>
+</ul>
+<p>挂载的默认行为是不复制，因此子 spec 中的所有引用（worldbody 除外）在父 spec 中仍然有效，修改子 spec 也会修改父 spec。而 MJCF 中的 <a class="reference internal" href="XMLreference.html#body-attach"><span class="std std-ref">attach</span></a> 和 <a class="reference internal" href="XMLreference.html#replicate"><span class="std std-ref">replicate</span></a> 元编程元素则不同，它们在挂载时会创建深拷贝。不过，可以通过将 <code class="docutils literal notranslate"><span class="pre">spec.copy_during_attach</span></code> 设置为 <code class="docutils literal notranslate"><span class="pre">True</span></code> 来覆盖默认行为。此时，子 spec 会被复制，对子 spec 的引用将不再指向父 spec。</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">mujoco</span>
+
+<span class="c1"># Create the parent spec.</span>
+<span class="n">parent</span> <span class="o">=</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">MjSpec</span><span class="p">()</span>
+<span class="n">body</span> <span class="o">=</span> <span class="n">parent</span><span class="o">.</span><span class="n">worldbody</span><span class="o">.</span><span class="n">add_body</span><span class="p">()</span>
+<span class="n">frame</span> <span class="o">=</span> <span class="n">parent</span><span class="o">.</span><span class="n">worldbody</span><span class="o">.</span><span class="n">add_frame</span><span class="p">()</span>
+<span class="n">site</span> <span class="o">=</span> <span class="n">parent</span><span class="o">.</span><span class="n">worldbody</span><span class="o">.</span><span class="n">add_site</span><span class="p">()</span>
+
+<span class="c1"># Create the child spec.</span>
+<span class="n">child</span> <span class="o">=</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">MjSpec</span><span class="p">()</span>
+<span class="n">child_body</span> <span class="o">=</span> <span class="n">child</span><span class="o">.</span><span class="n">worldbody</span><span class="o">.</span><span class="n">add_body</span><span class="p">()</span>
+<span class="n">child_frame</span> <span class="o">=</span> <span class="n">child</span><span class="o">.</span><span class="n">worldbody</span><span class="o">.</span><span class="n">add_frame</span><span class="p">()</span>
+
+<span class="c1"># Attach the child to the parent in different ways.</span>
+<span class="n">body_in_frame</span> <span class="o">=</span> <span class="n">frame</span><span class="o">.</span><span class="n">attach_body</span><span class="p">(</span><span class="n">child_body</span><span class="p">,</span> <span class="s1">'child-'</span><span class="p">,</span> <span class="s1">''</span><span class="p">)</span>
+<span class="n">frame_in_body</span> <span class="o">=</span> <span class="n">body</span><span class="o">.</span><span class="n">attach_frame</span><span class="p">(</span><span class="n">child_frame</span><span class="p">,</span> <span class="s1">'child-'</span><span class="p">,</span> <span class="s1">''</span><span class="p">)</span>
+<span class="n">worldframe_in_site</span> <span class="o">=</span> <span class="n">parent</span><span class="o">.</span><span class="n">attach</span><span class="p">(</span><span class="n">child</span><span class="p">,</span> <span class="n">site</span><span class="o">=</span><span class="n">site</span><span class="p">,</span> <span class="n">prefix</span><span class="o">=</span><span class="s1">'child-'</span><span class="p">)</span>
+<span class="n">worldframe_in_frame</span> <span class="o">=</span> <span class="n">parent</span><span class="o">.</span><span class="n">attach</span><span class="p">(</span><span class="n">child</span><span class="p">,</span> <span class="n">frame</span><span class="o">=</span><span class="n">frame</span><span class="p">,</span> <span class="n">prefix</span><span class="o">=</span><span class="s1">'child-'</span><span class="p">)</span>
+</pre></div>
+</div>
+</section>
+<section id="convenience-methods">
+<span id="pyeditconvenience"></span><h3>便捷方法<a class="headerlink" href="python.html#convenience-methods" title="Link to this heading">#</a></h3>
+<p>Python 绑定提供了一些 C API 中没有直接提供的便捷方法和属性，以便简化模型编辑：</p>
+<section id="id1">
+<h4>命名访问<a class="headerlink" href="python.html#id1" title="Link to this heading">#</a></h4>
+<p><code class="docutils literal notranslate"><span class="pre">MjSpec</span></code> 对象提供了 <code class="docutils literal notranslate"><span class="pre">.body(),</span> <span class="pre">.joint(),</span> <span class="pre">.site(),</span> <span class="pre">...</span></code> 等方法，用于按名称访问元素。<code class="docutils literal notranslate"><span class="pre">spec.geom('my_geom')</span></code> 将返回名为“my_geom”的 <a class="reference internal" href="APIreference/APItypes.html#mjsgeom"><span class="std std-ref">mjsGeom</span></a>，如果不存在则返回 <code class="docutils literal notranslate"><span class="pre">None</span></code>。</p>
+</section>
+<section id="element-lists">
+<h4>元素列表<a class="headerlink" href="python.html#element-lists" title="Link to this heading">#</a></h4>
+<p>可以使用复数形式的命名属性访问 spec 中所有元素的列表。例如，<code class="docutils literal notranslate"><span class="pre">spec.meshes</span></code> 返回 spec 中所有网格的列表。已实现以下属性：<code class="docutils literal notranslate"><span class="pre">sites</span></code>、<code class="docutils literal notranslate"><span class="pre">geoms</span></code>、<code class="docutils literal notranslate"><span class="pre">joints</span></code>、<code class="docutils literal notranslate"><span class="pre">lights</span></code>、<code class="docutils literal notranslate"><span class="pre">cameras</span></code>、<code class="docutils literal notranslate"><span class="pre">bodies</span></code>、<code class="docutils literal notranslate"><span class="pre">frames</span></code>、<code class="docutils literal notranslate"><span class="pre">materials</span></code>、<code class="docutils literal notranslate"><span class="pre">meshes</span></code>、<code class="docutils literal notranslate"><span class="pre">pairs</span></code>、<code class="docutils literal notranslate"><span class="pre">equalities</span></code>、<code class="docutils literal notranslate"><span class="pre">tendons</span></code>、<code class="docutils literal notranslate"><span class="pre">actuators</span></code>、<code class="docutils literal notranslate"><span class="pre">skins</span></code>、<code class="docutils literal notranslate"><span class="pre">textures</span></code>、<code class="docutils literal notranslate"><span class="pre">texts</span></code>、<code class="docutils literal notranslate"><span class="pre">tuples</span></code>、<code class="docutils literal notranslate"><span class="pre">flexes</span></code>、<code class="docutils literal notranslate"><span class="pre">hfields</span></code>、<code class="docutils literal notranslate"><span class="pre">keys</span></code>、<code class="docutils literal notranslate"><span class="pre">numerics</span></code>、<code class="docutils literal notranslate"><span class="pre">excludes</span></code>、<code class="docutils literal notranslate"><span class="pre">sensors</span></code>、<code class="docutils literal notranslate"><span class="pre">plugins</span></code>。</p>
+</section>
+<section id="element-removal">
+<h4>元素删除<a class="headerlink" href="python.html#element-removal" title="Link to this heading">#</a></h4>
+<p>方法 <code class="docutils literal notranslate"><span class="pre">delete()</span></code> 会从 spec 中移除对应的元素，例如 <code class="docutils literal notranslate"><span class="pre">spec.delete(spec.geom('my_geom'))</span></code> 将移除名为“my_geom”的几何体以及所有引用它的元素。对于可以包含子元素的元素（刚体和默认值），<code class="docutils literal notranslate"><span class="pre">delete</span></code> 还会移除它们的所有子元素。删除刚体子树时，所有引用该子树中元素的元素也会被一并移除。</p>
+</section>
+<section id="tree-traversal">
+<h4>树遍历<a class="headerlink" href="python.html#tree-traversal" title="Link to this heading">#</a></h4>
+<p>以下方法可辅助遍历运动学树，它们返回与树相关的元素列表：</p>
+<dl class="simple">
+<dt>直接子元素：</dt><dd><p>与上述 spec 级别的元素列表类似，刚体也具有返回其所有直接子元素列表的属性。例如，<code class="docutils literal notranslate"><span class="pre">body.geoms</span></code> 返回作为该刚体直接子元素的所有几何体的列表。这适用于所有树内元素，即 <code class="docutils literal notranslate"><span class="pre">bodies</span></code>、<code class="docutils literal notranslate"><span class="pre">joints</span></code>、<code class="docutils literal notranslate"><span class="pre">geoms</span></code>、<code class="docutils literal notranslate"><span class="pre">sites</span></code>、<code class="docutils literal notranslate"><span class="pre">cameras</span></code>、<code class="docutils literal notranslate"><span class="pre">lights</span></code> 和 <code class="docutils literal notranslate"><span class="pre">frames</span></code>。</p>
+</dd>
+<dt>递归搜索：</dt><dd><p><code class="docutils literal notranslate"><span class="pre">body.find_all()</span></code> 返回给定刚体子树中所有指定类型元素的列表。元素类型可以用 <a class="reference internal" href="APIreference/APItypes.html#mjtobj"><span class="std std-ref">mjtObj</span></a> 枚举指定，也可以用对应的字符串指定。例如，<code class="docutils literal notranslate"><span class="pre">body.find_all(mujoco.mjtObj.mjOBJ_SITE)</span></code> 或 <code class="docutils literal notranslate"><span class="pre">body.find_all('site')</span></code> 都会返回该刚体下所有站点的列表。</p>
+</dd>
+<dt>父级：</dt><dd><p>任何元素（包括刚体和坐标系）的父刚体都可以通过 <code class="docutils literal notranslate"><span class="pre">parent</span></code> 属性访问。例如，站点的父级可以通过 <code class="docutils literal notranslate"><span class="pre">site.parent</span></code> 访问。</p>
+</dd>
+</dl>
+</section>
+<section id="serialization">
+<h4>序列化<a class="headerlink" href="python.html#serialization" title="Link to this heading">#</a></h4>
+<p><code class="docutils literal notranslate"><span class="pre">MjSpec</span></code> 对象可以使用函数 <code class="docutils literal notranslate"><span class="pre">spec.to_zip(file)</span></code> 连同其所有资源一起序列化，其中 <code class="docutils literal notranslate"><span class="pre">file</span></code> 可以是文件路径，也可以是文件对象。要从 zip 文件加载 spec，请使用 <code class="docutils literal notranslate"><span class="pre">spec</span> <span class="pre">=</span> <span class="pre">MjSpec.from_zip(file)</span></code>，其中 <code class="docutils literal notranslate"><span class="pre">file</span></code> 是 zip 文件的路径或 zip 文件对象。</p>
+</section>
+<section id="mesh-creation">
+<h4>网格创建<a class="headerlink" href="python.html#mesh-creation" title="Link to this heading">#</a></h4>
+<p><a class="reference internal" href="APIreference/APItypes.html#mjsmesh"><span class="std std-ref">mjsMesh</span></a> 对象包含用于以命名属性创建模型的便捷方法，对应 <a class="reference internal" href="XMLreference.html#asset-mesh-builtin"><span class="std std-ref">mesh/builtin</span></a> 的语义。参见 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/python/mujoco/specs_test.py">specs_test.py</a>。</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">mesh</span> <span class="o">=</span> <span class="n">spec</span><span class="o">.</span><span class="n">add_mesh</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s1">'prism'</span><span class="p">)</span>
+<span class="n">mesh</span><span class="o">.</span><span class="n">make_cone</span><span class="p">(</span><span class="n">nedge</span><span class="o">=</span><span class="mi">5</span><span class="p">,</span> <span class="n">radius</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+</pre></div>
+</div>
+</section>
+<section id="texture-editing">
+<h4>纹理编辑<a class="headerlink" href="python.html#texture-editing" title="Link to this heading">#</a></h4>
+<p><a class="reference internal" href="APIreference/APItypes.html#mjstexture"><span class="std std-ref">mjsTexture</span></a> 的缓冲区选项将纹理字节存储在 <code class="docutils literal notranslate"><span class="pre">data</span></code> 属性中。该属性可以读取和修改，例如：</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">texture</span> <span class="o">=</span> <span class="n">spec</span><span class="o">.</span><span class="n">add_texture</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s1">'texture'</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">nchannel</span><span class="o">=</span><span class="mi">3</span><span class="p">)</span>
+<span class="n">texture</span><span class="o">.</span><span class="n">data</span> <span class="o">=</span> <span class="nb">bytes</span><span class="p">([</span><span class="mi">255</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">255</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">255</span><span class="p">])</span>  <span class="c1"># Assign red, green and blue pixels.</span>
+<span class="n">texture</span><span class="o">.</span><span class="n">data</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="mi">255</span>  <span class="c1"># Change the first pixel to yellow.</span>
+</pre></div>
+</div>
+</section>
+</section>
+<section id="relationship-to-pymjcf-and-bind">
+<span id="pymjcf"></span><h3>与 <code class="docutils literal notranslate"><span class="pre">PyMJCF</span></code> 和 <code class="docutils literal notranslate"><span class="pre">bind</span></code> 的关系<a class="headerlink" href="python.html#relationship-to-pymjcf-and-bind" title="Link to this heading">#</a></h3>
+<p><a class="reference external" href="https://github.com/google-deepmind/dm_control/tree/main">dm_control</a> 的 <a class="reference external" href="https://github.com/google-deepmind/dm_control/blob/main/dm_control/mjcf/README.md">PyMJCF</a> 模块提供了与此处所述原生模型编辑 API 类似的功能，但由于依赖 Python 对字符串的操作，速度大约慢两个数量级。</p>
+<p>对于熟悉 <code class="docutils literal notranslate"><span class="pre">PyMJCF</span></code> 的用户，<code class="docutils literal notranslate"><span class="pre">MjSpec</span></code> 对象在概念上类似于 <code class="docutils literal notranslate"><span class="pre">dm_control</span></code> 的 <code class="docutils literal notranslate"><span class="pre">mjcf_model</span></code>。未来可能会在此处添加更详细的迁移指南；在此期间，请注意 Model Editing 的 <a class="reference external" href="https://colab.research.google.com/github/google-deepmind/mujoco/blob/main/python/mjspec.ipynb">colab notebook</a> 包含了对 <code class="docutils literal notranslate"><span class="pre">PyMJCF</span></code> 示例的重新实现，该示例见 <code class="docutils literal notranslate"><span class="pre">dm_control</span></code> 的<a class="reference external" href="https://github.com/google-deepmind/dm_control/blob/main/tutorial.ipynb">教程 notebook</a>。</p>
+<p><code class="docutils literal notranslate"><span class="pre">PyMJCF</span></code> 提供了“绑定”的概念，可通过辅助类访问 <a class="reference internal" href="APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a> 和 <a class="reference internal" href="APIreference/APItypes.html#mjdata"><span class="std std-ref">mjData</span></a> 中的值。在原生 API 中不需要辅助类，因此可以直接将 <code class="docutils literal notranslate"><span class="pre">mjs</span></code> 对象绑定到 <a class="reference internal" href="APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a> 和 <a class="reference internal" href="APIreference/APItypes.html#mjdata"><span class="std std-ref">mjData</span></a>。例如，假设有多个名称中包含字符串“torso”的几何体，我们想从 <code class="docutils literal notranslate"><span class="pre">mjData</span></code> 中获取它们在 XY 平面内的笛卡尔位置，可以按如下方式实现：</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">torsos</span> <span class="o">=</span> <span class="p">[</span><span class="n">data</span><span class="o">.</span><span class="n">bind</span><span class="p">(</span><span class="n">geom</span><span class="p">)</span> <span class="k">for</span> <span class="n">geom</span> <span class="ow">in</span> <span class="n">spec</span><span class="o">.</span><span class="n">geoms</span> <span class="k">if</span> <span class="s1">'torso'</span> <span class="ow">in</span> <span class="n">geom</span><span class="o">.</span><span class="n">name</span><span class="p">]</span>
+<span class="n">pos_x</span> <span class="o">=</span> <span class="p">[</span><span class="n">torso</span><span class="o">.</span><span class="n">xpos</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="k">for</span> <span class="n">torso</span> <span class="ow">in</span> <span class="n">torsos</span><span class="p">]</span>
+<span class="n">pos_y</span> <span class="o">=</span> <span class="p">[</span><span class="n">torso</span><span class="o">.</span><span class="n">xpos</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="k">for</span> <span class="n">torso</span> <span class="ow">in</span> <span class="n">torsos</span><span class="p">]</span>
+</pre></div>
+</div>
+<p>使用 <code class="docutils literal notranslate"><span class="pre">bind</span></code> 方法要求 <a class="reference internal" href="APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a> 和 <a class="reference internal" href="APIreference/APItypes.html#mjdata"><span class="std std-ref">mjData</span></a> 是由 :<code class="docutils literal notranslate"><span class="pre">ref:`mjSpec</span></code> 编译而来。如果自上次编译以来在 <a class="reference internal" href="APIreference/APItypes.html#mjspec"><span class="std std-ref">mjSpec</span></a> 中添加或移除了对象，则会引发错误。</p>
+</section>
+<section id="notes">
+<h3>注意事项<a class="headerlink" href="python.html#notes" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><a class="reference internal" href="APIreference/APIfunctions.html#mj-recompile"><span class="std std-ref">mj_recompile</span></a> 的工作方式与 C API 中不同。在 C API 中，它会就地修改模型和数据；而在 Python API 中，它会返回新的 <a class="reference internal" href="APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a> 和 <a class="reference internal" href="APIreference/APItypes.html#mjdata"><span class="std std-ref">mjData</span></a> 对象，以避免出现悬空引用。</p></li>
+</ul>
+</section>
+</section>
+<section id="building-from-source">
+<span id="pybuild"></span><h2>从源码构建<a class="headerlink" href="python.html#building-from-source" title="Link to this heading">#</a></h2>
+<div class="admonition note">
+<p class="admonition-title">注意</p>
+<p>只有在需要修改 Python 绑定（或需要在极其老旧的 Linux 系统上运行）时，才有必要从源码构建。否则，我们建议从 PyPI 安装预编译的二进制包。</p>
+</div>
+<ol class="arabic">
+<li><p>请确保已安装 CMake 和支持 C++17 的编译器。</p></li>
+<li><p>从 GitHub 克隆完整的 <code class="docutils literal notranslate"><span class="pre">mujoco</span></code> 仓库。</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/google-deepmind/mujoco.git
+</pre></div>
+</div>
+</li>
+<li><p>安装 MuJoCo。可以从 GitHub 下载<a class="reference external" href="https://github.com/google-deepmind/mujoco/releases">最新的二进制发布版</a>（在 macOS 上，下载得到的是 DMG 文件，可双击挂载，或运行 <code class="docutils literal notranslate"><span class="pre">hdiutil</span> <span class="pre">attach</span> <span class="pre">&lt;dmg_file&gt;</span></code>），也可以按照<a class="reference internal" href="programming/index.html#inbuild"><span class="std std-ref">从源码构建</span></a>中的说明，从源码<em>构建</em>并<em>安装</em>。</p></li>
+<li><p>使用 <code class="docutils literal notranslate"><span class="pre">cd</span></code> 进入已克隆的 MuJoCo 代码库中的 python 目录：</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span><span class="nb">cd</span><span class="w"> </span>mujoco/python
+</pre></div>
+</div>
+</li>
+<li><p>创建虚拟环境：</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>python3<span class="w"> </span>-m<span class="w"> </span>venv<span class="w"> </span>/tmp/mujoco
+<span class="nb">source</span><span class="w"> </span>/tmp/mujoco/bin/activate
+</pre></div>
+</div>
+</li>
+<li><p>使用 <code class="docutils literal notranslate"><span class="pre">make_sdist.sh</span></code> 脚本生成<a class="reference external" href="https://packaging.python.org/en/latest/glossary/#term-Source-Distribution-or-sdist">源码分发包</a>压缩包。</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>bash<span class="w"> </span>make_sdist.sh
+</pre></div>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">make_sdist.sh</span></code> 脚本会生成构建绑定所需的额外 C++ 头文件，并将 <code class="docutils literal notranslate"><span class="pre">python</span></code> 目录之外、仓库其他位置中所需的文件一并拉入 sdist。完成后，脚本会创建一个 <code class="docutils literal notranslate"><span class="pre">dist</span></code> 目录，其中包含一个 <code class="docutils literal notranslate"><span class="pre">mujoco-x.y.z.tar.gz</span></code> 文件（其中 <code class="docutils literal notranslate"><span class="pre">x.y.z</span></code> 为版本号）。</p>
+</li>
+<li><p>使用生成的源码分发包来构建并安装绑定。需要在 <code class="docutils literal notranslate"><span class="pre">MUJOCO_PATH</span></code> 环境变量中指定之前下载或构建并安装的 MuJoCo 库的路径，并在 <code class="docutils literal notranslate"><span class="pre">MUJOCO_PLUGIN_PATH</span></code> 环境变量中指定 MuJoCo 插件目录的路径。可以将 <code class="docutils literal notranslate"><span class="pre">MUJOCO_PLUGIN_PATH</span></code> 环境变量指向所克隆的 MuJoCo 代码库中的 <code class="docutils literal notranslate"><span class="pre">plugin</span></code> 文件夹。</p>
+<div class="admonition note">
+<p class="admonition-title">注意</p>
+<p>对于 macOS，需要从 DMG 中提取这些文件。按第 2 步挂载后，<code class="docutils literal notranslate"><span class="pre">mujoco.framework</span></code> 目录位于 <code class="docutils literal notranslate"><span class="pre">/Volumes/MuJoCo</span></code>，插件目录位于 <code class="docutils literal notranslate"><span class="pre">/Volumes/MuJoCo/MuJoCo.app/Contents/MacOS/mujoco_plugin</span></code>。这两个目录可以复制到任意方便的位置，也可以使用 <code class="docutils literal notranslate"><span class="pre">MUJOCO_PATH=/Volumes/MuJoCo</span> <span class="pre">MUJOCO_PLUGIN_PATH=/Volumes/MuJoCo/MuJoCo.app/Contents/MacOS/mujoco_plugin</span></code>。</p>
+</div>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span><span class="nb">cd</span><span class="w"> </span>dist
+<span class="nv">MUJOCO_PATH</span><span class="o">=</span>/PATH/TO/MUJOCO<span class="w"> </span><span class="se">\</span>
+<span class="nv">MUJOCO_PLUGIN_PATH</span><span class="o">=</span>/PATH/TO/MUJOCO/PLUGIN<span class="w"> </span><span class="se">\</span>
+pip<span class="w"> </span>install<span class="w"> </span>mujoco-x.y.z.tar.gz
+</pre></div>
+</div>
+</li>
+</ol>
+<p>Python 绑定现在应该已安装完成！要检查是否安装成功，请使用 <code class="docutils literal notranslate"><span class="pre">cd</span></code> 切换到 <code class="docutils literal notranslate"><span class="pre">mujoco</span></code> 目录之外，然后运行 <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">-c</span> <span class="pre">"import</span> <span class="pre">mujoco"</span></code>。</p>
+<div class="admonition tip">
+<p class="admonition-title">提示</p>
+<p>作为参考，可以在 GitHub 上 MuJoCo 的<a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/.github/workflows/build.yml">持续集成配置</a>中找到一份可用的构建配置。</p>
+</div>
+</section>
+<section id="modules">
+<span id="pymodule"></span><h2>模块<a class="headerlink" href="python.html#modules" title="Link to this heading">#</a></h2>
+<p><code class="docutils literal notranslate"><span class="pre">mujoco</span></code> 包包含两个子模块：<code class="docutils literal notranslate"><span class="pre">mujoco.rollout</span></code> 和 <code class="docutils literal notranslate"><span class="pre">mujoco.minimize</span></code></p>
+<section id="rollout">
+<span id="pyrollout"></span><h3>rollout<a class="headerlink" href="python.html#rollout" title="Link to this heading">#</a></h3>
+<p><code class="docutils literal notranslate"><span class="pre">mujoco.rollout</span></code> 和 <code class="docutils literal notranslate"><span class="pre">mujoco.rollout.Rollout</span></code> 展示了如何添加额外的 C/C++ 功能，并通过 pybind11 将其作为 Python 模块公开。它在 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/python/mujoco/rollout.cc">rollout.cc</a> 中实现，并在 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/python/mujoco/rollout.py">rollout.py</a> 中封装。该模块针对一种常见场景：在 Python 之外实现的紧凑循环会带来好处，即给定初始状态和控制序列，推演一条轨迹（即在循环中调用 <a class="reference internal" href="APIreference/APIfunctions.html#mj-step"><span class="std std-ref">mj_step</span></a>），并返回后续的状态和传感器值。如果传入多个 MjData 实例（每个线程一个），则会使用内部管理的线程池并行运行这些轨迹推演。本 notebook 展示了如何使用 <code class="docutils literal notranslate"><span class="pre">rollout</span></code> <a class="reference external" href="https://colab.research.google.com/github/google-deepmind/mujoco/blob/main/python/rollout.ipynb"><img alt="rollout_colab" src="https://colab.research.google.com/assets/colab-badge.png"/></a>，并给出了一些基准测试，例如下图。</p>
+<a class="reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/rollout.png"><img alt="_images/rollout.png" class="align-right" src="https://mujoco.readthedocs.io/en/stable/_images/rollout.png" style="width: 97%;"/>
+</a>
+<p>基本用法如下：</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">state</span><span class="p">,</span> <span class="n">sensordata</span> <span class="o">=</span> <span class="n">rollout</span><span class="o">.</span><span class="n">rollout</span><span class="p">(</span><span class="n">model</span><span class="p">,</span> <span class="n">data</span><span class="p">,</span> <span class="n">initial_state</span><span class="p">,</span> <span class="n">control</span><span class="p">)</span>
+</pre></div>
+</div>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">model</span></code> 可以是单个 MjModel 实例，也可以是长度为 <code class="docutils literal notranslate"><span class="pre">nbatch</span></code> 的同构 MjModel 序列。同构模型具有相同的整数尺寸，但浮点值可以不同。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">data</span></code> 既可以是单个 MjData 实例，也可以是长度为 <code class="docutils literal notranslate"><span class="pre">nthread</span></code> 的一组兼容 MjData 序列。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">initial_state</span></code> 是一个 <code class="docutils literal notranslate"><span class="pre">nbatch</span> <span class="pre">x</span> <span class="pre">nstate</span></code> 数组，包含 <code class="docutils literal notranslate"><span class="pre">nbatch</span></code> 个大小为 <code class="docutils literal notranslate"><span class="pre">nstate</span></code> 的初始状态，其中 <code class="docutils literal notranslate"><span class="pre">nstate</span> <span class="pre">=</span> <span class="pre">mj_stateSize(model,</span> <span class="pre">mjtState.mjSTATE_FULLPHYSICS)</span></code> 是<a class="reference internal" href="programming/simulation.html#sifullphysics"><span class="std std-ref">完整物理状态</span></a>的大小。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">control</span></code> 是一个 <code class="docutils literal notranslate"><span class="pre">nbatch</span> <span class="pre">x</span> <span class="pre">nstep</span> <span class="pre">x</span> <span class="pre">ncontrol</span></code> 的控制量数组。默认情况下，控制量对应 <code class="docutils literal notranslate"><span class="pre">mjModel.nu</span></code> 个标准执行器，但也可以通过传入可选的 <code class="docutils literal notranslate"><span class="pre">control_spec</span></code> 位标志，指定任意组合的<a class="reference internal" href="programming/simulation.html#siinput"><span class="std std-ref">用户输入</span></a>数组。</p></li>
+</ul>
+<p>如果某次轨迹推演发散，则使用当前状态和传感器值填充轨迹的剩余部分。因此，可以通过非递增的时间值来检测发散的轨迹推演。</p>
+<p><code class="docutils literal notranslate"><span class="pre">rollout</span></code> 函数被设计为计算上无状态：步进流水线的所有输入都会被显式设置，给定的 <code class="docutils literal notranslate"><span class="pre">MjData</span></code> 实例中已有的任何值都不会影响输出。</p>
+<p>默认情况下，如果 <code class="docutils literal notranslate"><span class="pre">rollout.rollout</span></code> 的 <code class="docutils literal notranslate"><span class="pre">len(data)</span> <span class="pre">&gt;</span> <span class="pre">1</span></code>，则每次调用都会创建一个新的线程池。若要在多次调用之间复用线程池，请使用 <code class="docutils literal notranslate"><span class="pre">persistent_pool</span></code> 参数。使用持久线程池时，<code class="docutils literal notranslate"><span class="pre">rollout.rollout</span></code> 不是线程安全的。基本用法如下：</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">state</span><span class="p">,</span> <span class="n">sensordata</span> <span class="o">=</span> <span class="n">rollout</span><span class="o">.</span><span class="n">rollout</span><span class="p">(</span><span class="n">model</span><span class="p">,</span> <span class="n">data</span><span class="p">,</span> <span class="n">initial_state</span><span class="p">,</span> <span class="n">persistent_pool</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>线程池会在解释器关闭时或调用 <code class="docutils literal notranslate"><span class="pre">rollout.shutdown_persistent_pool</span></code> 时关闭。</p>
+<p>若要在多个线程中使用多个线程池，请使用 <code class="docutils literal notranslate"><span class="pre">Rollout</span></code> 对象。基本用法如下：</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># Pool shutdown upon exiting block.</span>
+<span class="k">with</span> <span class="n">rollout</span><span class="o">.</span><span class="n">Rollout</span><span class="p">(</span><span class="n">nthread</span><span class="o">=</span><span class="n">nthread</span><span class="p">)</span> <span class="k">as</span> <span class="n">rollout_</span><span class="p">:</span>
+ <span class="n">rollout_</span><span class="o">.</span><span class="n">rollout</span><span class="p">(</span><span class="n">model</span><span class="p">,</span> <span class="n">data</span><span class="p">,</span> <span class="n">initial_state</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>或</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># Pool shutdown on object deletion or call to rollout_.close().</span>
+<span class="c1"># To ensure clean shutdown of threads, call close() before interpreter exit.</span>
+<span class="n">rollout_</span> <span class="o">=</span> <span class="n">rollout</span><span class="o">.</span><span class="n">Rollout</span><span class="p">(</span><span class="n">nthread</span><span class="o">=</span><span class="n">nthread</span><span class="p">)</span>
+<span class="n">rollout_</span><span class="o">.</span><span class="n">rollout</span><span class="p">(</span><span class="n">model</span><span class="p">,</span> <span class="n">data</span><span class="p">,</span> <span class="n">initial_state</span><span class="p">)</span>
+<span class="n">rollout_</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>
+</pre></div>
+</div>
+<p>由于全局解释器锁（Global Interpreter Lock）已被释放，此函数也可以通过 Python 线程实现多线程调用。不过，这种方式的效率低于使用原生线程。有关多线程操作的示例（以及更通用的用法示例），请参见 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/python/mujoco/rollout_test.py">rollout_test.py</a> 中的 <code class="docutils literal notranslate"><span class="pre">test_threading</span></code> 函数。</p>
+</section>
+<section id="minimize">
+<span id="pyminimize"></span><h3>minimize<a class="headerlink" href="python.html#minimize" title="Link to this heading">#</a></h3>
+<p>本模块包含与优化相关的工具函数。</p>
+<p><code class="docutils literal notranslate"><span class="pre">minimize.least_squares()</span></code> 函数实现了一个非线性最小二乘优化器，通过 <a class="reference internal" href="APIreference/APIfunctions.html#mju-boxqp"><span class="std std-ref">mju_boxQP</span></a> 求解序列二次规划问题。相关说明见配套的 notebook：<a class="reference external" href="https://colab.research.google.com/github/google-deepmind/mujoco/blob/main/python/least_squares.ipynb"><img alt="lscolab" src="https://colab.research.google.com/assets/colab-badge.png"/></a></p>
+</section>
+<section id="usd-exporter">
+<span id="pyusdexport"></span><h3>USD exporter<a class="headerlink" href="python.html#usd-exporter" title="Link to this heading">#</a></h3>
+<p><a class="reference external" href="https://github.com/google-deepmind/mujoco/tree/main/python/mujoco/usd">USD exporter</a> 模块允许用户将场景和轨迹保存为 <a class="reference external" href="https://openusd.org/release/index.html">USD 格式</a>，以便在 NVIDIA Omniverse 或 Blender 等外部渲染器中进行渲染。这些渲染器提供了默认渲染器所不具备的更高质量的渲染能力。此外，导出为 USD 还允许用户加入不同类型的纹理贴图，使场景中的物体看起来更加逼真。</p>
+<section id="pyusdinstallation">
+<span id="id2"></span><h4>安装<a class="headerlink" href="python.html#pyusdinstallation" title="Link to this heading">#</a></h4>
+<p>安装 USD exporter 所需依赖的推荐方式是通过 <a class="reference external" href="https://pypi.org/project/mujoco/">PyPI</a>：</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span>mujoco<span class="o">[</span>usd<span class="o">]</span>
+</pre></div>
+</div>
+<p>这会安装 USD exporter 所需的可选依赖 <code class="docutils literal notranslate"><span class="pre">usd-core</span></code> 和 <code class="docutils literal notranslate"><span class="pre">pillow</span></code>。</p>
+<p>如果从源码构建，请确保<a class="reference external" href="python.html#building-from-source">构建 Python 绑定</a>，然后使用 pip 安装所需的 <code class="docutils literal notranslate"><span class="pre">usd-core</span></code> 和 <code class="docutils literal notranslate"><span class="pre">pillow</span></code> 包。</p>
+</section>
+<section id="usdexporter">
+<span id="pyusdexporter"></span><h4>USDExporter<a class="headerlink" href="python.html#usdexporter" title="Link to this heading">#</a></h4>
+<p><code class="docutils literal notranslate"><span class="pre">mujoco.usd.exporter</span></code> 模块中的 <code class="docutils literal notranslate"><span class="pre">USDExporter</span></code> 类除了允许定义自定义相机和灯光外，还可以保存完整的轨迹。<code class="docutils literal notranslate"><span class="pre">USDExporter</span></code> 实例的构造函数参数如下：</p>
+<ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">model</span></code>：一个 MjModel 实例。USD exporter 会从模型中读取相关信息，包括相机、灯光、纹理和物体几何体的详细信息。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">max_geom</span></code>：场景中几何体的最大数量，在实例化内部的 <a class="reference internal" href="APIreference/APItypes.html#mjvscene"><span class="std std-ref">mjvScene</span></a> 时需要此参数。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">output_directory</span></code>：存放导出的 USD 文件及所有相关资源的目录名称。将场景/轨迹保存为 USD 文件时，exporter 会创建如下目录结构。</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>output_directory_root/
+└-output_directory/
+  ├-assets/
+  | ├-texture_0.png
+  | ├-texture_1.png
+  | └-...
+  └─frames/
+    └-frame_301.usd
+</pre></div>
+</div>
+<p>这种文件结构便于用户归档 <code class="docutils literal notranslate"><span class="pre">output_directory</span></code>。USD 文件中所有资源的路径均为相对路径，因此可以方便地在另一台机器上使用该 USD 归档。</p>
+</li>
+<li><p><code class="docutils literal notranslate"><span class="pre">output_directory_root</span></code>：用于添加 USD 轨迹的根目录。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">light_intensity</span></code>：所有灯光的强度。请注意，不同渲染器对强度单位的定义可能不同，因此可能需要针对具体渲染器调整该值。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">camera_names</span></code>：要存储到 USD 文件中的相机列表。在每个时间步，对于每个已定义的相机，我们会计算其位置和朝向，并将该值添加到 USD 中对应的帧。USD 允许存储多个相机。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">verbose</span></code>：是否打印 exporter 的日志消息。</p></li>
+</ul>
+<p>如果希望导出直接从 MJCF 加载的模型，我们提供了一个<a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/python/mujoco/usd/demo.py">演示</a>脚本，展示了具体做法。该演示文件也可作为 USD 导出功能的使用示例。</p>
+</section>
+<section id="pyusdbasicusage">
+<span id="id3"></span><h4>基本用法<a class="headerlink" href="python.html#pyusdbasicusage" title="Link to this heading">#</a></h4>
+<p>安装可选依赖后，可以通过 <code class="docutils literal notranslate"><span class="pre">from</span> <span class="pre">mujoco.usd</span> <span class="pre">import</span> <span class="pre">exporter</span></code> 导入 USD 导出器。</p>
+<p>下面通过一个简单的示例演示 <code class="docutils literal notranslate"><span class="pre">USDExporter</span></code> 的用法。初始化时，<code class="docutils literal notranslate"><span class="pre">USDExporter</span></code> 会创建一个空的 USD stage；如果 assets 和 frames 目录不存在，也会一并创建。此外，它还会为模型中定义的每个纹理生成 .png 文件。每次调用 <code class="docutils literal notranslate"><span class="pre">update_scene</span></code> 时，导出器都会记录场景中所有几何体、灯光和相机的位置与朝向。</p>
+<p><code class="docutils literal notranslate"><span class="pre">USDExporter</span></code> 通过维护一个帧计数器在内部跟踪帧。每次调用 <code class="docutils literal notranslate"><span class="pre">update_scene</span></code> 时，计数器加一，并将所有几何体、相机和灯光的位姿保存到对应的帧中。需要注意的是，在调用 <code class="docutils literal notranslate"><span class="pre">update_scene</span></code> 之前，可以多次步进仿真。最终的 USD 文件只会存储最后一次调用 update_scene 时几何体、灯光和相机的位姿。</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">mujoco</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">mujoco.usd</span><span class="w"> </span><span class="kn">import</span> <span class="n">exporter</span>
+
+<span class="n">m</span> <span class="o">=</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">MjModel</span><span class="o">.</span><span class="n">from_xml_path</span><span class="p">(</span><span class="s1">'/path/to/mjcf.xml'</span><span class="p">)</span>
+<span class="n">d</span> <span class="o">=</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">MjData</span><span class="p">(</span><span class="n">m</span><span class="p">)</span>
+
+<span class="c1"># Create the USDExporter</span>
+<span class="n">exp</span> <span class="o">=</span> <span class="n">exporter</span><span class="o">.</span><span class="n">USDExporter</span><span class="p">(</span><span class="n">model</span><span class="o">=</span><span class="n">m</span><span class="p">)</span>
+
+<span class="n">duration</span> <span class="o">=</span> <span class="mi">5</span>
+<span class="n">framerate</span> <span class="o">=</span> <span class="mi">60</span>
+<span class="k">while</span> <span class="n">d</span><span class="o">.</span><span class="n">time</span> <span class="o">&lt;</span> <span class="n">duration</span><span class="p">:</span>
+
+  <span class="c1"># Step the physics</span>
+  <span class="n">mujoco</span><span class="o">.</span><span class="n">mj_step</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="n">d</span><span class="p">)</span>
+
+  <span class="k">if</span> <span class="n">exp</span><span class="o">.</span><span class="n">frame_count</span> <span class="o">&lt;</span> <span class="n">d</span><span class="o">.</span><span class="n">time</span> <span class="o">*</span> <span class="n">framerate</span><span class="p">:</span>
+    <span class="c1"># Update the USD with a new frame</span>
+    <span class="n">exp</span><span class="o">.</span><span class="n">update_scene</span><span class="p">(</span><span class="n">data</span><span class="o">=</span><span class="n">d</span><span class="p">)</span>
+
+<span class="c1"># Export the USD file</span>
+<span class="n">exp</span><span class="o">.</span><span class="n">save_scene</span><span class="p">(</span><span class="n">filetype</span><span class="o">=</span><span class="s2">"usd"</span><span class="p">)</span>
+</pre></div>
+</div>
+</section>
+<section id="usd-export-api">
+<span id="pyusdexportapi"></span><h4>USD 导出 API<a class="headerlink" href="python.html#usd-export-api" title="Link to this heading">#</a></h4>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">update_scene(self,</span> <span class="pre">data,</span> <span class="pre">scene_option)</span></code>：使用用户传入的最新仿真数据更新场景。该函数会更新场景中的几何体、相机和灯光。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">add_light(self,</span> <span class="pre">pos,</span> <span class="pre">intensity,</span> <span class="pre">radius,</span> <span class="pre">color,</span> <span class="pre">obj_name,</span> <span class="pre">light_type)</span></code>：事后按给定属性向 USD 场景中添加一盏灯光。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">add_camera(self,</span> <span class="pre">pos,</span> <span class="pre">rotation_xyz,</span> <span class="pre">obj_name)</span></code>：事后按给定属性向 USD 场景中添加一个相机。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">save_scene(self,</span> <span class="pre">filetype)</span></code>：使用 USD 文件扩展名 <code class="docutils literal notranslate"><span class="pre">.usd</span></code>、<code class="docutils literal notranslate"><span class="pre">.usda</span></code> 或 <code class="docutils literal notranslate"><span class="pre">.usdc</span></code> 之一导出 USD 场景。</p></li>
+</ul>
+</section>
+<section id="missing-features">
+<span id="pyusdtodos"></span><h4>缺失的功能<a class="headerlink" href="python.html#missing-features" title="Link to this heading">#</a></h4>
+<p>下面列出了 USD 导出器尚待完成的事项。欢迎在 GitHub 上创建新的<a class="reference external" href="https://github.com/google-deepmind/mujoco/issues/new/choose">功能请求（feature request）</a>，提出其他需求。</p>
+<ul class="simple">
+<li><p>添加对更多纹理贴图的支持，包括金属度、遮挡、粗糙度、凹凸等。</p></li>
+<li><p>添加对 Isaac 在线渲染的支持。</p></li>
+<li><p>添加对自定义相机的支持。</p></li>
+</ul>
+</section>
+</section>
+</section>
+<section id="utilities">
+<span id="pyutility"></span><h2>实用工具<a class="headerlink" href="python.html#utilities" title="Link to this heading">#</a></h2>
+<p><a class="reference external" href="https://github.com/google-deepmind/mujoco/tree/main/python/mujoco">python/mujoco</a> 目录中还包含一些实用脚本。</p>
+<section id="msh2obj-py">
+<span id="pymsh2obj"></span><h3>msh2obj.py<a class="headerlink" href="python.html#msh2obj-py" title="Link to this heading">#</a></h3>
+<p><a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/python/mujoco/msh2obj.py">msh2obj.py</a> 脚本可将表面网格的<a class="reference internal" href="XMLreference.html#legacy-msh-docs"><span class="std std-ref">旧版 .msh 格式</span></a>（不同于同样使用 .msh 的、可能为体网格的 <a class="reference internal" href="XMLreference.html#gmsh-file-docs"><span class="std std-ref">gmsh 格式</span></a>）转换为 OBJ 文件。旧版格式已弃用，并将在未来的版本中移除。请将所有旧版文件转换为 OBJ。</p>
+</section>
+</section>
+<section id="mujoco-py-migration">
+<span id="pymjpy-migration"></span><h2>mujoco-py 迁移<a class="headerlink" href="python.html#mujoco-py-migration" title="Link to this heading">#</a></h2>
+<p>在 mujoco-py 中，主要入口是 <a class="reference external" href="https://github.com/openai/mujoco-py/blob/master/mujoco_py/mjsim.pyx">MjSim</a> 类。用户从 MJCF 模型构造一个有状态的 <code class="docutils literal notranslate"><span class="pre">MjSim</span></code> 实例（类似于 <code class="docutils literal notranslate"><span class="pre">dm_control.Physics</span></code>），该实例持有对 <code class="docutils literal notranslate"><span class="pre">mjModel</span></code> 实例及其关联的 <code class="docutils literal notranslate"><span class="pre">mjData</span></code> 的引用。相比之下，MuJoCo Python 绑定（<code class="docutils literal notranslate"><span class="pre">mujoco</span></code>）采取了更底层的方式，如上文所述：遵循 C 库的设计原则，<code class="docutils literal notranslate"><span class="pre">mujoco</span></code> 模块本身是无状态的，仅仅封装了底层的原生结构体和函数。</p>
+<p>对 mujoco-py 的全面梳理超出了本文档的范围，下面针对 mujoco-py 的若干具体功能（并非完整列表）给出实现说明：</p>
+<dl class="simple">
+<dt><code class="docutils literal notranslate"><span class="pre">mujoco_py.load_model_from_xml(bstring)</span></code></dt><dd><p>这个工厂函数会构造一个有状态的 <code class="docutils literal notranslate"><span class="pre">MjSim</span></code> 实例。使用 <code class="docutils literal notranslate"><span class="pre">mujoco</span></code> 时，用户应按<a class="reference internal" href="python.html#pystructs"><span class="std std-ref">上文</span></a>所述调用工厂函数 <code class="docutils literal notranslate"><span class="pre">mujoco.MjModel.from_xml_*</span></code>。之后，用户需要自行持有得到的 <code class="docutils literal notranslate"><span class="pre">MjModel</span></code> 结构体实例，并通过调用 <code class="docutils literal notranslate"><span class="pre">mujoco.MjData(model)</span></code> 显式生成对应的 <code class="docutils literal notranslate"><span class="pre">MjData</span></code>。</p>
+</dd>
+<dt><code class="docutils literal notranslate"><span class="pre">sim.reset()</span></code>, <code class="docutils literal notranslate"><span class="pre">sim.forward()</span></code>, <code class="docutils literal notranslate"><span class="pre">sim.step()</span></code></dt><dd><p>与上文相同，<code class="docutils literal notranslate"><span class="pre">mujoco</span></code> 用户需要调用底层库函数，并传入 <code class="docutils literal notranslate"><span class="pre">MjModel</span></code> 和 <code class="docutils literal notranslate"><span class="pre">MjData</span></code> 的实例：<a class="reference internal" href="APIreference/APIfunctions.html#mj-resetdata"><span class="std std-ref">mujoco.mj_resetData(model, data)</span></a>、<a class="reference internal" href="APIreference/APIfunctions.html#mj-forward"><span class="std std-ref">mujoco.mj_forward(model, data)</span></a> 和 <a class="reference internal" href="APIreference/APIfunctions.html#mj-step"><span class="std std-ref">mujoco.mj_step(model, data)</span></a>。</p>
+</dd>
+<dt><code class="docutils literal notranslate"><span class="pre">sim.get_state()</span></code>, <code class="docutils literal notranslate"><span class="pre">sim.set_state(state)</span></code>, <code class="docutils literal notranslate"><span class="pre">sim.get_flattened_state()</span></code>, <code class="docutils literal notranslate"><span class="pre">sim.set_state_from_flattened(state)</span></code></dt><dd><p>如<a class="reference internal" href="programming/simulation.html#simulation"><span class="std std-ref">编程部分</span></a>所述，给定特定输入，MuJoCo 库的计算是确定性的。mujoco-py 实现了用于获取和设置部分相关字段的方法（类似地，<code class="docutils literal notranslate"><span class="pre">dm_control.Physics</span></code> 也提供了对应于扁平化情形的方法）。该功能在<a class="reference internal" href="programming/simulation.html#sistatecontrol"><span class="std std-ref">状态与控制（State and Control）</span></a>一节中有说明。</p>
+</dd>
+<dt><code class="docutils literal notranslate"><span class="pre">sim.model.get_joint_qvel_addr(joint_name)</span></code></dt><dd><p>这是 mujoco-py 中的一个便捷方法，返回与该关节对应的一组连续索引列表。该列表从 <code class="docutils literal notranslate"><span class="pre">model.jnt_qposadr[joint_index]</span></code> 开始，长度取决于关节类型。<code class="docutils literal notranslate"><span class="pre">mujoco</span></code> 不提供此功能，但可以使用 <code class="docutils literal notranslate"><span class="pre">model.jnt_qposadr[joint_index]</span></code> 和 <code class="docutils literal notranslate"><span class="pre">xrange</span></code> 轻松构造该列表。</p>
+</dd>
+<dt><code class="docutils literal notranslate"><span class="pre">sim.model.*_name2id(name)</span></code></dt><dd><p>mujoco-py 在 <code class="docutils literal notranslate"><span class="pre">MjSim</span></code> 中创建了若干字典，用于高效查找不同类型对象的索引：<code class="docutils literal notranslate"><span class="pre">site_name2id</span></code>、<code class="docutils literal notranslate"><span class="pre">body_name2id</span></code> 等。这些函数取代了函数 <a class="reference internal" href="APIreference/APIfunctions.html#mj-name2id"><span class="std std-ref">mujoco.mj_name2id(model, type_enum, name)</span></a>。<code class="docutils literal notranslate"><span class="pre">mujoco</span></code> 提供了另一种使用实体名称的方式——<a class="reference internal" href="python.html#pynamed"><span class="std std-ref">具名访问（named access）</span></a>，同时也可以访问原生的 <a class="reference internal" href="APIreference/APIfunctions.html#mj-name2id"><span class="std std-ref">mj_name2id</span></a>。</p>
+</dd>
+<dt><code class="docutils literal notranslate"><span class="pre">sim.save(fstream,</span> <span class="pre">format_name)</span></code></dt><dd><p>这是 MuJoCo 库（因此也包括 <code class="docutils literal notranslate"><span class="pre">mujoco</span></code>）唯一有状态的场合：它在内存中保存最近一次编译的 XML 的副本，供 <a class="reference internal" href="APIreference/APIfunctions.html#mj-savelastxml"><span class="std std-ref">mujoco.mj_saveLastXML(fname)</span></a> 使用。请注意，mujoco-py 的实现还有一个便捷的额外功能：在保存之前，会把位姿（由 <code class="docutils literal notranslate"><span class="pre">sim.data</span></code> 的状态确定）转换为一个关键帧，并添加到模型中。<code class="docutils literal notranslate"><span class="pre">mujoco</span></code> 目前尚不提供这一额外功能。</p>
+</dd>
+</dl>
+</section>
+</section>
+<p class="i18n-notice" style="margin:2.5rem 0 1rem;padding:.5rem .8rem;border-left:3px solid var(--color-brand-primary,#0a4bff);font-size:.85rem;opacity:.8">本页为 MuJoCo 官方文档的非官方中文翻译，内容以<a href="https://mujoco.readthedocs.io/en/stable/python.html" rel="noopener" target="_blank">官方原文</a>为准。 原文 © DeepMind Technologies Limited，依 <a href="https://www.apache.org/licenses/LICENSE-2.0" rel="noopener" target="_blank">Apache License 2.0</a> 发布；本页为翻译修改后的版本。</p></article>
+</div>
+<footer>
+<div class="related-pages">
+<a class="next-page" href="mjx.html">
+<div class="page-info">
+<div class="context">
+<span>Next</span>
+</div>
+<div class="title">MuJoCo XLA (MJX)</div>
+</div>
+<svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+</a>
+<a class="prev-page" href="APIreference/APIglobals.html">
+<svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+<div class="page-info">
+<div class="context">
+<span>Previous</span>
+</div>
+<div class="title">Globals</div>
+</div>
+</a>
+</div>
+<div class="bottom-of-page">
+<div class="left-details">
+<div class="copyright">
+                Copyright © DeepMind Technologies Limited
+            </div>
+            Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a class="muted-link" href="https://pradyunsg.me">@pradyunsg</a>'s
+            
+            <a href="https://github.com/pradyunsg/furo">Furo</a>
+</div>
+<div class="right-details">
+</div>
+</div>
+</footer>
+</div>
+<aside class="toc-drawer">
+<div class="toc-sticky toc-scroll">
+<div class="toc-title-container">
+<span class="toc-title">
+            On this page
+          </span>
+</div>
+<div class="toc-tree-container">
+<div class="toc-tree">
+<ul>
+<li><a class="reference internal" href="python.html#">Python</a><ul>
+<li><a class="reference internal" href="python.html#tutorial-notebook">教程 Notebook</a></li>
+<li><a class="reference internal" href="python.html#installation">安装</a></li>
+<li><a class="reference internal" href="python.html#interactive-viewer">交互式查看器</a><ul>
+<li><a class="reference internal" href="python.html#managed-viewer">托管查看器</a></li>
+<li><a class="reference internal" href="python.html#standalone-app">独立应用</a></li>
+<li><a class="reference internal" href="python.html#passive-viewer">被动查看器</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="python.html#basic-usage">基本用法</a><ul>
+<li><a class="reference internal" href="python.html#structs">结构体</a></li>
+<li><a class="reference internal" href="python.html#functions">函数</a></li>
+<li><a class="reference internal" href="python.html#enums-and-constants">枚举与常量</a></li>
+<li><a class="reference internal" href="python.html#minimal-example">最小示例</a></li>
+<li><a class="reference internal" href="python.html#named-access">命名访问</a></li>
+<li><a class="reference internal" href="python.html#rendering">渲染</a></li>
+<li><a class="reference internal" href="python.html#error-handling">错误处理</a></li>
+<li><a class="reference internal" href="python.html#callbacks">回调</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="python.html#model-editing">模型编辑</a><ul>
+<li><a class="reference internal" href="python.html#construction">构建</a><ul>
+<li><a class="reference internal" href="python.html#assets">资源</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="python.html#save-to-xml">保存为 XML</a></li>
+<li><a class="reference internal" href="python.html#attachment">附着</a></li>
+<li><a class="reference internal" href="python.html#convenience-methods">便捷方法</a><ul>
+<li><a class="reference internal" href="python.html#id1">命名访问</a></li>
+<li><a class="reference internal" href="python.html#element-lists">元素列表</a></li>
+<li><a class="reference internal" href="python.html#element-removal">元素移除</a></li>
+<li><a class="reference internal" href="python.html#tree-traversal">树遍历</a></li>
+<li><a class="reference internal" href="python.html#serialization">序列化</a></li>
+<li><a class="reference internal" href="python.html#mesh-creation">网格创建</a></li>
+<li><a class="reference internal" href="python.html#texture-editing">纹理编辑</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="python.html#relationship-to-pymjcf-and-bind">与 <code class="docutils literal notranslate"><span class="pre">PyMJCF</span></code> 和 <code class="docutils literal notranslate"><span class="pre">bind</span></code> 的关系</a></li>
+<li><a class="reference internal" href="python.html#notes">注意事项</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="python.html#building-from-source">从源码构建</a></li>
+<li><a class="reference internal" href="python.html#modules">模块</a><ul>
+<li><a class="reference internal" href="python.html#rollout">rollout</a></li>
+<li><a class="reference internal" href="python.html#minimize">minimize</a></li>
+<li><a class="reference internal" href="python.html#usd-exporter">USD 导出器</a><ul>
+<li><a class="reference internal" href="python.html#pyusdinstallation">安装</a></li>
+<li><a class="reference internal" href="python.html#usdexporter">USDExporter</a></li>
+<li><a class="reference internal" href="python.html#pyusdbasicusage">基本用法</a></li>
+<li><a class="reference internal" href="python.html#usd-export-api">USD 导出 API</a></li>
+<li><a class="reference internal" href="python.html#missing-features">缺失的功能</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="python.html#utilities">实用工具</a><ul>
+<li><a class="reference internal" href="python.html#msh2obj-py">msh2obj.py</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="python.html#mujoco-py-migration">mujoco-py 迁移</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</div><script src="_static/documentation_options.js@v=5929fcd5"></script>
+<script src="_static/doctools.js@v=9a2dae69"></script>
+<script src="_static/sphinx_highlight.js@v=dc90522c"></script>
+<script src="_static/scripts/furo.js@v=5fa4622c"></script>
+<script src="_static/clipboard.min.js@v=a7894cd8"></script>
+<script src="_static/copybutton.js@v=f281be69"></script>
+<script src="_static/katex.min.js@v=1ff01101"></script>
+<script src="_static/auto-render.min.js@v=8b9f325c"></script>
+<script src="_static/katex_autorenderer.js@v=ae454eff"></script>
+<script src="_static/design-tabs.js@v=f930bc37"></script>
+<script src="_static/linenumbers.js@v=0c413467"></script>
+<script src="_static/onthispage_mjwarp.js@v=7109a5a0"></script>
+
+<div id="i18n-fab" style="position:fixed;right:16px;bottom:16px;z-index:9999;font:14px/1.4 sans-serif">
+<div id="i18n-menu" role="menu" hidden style="position:absolute;min-width:150px;padding:4px;border-radius:8px;
+ background:var(--color-background-primary,var(--pst-color-surface,#fff));color:var(--color-foreground-primary,var(--pst-color-text-base,#222));
+ box-shadow:0 4px 16px rgba(0,0,0,.25);border:1px solid var(--color-background-border,var(--pst-color-border,#ddd))">
+<a id="i18n-toggle" role="menuitem" href="#" style="display:block;padding:6px 10px;border-radius:6px;color:inherit;text-decoration:none">切换到英文</a>
+<a id="i18n-src" role="menuitem" href="https://mujoco.readthedocs.io/en/stable/python.html" target="_blank" rel="noopener" style="display:block;padding:6px 10px;border-radius:6px;color:inherit;text-decoration:none">查看官方原文</a></div>
+<button id="i18n-fab-btn" type="button" title="语言 / 官方原文（可拖动）" aria-haspopup="menu" aria-expanded="false"
+ style="width:44px;height:44px;border-radius:50%;border:none;background:var(--color-brand-primary,#0a4bff);color:#fff;font-weight:600;
+ box-shadow:0 2px 8px rgba(0,0,0,.3);cursor:grab;touch-action:none;user-select:none;opacity:.85">中</button>
+</div>
+<style>#i18n-menu a:hover{background:var(--color-background-hover,rgba(128,128,128,.15))} #i18n-fab-btn:hover{opacity:1}</style><script>(function(){
+var fab=document.getElementById("i18n-fab"), btn=document.getElementById("i18n-fab-btn"),
+    menu=document.getElementById("i18n-menu"), STORE="i18n-fab-pos", M=8;
+if(!fab||!btn) return;
+function clamp(v,lo,hi){return Math.max(lo,Math.min(hi,v));}
+function place(x,y){  /* x,y 为左上角像素，限制在视口内 */
+  var w=fab.offsetWidth, h=fab.offsetHeight;
+  x=clamp(x,M,window.innerWidth-w-M); y=clamp(y,M,window.innerHeight-h-M);
+  fab.style.left=x+"px"; fab.style.top=y+"px"; fab.style.right="auto"; fab.style.bottom="auto";
+}
+function save(){try{var r=fab.getBoundingClientRect();
+  localStorage.setItem(STORE,JSON.stringify({xr:r.left/Math.max(1,window.innerWidth-r.width),
+                                             yr:r.top/Math.max(1,window.innerHeight-r.height)}));}catch(e){}}
+function restore(){try{var p=JSON.parse(localStorage.getItem(STORE)||"null");
+  if(p) place(p.xr*(window.innerWidth-fab.offsetWidth), p.yr*(window.innerHeight-fab.offsetHeight));}catch(e){}}
+restore();
+window.addEventListener("resize",function(){if(fab.style.left){var r=fab.getBoundingClientRect(); place(r.left,r.top);}});
+/* 拖动：移动超过 5px 才算拖动，否则算点击 */
+var sx,sy,ox,oy,dragging=false,pressed=false,suppress=false;
+btn.addEventListener("pointerdown",function(e){if(e.button!==0)return; pressed=true; dragging=false;
+  var r=fab.getBoundingClientRect(); sx=e.clientX; sy=e.clientY; ox=r.left; oy=r.top; btn.setPointerCapture(e.pointerId);});
+btn.addEventListener("pointermove",function(e){if(!pressed)return;
+  var dx=e.clientX-sx, dy=e.clientY-sy;
+  if(!dragging&&Math.abs(dx)+Math.abs(dy)>5){dragging=true; close(); btn.style.cursor="grabbing";}
+  if(dragging) place(ox+dx,oy+dy);});
+btn.addEventListener("pointerup",function(){if(!pressed)return; pressed=false; btn.style.cursor="grab";
+  if(dragging){suppress=true; save();}});
+/* 菜单：朝有空间的方向展开 */
+function open(){var r=btn.getBoundingClientRect(); menu.hidden=false; btn.setAttribute("aria-expanded","true");
+  var up=r.top>window.innerHeight/2, right=r.left>window.innerWidth/2;
+  menu.style.top=up?"auto":"52px"; menu.style.bottom=up?"52px":"auto";
+  menu.style.left=right?"auto":"0"; menu.style.right=right?"0":"auto";}
+function close(){menu.hidden=true; btn.setAttribute("aria-expanded","false");}
+btn.addEventListener("click",function(){if(suppress){suppress=false;return;} menu.hidden?open():close();});
+document.addEventListener("click",function(e){if(!fab.contains(e.target))close();});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")close();});
+})();</script><script>(function(){
+var OFF=90, KEY="_pos", link=document.getElementById("i18n-toggle");
+if(!link) return;
+function target(){
+  /* 当前屏幕顶部所在的锚点：小节 / API 条目 / 标签。中英文页面锚点一致 */
+  var els=document.querySelectorAll("article section[id],article dt[id],article span[id]") /* ADAPTER: 正文锚点选择器 */, best=null, ratio=0;
+  for(var i=0;i<els.length;i++){var r=els[i].getBoundingClientRect(); if(r.top<=OFF){best=els[i];}}
+  if(best){var r=best.getBoundingClientRect(); ratio=r.height>0?Math.min(1,Math.max(0,(OFF-r.top)/r.height)):0;}
+  var q=new URLSearchParams(location.search); q.delete(KEY);
+  if(best) q.set(KEY, ratio.toFixed(3));
+  var qs=q.toString();
+  return location.pathname.replace("/zh/","/en/")+(qs?"?"+qs:"")+(best?"#"+encodeURIComponent(best.id):"");
+}
+link.href=location.pathname.replace("/zh/","/en/");
+link.addEventListener("mousedown",function(){link.href=target();});
+link.addEventListener("click",function(){link.href=target();});
+/* 从另一种语言切过来：定位到同一锚点，再按比例滚到节内相同位置 */
+var q=new URLSearchParams(location.search), pos=parseFloat(q.get(KEY));
+if(!isNaN(pos)&&location.hash){
+  var go=function(){var el=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if(el){var r=el.getBoundingClientRect(); window.scrollTo(0, window.scrollY+r.top+pos*r.height-OFF+1);}};
+  window.addEventListener("load",function(){go(); setTimeout(go,300);});
+  q.delete(KEY); var qs=q.toString();
+  history.replaceState(null,"",location.pathname+(qs?"?"+qs:"")+location.hash);
+}
+})();</script></body>
+</html>
