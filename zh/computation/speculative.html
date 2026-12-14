@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html class="no-js" data-content_root="../" lang="zh-CN">
+<head><meta content="noindex, nofollow" name="robots"/><meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="light dark" name="color-scheme"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="../_static/favicons/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="../_static/favicons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="../_static/favicons/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180" type="image/png"/>
+<link href="../_static/favicons/favicon-180x180.png" rel="icon" sizes="180x180" type="image/png"/>
+<link href="../_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="../genindex.html" rel="index" title="Index"/><link href="../search.html" rel="search" title="Search"/><link href="../modeling.html" rel="next" title="Modeling"/><link href="fluid.html" rel="prev" title="Fluid forces"/>
+<link as="image" href="../_static/banner.svg" rel="prefetch"/>
+<!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
+<title>推测接触 - MuJoCo 文档</title>
+<link href="../_static/pygments.css@v=b86133f3.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo.css@v=7bdb33bb.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/copybutton.css@v=76b2166b.css" rel="stylesheet" type="text/css"/>
+<link href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/katex-math.css@v=05624691.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/sphinx-design.min.css@v=95c83b7e.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo-extensions.css@v=8dab3a3b.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/theme_overrides.css@v=8d83ad8c.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/theme_overrides_mjwarp.css@v=e08d3b36.css" rel="stylesheet" type="text/css"/>
+<style>
+  body {
+    --color-code-background: #f8f8f8;
+  --color-code-foreground: black;
+  --color-brand-visited: var(--color-brand-content);
+  --font-stack--monospace: Inconsolata,Consolas,ui-monospace,monospace;
+  --at-color: #830b2b;
+  --at-val-color: #bc103e;
+  --body-color: #14234b;
+  --color-highlight-on-target: #e5e8ed;
+  --primary-header-color: #0053d6;
+  --row-odd-background-color: #f0f3f7;
+  --rst-content-a-color: #2980b9;
+  --secondary-header-color: #123693;
+  --wy-menu-vertical-background-color: #0053d6;
+  --wy-menu-vertical-color: white;
+  --wy-nav-side-background-color: #0053d6;
+  --admonition-font-size: 1rem;
+  --admonition-title-font-size: 1rem;
+  --sidebar-item-font-size: 130%;
+  
+  }
+  @media not print {
+    body[data-theme="dark"] {
+      --color-code-background: #272822;
+  --color-code-foreground: #f8f8f2;
+  --color-brand-visited: var(--color-brand-content);
+  --at-color: #ffaab7;
+  --at-val-color: #ff95a6;
+  --body-color: #14234b;
+  --color-admonition-background: #1e1e21;
+  --color-highlight-on-target: #3d4045;
+  --primary-header-color: #a8caff;
+  --row-odd-background-color: #222326;
+  --rst-content-a-color: #2980b9;
+  --secondary-header-color: #458dff;
+  --wy-menu-vertical-background-color: #0053d6;
+  --wy-menu-vertical-color: white;
+  --wy-nav-side-background-color: #0053d6;
+  --admonition-font-size: 1rem;
+  --admonition-title-font-size: 1rem;
+  --sidebar-item-font-size: 130%;
+  
+    }
+    @media (prefers-color-scheme: dark) {
+      body:not([data-theme="light"]) {
+        --color-code-background: #272822;
+  --color-code-foreground: #f8f8f2;
+  --color-brand-visited: var(--color-brand-content);
+  --at-color: #ffaab7;
+  --at-val-color: #ff95a6;
+  --body-color: #14234b;
+  --color-admonition-background: #1e1e21;
+  --color-highlight-on-target: #3d4045;
+  --primary-header-color: #a8caff;
+  --row-odd-background-color: #222326;
+  --rst-content-a-color: #2980b9;
+  --secondary-header-color: #458dff;
+  --wy-menu-vertical-background-color: #0053d6;
+  --wy-menu-vertical-color: white;
+  --wy-nav-side-background-color: #0053d6;
+  --admonition-font-size: 1rem;
+  --admonition-title-font-size: 1rem;
+  --sidebar-item-font-size: 130%;
+  
+      }
+    }
+  }
+</style><meta content="mujoco" name="readthedocs-project-slug"/><meta content="stable" name="readthedocs-version-slug"/><meta content="/computation/speculative.html" name="readthedocs-resolver-filename"/><meta content="200" name="readthedocs-http-status"/></head>
+<body>
+<script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+<svg style="display: none;" xmlns="http://www.w3.org/2000/svg">
+<symbol id="svg-toc" viewbox="0 0 24 24">
+<title>Contents</title>
+<svg fill="currentColor" stroke="currentColor" stroke-width="0" viewbox="0 0 1024 1024">
+<path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"></path>
+</svg>
+</symbol>
+<symbol id="svg-menu" viewbox="0 0 24 24">
+<title>Menu</title>
+<svg class="feather-menu" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<line x1="3" x2="21" y1="12" y2="12"></line>
+<line x1="3" x2="21" y1="6" y2="6"></line>
+<line x1="3" x2="21" y1="18" y2="18"></line>
+</svg>
+</symbol>
+<symbol id="svg-arrow-right" viewbox="0 0 24 24">
+<title>Expand</title>
+<svg class="feather-chevron-right" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<polyline points="9 18 15 12 9 6"></polyline>
+</svg>
+</symbol>
+<symbol id="svg-sun" viewbox="0 0 24 24">
+<title>Light mode</title>
+<svg class="feather-sun" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<circle cx="12" cy="12" r="5"></circle>
+<line x1="12" x2="12" y1="1" y2="3"></line>
+<line x1="12" x2="12" y1="21" y2="23"></line>
+<line x1="4.22" x2="5.64" y1="4.22" y2="5.64"></line>
+<line x1="18.36" x2="19.78" y1="18.36" y2="19.78"></line>
+<line x1="1" x2="3" y1="12" y2="12"></line>
+<line x1="21" x2="23" y1="12" y2="12"></line>
+<line x1="4.22" x2="5.64" y1="19.78" y2="18.36"></line>
+<line x1="18.36" x2="19.78" y1="5.64" y2="4.22"></line>
+</svg>
+</symbol>
+<symbol id="svg-moon" viewbox="0 0 24 24">
+<title>Dark mode</title>
+<svg class="icon-tabler-moon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z"></path>
+</svg>
+</symbol>
+<symbol id="svg-sun-with-moon" viewbox="0 0 24 24">
+<title>Auto light/dark, in light mode</title>
+<svg class="icon-custom-derived-from-feather-sun-and-tabler-moon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z" style="opacity: 50%"></path>
+<line x1="14.5" x2="14.5" y1="3.25" y2="1.25"></line>
+<line x1="14.5" x2="14.5" y1="15.85" y2="17.85"></line>
+<line x1="10.044" x2="8.63" y1="5.094" y2="3.68"></line>
+<line x1="19" x2="20.414" y1="14.05" y2="15.464"></line>
+<line x1="8.2" x2="6.2" y1="9.55" y2="9.55"></line>
+<line x1="20.8" x2="22.8" y1="9.55" y2="9.55"></line>
+<line x1="10.044" x2="8.63" y1="14.006" y2="15.42"></line>
+<line x1="19" x2="20.414" y1="5.05" y2="3.636"></line>
+<circle cx="14.5" cy="9.55" r="3.6"></circle>
+</svg>
+</symbol>
+<symbol id="svg-moon-with-sun" viewbox="0 0 24 24">
+<title>Auto light/dark, in dark mode</title>
+<svg class="icon-custom-derived-from-feather-sun-and-tabler-moon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"></path>
+<line style="opacity: 50%" x1="18" x2="18" y1="3.705" y2="2.5"></line>
+<line style="opacity: 50%" x1="18" x2="18" y1="11.295" y2="12.5"></line>
+<line style="opacity: 50%" x1="15.316" x2="14.464" y1="4.816" y2="3.964"></line>
+<line style="opacity: 50%" x1="20.711" x2="21.563" y1="10.212" y2="11.063"></line>
+<line style="opacity: 50%" x1="14.205" x2="13.001" y1="7.5" y2="7.5"></line>
+<line style="opacity: 50%" x1="21.795" x2="23" y1="7.5" y2="7.5"></line>
+<line style="opacity: 50%" x1="15.316" x2="14.464" y1="10.184" y2="11.036"></line>
+<line style="opacity: 50%" x1="20.711" x2="21.563" y1="4.789" y2="3.937"></line>
+<circle cx="18" cy="7.5" r="2.169" style="opacity: 50%"></circle>
+</svg>
+</symbol>
+<symbol id="svg-pencil" viewbox="0 0 24 24">
+<svg class="icon-tabler-pencil-code" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4"></path>
+<path d="M13.5 6.5l4 4"></path>
+<path d="M20 21l2 -2l-2 -2"></path>
+<path d="M17 17l-2 2l2 2"></path>
+</svg>
+</symbol>
+<symbol id="svg-eye" viewbox="0 0 24 24">
+<svg class="icon-tabler-eye-code" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0"></path>
+<path d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008"></path>
+<path d="M20 21l2 -2l-2 -2"></path>
+<path d="M17 17l-2 2l2 2"></path>
+</svg>
+</symbol>
+</svg>
+<input aria-label="Toggle site navigation sidebar" class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
+<input aria-label="Toggle table of contents sidebar" class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
+<a class="skip-to-content muted-link" href="speculative.html#furo-main-content">Skip to content</a>
+<div class="page">
+<header class="mobile-header">
+<div class="header-left">
+<label class="nav-overlay-icon" for="__navigation">
+<span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+</label>
+</div>
+<div class="header-center">
+<a href="../index.html"><div class="brand">MuJoCo Documentation</div></a>
+</div>
+<div class="header-right">
+<div class="theme-toggle-container theme-toggle-header">
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
+<svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+<svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+<svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+<svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+</button>
+</div>
+<label class="toc-overlay-icon toc-header-icon" for="__toc">
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+</label>
+</div>
+</header>
+<aside class="sidebar-drawer">
+<div class="sidebar-container">
+<div class="sidebar-sticky"><a class="sidebar-brand" href="../index.html">
+<div class="sidebar-logo-container">
+<img alt="Logo" class="sidebar-logo" src="../_static/banner.svg"/>
+</div>
+<span class="sidebar-brand-text">MuJoCo Documentation</span>
+</a><form action="../search.html" class="sidebar-search-container" method="get" role="search">
+<input aria-label="Search" class="sidebar-search" name="q" placeholder="Search"/>
+<input name="check_keywords" type="hidden" value="yes"/>
+<input name="area" type="hidden" value="default"/>
+</form>
+<div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../overview.html">概览</a></li>
+<li class="toctree-l1 current has-children"><a class="reference internal" href="index.html">计算</a><input aria-label="Toggle navigation of Computation" checked="" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="fluid.html">流体力</a></li>
+<li class="toctree-l2 current current-page"><a class="current reference internal" href="speculative.html#">推测接触</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../modeling.html">建模</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../XMLreference.html">XML 参考</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../programming/index.html">编程</a><input aria-label="Toggle navigation of Programming" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../programming/simulation.html">仿真</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../programming/visualization.html">可视化</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../programming/rendering.html">渲染</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../programming/ui.html">用户界面</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../programming/modeledit.html">模型编辑</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../programming/samples.html">代码示例</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../programming/extension.html">扩展</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../APIreference/index.html">API 参考</a><input aria-label="Toggle navigation of API Reference" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../APIreference/APItypes.html">类型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../APIreference/APIfunctions.html">函数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../APIreference/APIglobals.html">全局变量</a></li>
+</ul>
+</li>
+</ul>
+<ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../studio/index.html">Studio</a><input aria-label="Toggle navigation of Studio" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../studio/web_viewers.html">Web 查看器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/native_viewers.html">原生查看器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/architecture.html">架构</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/python_plugins.html">Python 插件</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/cpp.html">C++</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../python.html">Python</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjx.html">MuJoCo XLA</a><input aria-label="Toggle navigation of MuJoCo XLA" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../mjx_api.html">API</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjwarp/index.html">MuJoCo Warp</a><input aria-label="Toggle navigation of MuJoCo Warp" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../mjwarp/api.html">API</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../unity.html">Unity 插件</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../OpenUSD/index.html">OpenUSD</a><input aria-label="Toggle navigation of OpenUSD" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../OpenUSD/building.html">构建</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcPhysics.html">mjcPhysics</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcf_file_format_plugin.html">文件格式插件</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../OpenUSD/importing.html">导入</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../OpenUSD/exporting.html">导出</a></li>
+</ul>
+</li>
+</ul>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../models.html">模型库</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../changelog.html">更新日志</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">链接</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/google-deepmind/mujoco">GitHub</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://mujoco.org">mujoco.org</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://playground.mujoco.org">MuJoCo Playground</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</aside>
+<div class="main">
+<div class="content">
+<div class="article-container">
+<a class="back-to-top muted-link" href="speculative.html#">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+</svg>
+<span>Back to top</span>
+</a>
+<div class="content-icon-container">
+<div class="theme-toggle-container theme-toggle-content">
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
+<svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+<svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+<svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+<svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+</button>
+</div>
+<label class="toc-overlay-icon toc-content-icon" for="__toc">
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+</label>
+</div>
+<article id="furo-main-content" role="main">
+<section id="speculative-contacts">
+<h1>推测接触<a class="headerlink" href="speculative.html#speculative-contacts" title="Link to this heading">#</a></h1>
+<p>由于标准碰撞检测只在离散的时间步长检查几何体的位姿，只要几何体在单步内的位移超过其厚度，它们就可能相互<em>穿透</em>：从一侧直接移动到另一侧，而在前后两步都没有发生重叠。这对于存在高速运动刚体、薄几何体或大时间步长的仿真尤其成问题。</p>
+<p>推测接触的原理是<em>推测</em>在当前时间步长与下一个时间步长之间本应发生的接触。可以使用 <a class="reference internal" href="../XMLreference.html#option-flag-speculative"><span class="std std-ref">speculative</span></a> 标志启用此功能。推测接触与普通接触的工作方式相同，求解器也以同样方式处理它们。它们通过以下流程产生：</p>
+<ol class="arabic simple">
+<li><p><a class="reference internal" href="speculative.html#spbroadphase"><span class="std std-ref">宽相位与球体过滤</span></a>会扩展扫掠剪枝（sweep-and-prune）的 AABB 和包围球测试，以考虑每个高速运动几何体在该时间步内的线性运动和旋转运动。</p></li>
+<li><p><a class="reference internal" href="speculative.html#spadvancement"><span class="std std-ref">保守推进</span></a>对候选几何体对进行扫掠，以确定撞击时间（TOI）<span class="math">\(0 &lt; t &lt; 1\)</span>，以时间步长的比例表示。</p></li>
+<li><p><a class="reference internal" href="speculative.html#spraycasting"><span class="std std-ref">视线射线投射</span></a>在两个几何体之间投射一条射线，以排除被中间其他几何体遮挡的推测接触。</p></li>
+<li><p><a class="reference internal" href="speculative.html#spdistance"><span class="std std-ref">有效接触距离</span></a>对求解器的参考加速度方程（<span class="math">\(\ari = -b_i (J v)_i - k_i r_i\)</span>）求逆，计算出合成接触距离 <code class="docutils literal notranslate"><span class="pre">dist</span></code>，使约束求解器在该时间步内抵消相对法向速度的 <span class="math">\((1 - t)\)</span>，并在 <span class="math">\(t = 1\)</span> 时让几何体恰好落在接触表面上。</p></li>
+</ol>
+<p>演示推测接触的示例模型可在 <a class="reference external" href="https://github.com/google-deepmind/mujoco/tree/main/model/speculative">model/speculative/</a> 中找到。</p>
+<p>启用推测接触会在每一步增加与场景相关的碰撞开销，开销随单步移动距离超过其厚度的几何体数量及其扫掠经过的候选几何体对数量而增长。同时，防止穿透往往允许使用比离散碰撞检测所能容忍的更大的时间步长，从而减少总体的实际运行时间。</p>
+<div class="admonition note">
+<p class="admonition-title">注意</p>
+<p>推测扫掠仅使用步前速度（<code class="docutils literal notranslate"><span class="pre">mjData.qvel</span></code>）来外推几何体的运动，并忽略加速度。这既是因为碰撞检测在位置阶段运行，早于力和加速度的计算，也是因为与 <span class="math">\(O(\Delta t)\)</span> 的速度项相比，加速度在单步内只贡献 <span class="math">\(O(\Delta t^2)\)</span> 的位移。因此，时间步长 <span class="math">\(\Delta t\)</span> 不能任意增大：如果一个缓慢运动或静止的几何体在单步内被较大的外加力、重力或约束求解期间其他刚体的推动加速而越过障碍物，其步前速度将无法预测该运动，它仍然可能发生穿透。</p>
+</div>
+<section id="broadphase-and-sphere-filtering">
+<span id="spbroadphase"></span><h2>宽相位与球体过滤<a class="headerlink" href="speculative.html#broadphase-and-sphere-filtering" title="Link to this heading">#</a></h2>
+<p>为避免给慢速运动的物体带来开销，只有当几何体表面上任意一点在时间步长 <span class="math">\(\Delta t\)</span> 内移动的最大距离超过其局部 AABB 半边长的最小维度时，才将其视为高速运动。给定绕几何体中心 <span class="math">\(c\)</span> 的步前线性位移 <span class="math">\(\Delta x = \Delta t \, v\)</span> 和角位移 <span class="math">\(\Delta \omega = \Delta t \, \omega\)</span>，几何体表面上任意一点 <span class="math">\(p\)</span> 在该步内的移动量为</p>
+<div class="math-wrapper docutils container">
+<div class="math">
+\[\Delta p = \Delta x + \Delta \omega \times (p - c)
+
+\]</div>
+</div>
+<p>由于 <span class="math">\(\|p - c\| \le r_{\text{bound}}\)</span>，其中 <span class="math">\(r_{\text{bound}}\)</span> 是几何体的包围球半径，根据三角不等式，该表面移动量的上界为扫掠距离</p>
+<div class="math-wrapper docutils container">
+<div class="math">
+\[s = \|\Delta x\| + \|\Delta \omega\| \, r_{\text{bound}}
+
+\]</div>
+</div>
+<p>扫掠距离 <span class="math">\(s\)</span> 小于其局部 AABB 半边长最小维度的几何体不会在单步内发生穿透，使用标准的离散边界即可。</p>
+<section id="swept-bounding-sphere-filter">
+<h3>扫掠包围球过滤<a class="headerlink" href="speculative.html#swept-bounding-sphere-filter" title="Link to this heading">#</a></h3>
+<p>对于每个候选几何体对，包围球过滤器会检测两个包围球在时间步长的任意分数 <span class="math">\(t \in [0, 1]\)</span> 处是否可能重叠。记 <span class="math">\(p = x_2 - x_1\)</span> 为初始中心间距，<span class="math">\(v = \Delta x_2 - \Delta x_1\)</span> 为该步内的相对线位移，则相对中心轨迹为 <span class="math">\(r(t) = p + t v\)</span>。我们通过求导数 <span class="math">\(\frac{d}{dt}\|r(t)\|^2 = 2(p + t v) \cdot v = 0\)</span> 的根 <span class="math">\(t^*\)</span>，得到 <span class="math">\(\|r(t)\|^2\)</span> 在 <span class="math">\([0, 1]\)</span> 上的全局最小点 <span class="math">\(\tau\)</span>：</p>
+<div class="math-wrapper docutils container">
+<div class="math">
+\[\tau =
+\begin{cases}
+   0,   &amp; \phantom{0 \lt {}} t^* \le 0 \\
+   t^*, &amp; 0 \lt t^* \lt 1 \\
+   1,   &amp; 1 \le t^*
+\end{cases}
+\qquad \text{where } t^* = -\frac{p \cdot v}{\|v\|^2}
+
+\]</div>
+</div>
+<p>如果 <span class="math">\(\|r(\tau)\| &gt; r_{\text{bound},1} + r_{\text{bound},2} + \text{margin} + \text{gap}\)</span>，则该几何体对被剔除。当其中一个几何体是单位法向量为 <span class="math">\(n\)</span> 的平面时，过滤器会检查端点 <span class="math">\(t \in \{0, 1\}\)</span> 处的最小有符号距离，若 <span class="math">\(\min(d_0,\, d_0 + n \cdot \Delta x) &gt; r_{\text{bound}} + \text{margin} + \text{gap}\)</span>，则剔除该几何体对。</p>
+</section>
+<section id="swept-broadphase-aabbs">
+<h3>扫掠宽相位 AABB<a class="headerlink" href="speculative.html#swept-broadphase-aabbs" title="Link to this heading">#</a></h3>
+<p>在扫描剪枝（<a class="reference internal" href="index.html#coselection"><span class="std std-ref">Selection</span></a>）过程中，每个几何体的有向包围盒会被投影到场景协方差坐标系的三个主轴 <span class="math">\(\hat{u}_j\)</span> 上。对于快速运动的几何体，首先将其沿 <span class="math">\(\hat{u}_j\)</span> 的静态半投影按旋转扫掠半径 <span class="math">\(\|\Delta \omega\| \, r_{\text{bound}}\)</span> 扩大，并与其包围球半径 <span class="math">\(r_{\text{bound}}\)</span> 取交集（因为绕几何体中心的旋转不可能使任何点移出 <span class="math">\(r_{\text{bound}}\)</span>）。然后，所得区间 <span class="math">\([\text{lo}_j, \text{hi}_j]\)</span> 按线位移投影 <span class="math">\(\Delta x \cdot \hat{u}_j\)</span> 沿运动方向扩展：</p>
+<div class="math-wrapper docutils container">
+<div class="math">
+\[\big[\text{lo}_j + \min(0, \Delta x \cdot \hat{u}_j) - \text{margin},\;
+     \text{hi}_j + \max(0, \Delta x \cdot \hat{u}_j) + \text{margin}\big]
+
+\]</div>
+</div>
+<p>由于每个刚体的包围体层次结构（<code class="docutils literal notranslate"><span class="pre">mjModel.bvh_aabb</span></code>）是在编译时于刚体坐标系中静态预计算的，因此对于包含快速运动几何体的刚体对，会跳过中间相位的 BVH 树遍历，以免被扫掠的几何体对被未扩大的内部树节点剔除。</p>
+</section>
+</section>
+<section id="conservative-advancement">
+<span id="spadvancement"></span><h2>保守推进<a class="headerlink" href="speculative.html#conservative-advancement" title="Link to this heading">#</a></h2>
+<p>计算撞击时间有多种方法（概览请参阅 Erin Catto 的 <a class="reference external" href="https://box2d.org/files/ErinCatto_ContinuousCollision_GDC2013.pdf">GDC 2013 演讲</a>）。在 MuJoCo 中，当离散窄相位碰撞检测未发现活动的表面接触（<code class="docutils literal notranslate"><span class="pre">dist</span> <span class="pre">&lt;</span> <span class="pre">margin</span></code>），且该几何体对中至少有一个几何体超过快速扫掠阈值时，我们使用单边的<em>有向保守推进</em>算法来求撞击时间 <span class="math">\(t \in (0, 1)\)</span>。</p>
+<style>
+  .ca-widget {
+    border: 1px solid var(--color-background-border, #e2e8f0);
+    border-radius: 10px;
+    background: var(--color-background-secondary, #f8fafc);
+    padding: 12px 14px;
+    margin: 1em 0;
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+  .ca-scenes {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin-bottom: 8px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--color-background-border, #e2e8f0);
+  }
+  .ca-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    margin-bottom: 10px;
+  }
+  .ca-btn {
+    border: 1px solid var(--color-background-border, #cbd5e1);
+    background: var(--color-background-primary, #ffffff);
+    color: var(--color-foreground-primary, #1e293b);
+    border-radius: 6px;
+    padding: 4px 10px;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    font-family: inherit;
+  }
+  .ca-btn:hover {
+    border-color: #3b82f6;
+    color: #2563eb;
+  }
+  .ca-btn.ca-active {
+    background: #2563eb;
+    color: #ffffff;
+    border-color: #2563eb;
+  }
+  .ca-svg-wrap {
+    background: var(--color-background-primary, #ffffff);
+    border: 1px solid var(--color-background-border, #e2e8f0);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .ca-svg-wrap svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .ca-caption {
+    margin: 10px 0 0 0;
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--color-foreground-primary, #334155);
+  }
+  /* Theme-aware SVG classes */
+  .ca-widget .ca-txt { fill: #334155; }
+  .ca-widget .ca-muted { fill: #64748b; }
+  .ca-widget .ca-g1-fill { fill: #dbeafe; fill-opacity: 0.75; stroke: #2563eb; }
+  .ca-widget .ca-g2-fill { fill: #ede9fe; fill-opacity: 0.75; stroke: #7c3aed; }
+  .ca-widget .ca-sphere1 { fill: none; stroke: #60a5fa; stroke-opacity: 0.45; }
+  .ca-widget .ca-sphere2 { fill: none; stroke: #a78bfa; stroke-opacity: 0.45; }
+  .ca-widget .ca-path1 { stroke: #93c5fd; stroke-opacity: 0.6; }
+  .ca-widget .ca-path2 { stroke: #c4b5fd; stroke-opacity: 0.6; }
+  .ca-widget .ca-plane { stroke: #10b981; stroke-opacity: 0.75; }
+
+  body[data-theme="dark"] .ca-widget .ca-txt { fill: #e2e8f0; }
+  body[data-theme="dark"] .ca-widget .ca-muted { fill: #94a3b8; }
+  body[data-theme="dark"] .ca-widget .ca-g1-fill { fill: #1e3a8a; fill-opacity: 0.65; stroke: #60a5fa; }
+  body[data-theme="dark"] .ca-widget .ca-g2-fill { fill: #4c1d95; fill-opacity: 0.65; stroke: #a78bfa; }
+  body[data-theme="dark"] .ca-widget .ca-sphere1 { stroke: #60a5fa; stroke-opacity: 0.35; }
+  body[data-theme="dark"] .ca-widget .ca-sphere2 { stroke: #a78bfa; stroke-opacity: 0.35; }
+  body[data-theme="dark"] .ca-widget .ca-path1 { stroke: #3b82f6; stroke-opacity: 0.4; }
+  body[data-theme="dark"] .ca-widget .ca-path2 { stroke: #8b5cf6; stroke-opacity: 0.4; }
+  body[data-theme="dark"] .ca-widget .ca-plane { stroke: #34d399; stroke-opacity: 0.75; }
+  @media (prefers-color-scheme: dark) {
+    body[data-theme="auto"] .ca-widget .ca-txt { fill: #e2e8f0; }
+    body[data-theme="auto"] .ca-widget .ca-muted { fill: #94a3b8; }
+    body[data-theme="auto"] .ca-widget .ca-g1-fill { fill: #1e3a8a; fill-opacity: 0.65; stroke: #60a5fa; }
+    body[data-theme="auto"] .ca-widget .ca-g2-fill { fill: #4c1d95; fill-opacity: 0.65; stroke: #a78bfa; }
+    body[data-theme="auto"] .ca-widget .ca-sphere1 { stroke: #60a5fa; stroke-opacity: 0.35; }
+    body[data-theme="auto"] .ca-widget .ca-sphere2 { stroke: #a78bfa; stroke-opacity: 0.35; }
+    body[data-theme="auto"] .ca-widget .ca-path1 { stroke: #3b82f6; stroke-opacity: 0.4; }
+    body[data-theme="auto"] .ca-widget .ca-path2 { stroke: #8b5cf6; stroke-opacity: 0.4; }
+    body[data-theme="auto"] .ca-widget .ca-plane { stroke: #34d399; stroke-opacity: 0.75; }
+  }
+</style>
+<div class="ca-widget" id="mj-ca-widget">
+<div class="ca-scenes">
+<button class="ca-btn ca-scene-btn ca-active" data-scene="0" type="button">基础：球体与盒体（Δω = 0）</button>
+<button class="ca-btn ca-scene-btn" data-scene="1" type="button">复杂：两个旋转的盒体（Δω ≠ 0）</button>
+</div>
+<div class="ca-controls" id="ca-step-btn-container"></div>
+<div class="ca-svg-wrap">
+<svg viewbox="0 0 660 255" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<marker id="ca-arr-b" markerheight="5" markerwidth="5" orient="auto" refx="8" refy="5" viewbox="0 0 10 10">
+<path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#3b82f6"></path>
+</marker>
+<marker id="ca-arr-p" markerheight="5" markerwidth="5" orient="auto" refx="8" refy="5" viewbox="0 0 10 10">
+<path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#8b5cf6"></path>
+</marker>
+<marker id="ca-arr-g" markerheight="5" markerwidth="5" orient="auto" refx="8" refy="5" viewbox="0 0 10 10">
+<path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#10b981"></path>
+</marker>
+</defs>
+<!-- Dynamic layer populated by script -->
+<g id="ca-layer-Main"></g>
+</svg>
+</div>
+<p class="ca-caption" id="ca-status-text"></p>
+</div>
+<script>// Copyright 2026 DeepMind Technologies Limited
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+(function() {
+  const cBlue = (s) => `<span style="color:#3b82f6;font-weight:600;">${s}</span>`;
+  const cPurple = (s) => `<span style="color:#8b5cf6;font-weight:600;">${s}</span>`;
+  const cGreen = (s) => `<span style="color:#10b981;font-weight:600;">${s}</span>`;
+  const cAmber = (s) => `<span style="color:#d97706;font-weight:600;">${s}</span>`;
+
+  function rot(x, y, th) {
+    const c = Math.cos(th), s = Math.sin(th);
+    return [c * x - s * y, s * x + c * y];
+  }
+  function boxVerts(cx, cy, hx, hy, th) {
+    return [[-hx, -hy], [hx, -hy], [hx, hy], [-hx, hy]].map(([x, y]) => {
+      const [rx, ry] = rot(x, y, th);
+      return [cx + rx, cy + ry];
+    });
+  }
+  function ptSegClosest(px, py, ax, ay, bx, by) {
+    const abx = bx - ax, aby = by - ay;
+    const t = Math.max(0, Math.min(1, ((px - ax) * abx + (py - ay) * aby) / (abx * abx + aby * aby)));
+    const qx = ax + t * abx, qy = ay + t * aby;
+    return { d: Math.hypot(px - qx, py - qy), q: [qx, qy] };
+  }
+  function polyClosest(v1, v2) {
+    let best = { d: 1e9, p1: [0, 0], p2: [0, 0] };
+    for (const p1 of v1) {
+      for (let i = 0; i < 4; i++) {
+        const a = v2[i], b = v2[(i + 1) % 4];
+        const res = ptSegClosest(p1[0], p1[1], a[0], a[1], b[0], b[1]);
+        if (res.d < best.d) best = { d: res.d, p1: p1, p2: res.q };
+      }
+    }
+    for (const p2 of v2) {
+      for (let i = 0; i < 4; i++) {
+        const a = v1[i], b = v1[(i + 1) % 4];
+        const res = ptSegClosest(p2[0], p2[1], a[0], a[1], b[0], b[1]);
+        if (res.d < best.d) best = { d: res.d, p1: res.q, p2: p2 };
+      }
+    }
+    const nx = (best.p2[0] - best.p1[0]) / best.d;
+    const ny = (best.p2[1] - best.p1[1]) / best.d;
+    return { ...best, n: [nx, ny] };
+  }
+  function ptsStr(verts) {
+    return verts.map(p => `${p[0].toFixed(1)},${p[1].toFixed(1)}`).join(' ');
+  }
+  function arcPath(cx, cy, radius, a1, a2, ccw) {
+    const x1 = cx + radius * Math.cos(a1), y1 = cy + radius * Math.sin(a1);
+    const x2 = cx + radius * Math.cos(a2), y2 = cy + radius * Math.sin(a2);
+    const sweep = ccw ? 0 : 1;
+    return `M ${x1.toFixed(1)} ${y1.toFixed(1)} A ${radius} ${radius} 0 0 ${sweep} ${x2.toFixed(1)} ${y2.toFixed(1)}`;
+  }
+
+  // Scene 0: Basic example (Sphere gliding across a box corner onto its top face, dw = 0)
+  function buildBasicScene() {
+    const c0 = [135, 68], dx = [380, 118], r = 32;
+    const box = { xmin: 230, xmax: 520, ymin: 162, ymax: 226 };
+    const d_target = 3.0;
+    const steps = [];
+    let t = 0;
+    for (let k = 0; k <= 2; k++) {
+      const c1 = [c0[0] + t * dx[0], c0[1] + t * dx[1]];
+      const bx = Math.max(box.xmin, Math.min(box.xmax, c1[0]));
+      const by = Math.max(box.ymin, Math.min(box.ymax, c1[1]));
+      const dc = Math.hypot(bx - c1[0], by - c1[1]);
+      const n = [(bx - c1[0]) / dc, (by - c1[1]) / dc];
+      const p1 = [c1[0] + r * n[0], c1[1] + r * n[1]];
+      const p2 = [bx, by];
+      const d = dc - r;
+      const v_bound = n[0] * dx[0] + n[1] * dx[1];
+      const dt = k < 2 ? Math.max(0, (d - d_target) / v_bound) : 0;
+      steps.push({ k, t, c1, r, box, p1, p2, n, d, v_bound, dt, t_next: t + dt, c0, dx });
+      t += dt;
+    }
+    return {
+      steps,
+      renderStep(s, idx) {
+        const v1End = [s.c1[0] + s.dx[0] * 0.20, s.c1[1] + s.dx[1] * 0.20];
+        const mid = [(s.p1[0] + s.p2[0]) / 2, (s.p1[1] + s.p2[1]) / 2];
+        const tx = -s.n[1], ty = s.n[0];
+        const planeHalf = 85;
+        const pl1 = [s.p2[0] - tx * planeHalf, s.p2[1] - ty * planeHalf];
+        const pl2 = [s.p2[0] + tx * planeHalf, s.p2[1] + ty * planeHalf];
+        const nBase = [s.p2[0] - tx * 52, s.p2[1] - ty * 52];
+        const nEnd = [nBase[0] + s.n[0] * 24, nBase[1] + s.n[1] * 24];
+
+        const svg = `
+          <!-- Swept center trajectory t in [0, 1] -->
+          <line x1="${s.c0[0]}" y1="${s.c0[1]}" x2="${s.c0[0] + s.dx[0]}" y2="${s.c0[1] + s.dx[1]}" class="ca-path1" stroke-width="0.9" stroke-dasharray="3 3"/>
+
+          <!-- Static Box (geom 2) -->
+          <rect x="${s.box.xmin}" y="${s.box.ymin}" width="${s.box.xmax - s.box.xmin}" height="${s.box.ymax - s.box.ymin}" class="ca-g2-fill" stroke-width="1.2"/>
+          <text x="${(s.box.xmin + s.box.xmax) / 2}" y="${(s.box.ymin + s.box.ymax) / 2 + 4}" text-anchor="middle" class="ca-txt" font-size="11" font-weight="600">static box (geom 2)</text>
+
+          <!-- Moving Sphere (geom 1) -->
+          <circle cx="${s.c1[0].toFixed(1)}" cy="${s.c1[1].toFixed(1)}" r="${s.r}" class="ca-g1-fill" stroke-width="1.2"/>
+          <circle cx="${s.c1[0].toFixed(1)}" cy="${s.c1[1].toFixed(1)}" r="2.2" fill="#2563eb"/>
+          <line x1="${s.c1[0].toFixed(1)}" y1="${s.c1[1].toFixed(1)}" x2="${v1End[0].toFixed(1)}" y2="${v1End[1].toFixed(1)}" stroke="#3b82f6" stroke-width="1.15" marker-end="url(#ca-arr-b)"/>
+          <text x="${(s.c1[0] - 28).toFixed(1)}" y="${(s.c1[1] - s.r - 8).toFixed(1)}" class="ca-txt" font-size="11" font-weight="600">sphere (t=${s.t.toFixed(2)})</text>
+
+          <!-- SAT separating plane perpendicular to n -->
+          <line x1="${pl1[0].toFixed(1)}" y1="${pl1[1].toFixed(1)}" x2="${pl2[0].toFixed(1)}" y2="${pl2[1].toFixed(1)}" class="ca-plane" stroke-width="1.0" stroke-dasharray="4 3"/>
+          <line x1="${nBase[0].toFixed(1)}" y1="${nBase[1].toFixed(1)}" x2="${nEnd[0].toFixed(1)}" y2="${nEnd[1].toFixed(1)}" stroke="#10b981" stroke-width="1.25" marker-end="url(#ca-arr-g)"/>
+          <text x="${(nEnd[0] + 4).toFixed(1)}" y="${(nEnd[1] + 4).toFixed(1)}" fill="#10b981" font-size="11" font-weight="700">n</text>
+
+          <!-- GJK closest segment dist(t) -->
+          <line x1="${s.p1[0].toFixed(1)}" y1="${s.p1[1].toFixed(1)}" x2="${s.p2[0].toFixed(1)}" y2="${s.p2[1].toFixed(1)}" stroke="#f59e0b" stroke-width="1.1" stroke-dasharray="3 2"/>
+          <circle cx="${s.p1[0].toFixed(1)}" cy="${s.p1[1].toFixed(1)}" r="2.5" fill="#2563eb"/>
+          <circle cx="${s.p2[0].toFixed(1)}" cy="${s.p2[1].toFixed(1)}" r="2.5" fill="#7c3aed"/>
+          <text x="${(mid[0] + tx * 28).toFixed(1)}" y="${(mid[1] + ty * 28).toFixed(1)}" text-anchor="middle" fill="#d97706" font-size="11" font-weight="600">dist = ${(s.d / 100).toFixed(2)}</text>
+        `;
+
+        const descriptions = [
+          `Step 0 (t = 0.000): The ${cBlue('sphere')} starts above and to the left of the ${cPurple("box's top-left corner")}, so GJK's closest witness point on the box is the corner (${cAmber(`dist = ${(s.d/100).toFixed(2)}`)}) and the ${cGreen('separating normal n')} is tilted diagonally. By the Separating Axis Theorem (SAT), the ${cGreen('dashed green plane')} perpendicular to ${cGreen('n')} through the corner separates the two geoms; projecting ${cBlue('Δx₁')} onto ${cGreen('n')} gives v_bound = ${(s.v_bound/100).toFixed(2)}, allowing the sphere to safely advance up to that tilted plane (Δt = ${s.dt.toFixed(3)}).`,
+          `Step 1 (t = ${s.t.toFixed(3)}): Advancing to the tilted plane carries the ${cBlue('sphere')} past the corner so it now sits directly above the ${cPurple('flat top face')} with minimal distance ${cAmber(`dist = ${(s.d/100).toFixed(2)}`)}. Because the closest feature on the box is now the top face, the ${cGreen('normal n')} rotates to vertical and the new ${cGreen('dashed green separating plane')} is horizontal. With Δω = 0 and a flat face, one more step Δt = ${s.dt.toFixed(3)} advances straight to target clearance.`,
+          `Step 2 — Converged at TOI (t = ${s.t.toFixed(3)}): The ${cBlue('sphere')} lands at target clearance ${cAmber(`dist = ${(s.d/100).toFixed(2)}`)} just above the ${cPurple('top face')} in 2 iterations. Even with zero angular velocity, multiple iterations are needed whenever tangential motion glides a geom past a vertex or edge onto a new feature with a different ${cGreen('separating normal n')}.`
+        ];
+        return { svg, desc: descriptions[idx] };
+      }
+    };
+  }
+
+  // Scene 1: Complex example (Two boxes with different linear and angular velocities)
+  function buildComplexScene() {
+    const hx1 = 42, hy1 = 20, r1 = Math.hypot(hx1, hy1);
+    const c1_0 = [105, 165], dx1 = [240, -45], th1_0 = -0.65, dw1 = 1.45;
+
+    const hx2 = 28, hy2 = 46, r2 = Math.hypot(hx2, hy2);
+    const c2_0 = [545, 115], dx2 = [-205, 40], th2_0 = 0.55, dw2 = -2.10;
+
+    const d_target = 8.0;
+    const steps = [];
+    let t = 0;
+    for (let k = 0; k <= 4; k++) {
+      const c1 = [c1_0[0] + t * dx1[0], c1_0[1] + t * dx1[1]];
+      const th1 = th1_0 + t * dw1;
+      const c2 = [c2_0[0] + t * dx2[0], c2_0[1] + t * dx2[1]];
+      const th2 = th2_0 + t * dw2;
+      const v1 = boxVerts(c1[0], c1[1], hx1, hy1, th1);
+      const v2 = boxVerts(c2[0], c2[1], hx2, hy2, th2);
+      const gjk = polyClosest(v1, v2);
+      const v_lin = gjk.n[0] * (dx1[0] - dx2[0]) + gjk.n[1] * (dx1[1] - dx2[1]);
+      const v_rot = Math.abs(dw1) * r1 + Math.abs(dw2) * r2;
+      const v_bound = v_lin + v_rot;
+      const dt = k < 4 ? Math.max(0, (gjk.d - d_target) / v_bound) : 0;
+      steps.push({ k, t, c1, th1, c2, th2, v1, v2, ...gjk, v_lin, v_rot, v_bound, dt, t_next: t + dt, r1, r2, dx1, dx2 });
+      t += dt;
+    }
+
+    return {
+      steps,
+      renderStep(s, idx) {
+        const v1End = [s.c1[0] + s.dx1[0] * 0.22, s.c1[1] + s.dx1[1] * 0.22];
+        const v2End = [s.c2[0] + s.dx2[0] * 0.22, s.c2[1] + s.dx2[1] * 0.22];
+        const mid = [(s.p1[0] + s.p2[0]) / 2, (s.p1[1] + s.p2[1]) / 2];
+
+        const tx = -s.n[1], ty = s.n[0];
+        const planeHalf = 78;
+        const pl1 = [mid[0] - tx * planeHalf, mid[1] - ty * planeHalf];
+        const pl2 = [mid[0] + tx * planeHalf, mid[1] + ty * planeHalf];
+
+        const nBase = [mid[0] - tx * 48, mid[1] - ty * 48];
+        const nEnd = [nBase[0] + s.n[0] * 26, nBase[1] + s.n[1] * 26];
+
+        const svg = `
+          <!-- Swept center trajectories t in [0, 1] -->
+          <line x1="105" y1="165" x2="345" y2="120" class="ca-path1" stroke-width="0.9" stroke-dasharray="3 3"/>
+          <line x1="545" y1="115" x2="340" y2="155" class="ca-path2" stroke-width="0.9" stroke-dasharray="3 3"/>
+
+          <!-- Bounding spheres r_bound,1 and r_bound,2 -->
+          <circle cx="${s.c1[0].toFixed(1)}" cy="${s.c1[1].toFixed(1)}" r="${s.r1.toFixed(1)}" class="ca-sphere1" stroke-width="0.85" stroke-dasharray="3 3"/>
+          <circle cx="${s.c2[0].toFixed(1)}" cy="${s.c2[1].toFixed(1)}" r="${s.r2.toFixed(1)}" class="ca-sphere2" stroke-width="0.85" stroke-dasharray="3 3"/>
+
+          <!-- Active Geoms -->
+          <polygon points="${ptsStr(s.v1)}" class="ca-g1-fill" stroke-width="1.2"/>
+          <polygon points="${ptsStr(s.v2)}" class="ca-g2-fill" stroke-width="1.2"/>
+
+          <!-- Centers & velocity arrows -->
+          <circle cx="${s.c1[0].toFixed(1)}" cy="${s.c1[1].toFixed(1)}" r="2.2" fill="#2563eb"/>
+          <line x1="${s.c1[0].toFixed(1)}" y1="${s.c1[1].toFixed(1)}" x2="${v1End[0].toFixed(1)}" y2="${v1End[1].toFixed(1)}" stroke="#3b82f6" stroke-width="1.15" marker-end="url(#ca-arr-b)"/>
+          <text x="${(s.c1[0] - 28).toFixed(1)}" y="${(s.c1[1] + s.r1 + 15).toFixed(1)}" class="ca-txt" font-size="11" font-weight="600">geom 1 (t=${s.t.toFixed(2)})</text>
+
+          <!-- Angular velocity arc 1 (clockwise) -->
+          <path d="${arcPath(s.c1[0], s.c1[1], s.r1 + 7, -2.3, -1.0, false)}" fill="none" stroke="#3b82f6" stroke-width="1.0" marker-end="url(#ca-arr-b)"/>
+          <text x="${(s.c1[0] - 24).toFixed(1)}" y="${(s.c1[1] - s.r1 - 11).toFixed(1)}" fill="#3b82f6" font-size="10.5" font-style="italic">Δω₁, r₁</text>
+
+          <circle cx="${s.c2[0].toFixed(1)}" cy="${s.c2[1].toFixed(1)}" r="2.2" fill="#7c3aed"/>
+          <line x1="${s.c2[0].toFixed(1)}" y1="${s.c2[1].toFixed(1)}" x2="${v2End[0].toFixed(1)}" y2="${v2End[1].toFixed(1)}" stroke="#8b5cf6" stroke-width="1.15" marker-end="url(#ca-arr-p)"/>
+          <text x="${(s.c2[0] - 28).toFixed(1)}" y="${(s.c2[1] + s.r2 + 15).toFixed(1)}" class="ca-txt" font-size="11" font-weight="600">geom 2 (t=${s.t.toFixed(2)})</text>
+
+          <!-- Angular velocity arc 2 (counter-clockwise, faster) -->
+          <path d="${arcPath(s.c2[0], s.c2[1], s.r2 + 7, -0.7, -2.1, true)}" fill="none" stroke="#8b5cf6" stroke-width="1.0" marker-end="url(#ca-arr-p)"/>
+          <text x="${(s.c2[0] - 18).toFixed(1)}" y="${(s.c2[1] - s.r2 - 11).toFixed(1)}" fill="#8b5cf6" font-size="10.5" font-style="italic">Δω₂, r₂</text>
+
+          <!-- Separating plane perpendicular to n (SAT) -->
+          <line x1="${pl1[0].toFixed(1)}" y1="${pl1[1].toFixed(1)}" x2="${pl2[0].toFixed(1)}" y2="${pl2[1].toFixed(1)}" class="ca-plane" stroke-width="1.0" stroke-dasharray="4 3"/>
+
+          <!-- Separating unit normal n anchored on the separating plane -->
+          <line x1="${nBase[0].toFixed(1)}" y1="${nBase[1].toFixed(1)}" x2="${nEnd[0].toFixed(1)}" y2="${nEnd[1].toFixed(1)}" stroke="#10b981" stroke-width="1.25" marker-end="url(#ca-arr-g)"/>
+          <text x="${(nEnd[0] + 4).toFixed(1)}" y="${(nEnd[1] + 3).toFixed(1)}" fill="#10b981" font-size="11" font-weight="700">n</text>
+
+          <!-- GJK closest segment dist(t) -->
+          <line x1="${s.p1[0].toFixed(1)}" y1="${s.p1[1].toFixed(1)}" x2="${s.p2[0].toFixed(1)}" y2="${s.p2[1].toFixed(1)}" stroke="#f59e0b" stroke-width="1.1" stroke-dasharray="3 2"/>
+          <circle cx="${s.p1[0].toFixed(1)}" cy="${s.p1[1].toFixed(1)}" r="2.5" fill="#2563eb"/>
+          <circle cx="${s.p2[0].toFixed(1)}" cy="${s.p2[1].toFixed(1)}" r="2.5" fill="#7c3aed"/>
+          <text x="${(mid[0] + tx * 26).toFixed(1)}" y="${(mid[1] + ty * 26).toFixed(1)}" text-anchor="middle" fill="#d97706" font-size="11" font-weight="600">dist = ${(s.d / 100).toFixed(2)}</text>
+        `;
+
+        const descriptions = [
+          `Step 0 (t = 0.000): GJK finds the closest witness points and ${cGreen('separating normal n')} with initial distance ${cAmber(`dist = ${(s.d/100).toFixed(2)}`)}. By the Separating Axis Theorem (SAT), the ${cGreen('dashed green plane')} perpendicular to ${cGreen('n')} separates ${cBlue('geom 1')} and ${cPurple('geom 2')}. Projecting the relative linear displacement onto ${cGreen('n')} (${(s.v_lin/100).toFixed(2)}) and adding both rotational sweep bounds (${(s.v_rot/100).toFixed(2)}) gives v_bound = ${(s.v_bound/100).toFixed(2)}, so both geoms can safely advance to that separating plane by Δt = (dist − dist_target) / v_bound = ${s.dt.toFixed(3)}.`,
+          `Step 1 (t = ${s.t.toFixed(3)}): Advancing both geoms linearly and rotationally by Δt = 0.539 brings them up to the previous separating plane without overlapping. Because ${cBlue('geom 1')} rotates clockwise (${cBlue('Δω₁')}) and ${cPurple('geom 2')} rotates faster counter-clockwise (${cPurple('Δω₂')}), their new closest points are still separated by ${cAmber(`dist = ${(s.d/100).toFixed(2)}`)} across a new ${cGreen('dashed green separating plane')} perpendicular to ${cGreen('n')}, allowing a second safe step of Δt = ${s.dt.toFixed(3)}.`,
+          `Step 2 (t = ${s.t.toFixed(3)}): At the updated poses, the rotating corners swing closer together and the ${cGreen('SAT separating plane')} tilts as ${cGreen('n')} rotates upward. GJK measures ${cAmber(`dist = ${(s.d/100).toFixed(2)}`)} and bounds the closing rate across the new separating plane by v_bound = ${(s.v_bound/100).toFixed(2)}, advancing both geoms by Δt = ${s.dt.toFixed(3)}.`,
+          `Step 3 (t = ${s.t.toFixed(3)}): As the gap narrows to ${cAmber(`dist = ${(s.d/100).toFixed(2)}`)}, the ${cGreen('dashed green separating plane')} aligns with the approaching vertex-face contact and the projected closing rate drops to v_bound = ${(s.v_bound/100).toFixed(2)}, giving a refinement step of Δt = ${s.dt.toFixed(3)}.`,
+          `Step 4 — Converged at TOI (t = ${s.t.toFixed(3)}): Minimal distance ${cAmber(`dist = ${(s.d/100).toFixed(2)}`)} reaches the target clearance dist_target just above margin and the search terminates. Keeping this small positive clearance guarantees that a valid ${cGreen('separating plane')} still exists at TOI, so GJK directly returns well-defined witness points and ${cGreen('contact normal n')} without invoking EPA.`
+        ];
+        return { svg, desc: descriptions[idx] };
+      }
+    };
+  }
+
+  const scenes = [buildBasicScene(), buildComplexScene()];
+  let curScene = 0;
+  let curStep = 0;
+
+  const gMain = document.getElementById('ca-layer-Main');
+  const statusEl = document.getElementById('ca-status-text');
+  const stepBtnContainer = document.getElementById('ca-step-btn-container');
+
+  function rebuildStepButtons() {
+    const steps = scenes[curScene].steps;
+    stepBtnContainer.innerHTML = steps.map((s, i) => {
+      const label = i === 0 ? 'Step 0 (t=0)' : (i === steps.length - 1 ? `Step ${i} (TOI)` : `Step ${i}`);
+      return `<button type="button" class="ca-btn ca-step-btn" data-step="${i}">${label}</button>`;
+    }).join('');
+    stepBtnContainer.querySelectorAll('.ca-step-btn').forEach((btn, i) => {
+      btn.addEventListener('click', () => render(i));
+    });
+  }
+
+  function render(idx) {
+    const scene = scenes[curScene];
+    curStep = idx;
+    const s = scene.steps[idx];
+
+    document.querySelectorAll('#mj-ca-widget .ca-scene-btn').forEach((b, i) => {
+      b.classList.toggle('ca-active', i === curScene);
+    });
+    stepBtnContainer.querySelectorAll('.ca-step-btn').forEach((b, i) => {
+      b.classList.toggle('ca-active', i === idx);
+    });
+
+    const out = scene.renderStep(s, idx);
+    gMain.innerHTML = out.svg;
+    statusEl.innerHTML = out.desc;
+  }
+
+  document.querySelectorAll('#mj-ca-widget .ca-scene-btn').forEach((btn, i) => {
+    btn.addEventListener('click', () => {
+      curScene = i;
+      rebuildStepButtons();
+      render(0);
+    });
+  });
+
+  rebuildStepButtons();
+  render(0);
+})();
+</script><p>在每次迭代中，GJK 会在当前推进后的位姿下，计算两个几何体之间的最小距离 <span class="math">\(\text{dist}(t)\)</span>、最近见证点 <span class="math">\((x_1(t), x_2(t))\)</span>，以及分离单位法向量 <span class="math">\(n = (x_2(t) - x_1(t)) / \text{dist}(t)\)</span>（由几何体 1 指向几何体 2）。根据分离轴定理（SAT），在 <span class="math">\(x_1(t)\)</span> 和 <span class="math">\(x_2(t)\)</span> 处垂直于 <span class="math">\(n\)</span> 的支撑平面，沿 <span class="math">\(n\)</span> 方向界定了每一对点 <span class="math">\(p_1(t) \in \text{geom } 1\)</span> 和 <span class="math">\(p_2(t) \in \text{geom } 2\)</span>：</p>
+<div class="math-wrapper docutils container">
+<div class="math">
+\[(p_2(t) - p_1(t)) \cdot n \;\ge\; (x_2(t) - x_1(t)) \cdot n \;=\; \text{dist}(t)
+
+\]</div>
+</div>
+<p>当每个几何体以步位移 <span class="math">\((\Delta x_i, \Delta \omega_i)\)</span> 绕其中心 <span class="math">\(c_i\)</span> 平移和旋转时，几何体 <span class="math">\(i\)</span> 上的任意点 <span class="math">\(p_i\)</span> 关于 <span class="math">\(t\)</span> 的速度为 <span class="math">\(\dot{p}_i = \Delta x_i + \Delta \omega_i \times (p_i - c_i)\)</span>。由于几何体 <span class="math">\(i\)</span> 上的每个点都位于以 <span class="math">\(c_i\)</span> 为中心、半径为 <span class="math">\(r_{\text{bound},i}\)</span> 的包围球内（<span class="math">\(\|p_i - c_i\| \le r_{\text{bound},i}\)</span>），且 <span class="math">\(\|n\| = 1\)</span>，因此每个旋转项都满足 <span class="math">\(\big|n \cdot (\Delta \omega_i \times (p_i - c_i))\big| \le \|\Delta \omega_i\| \, r_{\text{bound},i}\)</span>。将相对接近速度 <span class="math">\(\dot{p}_1 - \dot{p}_2\)</span> 投影到固定轴 <span class="math">\(n\)</span> 上，即可得到几何体上任意两点穿越分离平面的接近速度上界 <span class="math">\(v_{\text{bound}}\)</span>：</p>
+<div class="math-wrapper docutils container">
+<div class="math">
+\[\begin{aligned}
+n \cdot (\dot{p}_1 - \dot{p}_2)
+&amp;= n \cdot (\Delta x_1 - \Delta x_2)
+   + n \cdot \big(\Delta \omega_1 \times (p_1 - c_1)\big)
+   - n \cdot \big(\Delta \omega_2 \times (p_2 - c_2)\big) \\
+&amp;\le n \cdot (\Delta x_1 - \Delta x_2)
+   + \|\Delta \omega_1\| \, r_{\text{bound},1}
+   + \|\Delta \omega_2\| \, r_{\text{bound},2}
+\;\equiv\; v_{\text{bound}}
+\end{aligned}
+
+\]</div>
+</div>
+<p>最坏情况下的各向同性扫掠 <span class="math">\(s_1 + s_2\)</span> 会限定所有方向上的线性运动，当几何体在擦过表面时沿切向快速运动就会停滞不前；与之不同，将 <span class="math">\(\Delta x_1 - \Delta x_2\)</span> 投影到 <span class="math">\(n\)</span> 上，会舍弃平行于分离平面的切向线性运动。</p>
+<p>如果 <span class="math">\(v_{\text{bound}} \le 0\)</span>，则几何体无法沿 <span class="math">\(n\)</span> 接近，搜索在无接触的情况下终止。否则，推进 <span class="math">\(\Delta t \ge 0\)</span> 最多可使沿 <span class="math">\(n\)</span> 的投影减小 <span class="math">\(\Delta t \, v_{\text{bound}}\)</span>，因此 <span class="math">\(t + \Delta t\)</span> 处的真实间距有如下下界：</p>
+<div class="math-wrapper docutils container">
+<div class="math">
+\[\text{dist}(t + \Delta t) \;\ge\; \min_{p_1, p_2}\,(p_2(t + \Delta t) - p_1(t + \Delta t)) \cdot n
+                          \;\ge\; \text{dist}(t) - \Delta t \, v_{\text{bound}}
+
+\]</div>
+</div>
+<p>令该下界等于略高于 <code class="docutils literal notranslate"><span class="pre">margin</span></code> 的目标间隙 <span class="math">\(\text{dist}_{\text{target}} = \text{margin} + 0.02\,(\text{dist}(0) - \text{margin})\)</span>（<span class="math">\(\text{dist}(t) - \Delta t \, v_{\text{bound}} = \text{dist}_{\text{target}}\)</span>），即可得到保证安全的最大步长：</p>
+<div class="math-wrapper docutils container">
+<div class="math">
+\[\Delta t = \frac{\text{dist}(t) - \text{dist}_{\text{target}}}{v_{\text{bound}}}, \qquad t \leftarrow t + \Delta t
+
+\]</div>
+</div>
+<p>与<em>双向推进</em>（可能冲过头进入重叠状态，并利用带符号的穿透深度查询在前后两个方向上步进）不同，这种单向推进严格从分离侧（<span class="math">\(\text{dist}(t) &gt; \text{margin}\)</span>）逼近 <span class="math">\(\text{dist}_{\text{target}}\)</span>，因此 GJK 始终能返回定义明确的见证点和分离法线，而无需调用 EPA。当启用 <a class="reference internal" href="../XMLreference.html#option-flag-multiccd"><span class="std std-ref">multiccd</span></a>（或其中一个几何体是平面）时，多边形裁剪会在推进后的碰撞位姿处提取最多四个接触点。</p>
+</section>
+<section id="line-of-sight-raycasting">
+<span id="spraycasting"></span><h2>视线射线检测<a class="headerlink" href="speculative.html#line-of-sight-raycasting" title="Link to this heading">#</a></h2>
+<p>在碰撞时刻 <span class="math">\(t\)</span> 找到的见证点 <span class="math">\(x_1(t)\)</span> 和 <span class="math">\(x_2(t)\)</span>，会从各几何体推进后的局部坐标系映射回其 <span class="math">\(t = 0\)</span> 时的世界位姿 <span class="math">\(x_1(0)\)</span> 和 <span class="math">\(x_2(0)\)</span>，并按各几何体的扫掠比例 <span class="math">\(w_i = s_i / (s_1 + s_2)\)</span> 插值，得到接触位置：</p>
+<div class="math-wrapper docutils container">
+<div class="math">
+\[x_{\text{contact}} = w_1 \, x_1(0) + w_2 \, x_2(0)
+
+\]</div>
+</div>
+<p>由于窄相独立评估每个几何体对，高速运动的几何体可能会与位于中间障碍物<em>后方</em>的第二个物体产生推测接触（例如，一个下落的盒子与它即将撞上的薄桌面下方的地板产生推测接触）。为了保证视线可达，会在 <span class="math">\(t = 0\)</span> 时的见证点 <span class="math">\(x_1(0)\)</span> 和 <span class="math">\(x_2(0)\)</span> 之间投射一条射线段，并与所有和这两个刚体都兼容的其他可碰撞几何体进行检测；如果有任何中间几何体与该线段相交，则丢弃被遮挡的推测接触。</p>
+</section>
+<section id="effective-contact-distance">
+<span id="spdistance"></span><h2>有效接触距离<a class="headerlink" href="speculative.html#effective-contact-distance" title="Link to this heading">#</a></h2>
+<p>由于推测接触是在发生几何重叠之前的 <span class="math">\(t = 0\)</span> 时刻创建的，其真实间距超过 <code class="docutils literal notranslate"><span class="pre">margin</span></code>。若将真实距离传给约束求解器，接触要么保持未激活；要么在以零穿透深度激活时，使参考加速度中的速度阻尼器</p>
+<div class="math-wrapper docutils container">
+<div class="math">
+\[\ari = -b_i (J v)_i - k_i r_i
+
+\]</div>
+</div>
+<p>立即抵消 <span class="math">\(100\%\)</span> 的接近速度，从而使刚体在 <span class="math">\(t = 0\)</span> 时被冻结在半空中。</p>
+<p>因此，碰撞检测会反解该参考加速度方程，求出有效接触距离 <span class="math">\(\text{dist} = \text{margin} - \delta\)</span>，使约束求解器在该时间步长内抵消入射法向速度 <span class="math">\(|v_n|\)</span> 的 <span class="math">\((1 - t)\)</span>，并保留剩余比例 <span class="math">\(t\)</span> 的速度，使几何体在步末到达接触表面（<span class="math">\(z_1 = z_0 + h v_1 = 0\)</span>）。</p>
+<p>在标准 Euler 积分器下，无量纲单步刚度为 <span class="math">\(k_0 = h^2 k\)</span>、阻尼为 <span class="math">\(b_0 = h b\)</span>（由 <span class="at">solref</span> 和 <span class="at">solimp</span> 导出）的接触，会产生如下单步法向速度变化</p>
+<div class="math-wrapper docutils container">
+<div class="math">
+\[h \ari = b_0 |v_n| + k_0 \frac{\delta}{h}
+
+\]</div>
+</div>
+<p>令 <span class="math">\(h \ari = (1 - t)|v_n|\)</span> 并求解有效穿透深度 <span class="math">\(\delta\)</span>，得到</p>
+<div class="math-wrapper docutils container">
+<div class="math">
+\[\delta = \frac{1 - t - b_0}{k_0} \, h |v_n|, \qquad \text{dist} = \text{margin} - \delta
+
+\]</div>
+</div>
+<p>在隐式<a class="reference internal" href="../XMLreference.html#option-integrator"><span class="std std-ref">离散</span></a>积分器下，弹簧阻尼器在步末位置处求值，并除以隐式因子 <span class="math">\(1 + b_0 + k_0\)</span>，此时分子 <span class="math">\(1 - t - b_0\)</span> 被替换为 <span class="math">\(1 - t - t(b_0 + k_0)\)</span>：</p>
+<div class="math-wrapper docutils container">
+<div class="math">
+\[\delta_{\text{discrete}} = \frac{1 - t - t(b_0 + k_0)}{k_0} \, h |v_n|
+
+\]</div>
+</div>
+<p>请注意，对于默认的临界阻尼接触（<span class="math">\(b_0 = 1\)</span>），<span class="math">\(1 - t - b_0 = -t &lt; 0\)</span>，因此 <span class="math">\(\delta &lt; 0\)</span> 且 <span class="math">\(\text{dist} &gt; \text{margin}\)</span>：弹簧项会以 <span class="math">\(t |v_n|\)</span> 的量与阻尼器相<em>反向</em>作用，使得在接近步中只消除 <span class="math">\((1 - t)|v_n|\)</span>。即使 <span class="math">\(\text{dist} \ge \text{margin}\)</span>，推测接触仍保持激活。</p>
+<section id="modeling-notes">
+<h3>建模说明<a class="headerlink" href="speculative.html#modeling-notes" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><strong>弹性恢复：</strong>标准推测接触将碰撞分在两个步中完成：第一步抵消 <span class="math">\((1 - t)|v_n|\)</span> 以落在表面上，下一步再求解表面接触。当通过直接设置负的 <span class="at">solref</span> 来建模近似弹性碰撞时（例如 <span class="math">\(b_0 \approx 2\)</span>，使阻尼器在单步内将 <span class="math">\(v_n \to -v_n\)</span> 反向，如 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/model/speculative/newton.xml">newton.xml</a> 中所示），请将刚度设为零（例如 <code class="docutils literal notranslate"><span class="pre">solref="0</span> <span class="pre">-499"</span></code>），并配合较硬的阻抗（<code class="docutils literal notranslate"><span class="pre">solimp="0.995</span> <span class="pre">0.995</span> <span class="pre">0.001"</span></code>），以免推测位置弹簧项在接近步中抵消弹性阻尼器的作用（注意，零刚度无法为静止接触提供静态位置弹簧）。</p></li>
+<li><p><strong>单遍预步速度：</strong>由于推测扫掠使用步前速度（<code class="docutils literal notranslate"><span class="pre">mjData.qvel</span></code>），被高速邻体撞击的静止中间刚体只有在求解器运行之后才会获得其碰撞后的速度。在多刚体冲击链（如牛顿摆）中，请在相邻刚体之间保留较小间隙，或选择一个时间步长，使单步位移不会一次跨越两个间隙。</p></li>
+</ul>
+</section>
+</section>
+</section>
+<p class="i18n-notice" style="margin:2.5rem 0 1rem;padding:.5rem .8rem;border-left:3px solid var(--color-brand-primary,#0a4bff);font-size:.85rem;opacity:.8">本页为 MuJoCo 官方文档的非官方中文翻译，内容以<a href="https://mujoco.readthedocs.io/en/stable/computation/speculative.html" rel="noopener" target="_blank">官方原文</a>为准。 原文 © DeepMind Technologies Limited，依 <a href="https://www.apache.org/licenses/LICENSE-2.0" rel="noopener" target="_blank">Apache License 2.0</a> 发布；本页为翻译修改后的版本。</p></article>
+</div>
+<footer>
+<div class="related-pages">
+<a class="next-page" href="../modeling.html">
+<div class="page-info">
+<div class="context">
+<span>Next</span>
+</div>
+<div class="title">Modeling</div>
+</div>
+<svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+</a>
+<a class="prev-page" href="fluid.html">
+<svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+<div class="page-info">
+<div class="context">
+<span>Previous</span>
+</div>
+<div class="title">Fluid forces</div>
+</div>
+</a>
+</div>
+<div class="bottom-of-page">
+<div class="left-details">
+<div class="copyright">
+                Copyright © DeepMind Technologies Limited
+            </div>
+            Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a class="muted-link" href="https://pradyunsg.me">@pradyunsg</a>'s
+            
+            <a href="https://github.com/pradyunsg/furo">Furo</a>
+</div>
+<div class="right-details">
+</div>
+</div>
+</footer>
+</div>
+<aside class="toc-drawer">
+<div class="toc-sticky toc-scroll">
+<div class="toc-title-container">
+<span class="toc-title">
+            On this page
+          </span>
+</div>
+<div class="toc-tree-container">
+<div class="toc-tree">
+<ul>
+<li><a class="reference internal" href="speculative.html#">推测接触</a><ul>
+<li><a class="reference internal" href="speculative.html#broadphase-and-sphere-filtering">宽相与球体过滤</a><ul>
+<li><a class="reference internal" href="speculative.html#swept-bounding-sphere-filter">扫掠包围球过滤</a></li>
+<li><a class="reference internal" href="speculative.html#swept-broadphase-aabbs">扫掠宽相 AABB</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="speculative.html#conservative-advancement">保守推进</a></li>
+<li><a class="reference internal" href="speculative.html#line-of-sight-raycasting">视线射线检测</a></li>
+<li><a class="reference internal" href="speculative.html#effective-contact-distance">有效接触距离</a><ul>
+<li><a class="reference internal" href="speculative.html#modeling-notes">建模说明</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</div><script src="../_static/documentation_options.js@v=5929fcd5"></script>
+<script src="../_static/doctools.js@v=fd6eb6e6"></script>
+<script src="../_static/sphinx_highlight.js@v=6ffebe34"></script>
+<script src="../_static/scripts/furo.js@v=46bd48cc"></script>
+<script src="../_static/clipboard.min.js@v=a7894cd8"></script>
+<script src="../_static/copybutton.js@v=f281be69"></script>
+<script src="../_static/katex.min.js@v=5cc8ed51"></script>
+<script src="../_static/auto-render.min.js@v=af98beb9"></script>
+<script src="../_static/katex_autorenderer.js@v=ae454eff"></script>
+<script src="../_static/design-tabs.js@v=f930bc37"></script>
+<script src="../_static/linenumbers.js@v=70458f8d"></script>
+<script src="../_static/onthispage_mjwarp.js@v=7109a5a0"></script>
+
+<div id="i18n-fab" style="position:fixed;right:16px;bottom:16px;z-index:9999;font:14px/1.4 sans-serif">
+<div id="i18n-menu" role="menu" hidden style="position:absolute;min-width:150px;padding:4px;border-radius:8px;
+ background:var(--color-background-primary,var(--pst-color-surface,#fff));color:var(--color-foreground-primary,var(--pst-color-text-base,#222));
+ box-shadow:0 4px 16px rgba(0,0,0,.25);border:1px solid var(--color-background-border,var(--pst-color-border,#ddd))">
+<a id="i18n-toggle" role="menuitem" href="#" style="display:block;padding:6px 10px;border-radius:6px;color:inherit;text-decoration:none">切换到英文</a>
+<a id="i18n-src" role="menuitem" href="https://mujoco.readthedocs.io/en/stable/computation/speculative.html" target="_blank" rel="noopener" style="display:block;padding:6px 10px;border-radius:6px;color:inherit;text-decoration:none">查看官方原文</a></div>
+<button id="i18n-fab-btn" type="button" title="语言 / 官方原文（可拖动）" aria-haspopup="menu" aria-expanded="false"
+ style="width:44px;height:44px;border-radius:50%;border:none;background:var(--color-brand-primary,#0a4bff);color:#fff;font-weight:600;
+ box-shadow:0 2px 8px rgba(0,0,0,.3);cursor:grab;touch-action:none;user-select:none;opacity:.85">中</button>
+</div>
+<style>#i18n-menu a:hover{background:var(--color-background-hover,rgba(128,128,128,.15))} #i18n-fab-btn:hover{opacity:1}</style><script>(function(){
+var fab=document.getElementById("i18n-fab"), btn=document.getElementById("i18n-fab-btn"),
+    menu=document.getElementById("i18n-menu"), STORE="i18n-fab-pos", M=8;
+if(!fab||!btn) return;
+function clamp(v,lo,hi){return Math.max(lo,Math.min(hi,v));}
+function place(x,y){  /* x,y 为左上角像素，限制在视口内 */
+  var w=fab.offsetWidth, h=fab.offsetHeight;
+  x=clamp(x,M,window.innerWidth-w-M); y=clamp(y,M,window.innerHeight-h-M);
+  fab.style.left=x+"px"; fab.style.top=y+"px"; fab.style.right="auto"; fab.style.bottom="auto";
+}
+function save(){try{var r=fab.getBoundingClientRect();
+  localStorage.setItem(STORE,JSON.stringify({xr:r.left/Math.max(1,window.innerWidth-r.width),
+                                             yr:r.top/Math.max(1,window.innerHeight-r.height)}));}catch(e){}}
+function restore(){try{var p=JSON.parse(localStorage.getItem(STORE)||"null");
+  if(p) place(p.xr*(window.innerWidth-fab.offsetWidth), p.yr*(window.innerHeight-fab.offsetHeight));}catch(e){}}
+restore();
+window.addEventListener("resize",function(){if(fab.style.left){var r=fab.getBoundingClientRect(); place(r.left,r.top);}});
+/* 拖动：移动超过 5px 才算拖动，否则算点击 */
+var sx,sy,ox,oy,dragging=false,pressed=false,suppress=false;
+btn.addEventListener("pointerdown",function(e){if(e.button!==0)return; pressed=true; dragging=false;
+  var r=fab.getBoundingClientRect(); sx=e.clientX; sy=e.clientY; ox=r.left; oy=r.top; btn.setPointerCapture(e.pointerId);});
+btn.addEventListener("pointermove",function(e){if(!pressed)return;
+  var dx=e.clientX-sx, dy=e.clientY-sy;
+  if(!dragging&&Math.abs(dx)+Math.abs(dy)>5){dragging=true; close(); btn.style.cursor="grabbing";}
+  if(dragging) place(ox+dx,oy+dy);});
+btn.addEventListener("pointerup",function(){if(!pressed)return; pressed=false; btn.style.cursor="grab";
+  if(dragging){suppress=true; save();}});
+/* 菜单：朝有空间的方向展开 */
+function open(){var r=btn.getBoundingClientRect(); menu.hidden=false; btn.setAttribute("aria-expanded","true");
+  var up=r.top>window.innerHeight/2, right=r.left>window.innerWidth/2;
+  menu.style.top=up?"auto":"52px"; menu.style.bottom=up?"52px":"auto";
+  menu.style.left=right?"auto":"0"; menu.style.right=right?"0":"auto";}
+function close(){menu.hidden=true; btn.setAttribute("aria-expanded","false");}
+btn.addEventListener("click",function(){if(suppress){suppress=false;return;} menu.hidden?open():close();});
+document.addEventListener("click",function(e){if(!fab.contains(e.target))close();});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")close();});
+})();</script><script>(function(){
+var OFF=90, KEY="_pos", link=document.getElementById("i18n-toggle");
+if(!link) return;
+function target(){
+  /* 当前屏幕顶部所在的锚点：小节 / API 条目 / 标签。中英文页面锚点一致 */
+  var els=document.querySelectorAll("article section[id],article dt[id],article span[id]") /* ADAPTER: 正文锚点选择器 */, best=null, ratio=0;
+  for(var i=0;i<els.length;i++){var r=els[i].getBoundingClientRect(); if(r.top<=OFF){best=els[i];}}
+  if(best){var r=best.getBoundingClientRect(); ratio=r.height>0?Math.min(1,Math.max(0,(OFF-r.top)/r.height)):0;}
+  var q=new URLSearchParams(location.search); q.delete(KEY);
+  if(best) q.set(KEY, ratio.toFixed(3));
+  var qs=q.toString();
+  return location.pathname.replace("/zh/","/en/")+(qs?"?"+qs:"")+(best?"#"+encodeURIComponent(best.id):"");
+}
+link.href=location.pathname.replace("/zh/","/en/");
+link.addEventListener("mousedown",function(){link.href=target();});
+link.addEventListener("click",function(){link.href=target();});
+/* 从另一种语言切过来：定位到同一锚点，再按比例滚到节内相同位置 */
+var q=new URLSearchParams(location.search), pos=parseFloat(q.get(KEY));
+if(!isNaN(pos)&&location.hash){
+  var go=function(){var el=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if(el){var r=el.getBoundingClientRect(); window.scrollTo(0, window.scrollY+r.top+pos*r.height-OFF+1);}};
+  window.addEventListener("load",function(){go(); setTimeout(go,300);});
+  q.delete(KEY); var qs=q.toString();
+  history.replaceState(null,"",location.pathname+(qs?"?"+qs:"")+location.hash);
+}
+})();</script></body>
+</html>

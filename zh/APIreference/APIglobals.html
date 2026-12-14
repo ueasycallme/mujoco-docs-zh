@@ -7,17 +7,18 @@
 <link href="../_static/favicons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="../_static/favicons/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180" type="image/png"/>
 <link href="../_static/favicons/favicon-180x180.png" rel="icon" sizes="180x180" type="image/png"/>
-<link href="../_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="../genindex.html" rel="index" title="Index"/><link href="../search.html" rel="search" title="Search"/><link href="../python.html" rel="next" title="Python"/><link href="APIfunctions.html" rel="prev" title="Functions"/>
-<!-- Generated with Sphinx 7.4.7 and Furo 2024.08.06 -->
+<link href="../_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="../genindex.html" rel="index" title="Index"/><link href="../search.html" rel="search" title="Search"/><link href="../studio/index.html" rel="next" title="MuJoCo Studio"/><link href="APIfunctions.html" rel="prev" title="Functions"/>
+<link as="image" href="../_static/banner.svg" rel="prefetch"/>
+<!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
 <title>Globals - MuJoCo Documentation</title>
 <link href="../_static/pygments.css@v=b86133f3.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/styles/furo.css@v=354aac6f.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo.css@v=7bdb33bb.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/copybutton.css@v=76b2166b.css" rel="stylesheet" type="text/css"/>
-<link href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/katex-math.css@v=91adb8b6.css" rel="stylesheet" type="text/css"/>
+<link href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/katex-math.css@v=05624691.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/sphinx-design.min.css@v=95c83b7e.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/styles/furo-extensions.css@v=302659d7.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/theme_overrides.css@v=9b8f763b.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo-extensions.css@v=8dab3a3b.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/theme_overrides.css@v=8d83ad8c.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/theme_overrides_mjwarp.css@v=e08d3b36.css" rel="stylesheet" type="text/css"/>
 <style>
   body {
@@ -182,24 +183,33 @@
 </svg>
 </symbol>
 </svg>
-<input class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
-<input class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
-<label class="overlay sidebar-overlay" for="__navigation"><div class="visually-hidden">隐藏导航侧边栏</div></label>
-<label class="overlay toc-overlay" for="__toc"><div class="visually-hidden">隐藏目录侧边栏</div></label>
+<input aria-label="Toggle site navigation sidebar" class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
+<input aria-label="Toggle table of contents sidebar" class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
 <a class="skip-to-content muted-link" href="APIglobals.html#furo-main-content">Skip to content</a>
 <div class="page">
 <header class="mobile-header">
 <div class="header-left">
-<label class="nav-overlay-icon" for="__navigation"><div class="visually-hidden">切换站点导航侧边栏</div> <i class="icon"><svg><use href="#svg-menu"></use></svg></i></label>
+<label class="nav-overlay-icon" for="__navigation">
+<span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+</label>
 </div>
 <div class="header-center">
 <a href="../index.html"><div class="brand">MuJoCo Documentation</div></a>
 </div>
 <div class="header-right">
 <div class="theme-toggle-container theme-toggle-header">
-<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
+<svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+<svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+<svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+<svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+</button>
 </div>
-<label class="toc-overlay-icon toc-header-icon" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+<label class="toc-overlay-icon toc-header-icon" for="__toc">
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+</label>
 </div>
 </header>
 <aside class="sidebar-drawer">
@@ -217,38 +227,50 @@
 <div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
 <ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="../overview.html">概览</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../computation/index.html">计算</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">切换“计算”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../computation/index.html">计算</a><input aria-label="Toggle navigation of Computation" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../computation/fluid.html">流体力</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../computation/speculative.html">推测接触</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../modeling.html">建模</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../XMLreference.html">XML 参考</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../programming/index.html">编程</a><input class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><div class="visually-hidden">切换“编程”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../programming/index.html">编程</a><input aria-label="Toggle navigation of Programming" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../programming/simulation.html">仿真</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../programming/visualization.html">可视化</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../programming/rendering.html">渲染</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../programming/ui.html">用户界面</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../programming/modeledit.html">模型编辑</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../programming/samples.html">代码示例</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../programming/extension.html">扩展</a></li>
 </ul>
 </li>
-<li class="toctree-l1 current has-children"><a class="reference internal" href="index.html">API 参考</a><input checked="" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">切换“API 参考”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul class="current">
+<li class="toctree-l1 current has-children"><a class="reference internal" href="index.html">API 参考</a><input aria-label="Toggle navigation of API Reference" checked="" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
 <li class="toctree-l2"><a class="reference internal" href="APItypes.html">类型</a></li>
 <li class="toctree-l2"><a class="reference internal" href="APIfunctions.html">函数</a></li>
 <li class="toctree-l2 current current-page"><a class="current reference internal" href="APIglobals.html#">全局变量</a></li>
 </ul>
 </li>
+</ul>
+<ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../studio/index.html">Studio</a><input aria-label="Toggle navigation of Studio" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../studio/web_viewers.html">Web 查看器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/native_viewers.html">原生查看器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/architecture.html">架构</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/python_plugins.html">Python 插件</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/cpp.html">C++</a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="../python.html">Python</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../mjx.html">MuJoCo XLA</a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">切换“MuJoCo XLA”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjx.html">MuJoCo XLA</a><input aria-label="Toggle navigation of MuJoCo XLA" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../mjx_api.html">API</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../mjwarp/index.html">MuJoCo Warp</a><input class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><div class="visually-hidden">切换“MuJoCo Warp”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjwarp/index.html">MuJoCo Warp</a><input aria-label="Toggle navigation of MuJoCo Warp" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../mjwarp/api.html">API</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../unity.html">Unity 插件</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../OpenUSD/index.html">OpenUSD</a><input class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><div class="visually-hidden">切换“OpenUSD”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../OpenUSD/index.html">OpenUSD</a><input aria-label="Toggle navigation of OpenUSD" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/building.html">构建</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcPhysics.html">mjcPhysics</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcf_file_format_plugin.html">文件格式插件</a></li>
@@ -256,12 +278,16 @@
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/exporting.html">导出</a></li>
 </ul>
 </li>
+</ul>
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="../models.html">模型库</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../changelog.html">更新日志</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">链接</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/google-deepmind/mujoco">GitHub</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://mujoco.org">mujoco.org</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://playground.mujoco.org">MuJoCo Playground</a></li>
 </ul>
 </div>
 </div>
@@ -278,16 +304,17 @@
 <span>Back to top</span>
 </a>
 <div class="content-icon-container">
-<div class="view-this-page">
-<a class="muted-link" href="https://mujoco.readthedocs.io/en/stable/_sources/APIreference/APIglobals.rst.txt" title="View this page">
-<svg><use href="#svg-eye"></use></svg>
-<span class="visually-hidden">View this page</span>
-</a>
-</div>
 <div class="theme-toggle-container theme-toggle-content">
-<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
+<svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+<svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+<svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+<svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+</button>
 </div>
-<label class="toc-overlay-icon toc-content-icon" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+<label class="toc-overlay-icon toc-content-icon" for="__toc">
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+</label>
 </div>
 <article id="furo-main-content" role="main">
 <section id="globals">
@@ -463,7 +490,8 @@
 <span class="w">  </span><span class="s">"InvDiscrete"</span><span class="p">,</span>
 <span class="w">  </span><span class="s">"Sleep"</span><span class="p">,</span>
 <span class="w">  </span><span class="s">"DiagExact"</span><span class="p">,</span>
-<span class="w">  </span><span class="s">"IPC"</span>
+<span class="w">  </span><span class="s">"IPC"</span><span class="p">,</span>
+<span class="w">  </span><span class="s">"Speculative"</span>
 <span class="p">};</span>
 </pre></div>
 </div>
@@ -589,17 +617,18 @@
 <span id="id21"></span><h3>mjRNDSTRING<a class="headerlink" href="APIglobals.html#mjrndstring" title="Link to this heading">#</a></h3>
 <p><a class="reference internal" href="APItypes.html#mjtrndflag"><span class="std std-ref">mjtRndFlag</span></a> 所定义的 OpenGL 渲染标志的说明。每个标志的三个字符串格式与上文相同，只是这里的默认值由 <a class="reference internal" href="APIfunctions.html#mjv-makescene"><span class="std std-ref">mjv_makeScene</span></a> 设置。</p>
 <div class="highlight-C notranslate"><div class="highlight"><pre><span></span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="o">*</span><span class="w"> </span><span class="n">mjRNDSTRING</span><span class="p">[</span><span class="n">mjNRNDFLAG</span><span class="p">][</span><span class="mi">3</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
-<span class="w">  </span><span class="p">{</span><span class="s">"Shadow"</span><span class="p">,</span><span class="w">      </span><span class="s">"1"</span><span class="p">,</span><span class="w"> </span><span class="s">"S"</span><span class="p">},</span>
-<span class="w">  </span><span class="p">{</span><span class="s">"Wireframe"</span><span class="p">,</span><span class="w">   </span><span class="s">"0"</span><span class="p">,</span><span class="w"> </span><span class="s">"W"</span><span class="p">},</span>
-<span class="w">  </span><span class="p">{</span><span class="s">"Reflection"</span><span class="p">,</span><span class="w">  </span><span class="s">"1"</span><span class="p">,</span><span class="w"> </span><span class="s">"R"</span><span class="p">},</span>
-<span class="w">  </span><span class="p">{</span><span class="s">"Additive"</span><span class="p">,</span><span class="w">    </span><span class="s">"0"</span><span class="p">,</span><span class="w"> </span><span class="s">"L"</span><span class="p">},</span>
-<span class="w">  </span><span class="p">{</span><span class="s">"Skybox"</span><span class="p">,</span><span class="w">      </span><span class="s">"1"</span><span class="p">,</span><span class="w"> </span><span class="s">"K"</span><span class="p">},</span>
-<span class="w">  </span><span class="p">{</span><span class="s">"Fog"</span><span class="p">,</span><span class="w">         </span><span class="s">"0"</span><span class="p">,</span><span class="w"> </span><span class="s">"G"</span><span class="p">},</span>
-<span class="w">  </span><span class="p">{</span><span class="s">"Haze"</span><span class="p">,</span><span class="w">        </span><span class="s">"1"</span><span class="p">,</span><span class="w"> </span><span class="s">"/"</span><span class="p">},</span>
-<span class="w">  </span><span class="p">{</span><span class="s">"Depth"</span><span class="p">,</span><span class="w">       </span><span class="s">"0"</span><span class="p">,</span><span class="w"> </span><span class="s">""</span><span class="p">},</span>
-<span class="w">  </span><span class="p">{</span><span class="s">"Segment"</span><span class="p">,</span><span class="w">     </span><span class="s">"0"</span><span class="p">,</span><span class="w"> </span><span class="s">","</span><span class="p">},</span>
-<span class="w">  </span><span class="p">{</span><span class="s">"Id Color"</span><span class="p">,</span><span class="w">    </span><span class="s">"0"</span><span class="p">,</span><span class="w"> </span><span class="s">""</span><span class="p">},</span>
-<span class="w">  </span><span class="p">{</span><span class="s">"Cull Face"</span><span class="p">,</span><span class="w">   </span><span class="s">"1"</span><span class="p">,</span><span class="w"> </span><span class="s">""</span><span class="p">}</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"Shadow"</span><span class="p">,</span><span class="w">          </span><span class="s">"1"</span><span class="p">,</span><span class="w"> </span><span class="s">"S"</span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"Wireframe"</span><span class="p">,</span><span class="w">       </span><span class="s">"0"</span><span class="p">,</span><span class="w"> </span><span class="s">"W"</span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"Reflection"</span><span class="p">,</span><span class="w">      </span><span class="s">"1"</span><span class="p">,</span><span class="w"> </span><span class="s">"R"</span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"Additive"</span><span class="p">,</span><span class="w">        </span><span class="s">"0"</span><span class="p">,</span><span class="w"> </span><span class="s">"L"</span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"Skybox"</span><span class="p">,</span><span class="w">          </span><span class="s">"1"</span><span class="p">,</span><span class="w"> </span><span class="s">"K"</span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"Fog"</span><span class="p">,</span><span class="w">             </span><span class="s">"0"</span><span class="p">,</span><span class="w"> </span><span class="s">"G"</span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"Haze"</span><span class="p">,</span><span class="w">            </span><span class="s">"1"</span><span class="p">,</span><span class="w"> </span><span class="s">"/"</span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"Depth"</span><span class="p">,</span><span class="w">           </span><span class="s">"0"</span><span class="p">,</span><span class="w"> </span><span class="s">""</span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"Segment"</span><span class="p">,</span><span class="w">         </span><span class="s">"0"</span><span class="p">,</span><span class="w"> </span><span class="s">","</span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"Id Color"</span><span class="p">,</span><span class="w">        </span><span class="s">"0"</span><span class="p">,</span><span class="w"> </span><span class="s">""</span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"Cull Face"</span><span class="p">,</span><span class="w">       </span><span class="s">"1"</span><span class="p">,</span><span class="w"> </span><span class="s">""</span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="s">"Post Processing"</span><span class="p">,</span><span class="w"> </span><span class="s">"1"</span><span class="p">,</span><span class="w"> </span><span class="s">""</span><span class="p">}</span>
 <span class="p">};</span>
 </pre></div>
 </div>
@@ -626,7 +655,7 @@
 </thead>
 <tbody>
 <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">mjVERSION_HEADER</span></code></p></td>
-<td><p>3014000</p></td>
+<td><p>4001000</p></td>
 <td><p>MuJoCo 头文件的版本。这是一个整数，由版本字符串“S.M.P”按公式 <code class="docutils literal notranslate"><span class="pre">(S</span> <span class="pre">*</span> <span class="pre">1e6)</span> <span class="pre">+</span> <span class="pre">(M</span> <span class="pre">*</span> <span class="pre">1e3)</span> <span class="pre">+</span> <span class="pre">P</span></code> 计算得出。例如，版本 4.2.1 表示为 4002001。API 函数 <a class="reference internal" href="APIfunctions.html#mj-version"><span class="std std-ref">mj_version</span></a> 返回含义相同的数字，但针对的是已编译的库。详情请参阅 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/VERSIONING.md">VERSIONING.md</a>。</p></td>
 </tr>
 </tbody>
@@ -712,7 +741,7 @@
 </thead>
 <tbody>
 <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">mjNEQDATA</span></code></p></td>
-<td><p>11</p></td>
+<td><p>12</p></td>
 <td><p>定义每个等式约束所用的实值参数的最大数量。决定 <code class="docutils literal notranslate"><span class="pre">mjModel.eq_data</span></code> 的大小。</p></td>
 </tr>
 <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">mjNDYN</span></code></p></td>
@@ -940,12 +969,12 @@
 </div>
 <footer>
 <div class="related-pages">
-<a class="next-page" href="../python.html">
+<a class="next-page" href="../studio/index.html">
 <div class="page-info">
 <div class="context">
 <span>Next</span>
 </div>
-<div class="title">Python</div>
+<div class="title">MuJoCo Studio</div>
 </div>
 <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
 </a>
@@ -1048,16 +1077,16 @@
 </aside>
 </div>
 </div><script src="../_static/documentation_options.js@v=5929fcd5"></script>
-<script src="../_static/doctools.js@v=9a2dae69"></script>
-<script src="../_static/sphinx_highlight.js@v=dc90522c"></script>
-<script src="../_static/scripts/furo.js@v=5fa4622c"></script>
+<script src="../_static/doctools.js@v=fd6eb6e6"></script>
+<script src="../_static/sphinx_highlight.js@v=6ffebe34"></script>
+<script src="../_static/scripts/furo.js@v=46bd48cc"></script>
 <script src="../_static/clipboard.min.js@v=a7894cd8"></script>
 <script src="../_static/copybutton.js@v=f281be69"></script>
-<script src="../_static/katex.min.js@v=1ff01101"></script>
-<script src="../_static/auto-render.min.js@v=8b9f325c"></script>
+<script src="../_static/katex.min.js@v=5cc8ed51"></script>
+<script src="../_static/auto-render.min.js@v=af98beb9"></script>
 <script src="../_static/katex_autorenderer.js@v=ae454eff"></script>
 <script src="../_static/design-tabs.js@v=f930bc37"></script>
-<script src="../_static/linenumbers.js@v=0c413467"></script>
+<script src="../_static/linenumbers.js@v=70458f8d"></script>
 <script src="../_static/onthispage_mjwarp.js@v=7109a5a0"></script>
 
 <div id="i18n-fab" style="position:fixed;right:16px;bottom:16px;z-index:9999;font:14px/1.4 sans-serif">

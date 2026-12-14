@@ -8,16 +8,17 @@
 <link href="../_static/favicons/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180" type="image/png"/>
 <link href="../_static/favicons/favicon-180x180.png" rel="icon" sizes="180x180" type="image/png"/>
 <link href="../_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="../genindex.html" rel="index" title="Index"/><link href="../search.html" rel="search" title="Search"/><link href="extension.html" rel="next" title="Extensions"/><link href="modeledit.html" rel="prev" title="Model Editing"/>
-<!-- Generated with Sphinx 7.4.7 and Furo 2024.08.06 -->
+<link as="image" href="../_static/banner.svg" rel="prefetch"/>
+<!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
 <title>代码示例 - MuJoCo 文档</title>
 <link href="../_static/pygments.css@v=b86133f3.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/styles/furo.css@v=354aac6f.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo.css@v=7bdb33bb.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/copybutton.css@v=76b2166b.css" rel="stylesheet" type="text/css"/>
-<link href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/katex-math.css@v=91adb8b6.css" rel="stylesheet" type="text/css"/>
+<link href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/katex-math.css@v=05624691.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/sphinx-design.min.css@v=95c83b7e.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/styles/furo-extensions.css@v=302659d7.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/theme_overrides.css@v=9b8f763b.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo-extensions.css@v=8dab3a3b.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/theme_overrides.css@v=8d83ad8c.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/theme_overrides_mjwarp.css@v=e08d3b36.css" rel="stylesheet" type="text/css"/>
 <style>
   body {
@@ -182,24 +183,33 @@
 </svg>
 </symbol>
 </svg>
-<input class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
-<input class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
-<label class="overlay sidebar-overlay" for="__navigation"><div class="visually-hidden">隐藏导航侧边栏</div></label>
-<label class="overlay toc-overlay" for="__toc"><div class="visually-hidden">隐藏目录侧边栏</div></label>
+<input aria-label="Toggle site navigation sidebar" class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
+<input aria-label="Toggle table of contents sidebar" class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
 <a class="skip-to-content muted-link" href="samples.html#furo-main-content">Skip to content</a>
 <div class="page">
 <header class="mobile-header">
 <div class="header-left">
-<label class="nav-overlay-icon" for="__navigation"><div class="visually-hidden">切换站点导航侧边栏</div> <i class="icon"><svg><use href="#svg-menu"></use></svg></i></label>
+<label class="nav-overlay-icon" for="__navigation">
+<span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+</label>
 </div>
 <div class="header-center">
 <a href="../index.html"><div class="brand">MuJoCo Documentation</div></a>
 </div>
 <div class="header-right">
 <div class="theme-toggle-container theme-toggle-header">
-<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
+<svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+<svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+<svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+<svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+</button>
 </div>
-<label class="toc-overlay-icon toc-header-icon" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+<label class="toc-overlay-icon toc-header-icon" for="__toc">
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+</label>
 </div>
 </header>
 <aside class="sidebar-drawer">
@@ -217,38 +227,50 @@
 <div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
 <ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="../overview.html">概览</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../computation/index.html">计算</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">切换“计算”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../computation/index.html">计算</a><input aria-label="Toggle navigation of Computation" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../computation/fluid.html">流体力</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../computation/speculative.html">推测接触</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../modeling.html">建模</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../XMLreference.html">XML 参考</a></li>
-<li class="toctree-l1 current has-children"><a class="reference internal" href="index.html">编程</a><input checked="" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><div class="visually-hidden">切换“编程”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul class="current">
+<li class="toctree-l1 current has-children"><a class="reference internal" href="index.html">编程</a><input aria-label="Toggle navigation of Programming" checked="" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
 <li class="toctree-l2"><a class="reference internal" href="simulation.html">仿真</a></li>
 <li class="toctree-l2"><a class="reference internal" href="visualization.html">可视化</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rendering.html">渲染</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ui.html">用户界面</a></li>
 <li class="toctree-l2"><a class="reference internal" href="modeledit.html">模型编辑</a></li>
 <li class="toctree-l2 current current-page"><a class="current reference internal" href="samples.html#">代码示例</a></li>
 <li class="toctree-l2"><a class="reference internal" href="extension.html">扩展</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../APIreference/index.html">API 参考</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">切换“API 参考”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../APIreference/index.html">API 参考</a><input aria-label="Toggle navigation of API Reference" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APItypes.html">类型</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APIfunctions.html">函数</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APIglobals.html">全局变量</a></li>
 </ul>
 </li>
+</ul>
+<ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../studio/index.html">Studio</a><input aria-label="Toggle navigation of Studio" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../studio/web_viewers.html">Web 查看器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/native_viewers.html">原生查看器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/architecture.html">架构</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/python_plugins.html">Python 插件</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/cpp.html">C++</a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="../python.html">Python</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../mjx.html">MuJoCo XLA</a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">切换“MuJoCo XLA”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjx.html">MuJoCo XLA</a><input aria-label="Toggle navigation of MuJoCo XLA" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../mjx_api.html">API</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../mjwarp/index.html">MuJoCo Warp</a><input class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><div class="visually-hidden">切换“MuJoCo Warp”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjwarp/index.html">MuJoCo Warp</a><input aria-label="Toggle navigation of MuJoCo Warp" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../mjwarp/api.html">API</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../unity.html">Unity 插件</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../OpenUSD/index.html">OpenUSD</a><input class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><div class="visually-hidden">切换“OpenUSD”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../OpenUSD/index.html">OpenUSD</a><input aria-label="Toggle navigation of OpenUSD" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/building.html">构建</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcPhysics.html">mjcPhysics</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcf_file_format_plugin.html">文件格式插件</a></li>
@@ -256,12 +278,16 @@
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/exporting.html">导出</a></li>
 </ul>
 </li>
+</ul>
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="../models.html">模型库</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../changelog.html">更新日志</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">链接</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/google-deepmind/mujoco">GitHub</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://mujoco.org">mujoco.org</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://playground.mujoco.org">MuJoCo Playground</a></li>
 </ul>
 </div>
 </div>
@@ -278,16 +304,17 @@
 <span>Back to top</span>
 </a>
 <div class="content-icon-container">
-<div class="view-this-page">
-<a class="muted-link" href="https://mujoco.readthedocs.io/en/stable/_sources/programming/samples.rst.txt" title="View this page">
-<svg><use href="#svg-eye"></use></svg>
-<span class="visually-hidden">View this page</span>
-</a>
-</div>
 <div class="theme-toggle-container theme-toggle-content">
-<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
+<svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+<svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+<svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+<svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+</button>
 </div>
-<label class="toc-overlay-icon toc-content-icon" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+<label class="toc-overlay-icon toc-content-icon" for="__toc">
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+</label>
 </div>
 <article id="furo-main-content" role="main">
 <section id="code-samples">
@@ -336,7 +363,7 @@
 </tr>
 <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--nenginethread=N</span></code></p></td>
 <td><p>0</p></td>
-<td><p>引擎内部线程池中的线程数</p></td>
+<td><p>引擎内部线程池中的工作线程数量</p></td>
 </tr>
 <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--solver=S</span></code></p></td>
 <td><p>Newton</p></td>
@@ -352,7 +379,7 @@
 </tr>
 <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--integrator=I</span></code></p></td>
 <td><p>Euler</p></td>
-<td><p>覆盖积分模式（Euler、RK4、Implicit、ImplicitFast）</p></td>
+<td><p>覆盖积分模式（Euler、RK4、Implicit、ImplicitFast、Discrete）</p></td>
 </tr>
 <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--iterations=N</span></code></p></td>
 <td><p>100</p></td>
@@ -370,16 +397,25 @@
 <td><p>0</p></td>
 <td><p>覆盖 noslip 求解器迭代次数上限</p></td>
 </tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--ctrl=PATH</span></code></p></td>
+<td><p>（无）</p></td>
+<td><p>从文件回放控制轨迹，而不是使用伪随机噪声</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--format=F</span></code></p></td>
+<td><p>文本</p></td>
+<td><p>输出格式（text、json）</p></td>
+</tr>
 </tbody>
 </table>
 </div>
 <p><strong>注意：</strong></p>
 <ul class="simple">
+<li><p>指定 <code class="docutils literal notranslate"><span class="pre">--ctrl=PATH</span></code> 时，控制信号从纯文本文件中读取，每个时间步长对应一行，包含 <code class="docutils literal notranslate"><span class="pre">nu</span></code> 个以空白或逗号分隔的数字（空行和 <code class="docutils literal notranslate"><span class="pre">#</span></code> 注释会被忽略），此时会绕过 <code class="docutils literal notranslate"><span class="pre">noisestd</span></code> 和 <code class="docutils literal notranslate"><span class="pre">noiserate</span></code>。如果省略 <code class="docutils literal notranslate"><span class="pre">--nstep</span></code>，则 <code class="docutils literal notranslate"><span class="pre">nstep</span></code> 默认为文件中的行数；如果 <code class="docutils literal notranslate"><span class="pre">--nstep</span></code> 超过行数，则在其余步骤中保持最后一行不变。</p></li>
 <li><p>当指定 <code class="docutils literal notranslate"><span class="pre">nthread</span> <span class="pre">&gt;</span> <span class="pre">1</span></code> 时，代码会分配单个 mjModel 和每线程独立的 mjData，并并行运行 <code class="docutils literal notranslate"><span class="pre">nthread</span></code> 个相同的仿真。这会在所有核心都处于活跃状态下测试性能，就像在并行收集样本的强化学习场景中那样。最优的 <code class="docutils literal notranslate"><span class="pre">nthread</span></code> 通常等于逻辑核心数。</p></li>
 <li><p>默认情况下，仿真从模型的参考配置出发，速度为零。但是，如果模型中存在名为“test”的关键帧，则将其用作初始状态。</p></li>
 <li><p>物理选项覆盖标志（例如 <code class="docutils literal notranslate"><span class="pre">--solver</span></code>）仅在命令行中显式指定时才会覆盖模型设置；否则，将保留 XML 文件中配置的模型选项。</p></li>
 <li><p>控制噪声参数（<code class="docutils literal notranslate"><span class="pre">noisestd</span></code> 和 <code class="docutils literal notranslate"><span class="pre">noiserate</span></code>）可防止模型稳定到静止状态；在静止状态下，由于热启动的缘故，测得的仿真速度会被人为地拉高。</p></li>
-<li><p>当指定 <code class="docutils literal notranslate"><span class="pre">nenginethread</span> <span class="pre">&gt;</span> <span class="pre">1</span></code> 时，会创建一个具有指定线程数的引擎内部线程池，以加速大型场景的仿真。请注意，虽然可以同时使用 <code class="docutils literal notranslate"><span class="pre">nthread</span></code> 和 <code class="docutils literal notranslate"><span class="pre">nenginethread</span></code>，但需要这两种不同多线程方式的场景通常是互斥的。</p></li>
+<li><p>指定 <code class="docutils literal notranslate"><span class="pre">nenginethread</span> <span class="pre">&gt;</span> <span class="pre">0</span></code> 时，会创建一个引擎内部线程池，包含指定数量的工作线程（不含调用线程），以加速大型场景的仿真。请注意，虽然可以同时使用 <code class="docutils literal notranslate"><span class="pre">nthread</span></code> 和 <code class="docutils literal notranslate"><span class="pre">nenginethread</span></code>，但需要这两种多线程的场景通常是互斥的。</p></li>
 <li><p>为了获得更可重复的性能统计数据，请在 Linux 上使用 <code class="docutils literal notranslate"><span class="pre">performance</span></code> <a class="reference external" href="https://www.kernel.org/doc/Documentation/cpu-freq/governors.txt">调节器（governor）</a>运行该工具，或在 Windows 上使用 <code class="docutils literal notranslate"><span class="pre">High</span> <span class="pre">Performance</span></code> 电源计划，以减少 CPU 频率调节带来的噪声。</p></li>
 <li><p>许多现代 CPU 同时包含“性能”核心和“能效”核心。为了获得更易于解读的性能统计数据，用户应考虑限制进程只在同一类型的核心上运行。在 Linux 上可以通过 <a class="reference external" href="https://man7.org/linux/man-pages/man1/taskset.1.html">taskset</a> 命令实现，在 Windows 上可以使用 <a class="reference external" href="https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/start">start /affinity</a> 命令（macOS 上无法通过有文档记载的 API 指定处理器亲和性）。</p></li>
 </ul>
@@ -388,7 +424,7 @@
 <span id="id2"></span><h2><a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/simulate">simulate</a><a class="headerlink" href="samples.html#sasimulate" title="Link to this heading">#</a></h2>
 <p>这个代码示例是一个功能完备的交互式模拟器。它使用跨平台的 GLFW 库打开一个 OpenGL 窗口，并在其中渲染仿真状态。它内置了帮助、仿真统计信息、性能分析器（profiler）和传感器数据曲线图。模型文件可以通过命令行参数指定，也可以在运行时通过拖放加载。该代码示例使用原生 UI 来渲染各种控件，并演示了新 UI 框架的预期用法。下面是 <code class="docutils literal notranslate"><span class="pre">simulate</span></code> 运行时的屏幕录制：</p>
 <div class="video_wrapper align-center" style="padding-bottom: 53.437500%; padding-top: 30px; position: relative; text-align: center; width: 95%">
-<iframe allowfullscreen="true" src="https://www.youtube.com/embed/P83tKA1iz2Y" style="border: 0; height: 100%; left: 0; position: absolute; top: 0; width: 100%">
+<iframe allowfullscreen="true" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/P83tKA1iz2Y" style="border: 0; height: 100%; left: 0; position: absolute; top: 0; width: 100%">
 </iframe></div><p>交互通过鼠标完成；按 <code class="docutils literal notranslate"><span class="pre">F1</span></code> 键可以打开内置帮助，其中汇总了可用的命令。简单来说，左键双击可以选中一个物体。之后按住 Ctrl 并拖动鼠标，即可对选中的物体施加力和力矩。单独拖动鼠标（不按 Ctrl）则移动相机。此外还有用于暂停仿真、重置和重新加载模型文件的键盘快捷键。后者在 XML 编辑器中编辑模型时非常有用。完整的快捷键列表见下方的 <a class="reference internal" href="samples.html#sasimulateshortcuts"><span class="std std-ref">快捷键</span></a>。</p>
 <section id="shortcuts">
 <span id="sasimulateshortcuts"></span><h3>快捷方式<a class="headerlink" href="samples.html#shortcuts" title="Link to this heading">#</a></h3>
@@ -722,7 +758,7 @@
 </section>
 <section id="sacompile">
 <span id="id3"></span><h2><a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/sample/compile.cc">compile</a><a class="headerlink" href="samples.html#sacompile" title="Link to this heading">#</a></h2>
-<p>此代码示例调用内置的解析器和编译器，实现了从 (MJCF, URDF, MJB) 格式到 (MJCF, MJB, TXT) 格式的所有可能的模型转换。保存为 MJCF 的模型使用我们格式的规范子集，如<a class="reference internal" href="../modeling.html"><span class="doc">建模</span></a>一章所述，因此 MJCF 到 MJCF 的转换通常会得到一个不同的文件。TXT 格式是模型的人类可读“路线图”，MuJoCo 无法加载它，但它在模型开发过程中可以提供很大帮助，并且与编译后的 mjModel 一一对应。另请注意，可以使用函数 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-printdata"><span class="std std-ref">mj_printData</span></a> 创建与 mjData 一一对应的文本文件，不过该代码示例并未这样做。</p>
+<p>此代码示例调用内置的解析器和编译器。它实现了从 (MJCF, URDF, MJB) 格式到 (MJCF, MJB, TXT) 格式的所有可能的模型转换。模型按照 <a class="reference internal" href="modeledit.html#mesaving"><span class="std std-ref">Model Encoding &amp; Saving</span></a> 中的描述保存为 MJCF：默认情况下，保存的是编译后得到的值，采用该格式的规范子集，因此 MJCF 到 MJCF 的转换通常会产生不同的文件；当 <a class="reference internal" href="../XMLreference.html#compiler-savecompiled"><span class="std std-ref">savecompiled</span></a> 为“false”时，则按原样写出，这会保留其写法，但不保留注释、<a class="reference internal" href="../XMLreference.html#include"><span class="std std-ref">include</span></a> 元素以及由解析器展开的元素。TXT 格式是模型的人类可读“路线图”。它无法被 MuJoCo 加载，但在模型开发期间可以提供很大帮助。它与编译后的 mjModel 一一对应。另请注意，可以使用函数 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-printdata"><span class="std std-ref">mj_printData</span></a> 创建与 mjData 一一对应的文本文件，不过该代码示例并未这样做。</p>
 <p>如果输入文件是 MJCF 或 URDF 且输出文件为空，则会执行两次编译，以衡量编译器的<a class="reference internal" href="../APIreference/APIfunctions.html#assetcache"><span class="std std-ref">资源缓存</span></a>的影响。每次编译都会打印详细的耗时明细，包括总耗时、资源处理耗时（墙钟时间），以及网格和纹理各类别的 CPU 耗时。这些计时数据通过 <a class="reference internal" href="../APIreference/APIfunctions.html#mjs-gettimer"><span class="std std-ref">mjs_getTimer</span></a> 从 <a class="reference internal" href="../APIreference/APItypes.html#mjtctimer"><span class="std std-ref">mjtCTimer</span></a> 字段中读取，在任意一次调用 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-compile"><span class="std std-ref">mj_compile</span></a> 之后都可以通过编程方式读取。</p>
 </section>
 <section id="sabasic">
@@ -730,66 +766,9 @@
 <p>此代码示例是一个最小化的交互式模拟器。模型文件必须作为命令行参数提供。它使用与平台无关的 GLFW 库打开一个 OpenGL 窗口，以 60 fps 渲染模拟状态，同时以实时速度推进模拟。按 Backspace 键可重置模拟。可以使用鼠标控制相机：左键拖动旋转，右键拖动在垂直平面内平移，Shift + 右键拖动在水平面内平移，滚动滚轮或中键拖动缩放。</p>
 <p>下方的<a class="reference internal" href="visualization.html#visualization"><span class="std std-ref">可视化</span></a>编程指南解释了可视化的工作原理。此代码示例是对该指南中各概念的最小化演示。</p>
 </section>
-<section id="sarecord">
-<span id="id5"></span><h2><a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/sample/record.cc">record</a><a class="headerlink" href="samples.html#sarecord" title="Link to this heading">#</a></h2>
-<p>此代码示例模拟给定模型的被动动力学，进行离屏渲染，读取颜色和深度像素值，并将其保存为原始数据文件，随后可使用 ffmpeg 等工具将其转换为视频文件。与 <a class="reference internal" href="samples.html#sasimulate"><span class="std std-ref">simulate.cc</span></a> 相比，这里的渲染有所简化，因为没有用户交互、可视化选项或计时；我们只是使用默认设置尽可能快地渲染。离屏缓冲区的尺寸和多重采样数在 MuJoCo 模型中通过 visual/global/{<a class="reference external" href="../XMLreference.html#visual-global-offwidth">offwidth</a>, <a class="reference external" href="../XMLreference.html#visual-global-offheight">offheight</a>} 和 visual/quality/<a class="reference external" href="../XMLreference.html#visual-quality-offsamples">offsamples</a> 属性指定，而模拟时长、渲染的帧率（通常远低于物理模拟速率）和输出文件名则通过命令行参数指定。</p>
-<div class="highlight-Shell notranslate"><div class="highlight"><pre><span></span>record<span class="w"> </span>modelfile<span class="w"> </span>duration<span class="w"> </span>fps<span class="w"> </span>rgbfile<span class="w"> </span><span class="o">[</span>adddepth<span class="o">]</span>
-</pre></div>
-</div>
-<p>命令行参数如下</p>
-<div class="table-wrapper colwidths-given docutils container">
-<table class="docutils align-left" style="width: 95%">
-<colgroup>
-<col style="width: 14.3%"/>
-<col style="width: 14.3%"/>
-<col style="width: 71.4%"/>
-</colgroup>
-<thead>
-<tr class="row-odd"><th class="head"><p>参数</p></th>
-<th class="head"><p>默认值</p></th>
-<th class="head"><p>含义</p></th>
-</tr>
-</thead>
-<tbody>
-<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">modelfile</span></code></p></td>
-<td><p>（必填）</p></td>
-<td><p>模型路径</p></td>
-</tr>
-<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">duration</span></code></p></td>
-<td><p>（必填）</p></td>
-<td><p>录制时长，单位为秒</p></td>
-</tr>
-<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">fps</span></code></p></td>
-<td><p>（必填）</p></td>
-<td><p>每秒帧数</p></td>
-</tr>
-<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">rgbfile</span></code></p></td>
-<td><p>（必填）</p></td>
-<td><p>原始录制文件的路径</p></td>
-</tr>
-<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">adddepth</span></code></p></td>
-<td><p>1</p></td>
-<td><p>在左下角叠加深度图像（0：不叠加）</p></td>
-</tr>
-</tbody>
-</table>
-</div>
-<p>例如，以每秒 60 帧创建一段 5 秒的动画：</p>
-<div class="highlight-Shell notranslate"><div class="highlight"><pre><span></span>record<span class="w"> </span>humanoid.xml<span class="w"> </span><span class="m">5</span><span class="w"> </span><span class="m">60</span><span class="w"> </span>rgb.out
-</pre></div>
-</div>
-<p>默认的 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/model/humanoid/humanoid.xml">humanoid.xml</a> 模型指定了 2560x1440 分辨率的离屏渲染。有了这些信息，我们就可以将（体积很大的）原始数据文件压缩为可播放的视频文件：</p>
-<div class="highlight-Shell notranslate"><div class="highlight"><pre><span></span>ffmpeg<span class="w"> </span>-f<span class="w"> </span>rawvideo<span class="w"> </span>-pixel_format<span class="w"> </span>rgb24<span class="w"> </span>-video_size<span class="w"> </span>2560x1440
-<span class="w">       </span>-framerate<span class="w"> </span><span class="m">60</span><span class="w"> </span>-i<span class="w"> </span>rgb.out<span class="w"> </span>-vf<span class="w"> </span><span class="s2">"vflip,format=yuv420p"</span><span class="w"> </span>video.mp4
-</pre></div>
-</div>
-<p>请注意，模型的离屏渲染分辨率与 ffmpeg 的 video_size 必须一致。</p>
-<p>此示例可以通过三种方式编译，区别在于 OpenGL 上下文的创建方式：使用带隐藏窗口的 GLFW、使用 OSMesa，或使用 EGL。后两种选项仅在 Linux 上可用，在编译 record.cc 时通过定义符号 MJ_OSMESA 或 MJ_EGL 来启用。函数 <code class="docutils literal notranslate"><span class="pre">initOpenGL</span></code> 和 <code class="docutils literal notranslate"><span class="pre">closeOpenGL</span></code> 会根据上述哪个符号被定义，以三种不同的方式创建和关闭 OpenGL 上下文。</p>
-<p>请注意，MuJoCo 的渲染代码并不依赖 OpenGL 上下文的创建方式。这正是 OpenGL 的精妙之处：它把上下文创建交给平台处理，而实际渲染则是标准化的，在所有平台上的工作方式都相同。回过头看，标准中不包含上下文创建的决定导致了大量功能重叠的技术不必要地泛滥，这些技术不仅在不同平台之间各不相同，在 Linux 这一个平台内部也是如此。如果多加几个函数（例如 OSMesa 提供的那些），本可以避免很多混乱。EGL 是 Khronos 推出的较新标准，旨在解决这一问题，并且正越来越受欢迎。但我们目前还不能假定所有用户都已安装它。</p>
-</section>
 <section id="sarender">
-<span id="id6"></span><h2><a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/sample/render.cc">render</a><a class="headerlink" href="samples.html#sarender" title="Link to this heading">#</a></h2>
-<p>此代码示例以离屏方式渲染模型配置，并将结果直接保存为 PNG 图像文件。它既支持采用基于物理的渲染（PBR）的现代 Filament 渲染后端（<a class="reference internal" href="../APIreference/APIfunctions.html#filamentrenderingapi"><span class="std std-ref">mjrf</span></a>），也支持经典的 OpenGL 渲染器（<a class="reference internal" href="../APIreference/APItypes.html#mjrcontext"><span class="std std-ref">mjrContext</span></a>）。渲染以无头方式运行，不会创建交互式窗口。</p>
+<span id="id5"></span><h2><a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/sample/render.cc">render</a><a class="headerlink" href="samples.html#sarender" title="Link to this heading">#</a></h2>
+<p>此代码示例将模型离屏渲染为单张 PNG 图像，或多帧原始 RGB24 帧流，后者可保存为 <code class="docutils literal notranslate"><span class="pre">.rgb</span></code> 文件，或直接通过管道传给 <code class="docutils literal notranslate"><span class="pre">ffmpeg</span></code> 等工具。它同时支持采用基于物理的渲染（PBR）的现代 Filament 渲染后端（<a class="reference internal" href="../APIreference/APIfunctions.html#filamentrenderingapi"><span class="std std-ref">mjrf</span></a>）和经典 OpenGL 渲染器（<a class="reference internal" href="../APIreference/APItypes.html#mjrcontext"><span class="std std-ref">mjrContext</span></a>），并以无头模式运行，不创建交互式窗口。</p>
 <div class="highlight-Shell notranslate"><div class="highlight"><pre><span></span>render<span class="w"> </span>model<span class="w"> </span><span class="o">[</span>output<span class="o">]</span><span class="w"> </span><span class="o">[</span>options<span class="o">]</span>
 </pre></div>
 </div>
@@ -814,7 +793,7 @@
 </tr>
 <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">output</span></code></p></td>
 <td><p>（默认）</p></td>
-<td><p>输出图像文件的路径（位置参数，默认值：<code class="docutils literal notranslate"><span class="pre">&lt;model&gt;.png</span></code>）</p></td>
+<td><p>输出路径（位置参数：<code class="docutils literal notranslate"><span class="pre">.png</span></code>、<code class="docutils literal notranslate"><span class="pre">.rgb</span></code>，或用 <code class="docutils literal notranslate"><span class="pre">-</span></code> 表示标准输出；默认为 <code class="docutils literal notranslate"><span class="pre">&lt;model&gt;.png</span></code>，当 <code class="docutils literal notranslate"><span class="pre">--duration</span> <span class="pre">&gt;</span> <span class="pre">0</span></code> 时为 <code class="docutils literal notranslate"><span class="pre">&lt;model&gt;.rgb</span></code>）</p></td>
 </tr>
 <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--backend=B</span></code></p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">filament</span></code></p></td>
@@ -827,6 +806,14 @@
 <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--height=N</span></code></p></td>
 <td><p>480</p></td>
 <td><p>图像高度（像素）</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--duration=T</span></code></p></td>
+<td><p>0</p></td>
+<td><p>录制时长，单位为秒（<code class="docutils literal notranslate"><span class="pre">0</span></code> 表示只渲染单帧）</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--fps=F</span></code></p></td>
+<td><p>60</p></td>
+<td><p>当 <code class="docutils literal notranslate"><span class="pre">--duration</span> <span class="pre">&gt;</span> <span class="pre">0</span></code> 时的每秒帧数</p></td>
 </tr>
 <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--camera=C</span></code></p></td>
 <td><p>（free）</p></td>
@@ -883,14 +870,21 @@
 </tbody>
 </table>
 </div>
+<p>例如，可以将 60 帧每秒、时长 5 秒的视频直接通过管道传给 <code class="docutils literal notranslate"><span class="pre">ffmpeg</span></code>，而无需将原始帧写入磁盘：</p>
+<div class="highlight-Shell notranslate"><div class="highlight"><pre><span></span>render<span class="w"> </span>humanoid.xml<span class="w"> </span>-<span class="w"> </span>--duration<span class="o">=</span><span class="m">5</span><span class="w"> </span>--fps<span class="o">=</span><span class="m">60</span><span class="w"> </span>--width<span class="o">=</span><span class="m">1280</span><span class="w"> </span>--height<span class="o">=</span><span class="m">720</span><span class="w"> </span><span class="p">|</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>ffmpeg<span class="w"> </span>-f<span class="w"> </span>rawvideo<span class="w"> </span>-pixel_format<span class="w"> </span>rgb24<span class="w"> </span>-video_size<span class="w"> </span>1280x720<span class="w"> </span>-framerate<span class="w"> </span><span class="m">60</span><span class="w"> </span><span class="se">\</span>
+<span class="w">         </span>-i<span class="w"> </span>-<span class="w"> </span>-pix_fmt<span class="w"> </span>yuv420p<span class="w"> </span>video.mp4
+</pre></div>
+</div>
 <p><strong>注意：</strong></p>
 <ul class="simple">
 <li><p>不带参数运行 <code class="docutils literal notranslate"><span class="pre">render</span></code>（或带 <code class="docutils literal notranslate"><span class="pre">--help</span></code> / <code class="docutils literal notranslate"><span class="pre">-h</span></code>）会打印帮助信息。</p></li>
-<li><p>必需的 <code class="docutils literal notranslate"><span class="pre">model</span></code> 路径和可选的 <code class="docutils literal notranslate"><span class="pre">output</span></code> 路径都是位置参数。如果省略 <code class="docutils literal notranslate"><span class="pre">output</span></code>，则输出文件名由模型文件名加上 <code class="docutils literal notranslate"><span class="pre">.png</span></code> 扩展名得到（例如 <code class="docutils literal notranslate"><span class="pre">humanoid.xml</span></code> 变为 <code class="docutils literal notranslate"><span class="pre">humanoid.png</span></code>）。</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">--backend=filament</span></code> 使用 MuJoCo 的 Filament C API 根据模型配置场景，设置光照、材质和纹理，并通过 Filament 的离屏管线进行渲染。<code class="docutils literal notranslate"><span class="pre">--backend=classic</span></code> 使用带 EGL 上下文的标准 OpenGL 离屏渲染。</p></li>
+<li><p>必需的 <code class="docutils literal notranslate"><span class="pre">model</span></code> 路径和可选的 <code class="docutils literal notranslate"><span class="pre">output</span></code> 路径都是位置参数。如果省略 <code class="docutils literal notranslate"><span class="pre">output</span></code>，输出文件名将由模型文件名派生：单帧渲染（<code class="docutils literal notranslate"><span class="pre">--duration=0</span></code>）使用 <code class="docutils literal notranslate"><span class="pre">.png</span></code>，多帧录制（<code class="docutils literal notranslate"><span class="pre">--duration</span> <span class="pre">&gt;</span> <span class="pre">0</span></code>）使用 <code class="docutils literal notranslate"><span class="pre">.rgb</span></code>。将 <code class="docutils literal notranslate"><span class="pre">-</span></code> 作为 <code class="docutils literal notranslate"><span class="pre">output</span></code> 传入时，会把原始 RGB24 帧输出到标准输出，并把状态消息发送到标准错误。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">--backend=filament</span></code> 和 <code class="docutils literal notranslate"><span class="pre">--backend=classic</span></code> 都会输出自上而下的 RGB24 帧（第 0 行位于顶部），因此 <code class="docutils literal notranslate"><span class="pre">ffmpeg</span></code> 不需要 <code class="docutils literal notranslate"><span class="pre">vflip</span></code> 滤镜。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">--backend=filament</span></code> 使用 MuJoCo 的 Filament C API 根据模型配置场景，设置光照、材质和纹理，并通过 Filament 的离屏管线进行渲染。<code class="docutils literal notranslate"><span class="pre">--backend=classic</span></code> 则使用标准的 OpenGL 离屏渲染。</p></li>
 <li><p>默认相机是注视场景中心的模型自由相机。指定 <code class="docutils literal notranslate"><span class="pre">--camera=name</span></code> 会选择模型 XML 中定义的具名相机，而整数索引 <code class="docutils literal notranslate"><span class="pre">0,</span> <span class="pre">1,</span> <span class="pre">...</span></code> 则按定义顺序选择固定相机。使用自由相机时，可以通过 <code class="docutils literal notranslate"><span class="pre">--lookat=x,y,z</span></code>、<code class="docutils literal notranslate"><span class="pre">--distance=d</span></code>、<code class="docutils literal notranslate"><span class="pre">--azimuth=a</span></code> 和 <code class="docutils literal notranslate"><span class="pre">--elevation=e</span></code> 调整其视角。</p></li>
 <li><p>如果通过 <code class="docutils literal notranslate"><span class="pre">--key</span></code> 指定了关键帧，则在计算运动学和渲染之前，模型状态会重置为该关键帧。如果未指定关键帧，而模型中存在名为 <code class="docutils literal notranslate"><span class="pre">test</span></code> 的关键帧，则默认使用该关键帧。</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">--steps=N</span></code> 会在渲染之前（在任何关键帧重置之后）将仿真推进 <code class="docutils literal notranslate"><span class="pre">N</span></code> 步，这样就可以捕获通过仿真到达的状态，而不仅限于初始姿态或关键帧姿态。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">--steps=N</span></code> 会在渲染或开始 <code class="docutils literal notranslate"><span class="pre">--duration</span></code> 录制之前（在任何关键帧重置之后）将仿真推进 <code class="docutils literal notranslate"><span class="pre">N</span></code> 步，这样就可以直接捕获通过仿真到达的某个状态或片段。</p></li>
 <li><p>可以使用 <a class="reference internal" href="../APIreference/APIglobals.html#mjvisstring"><span class="std std-ref">mjVISSTRING</span></a> 和 <a class="reference internal" href="../APIreference/APIglobals.html#mjrndstring"><span class="std std-ref">mjRNDSTRING</span></a> 中的规范化标志名称，单独切换可视化和渲染标志。</p></li>
 <li><p>可以使用 <code class="docutils literal notranslate"><span class="pre">--label=L</span></code> 启用标签，其中 <code class="docutils literal notranslate"><span class="pre">L</span></code> 是 <a class="reference internal" href="../APIreference/APIglobals.html#mjlabelstring"><span class="std std-ref">mjLABELSTRING</span></a> 中的标签类型名称（例如 <code class="docutils literal notranslate"><span class="pre">geom</span></code>、<code class="docutils literal notranslate"><span class="pre">body</span></code>、<code class="docutils literal notranslate"><span class="pre">joint</span></code>），或整数索引。</p></li>
 <li><p>可以使用 <code class="docutils literal notranslate"><span class="pre">--frame=F</span></code> 渲染坐标系，其中 <code class="docutils literal notranslate"><span class="pre">F</span></code> 是 <a class="reference internal" href="../APIreference/APIglobals.html#mjframestring"><span class="std std-ref">mjFRAMESTRING</span></a> 中的坐标系类型名称（例如 <code class="docutils literal notranslate"><span class="pre">geom</span></code>、<code class="docutils literal notranslate"><span class="pre">body</span></code>、<code class="docutils literal notranslate"><span class="pre">site</span></code>、<code class="docutils literal notranslate"><span class="pre">world</span></code>）或整数索引。</p></li>
@@ -960,7 +954,6 @@
 </li>
 <li><a class="reference internal" href="samples.html#sacompile">compile</a></li>
 <li><a class="reference internal" href="samples.html#sabasic">basic</a></li>
-<li><a class="reference internal" href="samples.html#sarecord">record</a></li>
 <li><a class="reference internal" href="samples.html#sarender">render</a></li>
 </ul>
 </li>
@@ -971,16 +964,16 @@
 </aside>
 </div>
 </div><script src="../_static/documentation_options.js@v=5929fcd5"></script>
-<script src="../_static/doctools.js@v=9a2dae69"></script>
-<script src="../_static/sphinx_highlight.js@v=dc90522c"></script>
-<script src="../_static/scripts/furo.js@v=5fa4622c"></script>
+<script src="../_static/doctools.js@v=fd6eb6e6"></script>
+<script src="../_static/sphinx_highlight.js@v=6ffebe34"></script>
+<script src="../_static/scripts/furo.js@v=46bd48cc"></script>
 <script src="../_static/clipboard.min.js@v=a7894cd8"></script>
 <script src="../_static/copybutton.js@v=f281be69"></script>
-<script src="../_static/katex.min.js@v=1ff01101"></script>
-<script src="../_static/auto-render.min.js@v=8b9f325c"></script>
+<script src="../_static/katex.min.js@v=5cc8ed51"></script>
+<script src="../_static/auto-render.min.js@v=af98beb9"></script>
 <script src="../_static/katex_autorenderer.js@v=ae454eff"></script>
 <script src="../_static/design-tabs.js@v=f930bc37"></script>
-<script src="../_static/linenumbers.js@v=0c413467"></script>
+<script src="../_static/linenumbers.js@v=70458f8d"></script>
 <script src="../_static/onthispage_mjwarp.js@v=7109a5a0"></script>
 
 <div id="i18n-fab" style="position:fixed;right:16px;bottom:16px;z-index:9999;font:14px/1.4 sans-serif">

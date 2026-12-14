@@ -8,16 +8,17 @@
 <link href="../_static/favicons/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180" type="image/png"/>
 <link href="../_static/favicons/favicon-180x180.png" rel="icon" sizes="180x180" type="image/png"/>
 <link href="../_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="../genindex.html" rel="index" title="Index"/><link href="../search.html" rel="search" title="Search"/><link href="visualization.html" rel="next" title="Visualization"/><link href="index.html" rel="prev" title="Programming"/>
-<!-- Generated with Sphinx 7.4.7 and Furo 2024.08.06 -->
+<link as="image" href="../_static/banner.svg" rel="prefetch"/>
+<!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
 <title>仿真 - MuJoCo 文档</title>
 <link href="../_static/pygments.css@v=b86133f3.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/styles/furo.css@v=354aac6f.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo.css@v=7bdb33bb.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/copybutton.css@v=76b2166b.css" rel="stylesheet" type="text/css"/>
-<link href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/katex-math.css@v=91adb8b6.css" rel="stylesheet" type="text/css"/>
+<link href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/katex-math.css@v=05624691.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/sphinx-design.min.css@v=95c83b7e.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/styles/furo-extensions.css@v=302659d7.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/theme_overrides.css@v=9b8f763b.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo-extensions.css@v=8dab3a3b.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/theme_overrides.css@v=8d83ad8c.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/theme_overrides_mjwarp.css@v=e08d3b36.css" rel="stylesheet" type="text/css"/>
 <style>
   body {
@@ -182,24 +183,33 @@
 </svg>
 </symbol>
 </svg>
-<input class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
-<input class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
-<label class="overlay sidebar-overlay" for="__navigation"><div class="visually-hidden">隐藏导航侧边栏</div></label>
-<label class="overlay toc-overlay" for="__toc"><div class="visually-hidden">隐藏目录侧边栏</div></label>
+<input aria-label="Toggle site navigation sidebar" class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
+<input aria-label="Toggle table of contents sidebar" class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
 <a class="skip-to-content muted-link" href="simulation.html#furo-main-content">Skip to content</a>
 <div class="page">
 <header class="mobile-header">
 <div class="header-left">
-<label class="nav-overlay-icon" for="__navigation"><div class="visually-hidden">切换站点导航侧边栏</div> <i class="icon"><svg><use href="#svg-menu"></use></svg></i></label>
+<label class="nav-overlay-icon" for="__navigation">
+<span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+</label>
 </div>
 <div class="header-center">
 <a href="../index.html"><div class="brand">MuJoCo Documentation</div></a>
 </div>
 <div class="header-right">
 <div class="theme-toggle-container theme-toggle-header">
-<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
+<svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+<svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+<svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+<svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+</button>
 </div>
-<label class="toc-overlay-icon toc-header-icon" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+<label class="toc-overlay-icon toc-header-icon" for="__toc">
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+</label>
 </div>
 </header>
 <aside class="sidebar-drawer">
@@ -217,38 +227,50 @@
 <div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
 <ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="../overview.html">概览</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../computation/index.html">计算</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">切换“计算”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../computation/index.html">计算</a><input aria-label="Toggle navigation of Computation" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../computation/fluid.html">流体力</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../computation/speculative.html">推测接触</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../modeling.html">建模</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../XMLreference.html">XML 参考</a></li>
-<li class="toctree-l1 current has-children"><a class="reference internal" href="index.html">编程</a><input checked="" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><div class="visually-hidden">切换“编程”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul class="current">
+<li class="toctree-l1 current has-children"><a class="reference internal" href="index.html">编程</a><input aria-label="Toggle navigation of Programming" checked="" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
 <li class="toctree-l2 current current-page"><a class="current reference internal" href="simulation.html#">仿真</a></li>
 <li class="toctree-l2"><a class="reference internal" href="visualization.html">可视化</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rendering.html">渲染</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ui.html">用户界面</a></li>
 <li class="toctree-l2"><a class="reference internal" href="modeledit.html">模型编辑</a></li>
 <li class="toctree-l2"><a class="reference internal" href="samples.html">代码示例</a></li>
 <li class="toctree-l2"><a class="reference internal" href="extension.html">扩展</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../APIreference/index.html">API 参考</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">切换“API 参考”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../APIreference/index.html">API 参考</a><input aria-label="Toggle navigation of API Reference" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APItypes.html">类型</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APIfunctions.html">函数</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APIglobals.html">全局变量</a></li>
 </ul>
 </li>
+</ul>
+<ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../studio/index.html">Studio</a><input aria-label="Toggle navigation of Studio" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../studio/web_viewers.html">Web 查看器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/native_viewers.html">原生查看器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/architecture.html">架构</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/python_plugins.html">Python 插件</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/cpp.html">C++</a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="../python.html">Python</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../mjx.html">MuJoCo XLA</a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">切换“MuJoCo XLA”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjx.html">MuJoCo XLA</a><input aria-label="Toggle navigation of MuJoCo XLA" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../mjx_api.html">API</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../mjwarp/index.html">MuJoCo Warp</a><input class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><div class="visually-hidden">切换“MuJoCo Warp”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjwarp/index.html">MuJoCo Warp</a><input aria-label="Toggle navigation of MuJoCo Warp" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../mjwarp/api.html">API</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../unity.html">Unity 插件</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../OpenUSD/index.html">OpenUSD</a><input class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><div class="visually-hidden">切换“OpenUSD”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../OpenUSD/index.html">OpenUSD</a><input aria-label="Toggle navigation of OpenUSD" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/building.html">构建</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcPhysics.html">mjcPhysics</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcf_file_format_plugin.html">文件格式插件</a></li>
@@ -256,12 +278,16 @@
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/exporting.html">导出</a></li>
 </ul>
 </li>
+</ul>
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="../models.html">模型库</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../changelog.html">更新日志</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">链接</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/google-deepmind/mujoco">GitHub</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://mujoco.org">mujoco.org</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://playground.mujoco.org">MuJoCo Playground</a></li>
 </ul>
 </div>
 </div>
@@ -278,16 +304,17 @@
 <span>Back to top</span>
 </a>
 <div class="content-icon-container">
-<div class="view-this-page">
-<a class="muted-link" href="https://mujoco.readthedocs.io/en/stable/_sources/programming/simulation.rst.txt" title="View this page">
-<svg><use href="#svg-eye"></use></svg>
-<span class="visually-hidden">View this page</span>
-</a>
-</div>
 <div class="theme-toggle-container theme-toggle-content">
-<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
+<svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+<svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+<svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+<svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+</button>
 </div>
-<label class="toc-overlay-icon toc-content-icon" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+<label class="toc-overlay-icon toc-content-icon" for="__toc">
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+</label>
 </div>
 <article id="furo-main-content" role="main">
 <section id="simulation">
@@ -449,7 +476,7 @@
 <p>状态由若干不同的分量组成，这些分量在 <a class="reference internal" href="../APIreference/APItypes.html#mjtstate"><span class="std std-ref">mjtState</span></a> 位域枚举中描述，该枚举既列出了单个分量，也列出了分量的组合。它们是：</p>
 <section id="physics-state">
 <span id="siphysicsstate"></span><h4>物理状态<a class="headerlink" href="simulation.html#physics-state" title="Link to this heading">#</a></h4>
-<p><em>物理状态</em>（<a class="reference internal" href="../APIreference/APItypes.html#mjtstate"><span class="std std-ref">mjSTATE_PHYSICS</span></a>）包含在步进过程中被时间积分的主要量，即 <code class="docutils literal notranslate"><span class="pre">mjData.{qpos,</span> <span class="pre">qvel,</span> <span class="pre">act,</span> <span class="pre">history}</span></code>：</p>
+<p><em>物理状态</em>（<a class="reference internal" href="../APIreference/APItypes.html#mjtstate"><span class="std std-ref">mjSTATE_PHYSICS</span></a>）包含在步进过程中进行时间积分的主要量，即 <code class="docutils literal notranslate"><span class="pre">mjData.{qpos,</span> <span class="pre">qvel,</span> <span class="pre">act,</span> <span class="pre">history,</span> <span class="pre">plastic}</span></code>：</p>
 <dl class="simple">
 <dt>位置：<code class="docutils literal notranslate"><span class="pre">qpos</span></code></dt><dd><p>广义坐标下的位形，在<a class="reference internal" href="../computation/index.html#geintegration"><span class="std std-ref">数值积分</span></a>一节中记为 <span class="math">\(q\)</span>。</p>
 </dd>
@@ -458,6 +485,8 @@
 <dt>执行器激活：<code class="docutils literal notranslate"><span class="pre">act</span></code></dt><dd><p>对于二阶机械系统，状态仅包含位置和速度，但 MuJoCo 还对有状态的执行器（例如生物肌肉）进行建模，这类执行器拥有各自的激活状态，汇集在 <code class="docutils literal notranslate"><span class="pre">mjData.act</span></code> 中，在<a class="reference internal" href="../computation/index.html#geintegration"><span class="std std-ref">数值积分</span></a>一节中记作 <span class="math">\(w\)</span>。</p>
 </dd>
 <dt>历史缓冲区：<code class="docutils literal notranslate"><span class="pre">history</span></code></dt><dd><p>当执行器或传感器具有正的 <span class="at">nsample</span> 属性时（<a class="reference internal" href="../XMLreference.html#actuator-general-nsample"><span class="std std-ref">执行器</span></a>、<a class="reference internal" href="../modeling.html#sensor-nsample"><span class="std std-ref">传感器</span></a>），该缓冲区会存储先前控制值或传感器值的带时间戳样本。详见<a class="reference internal" href="../modeling.html#cdelay"><span class="std std-ref">延迟</span></a>。</p>
+</dd>
+<dt>塑性状态：<code class="docutils literal notranslate"><span class="pre">plastic</span></code></dt><dd><p>当关节或肌腱具有正的 <span class="at">springyield</span> 属性（<a class="reference internal" href="../XMLreference.html#body-joint-springyield"><span class="std std-ref">关节</span></a>、<a class="reference internal" href="../XMLreference.html#tendon-spatial-springyield"><span class="std std-ref">肌腱</span></a>），或 flex 具有正的 <span class="at">yield</span> 属性（<a class="reference internal" href="../XMLreference.html#flex-elasticity-yield"><span class="std std-ref">flex</span></a>）时，该缓冲区会存储可变的塑性弹簧参考构型、静止长度和单元塑性应变，并在每一步通过回映射进行更新。对于带有扭转关节的一维弹性杆（<a class="reference internal" href="../XMLreference.html#flex-elasticity"><span class="std std-ref">弹性</span></a>），它还会存储每条边的时间并行参考标架以及内部顶点的展开参考扭转量。</p>
 </dd>
 </dl>
 </section>
@@ -629,6 +658,57 @@
 <p>上述模板体现了一种特定的并行处理风格：我们并不是为每个工作项创建一个线程、再让 OpenMP 在处理器之间分配，而是采用手动调度。更准确地说，我们创建与处理器数量相同的线程，然后在 <code class="docutils literal notranslate"><span class="pre">worker</span></code> 函数内部显式地在线程之间分配工作。这种做法效率更高，因为与处理器缓存相比，线程专属的 mjData 很大。</p>
 <p>为了缓存效率，我们还使用共享的 mjModel。在某些情况下，可能无法让所有线程使用同一个 mjModel。一个显而易见的原因是，线程函数内部可能需要修改 mjModel。另一个原因是，包含在 mjModel 中的 mjOption 结构体可能需要调整（例如控制求解器迭代次数），不过这通常对所有并行线程都相同，因此可以在并行区段之前，在共享模型中完成调整。</p>
 <p>线程专属 mjData 如何初始化，以及线程函数做什么，当然取决于具体应用。尽管如此，前面章节中的通用效率准则在这里同样适用。将状态复制到线程专属的 mjData 中，再运行 MuJoCo 补全其余部分，可能比使用 mj_copyData 更快。此外，正向和逆向动力学中都提供的跳过机制在并行采样应用中尤其有用，因为样本通常具有某种结构，使得部分计算可以复用。最后，请记住正向求解器是迭代式的，良好的热启动可以大幅减少所需的迭代次数。当样本在状态和控制空间中彼此接近时，可以用其中一个样本（最好是位于中心的那个）的解来热启动所有其他样本。在这种情况下，务必确保相邻样本之间的不同结果反映的是样本本身的真实差异，而不是热启动或迭代求解器终止条件的不同。</p>
+<section id="batched-simulation">
+<span id="sibatch"></span><h3>批量仿真<a class="headerlink" href="simulation.html#batched-simulation" title="Link to this heading">#</a></h3>
+<p><code class="docutils literal notranslate"><span class="pre">mujoco/mjbatch.h</span></code> 中的<a class="reference internal" href="../APIreference/APIfunctions.html#batchedsimulation"><span class="std std-ref">批处理 API</span></a> 封装了这一多线程方案。<a class="reference internal" href="../APIreference/APItypes.html#mjbatch"><span class="std std-ref">mjBatch</span></a> 持有同一模型的 <code class="docutils literal notranslate"><span class="pre">nsim</span></code> 个仿真，并在自己的线程池上运行它们。无论线程数是多少，结果都与对每个仿真各用一个 mjData 的串行循环逐位一致。下面的段落介绍该 API 所基于的概念；详细内容见<a class="reference internal" href="../APIreference/APIfunctions.html#batchedsimulation"><span class="std std-ref">函数参考</span></a>。</p>
+<p><strong>状态行。</strong>一个仿真就是它的<a class="reference internal" href="simulation.html#siintegrationstate"><span class="std std-ref">积分状态</span></a>：即正向动力学的输入，mjData 的其他所有字段都是它的函数。批处理将这些状态保存在由 <a class="reference internal" href="../APIreference/APIfunctions.html#mjb-state"><span class="std std-ref">mjb_state</span></a> 返回的表中，这是一个 <code class="docutils literal notranslate"><span class="pre">nsim</span> <span class="pre">x</span> <span class="pre">nstate</span></code> 数组，其第 <code class="docutils literal notranslate"><span class="pre">i</span></code> 行是仿真 <code class="docutils literal notranslate"><span class="pre">i</span></code> 的状态，其中 <code class="docutils literal notranslate"><span class="pre">nstate</span></code> 为 <a class="reference internal" href="../APIreference/APIfunctions.html#mjb-nstate"><span class="std std-ref">mjb_nstate</span></a>。这些行是唯一的输入存储。写入 <code class="docutils literal notranslate"><span class="pre">ctrl</span></code>、<code class="docutils literal notranslate"><span class="pre">qpos</span></code>、<code class="docutils literal notranslate"><span class="pre">mocap_pos</span></code> 或外加力，就是写入行中对应的部分，其地址由 <a class="reference internal" href="../APIreference/APIfunctions.html#mjb-statecomponent"><span class="std std-ref">mjb_stateComponent</span></a> 给出，写入的内容会在该仿真下一次调用时成为其状态。每个仿真还有警告计数器，由 <a class="reference internal" href="../APIreference/APIfunctions.html#mjb-warning"><span class="std std-ref">mjb_warning</span></a> 返回，它们会随该仿真的行一起保存和恢复。</p>
+<p><strong>调用。</strong>像 <a class="reference internal" href="../APIreference/APIfunctions.html#mjb-step"><span class="std std-ref">mjb_step</span></a> 这样的调用会在由 <code class="docutils literal notranslate"><span class="pre">ids</span></code> 选定的仿真上运行，或在全部仿真上运行。对每个仿真，它会将对应行加载到一个 mjData 中，运行所请求的计算，然后将该行保存回去。如果 MuJoCo 在某个仿真中引发错误，该仿真会保持其先前状态，其余仿真则运行至完成；<a class="reference internal" href="../APIreference/APIfunctions.html#mjb-status"><span class="std std-ref">mjb_status</span></a> 和 <a class="reference internal" href="../APIreference/APIfunctions.html#mjb-error"><span class="std std-ref">mjb_error</span></a> 会报告发生了什么。</p>
+<p><strong>输出。</strong>诸如 <code class="docutils literal notranslate"><span class="pre">xpos</span></code> 或 <code class="docutils literal notranslate"><span class="pre">sensordata</span></code> 之类的派生量不属于状态，因此当 mjData 转向下一个仿真时它们会丢失。<a class="reference internal" href="../APIreference/APIfunctions.html#mjb-output"><span class="std std-ref">mjb_output</span></a> 将某个 mjData 字段注册为<em>输出</em>：每次调用之后，批处理都会把它从每个仿真的 mjData 中复制到由批处理拥有的 <code class="docutils literal notranslate"><span class="pre">nsim</span> <span class="pre">x</span> <span class="pre">size</span></code> 数组中。</p>
+<p><strong>共享与持久化的 mjData。</strong>默认情况下，一个批次为每个线程保留一个 mjData，每个线程在其运行的各个仿真之间复用它，因此内存随线程数而非仿真数增长。状态之外的任何内容都是共享的。调用未计算的字段，例如 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-step"><span class="std std-ref">mj_step</span></a> 之后的 <code class="docutils literal notranslate"><span class="pre">qfrc_inverse</span></code>，保存的是另一个仿真的值；将状态保存在 <code class="docutils literal notranslate"><span class="pre">plugin_state</span></code> 之外的<a class="reference internal" href="extension.html#explugin"><span class="std std-ref">引擎插件</span></a>，会在同一线程运行的各个仿真之间共享这些状态。被<a class="reference internal" href="../APIreference/APItypes.html#mjbatchconfig"><span class="std std-ref">配置</span></a>为<em>持久化</em>的批次则为每个仿真各保留一个 mjData，代价是需要 <code class="docutils literal notranslate"><span class="pre">nsim</span></code> 个 mjData 的内存。此时每个字段和插件实例都归该仿真独有，<a class="reference internal" href="../APIreference/APIfunctions.html#mjb-getdata"><span class="std std-ref">mjb_getData</span></a> 会复制整个 mjData。启用了<a class="reference internal" href="../XMLreference.html#option-flag-sleep"><span class="std std-ref">休眠（sleep）</span></a>或 <a class="reference internal" href="../XMLreference.html#option-flag-ipc"><span class="std std-ref">IPC</span></a> 的模型需要持久化批次，因为它们的簿记信息存放在 mjData 中而不是状态中。</p>
+<p><strong>阶段。</strong>在 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-step"><span class="std std-ref">mj_step</span></a> 之后，派生字段描述的是最后一个子步<em>之前</em>的状态，因为一步会先计算它们再进行积分；参见 <a class="reference internal" href="../computation/index.html#piconsistency"><span class="std std-ref">mjData 中的一致性</span></a>。为了观察新状态，执行步进或重置的调用接受一个 <code class="docutils literal notranslate"><span class="pre">stage</span></code> 参数（一个 <a class="reference internal" href="../APIreference/APItypes.html#mjtstage"><span class="std std-ref">mjtStage</span></a>）：调用完成后，批次会在新状态下运行 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-forward"><span class="std std-ref">mj_forward</span></a> 中直到 <code class="docutils literal notranslate"><span class="pre">stage</span></code> 的各个阶段。<code class="docutils literal notranslate"><span class="pre">mjSTAGE_VEL</span></code> 会计算位置、速度以及依赖它们的传感器，与 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-step1"><span class="std std-ref">mj_step1</span></a> 相同，这通常是策略所观察的内容。<code class="docutils literal notranslate"><span class="pre">mjSTAGE_ACC</span></code> 会运行完整的 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-forward"><span class="std std-ref">mj_forward</span></a>。详情参见 <a class="reference internal" href="../APIreference/APIfunctions.html#mjb-step"><span class="std std-ref">mjb_step</span></a>。</p>
+<p><strong>延续。</strong><a class="reference internal" href="../APIreference/APIfunctions.html#mj-step"><span class="std std-ref">mj_step</span></a> 等于 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-step1"><span class="std std-ref">mj_step1</span></a> 后接 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-step2"><span class="std std-ref">mj_step2</span></a>：前者计算位置和速度阶段，后者完成该步。因此，用 <code class="docutils literal notranslate"><span class="pre">mjSTAGE_VEL</span></code> 观察新状态，与下一步的前半部分是相同的工作。在持久化批次中，仿真的 mjData 在下一次调用时仍保存着这些阶段，因此下一步会跳过它们，并通过 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-step2"><span class="std std-ref">mj_step2</span></a> <em>延续</em>，于是获取最新观测不需要额外开销。只有当结果与完整步进相同时，批次才会延续一步：即自这些阶段计算以来，除了 <code class="docutils literal notranslate"><span class="pre">ctrl</span></code>、<code class="docutils literal notranslate"><span class="pre">qfrc_applied</span></code> 和 <code class="docutils literal notranslate"><span class="pre">xfrc_applied</span></code>（它们仅由 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-step2"><span class="std std-ref">mj_step2</span></a> 读取）之外，这些阶段所依赖的内容都没有改变。非持久化批次无法延续，因为其间它们的 mjData 已被其他仿真使用。确切条件参见 <a class="reference internal" href="../APIreference/APIfunctions.html#mjb-step"><span class="std std-ref">mjb_step</span></a>。</p>
+<p><strong>逐仿真模型。</strong>所有仿真共享批次中由 <a class="reference internal" href="../APIreference/APIfunctions.html#mjb-makebatch"><span class="std std-ref">mjb_makeBatch</span></a> 创建的模型副本。若要让各仿真使用不同的模型或选项值，例如随机化质量、摩擦或重力，可用 <a class="reference internal" href="../APIreference/APIfunctions.html#mjb-expand"><span class="std std-ref">mjb_expand</span></a> <em>展开</em>一个字段。它返回一个 <code class="docutils literal notranslate"><span class="pre">nsim</span> <span class="pre">x</span> <span class="pre">size</span></code> 数组，该数组归批次所有，并以模型的值初始化；在对仿真 <code class="docutils literal notranslate"><span class="pre">i</span></code> 进行每次调用之前，其第 <code class="docutils literal notranslate"><span class="pre">i</span></code> 行会被复制到模型中。<a class="reference internal" href="../APIreference/APItypes.html#mjoption"><span class="std std-ref">Option</span></a> 字段命名为 <code class="docutils literal notranslate"><span class="pre">"opt.&lt;name&gt;"</span></code>，而网格和纹理等资源字段无法展开。对展开字段的写入不会更新 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-setconst"><span class="std std-ref">mj_setConst</span></a> 由它们派生的常量，例如刚体的逆权重；<a class="reference internal" href="../APIreference/APIfunctions.html#mjb-setconst"><span class="std std-ref">mjb_setConst</span></a> 会对每个仿真运行 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-setconst"><span class="std std-ref">mj_setConst</span></a>，并展开它改变的每个字段。或者，<a class="reference internal" href="../APIreference/APIfunctions.html#mjb-setmodels"><span class="std std-ref">mjb_setModels</span></a> 让每个仿真运行在调用者已编译的模型上，例如由同一个 spec 以不同参数编译得到的模型，前提是它赋予 mjData 的布局与批次模型相同。无论哪种方式，<a class="reference internal" href="../APIreference/APIfunctions.html#mjb-getmodel"><span class="std std-ref">mjb_getModel</span></a> 都会把某个仿真的完整模型写入调用者分配的 mjModel 中，用于渲染或传给任意函数。</p>
+<p><strong>轨迹与查询。</strong><a class="reference internal" href="../APIreference/APIfunctions.html#mjb-rollout"><span class="std std-ref">mjb_rollout</span></a> 记录开环轨迹：它应用给定的控制序列，并在每个子步之后记录所选的状态或字段。<a class="reference internal" href="../APIreference/APIfunctions.html#mjb-apply"><span class="std std-ref">mjb_apply</span></a> 在每个仿真的模型和数据上运行任意函数，用于雅可比或导数等查询；示例参见其参考文档。</p>
+<div class="highlight-C notranslate"><div class="highlight"><pre><span></span><span class="k">const</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">nsim</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1024</span><span class="p">;</span><span class="w">  </span><span class="c1">// number of simulations</span>
+<span class="k">const</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">nstep</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">500</span><span class="p">;</span><span class="w">  </span><span class="c1">// number of control steps</span>
+
+<span class="c1">// allocate batch</span>
+<span class="kt">char</span><span class="w"> </span><span class="n">error</span><span class="p">[</span><span class="mi">1000</span><span class="p">];</span>
+<span class="n">mjBatchConfig</span><span class="w"> </span><span class="n">config</span><span class="p">;</span>
+<span class="n">mjb_defaultConfig</span><span class="p">(</span><span class="o">&amp;</span><span class="n">config</span><span class="p">);</span>
+<span class="n">config</span><span class="p">.</span><span class="n">nthread</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">8</span><span class="p">;</span><span class="w">  </span><span class="c1">// default 0: all logical CPUs, at most nsim</span>
+<span class="n">mjBatch</span><span class="o">*</span><span class="w"> </span><span class="n">b</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mjb_makeBatch</span><span class="p">(</span><span class="n">m</span><span class="p">,</span><span class="w"> </span><span class="n">nsim</span><span class="p">,</span><span class="w"> </span><span class="o">&amp;</span><span class="n">config</span><span class="p">,</span><span class="w"> </span><span class="n">error</span><span class="p">,</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">error</span><span class="p">));</span>
+<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">b</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="n">mju_error</span><span class="p">(</span><span class="s">"could not make batch: %s"</span><span class="p">,</span><span class="w"> </span><span class="n">error</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="c1">// pointers into storage that the batch owns, valid until mjb_deleteBatch</span>
+<span class="kt">int</span><span class="w"> </span><span class="n">nstate</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mjb_nstate</span><span class="p">(</span><span class="n">b</span><span class="p">);</span><span class="w">                                </span><span class="c1">// length of a state row</span>
+<span class="n">mjtNum</span><span class="o">*</span><span class="w"> </span><span class="n">ctrl</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mjb_stateComponent</span><span class="p">(</span><span class="n">b</span><span class="p">,</span><span class="w"> </span><span class="n">mjSTATE_CTRL</span><span class="p">,</span><span class="w"> </span><span class="nb">NULL</span><span class="p">);</span><span class="w">  </span><span class="c1">// ctrl in row 0; row i is nstate*i further</span>
+<span class="n">mjtNum</span><span class="o">*</span><span class="w"> </span><span class="n">xpos</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mjb_output</span><span class="p">(</span><span class="n">b</span><span class="p">,</span><span class="w"> </span><span class="s">"xpos"</span><span class="p">,</span><span class="w"> </span><span class="nb">NULL</span><span class="p">,</span><span class="w"> </span><span class="nb">NULL</span><span class="p">);</span><span class="w">          </span><span class="c1">// nsim x 3*nbody, copied after every call</span>
+
+<span class="c1">// reset all simulations to the model's defaults, then compute every stage so that xpos is current</span>
+<span class="n">mjb_reset</span><span class="p">(</span><span class="n">b</span><span class="p">,</span><span class="w"> </span><span class="cm">/*ids=*/</span><span class="nb">NULL</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="cm">/*key=*/</span><span class="nb">NULL</span><span class="p">,</span><span class="w"> </span><span class="n">mjSTAGE_ACC</span><span class="p">);</span>
+
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">k</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">k</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">nstep</span><span class="p">;</span><span class="w"> </span><span class="n">k</span><span class="o">++</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="c1">// write each simulation's controls into its row, from observations of its current state</span>
+<span class="w">  </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">nsim</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">++</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">policy</span><span class="p">(</span><span class="n">xpos</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">3</span><span class="o">*</span><span class="n">m</span><span class="o">-&gt;</span><span class="n">nbody</span><span class="o">*</span><span class="n">i</span><span class="p">,</span><span class="w"> </span><span class="n">ctrl</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">nstate</span><span class="o">*</span><span class="n">i</span><span class="p">);</span>
+<span class="w">  </span><span class="p">}</span>
+
+<span class="w">  </span><span class="c1">// step every simulation once, then compute positions at the new state for the next observations</span>
+<span class="w">  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">mjb_step</span><span class="p">(</span><span class="n">b</span><span class="p">,</span><span class="w"> </span><span class="cm">/*ids=*/</span><span class="nb">NULL</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="n">mjSTAGE_VEL</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="c1">// simulations that raised an error kept their previous state; see mjb_status and mjb_error</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+
+<span class="c1">// delete memory and threadpool</span>
+<span class="n">mjb_deleteBatch</span><span class="p">(</span><span class="n">b</span><span class="p">);</span>
+</pre></div>
+</div>
+<p><strong>线程与回调。</strong>批次的线程在各仿真之间并行运行，而 <a class="reference internal" href="../APIreference/APIfunctions.html#mju-threadpool"><span class="std std-ref">mju_threadpool</span></a> 的线程在单个仿真内部运行。二者不会组合使用，批次也从不安装引擎线程池。<a class="reference internal" href="../APIreference/APIglobals.html#mjcb-control"><span class="std std-ref">mjcb_control</span></a> 等全局回调在批次的线程上并发运行，且不会被告知它们服务于哪个仿真；逐仿真的工作应放在 <a class="reference internal" href="../APIreference/APIfunctions.html#mjb-apply"><span class="std std-ref">mjb_apply</span></a> 中。</p>
+<p>Python 模块参见 <a class="reference internal" href="../python.html#pybatch"><span class="std std-ref">mujoco.batch</span></a>。</p>
+</section>
 </section>
 <section id="mjmodel-changes">
 <span id="sichange"></span><h2>mjModel 的变更<a class="headerlink" href="simulation.html#mjmodel-changes" title="Link to this heading">#</a></h2>
@@ -664,7 +744,7 @@
 <td><p>不安全</p></td>
 <td><p>如果将父刚体的 <code class="docutils literal notranslate"><span class="pre">body_contype</span></code> 和 <code class="docutils literal notranslate"><span class="pre">body_conaffinity</span></code> 更新为所有子几何体对应值的按位或，则可以安全地执行此操作。</p></td>
 </tr>
-<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">geom_condim</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">geom_priority</span></code></p></td>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">geom_condim</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">geom_priority</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">geom_castshadow</span></code></p></td>
 <td><p>安全</p></td>
 <td></td>
 </tr>
@@ -687,7 +767,8 @@
 </tbody>
 </table>
 </div>
-<p>在考虑“实值参数可以安全修改”这一规则的例外情况时，需要注意函数 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-setconst"><span class="std std-ref">mj_setConst</span></a>，它是编译过程的最后一步。该函数会将某些字段的变化传播到其他字段，从而允许原本不安全的修改。</p>
+<p>在考虑“实数值参数可以安全修改”这一规则的例外情况时，需要注意函数 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-setconst"><span class="std std-ref">mj_setConst</span></a>，它是编译过程的最后一步。该函数会把某些字段的变化传播到其他字段，从而允许一些原本不安全的修改。但它不会重新计算编译器根据规范约定一次性推导出的内容：给定 <a class="reference internal" href="../XMLreference.html#actuator-position-dampratio"><span class="std std-ref">dampratio</span></a> 时执行器的阻尼、给定 <a class="reference internal" href="../XMLreference.html#body-joint-springdamper"><span class="std std-ref">springdamper</span></a> 时关节的刚度和阻尼、未指定弹簧长度的肌腱的弹簧长度，以及模型统计信息。这些值保持编译时为模型计算出的结果；若要修改它们，请重新编译 spec，或直接设置这些派生值。</p>
+<p><a class="reference internal" href="../APIreference/APIfunctions.html#mj-setconst"><span class="std std-ref">mj_setConst</span></a> 使用传入的 <a class="reference internal" href="../APIreference/APItypes.html#mjdata"><span class="std std-ref">mjData</span></a> 作为工作区，并会唤醒所有<a class="reference internal" href="simulation.html#sisleep"><span class="std std-ref">休眠</span></a>的树，因此在继续仿真之前，请调用 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-resetdata"><span class="std std-ref">mj_resetData</span></a> 或恢复状态。启用休眠时，静态刚体及其附属元素的位姿仅由 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-makedata"><span class="std std-ref">mj_makeData</span></a> 和 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-resetdata"><span class="std std-ref">mj_resetData</span></a> 计算；修改这些元素后，请调用 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-resetdata"><span class="std std-ref">mj_resetData</span></a>。</p>
 <p>“<strong>实值</strong>类型<strong>可以安全修改</strong>”这一一般规则的例外情况：</p>
 <div class="table-wrapper colwidths-given table-small docutils container">
 <table class="table-small docutils align-default">
@@ -705,7 +786,7 @@
 <tbody>
 <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">qpos0</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">qpos_spring</span></code></p></td>
 <td><p>配合 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-setconst"><span class="std std-ref">mj_setConst</span></a> 使用时安全。</p></td>
-<td></td>
+<td><p>未指定弹簧长度的肌腱，其弹簧长度保持编译时的值。</p></td>
 </tr>
 <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">body_mass</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">body_inertia</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">body_ipos</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">body_iquat</span></code></p></td>
 <td><p>配合 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-setconst"><span class="std std-ref">mj_setConst</span></a> 使用时安全。</p></td>
@@ -723,54 +804,66 @@
 <td><p>配合 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-setconst"><span class="std std-ref">mj_setConst</span></a> 使用时安全。</p></td>
 <td></td>
 </tr>
-<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">geom_pos</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">geom_quat</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">geom_size</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">geom_rbound</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">geom_aabb</span></code></p></td>
-<td><p>不安全。</p></td>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">geom_pos</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">geom_quat</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">geom_size</span></code></p></td>
+<td><p>配合 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-setconst"><span class="std std-ref">mj_setConst</span></a> 使用时安全。</p></td>
+<td><p>几何体和刚体的包围体会随之更新，椭球<a class="reference internal" href="../computation/fluid.html#flellipsoid"><span class="std std-ref">流体模型</span></a>中几何体的附加质量也会随之更新；而由几何体推断出的质量和惯量则不会。网格和 SDF 几何体的边界取决于其网格，而非其尺寸。</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">geom_margin</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">geom_gap</span></code></p></td>
+<td><p>配合 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-setconst"><span class="std std-ref">mj_setConst</span></a> 使用时安全。</p></td>
 <td></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">geom_contype</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">geom_conaffinity</span></code></p></td>
+<td><p>配合 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-setconst"><span class="std std-ref">mj_setConst</span></a> 使用时安全。</p></td>
+<td><p>如果某个几何体在模型编译时不发生碰撞，而其所在刚体中的其他几何体会发生碰撞，则无法使该几何体产生碰撞。</p></td>
 </tr>
 <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">geom_surfacevel</span></code></p></td>
 <td><p>安全。</p></td>
 <td><p>如果从所有几何体的表面速度均为零的状态，切换到部分几何体的表面速度非零的状态（或反之），则必须更新 <a class="reference internal" href="../APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a> 中的 <code class="docutils literal notranslate"><span class="pre">flg_surfacevel</span></code> 标志。可以直接更新，也可以通过调用 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-setconst"><span class="std std-ref">mj_setConst</span></a> 来完成。</p></td>
 </tr>
-<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">{site,cam,light}_</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">{pos,quat}</span></code></p></td>
-<td><p>基本安全。</p></td>
-<td><p>对于带有跟踪或目标指向的相机和灯光，需要调用 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-setconst"><span class="std std-ref">mj_setConst</span></a>。</p></td>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">site_pos</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">site_quat</span></code></p></td>
+<td><p>配合 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-setconst"><span class="std std-ref">mj_setConst</span></a> 使用时安全。</p></td>
+<td><p>更新 <code class="docutils literal notranslate"><span class="pre">site_sameframe</span></code> 和肌腱的静止长度；如果不使用 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-setconst"><span class="std std-ref">mj_setConst</span></a>，对以刚体或惯量对齐坐标系编译的站点所做的修改可能会被忽略。</p></td>
 </tr>
-<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">tendon_stiffness</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">tendon_damping</span></code></p></td>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">cam_pos</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">cam_quat</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">light_pos</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">light_dir</span></code></p></td>
+<td><p>基本安全。</p></td>
+<td><p>对于带跟踪功能的相机和灯光，必须使用 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-setconst"><span class="std std-ref">mj_setConst</span></a>。</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">tendon_stiffness</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">tendon_damping</span></code></p></td>
 <td><p>基本安全。</p></td>
 <td><p>影响运动学树是否允许休眠。如果从零改为非零或反之，则需要调用 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-setconst"><span class="std std-ref">mj_setConst</span></a>。</p></td>
 </tr>
-<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">actuator_gainprm</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">actuator_biasprm</span></code></p></td>
-<td><p>基本安全。</p></td>
-<td><p>对于使用 <a class="reference internal" href="../XMLreference.html#actuator-position-dampratio"><span class="std std-ref">dampratio</span></a> 的位置型执行器，需要调用 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-setconst"><span class="std std-ref">mj_setConst</span></a>。</p></td>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">actuator_gainprm</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">actuator_biasprm</span></code></p></td>
+<td><p>安全。</p></td>
+<td><p>给定 <a class="reference internal" href="../XMLreference.html#actuator-position-dampratio"><span class="std std-ref">dampratio</span></a> 时，位置型执行器的阻尼由编译器计算，并保持其值不变。</p></td>
 </tr>
-<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">eq_data</span></code></p></td>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">eq_data</span></code></p></td>
 <td><p>配合 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-setconst"><span class="std std-ref">mj_setConst</span></a> 使用时安全。</p></td>
-<td><p>对于 connect 和 weld 约束，如果未提供偏移量，则会自动计算。</p></td>
+<td><p>对于刚体之间的 connect 约束，<a class="reference internal" href="../APIreference/APIfunctions.html#mj-setconst"><span class="std std-ref">mj_setConst</span></a> 会计算第二个刚体中的锚点。对于刚体之间由非零 <code class="docutils literal notranslate"><span class="pre">eq_data[11]</span></code> 标记的 weld 约束（编译器会为没有相对位姿的 weld 约束设置该值），它会计算相对位姿。</p></td>
 </tr>
-<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">hfield_size</span></code></p></td>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">hfield_size</span></code></p></td>
 <td><p>配合 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-setconst"><span class="std std-ref">mj_setConst</span></a> 使用时安全。</p></td>
 <td></td>
 </tr>
-<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">hfield_data</span></code></p></td>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">hfield_data</span></code></p></td>
 <td><p>安全。</p></td>
 <td><p>数据范围必须在 [0, 1] 内。<br/> 需要调用 <a class="reference internal" href="../APIreference/APIfunctions.html#mjr-uploadhfield"><span class="std std-ref">mjr_uploadHField</span></a> 来更新 GPU 内存中的值。</p></td>
 </tr>
-<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">mesh_scale</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">mesh_pos</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">mesh_quat</span></code></p></td>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">mesh_scale</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">mesh_pos</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">mesh_quat</span></code></p></td>
 <td><p>并非不安全，但没有效果。</p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">mesh_pos</span></code> 和 <code class="docutils literal notranslate"><span class="pre">mesh_quat</span></code> 在运行时会影响 SDF 传感器。</p></td>
 </tr>
-<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">mesh_vert</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">mesh_normal</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">mesh_face</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">mesh_polynormal</span></code></p></td>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">mesh_vert</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">mesh_normal</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">mesh_face</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">mesh_polynormal</span></code></p></td>
 <td><p>对发生碰撞的网格不安全。</p></td>
 <td><p>对仅用于显示的网格是安全的，但需要调用 <a class="reference internal" href="../APIreference/APIfunctions.html#mjr-uploadmesh"><span class="std std-ref">mjr_uploadMesh</span></a> 来更新 GPU 内存中的值。</p></td>
 </tr>
-<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">bvh_aabb</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">oct_aabb</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">oct_coeff</span></code></p></td>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">bvh_aabb</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">oct_aabb</span></code> <br/> <code class="docutils literal notranslate"><span class="pre">oct_coeff</span></code></p></td>
 <td><p>不安全</p></td>
 <td></td>
 </tr>
 </tbody>
 </table>
 </div>
-<p>最后，如果在运行时对 mjModel 做了修改，可能希望将其保存回 XML。函数 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-savelastxml"><span class="std std-ref">mj_saveLastXML</span></a> 和 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-copyback"><span class="std std-ref">mj_copyBack</span></a> 在一定程度上可以做到这一点：它们会将 <a class="reference internal" href="../APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a> 中所有实值参数复制回 <a class="reference internal" href="../APIreference/APItypes.html#mjspec"><span class="std std-ref">mjSpec</span></a>（前者是全局内部 spec，后者是用户自己的副本）。这并未涵盖用户可能做出的所有修改。要保证保存全部修改，唯一的办法是使用函数 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-savemodel"><span class="std std-ref">mj_saveModel</span></a> 将模型保存为二进制 MJB 文件，或者更好的做法是直接在 XML 或 <a class="reference internal" href="../APIreference/APItypes.html#mjspec"><span class="std std-ref">mjSpec</span></a> 中进行修改。因此总的来说，我们提供了合理但并不完美的保存模型修改的机制。之所以不完美，是因为我们处理的是已编译的模型，这就好比修改一个二进制可执行文件，再要求“反编译器”对 C 代码做出相应的修改——通常来说这是不可能的。</p>
+<p>最后，如果在运行时修改了 mjModel，可能需要把这些修改保存回 XML。函数 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-savelastxml"><span class="std std-ref">mj_saveLastXML</span></a> 和 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-copyback"><span class="std std-ref">mj_copyBack</span></a> 在有限意义上实现了这一点：它们会把 <a class="reference internal" href="../APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a> 中被修改过的实数值参数复制回 <a class="reference internal" href="../APIreference/APItypes.html#mjspec"><span class="std std-ref">mjSpec</span></a>（前者是全局内部 spec，后者是用户自己的副本），然后在其中保存并再次编译；具体复制哪些内容以及如何复制，请参见 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-copyback"><span class="std std-ref">mj_copyBack</span></a>。这并不能覆盖用户可能做出的所有修改。要保证保存所有修改，唯一的办法是使用函数 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-savemodel"><span class="std std-ref">mj_saveModel</span></a> 把模型保存为二进制 MJB 文件，或者更好的做法是直接在 XML 或 <a class="reference internal" href="../APIreference/APItypes.html#mjspec"><span class="std std-ref">mjSpec</span></a> 中进行修改。总之，我们提供了合理但并不完美的保存模型修改的机制。之所以不完美，是因为我们处理的是已编译的模型，这就像修改一个二进制可执行文件，再要求“反编译器”对 C 代码做出相应修改——一般来说这是不可能的。</p>
 </section>
 <section id="data-layout">
 <span id="silayout"></span><h2>数据布局<a class="headerlink" href="simulation.html#data-layout" title="Link to this heading">#</a></h2>
@@ -1001,7 +1094,7 @@ a3 a4 a5
 <p>如果岛中任何一棵树的休眠策略为“never”，则整个岛都不能休眠。</p>
 </dd>
 <dt><strong>初始化时即休眠：</strong></dt><dd><p>将树根的 <a class="reference internal" href="../XMLreference.html#body-sleep"><span class="std std-ref">body/sleep</span></a> 属性设为“init”，即可将其标记为“初始化时即休眠”，并在 <a class="reference internal" href="../APIreference/APItypes.html#mjdata"><span class="std std-ref">mjData</span></a> 初始化期间进入休眠。这对于大型模型很有用，因为等待大量树进入休眠可能开销很大。</p>
-<p>由于共享接触或以其他方式处于同一个岛中的树必须一起休眠，因此如果岛中某些树被初始化为休眠，则所有树都必须如此标记。<a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/test/engine/testdata/sleep/init_island_fail.xml">此模型</a>包含一个示例 XML，由于不满足该条件，它会产生编译错误。最后请注意，初始化时即休眠的功能仅适用于默认配置（不适用于关键帧，见下文讨论）。</p>
+<p>由于共享接触或同属一个岛的树必须一起休眠，因此如果岛中的某些树被初始化为休眠状态，则它们必须全部被标记为休眠。<a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/test/engine/testdata/sleep/init_island_fail.xml">此模型</a>包含一个不满足该条件的 XML 示例。当树无法休眠时（在编译期间，或之后在 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-resetdata"><span class="std std-ref">mj_resetData</span></a> 中，例如因为控制回调对它们施加了力），会发出警告，并且这些树将以唤醒状态启动。最后请注意，初始化为休眠的功能仅适用于默认配置（不适用于关键帧，参见下文讨论）。</p>
 </dd>
 </dl>
 </section>
@@ -1146,7 +1239,10 @@ a3 a4 a5
 </li>
 <li><a class="reference internal" href="simulation.html#forward-dynamics">正向动力学</a></li>
 <li><a class="reference internal" href="simulation.html#inverse-dynamics">逆向动力学（Inverse dynamics）</a></li>
-<li><a class="reference internal" href="simulation.html#multi-threading">多线程</a></li>
+<li><a class="reference internal" href="simulation.html#multi-threading">多线程</a><ul>
+<li><a class="reference internal" href="simulation.html#batched-simulation">批量仿真</a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="simulation.html#mjmodel-changes">mjModel 的变更</a></li>
 <li><a class="reference internal" href="simulation.html#data-layout">数据布局</a></li>
 <li><a class="reference internal" href="simulation.html#internal-stack">内部栈</a></li>
@@ -1180,16 +1276,16 @@ a3 a4 a5
 </aside>
 </div>
 </div><script src="../_static/documentation_options.js@v=5929fcd5"></script>
-<script src="../_static/doctools.js@v=9a2dae69"></script>
-<script src="../_static/sphinx_highlight.js@v=dc90522c"></script>
-<script src="../_static/scripts/furo.js@v=5fa4622c"></script>
+<script src="../_static/doctools.js@v=fd6eb6e6"></script>
+<script src="../_static/sphinx_highlight.js@v=6ffebe34"></script>
+<script src="../_static/scripts/furo.js@v=46bd48cc"></script>
 <script src="../_static/clipboard.min.js@v=a7894cd8"></script>
 <script src="../_static/copybutton.js@v=f281be69"></script>
-<script src="../_static/katex.min.js@v=1ff01101"></script>
-<script src="../_static/auto-render.min.js@v=8b9f325c"></script>
+<script src="../_static/katex.min.js@v=5cc8ed51"></script>
+<script src="../_static/auto-render.min.js@v=af98beb9"></script>
 <script src="../_static/katex_autorenderer.js@v=ae454eff"></script>
 <script src="../_static/design-tabs.js@v=f930bc37"></script>
-<script src="../_static/linenumbers.js@v=0c413467"></script>
+<script src="../_static/linenumbers.js@v=70458f8d"></script>
 <script src="../_static/onthispage_mjwarp.js@v=7109a5a0"></script>
 
 <div id="i18n-fab" style="position:fixed;right:16px;bottom:16px;z-index:9999;font:14px/1.4 sans-serif">

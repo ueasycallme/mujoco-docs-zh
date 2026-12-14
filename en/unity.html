@@ -8,16 +8,17 @@
 <link href="_static/favicons/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180" type="image/png"/>
 <link href="_static/favicons/favicon-180x180.png" rel="icon" sizes="180x180" type="image/png"/>
 <link href="_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="genindex.html" rel="index" title="Index"/><link href="search.html" rel="search" title="Search"/><link href="OpenUSD/index.html" rel="next" title="OpenUSD"/><link href="mjwarp/api.html" rel="prev" title="MuJoCo Warp API"/>
-<!-- Generated with Sphinx 7.4.7 and Furo 2024.08.06 -->
+<link as="image" href="_static/banner.svg" rel="prefetch"/>
+<!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
 <title>Unity Plug-in - MuJoCo Documentation</title>
 <link href="_static/pygments.css@v=b86133f3.css" rel="stylesheet" type="text/css"/>
-<link href="_static/styles/furo.css@v=354aac6f.css" rel="stylesheet" type="text/css"/>
+<link href="_static/styles/furo.css@v=7bdb33bb.css" rel="stylesheet" type="text/css"/>
 <link href="_static/copybutton.css@v=76b2166b.css" rel="stylesheet" type="text/css"/>
-<link href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css" rel="stylesheet" type="text/css"/>
-<link href="_static/katex-math.css@v=91adb8b6.css" rel="stylesheet" type="text/css"/>
+<link href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" rel="stylesheet" type="text/css"/>
+<link href="_static/katex-math.css@v=05624691.css" rel="stylesheet" type="text/css"/>
 <link href="_static/sphinx-design.min.css@v=95c83b7e.css" rel="stylesheet" type="text/css"/>
-<link href="_static/styles/furo-extensions.css@v=302659d7.css" rel="stylesheet" type="text/css"/>
-<link href="_static/theme_overrides.css@v=9b8f763b.css" rel="stylesheet" type="text/css"/>
+<link href="_static/styles/furo-extensions.css@v=8dab3a3b.css" rel="stylesheet" type="text/css"/>
+<link href="_static/theme_overrides.css@v=8d83ad8c.css" rel="stylesheet" type="text/css"/>
 <link href="_static/theme_overrides_mjwarp.css@v=e08d3b36.css" rel="stylesheet" type="text/css"/>
 <style>
   body {
@@ -182,21 +183,16 @@
 </svg>
 </symbol>
 </svg>
-<input class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
-<input class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
-<label class="overlay sidebar-overlay" for="__navigation">
-<div class="visually-hidden">Hide navigation sidebar</div>
-</label>
-<label class="overlay toc-overlay" for="__toc">
-<div class="visually-hidden">Hide table of contents sidebar</div>
-</label>
+<input aria-label="Toggle site navigation sidebar" class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
+<input aria-label="Toggle table of contents sidebar" class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
 <a class="skip-to-content muted-link" href="unity.html#furo-main-content">Skip to content</a>
 <div class="page">
 <header class="mobile-header">
 <div class="header-left">
 <label class="nav-overlay-icon" for="__navigation">
-<div class="visually-hidden">Toggle site navigation sidebar</div>
-<i class="icon"><svg><use href="#svg-menu"></use></svg></i>
+<span class="icon"><svg><use href="#svg-menu"></use></svg></span>
 </label>
 </div>
 <div class="header-center">
@@ -204,8 +200,7 @@
 </div>
 <div class="header-right">
 <div class="theme-toggle-container theme-toggle-header">
-<button class="theme-toggle">
-<div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
 <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
 <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
 <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -213,8 +208,7 @@
 </button>
 </div>
 <label class="toc-overlay-icon toc-header-icon" for="__toc">
-<div class="visually-hidden">Toggle table of contents sidebar</div>
-<i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
 </label>
 </div>
 </header>
@@ -231,40 +225,52 @@
 <input name="area" type="hidden" value="default"/>
 </form>
 <div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
-<ul class="current">
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="overview.html">Overview</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="computation/index.html">Computation</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">Toggle navigation of Computation</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="computation/index.html">Computation</a><input aria-label="Toggle navigation of Computation" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="computation/fluid.html">Fluid forces</a></li>
+<li class="toctree-l2"><a class="reference internal" href="computation/speculative.html">Speculative contacts</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="modeling.html">Modeling</a></li>
 <li class="toctree-l1"><a class="reference internal" href="XMLreference.html">XML Reference</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="programming/index.html">Programming</a><input class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><div class="visually-hidden">Toggle navigation of Programming</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="programming/index.html">Programming</a><input aria-label="Toggle navigation of Programming" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="programming/simulation.html">Simulation</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/visualization.html">Visualization</a></li>
+<li class="toctree-l2"><a class="reference internal" href="programming/rendering.html">Rendering</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/ui.html">User Interface</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/modeledit.html">Model Editing</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/samples.html">Code samples</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/extension.html">Extensions</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="APIreference/index.html">API Reference</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">Toggle navigation of API Reference</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="APIreference/index.html">API Reference</a><input aria-label="Toggle navigation of API Reference" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="APIreference/APItypes.html">Types</a></li>
 <li class="toctree-l2"><a class="reference internal" href="APIreference/APIfunctions.html">Functions</a></li>
 <li class="toctree-l2"><a class="reference internal" href="APIreference/APIglobals.html">Globals</a></li>
 </ul>
 </li>
+</ul>
+<ul class="current">
+<li class="toctree-l1 has-children"><a class="reference internal" href="studio/index.html">Studio</a><input aria-label="Toggle navigation of Studio" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="studio/web_viewers.html">Web Viewers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="studio/native_viewers.html">Native Viewers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="studio/architecture.html">Architecture</a></li>
+<li class="toctree-l2"><a class="reference internal" href="studio/python_plugins.html">Python Plugins</a></li>
+<li class="toctree-l2"><a class="reference internal" href="studio/cpp.html">C++</a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="python.html">Python</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="mjx.html">MuJoCo XLA</a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">Toggle navigation of MuJoCo XLA</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="mjx.html">MuJoCo XLA</a><input aria-label="Toggle navigation of MuJoCo XLA" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="mjx_api.html">API</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="mjwarp/index.html">MuJoCo Warp</a><input class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><div class="visually-hidden">Toggle navigation of MuJoCo Warp</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="mjwarp/index.html">MuJoCo Warp</a><input aria-label="Toggle navigation of MuJoCo Warp" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="mjwarp/api.html">API</a></li>
 </ul>
 </li>
 <li class="toctree-l1 current current-page"><a class="current reference internal" href="unity.html#">Unity Plug-in</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="OpenUSD/index.html">OpenUSD</a><input class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><div class="visually-hidden">Toggle navigation of OpenUSD</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="OpenUSD/index.html">OpenUSD</a><input aria-label="Toggle navigation of OpenUSD" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="OpenUSD/building.html">Building</a></li>
 <li class="toctree-l2"><a class="reference internal" href="OpenUSD/mjcPhysics.html">mjcPhysics</a></li>
 <li class="toctree-l2"><a class="reference internal" href="OpenUSD/mjcf_file_format_plugin.html">File Format Plugin</a></li>
@@ -272,12 +278,16 @@
 <li class="toctree-l2"><a class="reference internal" href="OpenUSD/exporting.html">Exporting</a></li>
 </ul>
 </li>
+</ul>
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="models.html">Model Gallery</a></li>
 <li class="toctree-l1"><a class="reference internal" href="changelog.html">Changelog</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Links</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/google-deepmind/mujoco">GitHub</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://mujoco.org">mujoco.org</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://playground.mujoco.org">MuJoCo Playground</a></li>
 </ul>
 </div>
 </div>
@@ -294,15 +304,8 @@
 <span>Back to top</span>
 </a>
 <div class="content-icon-container">
-<div class="view-this-page">
-<a class="muted-link" href="https://mujoco.readthedocs.io/en/stable/_sources/unity.rst.txt" title="View this page">
-<svg><use href="#svg-eye"></use></svg>
-<span class="visually-hidden">View this page</span>
-</a>
-</div>
 <div class="theme-toggle-container theme-toggle-content">
-<button class="theme-toggle">
-<div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
 <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
 <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
 <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -310,8 +313,7 @@
 </button>
 </div>
 <label class="toc-overlay-icon toc-content-icon" for="__toc">
-<div class="visually-hidden">Toggle table of contents sidebar</div>
-<i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
 </label>
 </div>
 <article id="furo-main-content" role="main">
@@ -344,13 +346,13 @@ project’s Assets directory.</p>
 <h3>MacOS<a class="headerlink" href="unity.html#macos" title="Link to this heading">#</a></h3>
 <p>The MuJoCo app needs to be run at least once before the native library can be used, in order to register the library as
 a trusted binary. Then, copy the dynamic library file from
-<code class="docutils literal notranslate"><span class="pre">/Applications/MuJoCo.app/Contents/Frameworks/mujoco.framework/Versions/Current/libmujoco.3.14.0.dylib</span></code> (it can be
+<code class="docutils literal notranslate"><span class="pre">/Applications/MuJoCo.app/Contents/Frameworks/mujoco.framework/Versions/Current/libmujoco.4.1.0.dylib</span></code> (it can be
 found by browsing the contents of <code class="docutils literal notranslate"><span class="pre">MuJoCo.app</span></code>) and rename it as <code class="docutils literal notranslate"><span class="pre">mujoco.dylib</span></code>.</p>
 </section>
 <section id="linux">
 <h3>Linux<a class="headerlink" href="unity.html#linux" title="Link to this heading">#</a></h3>
 <p>Expand the <code class="docutils literal notranslate"><span class="pre">tar.gz</span></code> archive to <code class="docutils literal notranslate"><span class="pre">~/.mujoco</span></code>. Then copy the dynamic library from
-<code class="docutils literal notranslate"><span class="pre">~/.mujoco/mujoco-3.14.0/lib/libmujoco.so.3.14.0</span></code> and rename it as <code class="docutils literal notranslate"><span class="pre">libmujoco.so</span></code>.</p>
+<code class="docutils literal notranslate"><span class="pre">~/.mujoco/mujoco-4.1.0/lib/libmujoco.so.4.1.0</span></code> and rename it as <code class="docutils literal notranslate"><span class="pre">libmujoco.so</span></code>.</p>
 </section>
 <section id="windows">
 <h3>Windows<a class="headerlink" href="unity.html#windows" title="Link to this heading">#</a></h3>
@@ -741,7 +743,7 @@ from the terrain is dynamically kept in sync with the simulation.</p>
 <section id="mujoco-plugins">
 <h3>MuJoCo plugins<a class="headerlink" href="unity.html#mujoco-plugins" title="Link to this heading">#</a></h3>
 <p>The current version of the Unity package does not support loading MJCF scenes that use <a class="reference internal" href="programming/extension.html#explugin"><span class="std std-ref">MuJoCo plugins</span></a> such as
-<a class="reference external" href="https://github.com/google-deepmind/mujoco/tree/main/plugin/elasticity#readme">elasticity</a> . Adding basic functionality to do this will be part of an upcoming release.</p>
+<a class="reference external" href="https://github.com/google-deepmind/mujoco/tree/main/plugin/actuator#readme">actuator</a> . Adding basic functionality to do this will be part of an upcoming release.</p>
 </section>
 <section id="interaction-with-external-processes">
 <h3>Interaction with External Processes<a class="headerlink" href="unity.html#interaction-with-external-processes" title="Link to this heading">#</a></h3>
@@ -837,16 +839,16 @@ to establish communication with an external process, you can use Unity’s <a cl
 </aside>
 </div>
 </div><script src="_static/documentation_options.js@v=5929fcd5"></script>
-<script src="_static/doctools.js@v=9a2dae69"></script>
-<script src="_static/sphinx_highlight.js@v=dc90522c"></script>
-<script src="_static/scripts/furo.js@v=5fa4622c"></script>
+<script src="_static/doctools.js@v=fd6eb6e6"></script>
+<script src="_static/sphinx_highlight.js@v=6ffebe34"></script>
+<script src="_static/scripts/furo.js@v=46bd48cc"></script>
 <script src="_static/clipboard.min.js@v=a7894cd8"></script>
 <script src="_static/copybutton.js@v=f281be69"></script>
-<script src="_static/katex.min.js@v=1ff01101"></script>
-<script src="_static/auto-render.min.js@v=8b9f325c"></script>
+<script src="_static/katex.min.js@v=5cc8ed51"></script>
+<script src="_static/auto-render.min.js@v=af98beb9"></script>
 <script src="_static/katex_autorenderer.js@v=ae454eff"></script>
 <script src="_static/design-tabs.js@v=f930bc37"></script>
-<script src="_static/linenumbers.js@v=0c413467"></script>
+<script src="_static/linenumbers.js@v=70458f8d"></script>
 <script src="_static/onthispage_mjwarp.js@v=7109a5a0"></script>
 
 <div id="i18n-fab" style="position:fixed;right:16px;bottom:16px;z-index:9999;font:14px/1.4 sans-serif">

@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html class="no-js" data-content_root="../" lang="zh-CN">
+<head><meta content="noindex, nofollow" name="robots"/><meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="light dark" name="color-scheme"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="../_static/favicons/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="../_static/favicons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="../_static/favicons/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180" type="image/png"/>
+<link href="../_static/favicons/favicon-180x180.png" rel="icon" sizes="180x180" type="image/png"/>
+<link href="../_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="../genindex.html" rel="index" title="Index"/><link href="../search.html" rel="search" title="Search"/><link href="native_viewers.html" rel="next" title="Native Viewers"/><link href="index.html" rel="prev" title="MuJoCo Studio"/>
+<link as="image" href="../_static/banner.svg" rel="prefetch"/>
+<!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
+<title>Web 查看器 - MuJoCo 文档</title>
+<link href="../_static/pygments.css@v=b86133f3.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo.css@v=7bdb33bb.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/copybutton.css@v=76b2166b.css" rel="stylesheet" type="text/css"/>
+<link href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/katex-math.css@v=05624691.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/sphinx-design.min.css@v=95c83b7e.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo-extensions.css@v=8dab3a3b.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/theme_overrides.css@v=8d83ad8c.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/theme_overrides_mjwarp.css@v=e08d3b36.css" rel="stylesheet" type="text/css"/>
+<style>
+  body {
+    --color-code-background: #f8f8f8;
+  --color-code-foreground: black;
+  --color-brand-visited: var(--color-brand-content);
+  --font-stack--monospace: Inconsolata,Consolas,ui-monospace,monospace;
+  --at-color: #830b2b;
+  --at-val-color: #bc103e;
+  --body-color: #14234b;
+  --color-highlight-on-target: #e5e8ed;
+  --primary-header-color: #0053d6;
+  --row-odd-background-color: #f0f3f7;
+  --rst-content-a-color: #2980b9;
+  --secondary-header-color: #123693;
+  --wy-menu-vertical-background-color: #0053d6;
+  --wy-menu-vertical-color: white;
+  --wy-nav-side-background-color: #0053d6;
+  --admonition-font-size: 1rem;
+  --admonition-title-font-size: 1rem;
+  --sidebar-item-font-size: 130%;
+  
+  }
+  @media not print {
+    body[data-theme="dark"] {
+      --color-code-background: #272822;
+  --color-code-foreground: #f8f8f2;
+  --color-brand-visited: var(--color-brand-content);
+  --at-color: #ffaab7;
+  --at-val-color: #ff95a6;
+  --body-color: #14234b;
+  --color-admonition-background: #1e1e21;
+  --color-highlight-on-target: #3d4045;
+  --primary-header-color: #a8caff;
+  --row-odd-background-color: #222326;
+  --rst-content-a-color: #2980b9;
+  --secondary-header-color: #458dff;
+  --wy-menu-vertical-background-color: #0053d6;
+  --wy-menu-vertical-color: white;
+  --wy-nav-side-background-color: #0053d6;
+  --admonition-font-size: 1rem;
+  --admonition-title-font-size: 1rem;
+  --sidebar-item-font-size: 130%;
+  
+    }
+    @media (prefers-color-scheme: dark) {
+      body:not([data-theme="light"]) {
+        --color-code-background: #272822;
+  --color-code-foreground: #f8f8f2;
+  --color-brand-visited: var(--color-brand-content);
+  --at-color: #ffaab7;
+  --at-val-color: #ff95a6;
+  --body-color: #14234b;
+  --color-admonition-background: #1e1e21;
+  --color-highlight-on-target: #3d4045;
+  --primary-header-color: #a8caff;
+  --row-odd-background-color: #222326;
+  --rst-content-a-color: #2980b9;
+  --secondary-header-color: #458dff;
+  --wy-menu-vertical-background-color: #0053d6;
+  --wy-menu-vertical-color: white;
+  --wy-nav-side-background-color: #0053d6;
+  --admonition-font-size: 1rem;
+  --admonition-title-font-size: 1rem;
+  --sidebar-item-font-size: 130%;
+  
+      }
+    }
+  }
+</style><meta content="mujoco" name="readthedocs-project-slug"/><meta content="stable" name="readthedocs-version-slug"/><meta content="/studio/web_viewers.html" name="readthedocs-resolver-filename"/><meta content="200" name="readthedocs-http-status"/></head>
+<body>
+<script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+<svg style="display: none;" xmlns="http://www.w3.org/2000/svg">
+<symbol id="svg-toc" viewbox="0 0 24 24">
+<title>Contents</title>
+<svg fill="currentColor" stroke="currentColor" stroke-width="0" viewbox="0 0 1024 1024">
+<path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"></path>
+</svg>
+</symbol>
+<symbol id="svg-menu" viewbox="0 0 24 24">
+<title>Menu</title>
+<svg class="feather-menu" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<line x1="3" x2="21" y1="12" y2="12"></line>
+<line x1="3" x2="21" y1="6" y2="6"></line>
+<line x1="3" x2="21" y1="18" y2="18"></line>
+</svg>
+</symbol>
+<symbol id="svg-arrow-right" viewbox="0 0 24 24">
+<title>Expand</title>
+<svg class="feather-chevron-right" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<polyline points="9 18 15 12 9 6"></polyline>
+</svg>
+</symbol>
+<symbol id="svg-sun" viewbox="0 0 24 24">
+<title>Light mode</title>
+<svg class="feather-sun" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<circle cx="12" cy="12" r="5"></circle>
+<line x1="12" x2="12" y1="1" y2="3"></line>
+<line x1="12" x2="12" y1="21" y2="23"></line>
+<line x1="4.22" x2="5.64" y1="4.22" y2="5.64"></line>
+<line x1="18.36" x2="19.78" y1="18.36" y2="19.78"></line>
+<line x1="1" x2="3" y1="12" y2="12"></line>
+<line x1="21" x2="23" y1="12" y2="12"></line>
+<line x1="4.22" x2="5.64" y1="19.78" y2="18.36"></line>
+<line x1="18.36" x2="19.78" y1="5.64" y2="4.22"></line>
+</svg>
+</symbol>
+<symbol id="svg-moon" viewbox="0 0 24 24">
+<title>Dark mode</title>
+<svg class="icon-tabler-moon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z"></path>
+</svg>
+</symbol>
+<symbol id="svg-sun-with-moon" viewbox="0 0 24 24">
+<title>Auto light/dark, in light mode</title>
+<svg class="icon-custom-derived-from-feather-sun-and-tabler-moon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z" style="opacity: 50%"></path>
+<line x1="14.5" x2="14.5" y1="3.25" y2="1.25"></line>
+<line x1="14.5" x2="14.5" y1="15.85" y2="17.85"></line>
+<line x1="10.044" x2="8.63" y1="5.094" y2="3.68"></line>
+<line x1="19" x2="20.414" y1="14.05" y2="15.464"></line>
+<line x1="8.2" x2="6.2" y1="9.55" y2="9.55"></line>
+<line x1="20.8" x2="22.8" y1="9.55" y2="9.55"></line>
+<line x1="10.044" x2="8.63" y1="14.006" y2="15.42"></line>
+<line x1="19" x2="20.414" y1="5.05" y2="3.636"></line>
+<circle cx="14.5" cy="9.55" r="3.6"></circle>
+</svg>
+</symbol>
+<symbol id="svg-moon-with-sun" viewbox="0 0 24 24">
+<title>Auto light/dark, in dark mode</title>
+<svg class="icon-custom-derived-from-feather-sun-and-tabler-moon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"></path>
+<line style="opacity: 50%" x1="18" x2="18" y1="3.705" y2="2.5"></line>
+<line style="opacity: 50%" x1="18" x2="18" y1="11.295" y2="12.5"></line>
+<line style="opacity: 50%" x1="15.316" x2="14.464" y1="4.816" y2="3.964"></line>
+<line style="opacity: 50%" x1="20.711" x2="21.563" y1="10.212" y2="11.063"></line>
+<line style="opacity: 50%" x1="14.205" x2="13.001" y1="7.5" y2="7.5"></line>
+<line style="opacity: 50%" x1="21.795" x2="23" y1="7.5" y2="7.5"></line>
+<line style="opacity: 50%" x1="15.316" x2="14.464" y1="10.184" y2="11.036"></line>
+<line style="opacity: 50%" x1="20.711" x2="21.563" y1="4.789" y2="3.937"></line>
+<circle cx="18" cy="7.5" r="2.169" style="opacity: 50%"></circle>
+</svg>
+</symbol>
+<symbol id="svg-pencil" viewbox="0 0 24 24">
+<svg class="icon-tabler-pencil-code" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4"></path>
+<path d="M13.5 6.5l4 4"></path>
+<path d="M20 21l2 -2l-2 -2"></path>
+<path d="M17 17l-2 2l2 2"></path>
+</svg>
+</symbol>
+<symbol id="svg-eye" viewbox="0 0 24 24">
+<svg class="icon-tabler-eye-code" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0"></path>
+<path d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008"></path>
+<path d="M20 21l2 -2l-2 -2"></path>
+<path d="M17 17l-2 2l2 2"></path>
+</svg>
+</symbol>
+</svg>
+<input aria-label="Toggle site navigation sidebar" class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
+<input aria-label="Toggle table of contents sidebar" class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
+<a class="skip-to-content muted-link" href="web_viewers.html#furo-main-content">Skip to content</a>
+<div class="page">
+<header class="mobile-header">
+<div class="header-left">
+<label class="nav-overlay-icon" for="__navigation">
+<span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+</label>
+</div>
+<div class="header-center">
+<a href="../index.html"><div class="brand">MuJoCo Documentation</div></a>
+</div>
+<div class="header-right">
+<div class="theme-toggle-container theme-toggle-header">
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
+<svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+<svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+<svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+<svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+</button>
+</div>
+<label class="toc-overlay-icon toc-header-icon" for="__toc">
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+</label>
+</div>
+</header>
+<aside class="sidebar-drawer">
+<div class="sidebar-container">
+<div class="sidebar-sticky"><a class="sidebar-brand" href="../index.html">
+<div class="sidebar-logo-container">
+<img alt="Logo" class="sidebar-logo" src="../_static/banner.svg"/>
+</div>
+<span class="sidebar-brand-text">MuJoCo Documentation</span>
+</a><form action="../search.html" class="sidebar-search-container" method="get" role="search">
+<input aria-label="Search" class="sidebar-search" name="q" placeholder="Search"/>
+<input name="check_keywords" type="hidden" value="yes"/>
+<input name="area" type="hidden" value="default"/>
+</form>
+<div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../overview.html">概览</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../computation/index.html">计算</a><input aria-label="Toggle navigation of Computation" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../computation/fluid.html">流体力</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../computation/speculative.html">推测接触</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../modeling.html">建模</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../XMLreference.html">XML 参考</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../programming/index.html">编程</a><input aria-label="Toggle navigation of Programming" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../programming/simulation.html">仿真</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../programming/visualization.html">可视化</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../programming/rendering.html">渲染</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../programming/ui.html">用户界面</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../programming/modeledit.html">模型编辑</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../programming/samples.html">代码示例</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../programming/extension.html">扩展</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../APIreference/index.html">API 参考</a><input aria-label="Toggle navigation of API Reference" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../APIreference/APItypes.html">类型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../APIreference/APIfunctions.html">函数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../APIreference/APIglobals.html">全局变量</a></li>
+</ul>
+</li>
+</ul>
+<ul class="current">
+<li class="toctree-l1 current has-children"><a class="reference internal" href="index.html">Studio</a><input aria-label="Toggle navigation of Studio" checked="" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
+<li class="toctree-l2 current current-page"><a class="current reference internal" href="web_viewers.html#">Web 查看器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="native_viewers.html">原生查看器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="architecture.html">架构</a></li>
+<li class="toctree-l2"><a class="reference internal" href="python_plugins.html">Python 插件</a></li>
+<li class="toctree-l2"><a class="reference internal" href="cpp.html">C++</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../python.html">Python</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjx.html">MuJoCo XLA</a><input aria-label="Toggle navigation of MuJoCo XLA" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../mjx_api.html">API</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjwarp/index.html">MuJoCo Warp</a><input aria-label="Toggle navigation of MuJoCo Warp" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../mjwarp/api.html">API</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../unity.html">Unity 插件</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../OpenUSD/index.html">OpenUSD</a><input aria-label="Toggle navigation of OpenUSD" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../OpenUSD/building.html">构建</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcPhysics.html">mjcPhysics</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcf_file_format_plugin.html">文件格式插件</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../OpenUSD/importing.html">导入</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../OpenUSD/exporting.html">导出</a></li>
+</ul>
+</li>
+</ul>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../models.html">模型库</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../changelog.html">更新日志</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">链接</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/google-deepmind/mujoco">GitHub</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://mujoco.org">mujoco.org</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://playground.mujoco.org">MuJoCo Playground</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</aside>
+<div class="main">
+<div class="content">
+<div class="article-container">
+<a class="back-to-top muted-link" href="web_viewers.html#">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+</svg>
+<span>Back to top</span>
+</a>
+<div class="content-icon-container">
+<div class="theme-toggle-container theme-toggle-content">
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
+<svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+<svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+<svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+<svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+</button>
+</div>
+<label class="toc-overlay-icon toc-content-icon" for="__toc">
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+</label>
+</div>
+<article id="furo-main-content" role="main">
+<section id="web-viewers">
+<span id="studiobrowser"></span><span id="studiowebviewers"></span><h1>Web 查看器<a class="headerlink" href="web_viewers.html#web-viewers" title="Link to this heading">#</a></h1>
+<p>Studio 提供两种在 Web 浏览器中运行的方式，区别在于物理仿真和用户代码的执行位置：</p>
+<ul class="simple">
+<li><p><strong>MuJoCo Live</strong>（<a class="reference external" href="https://live.mujoco.org">live.mujoco.org</a>）：将 C++ Studio 直接编译为 WebAssembly，使整个模拟器和渲染器都在客户端的静态页面上运行，无需安装。</p></li>
+<li><p><strong>Python</strong> <code class="docutils literal notranslate"><span class="pre">WebViewer</span></code>：在工作站或远程服务器上以无头模式运行您的 Python 仿真和自定义插件（主机无需 GPU 或窗口系统），并将 UI 绘制列表和仿真状态流式传输到浏览器。</p></li>
+</ul>
+<section id="mujoco-live">
+<span id="studiolive"></span><h2>MuJoCo Live<a class="headerlink" href="web_viewers.html#mujoco-live" title="Link to this heading">#</a></h2>
+<p><strong>MuJoCo Live</strong>（<a class="reference external" href="https://live.mujoco.org">live.mujoco.org</a>）是 C++ Studio 应用程序的独立浏览器版本，在浏览器标签页内运行物理仿真、Dear ImGui 界面和 <a class="reference internal" href="../programming/rendering.html#filamentrendering"><span class="std std-ref">Filament</span></a> 渲染，无需后端服务器：</p>
+<ul>
+<li><p><strong>拖放模型</strong>：将独立的 <code class="docutils literal notranslate"><span class="pre">.xml</span></code>、<code class="docutils literal notranslate"><span class="pre">.mjb</span></code>，或自包含的 <code class="docutils literal notranslate"><span class="pre">.mjz</span></code> / <code class="docutils literal notranslate"><span class="pre">.zip</span></code> 压缩包直接拖到画布上。</p></li>
+<li><p><strong>可分享的模型 URL（</strong> <code class="docutils literal notranslate"><span class="pre">?model=</span></code> <strong>）</strong>：使用 <code class="docutils literal notranslate"><span class="pre">?model=&lt;url&gt;</span></code> 传入 <code class="docutils literal notranslate"><span class="pre">https://</span></code>、<code class="docutils literal notranslate"><span class="pre">http://</span></code> 或 <code class="docutils literal notranslate"><span class="pre">github:</span></code> 简写形式：</p>
+<p class="code-size"><a class="reference external" href="https://live.mujoco.org/?model=github:google-deepmind/mujoco/main/model/humanoid/humanoid.xml">https://live.mujoco.org/?model=github:google-deepmind/mujoco/main/model/humanoid/humanoid.xml</a></p>
+<p>通过 URL 加载 XML 模型时，MuJoCo Live 会通过 <code class="docutils literal notranslate"><span class="pre">&lt;include&gt;</span></code> 之外的方式——即 <code class="docutils literal notranslate"><span class="pre">mju_getXMLDependencies</span></code>——发现传递依赖的网格、纹理和 <code class="docutils literal notranslate"><span class="pre">&lt;include&gt;</span></code> 文件，并在编译前并行预取。<a class="reference external" href="https://github.com/google-deepmind/mujoco_menagerie">MuJoCo Menagerie</a> 页面上的每个机器人缩略图都使用这种 <code class="docutils literal notranslate"><span class="pre">github:</span></code> 语法直接链接到 <code class="docutils literal notranslate"><span class="pre">live.mujoco.org</span></code>；访问值为空的 <code class="docutils literal notranslate"><span class="pre">?model=</span></code> 会打开空白场景，而不加载默认的欢迎模型。</p>
+</li>
+</ul>
+<p>有关 Emscripten WebAssembly 构建和 C++ 绑定的详细信息，请参阅 <a class="reference internal" href="cpp.html#studiocpp"><span class="std std-ref">C++</span></a> 中的 <a class="reference internal" href="cpp.html#studiolivecpp"><span class="std std-ref">WebAssembly 构建</span></a>。</p>
+</section>
+<section id="webviewer">
+<span id="studiowebviewer"></span><h2>WebViewer<a class="headerlink" href="web_viewers.html#webviewer" title="Link to this heading">#</a></h2>
+<p>与 Chrome 远程桌面、X11 转发或需要主机配备 GPU 并流式传输压缩视频帧的服务器端视频编码器等远程桌面工具不同，<code class="docutils literal notranslate"><span class="pre">WebViewer</span></code>（<a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/python/mujoco/studio/web_viewer.py">web_viewer.py</a>）在主机 CPU 上以无头模式运行，不依赖原生图形或窗口系统，并通过单个 HTTP/WebSocket 端口将 3D 光栅化工作交给客户端浏览器完成。只有当用户代码自身需要离屏渲染相机观测时，才需要主机 GPU。</p>
+<section id="launching">
+<h3>启动<a class="headerlink" href="web_viewers.html#launching" title="Link to this heading">#</a></h3>
+<p>从命令行或通过 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/python/mujoco/studio/launch_web.py">launch_web</a> 在 Python 中启动 <code class="docutils literal notranslate"><span class="pre">WebViewer</span></code>。所有内容都通过单个 <code class="docutils literal notranslate"><span class="pre">http_port</span></code> 提供服务，该端口默认为 <code class="docutils literal notranslate"><span class="pre">0</span></code>，并选择第一个空闲的端口 <code class="docutils literal notranslate"><span class="pre">&gt;=</span> <span class="pre">8080</span></code>。在 <code class="docutils literal notranslate"><span class="pre">ViewerConfig</span></code> 上设置 <code class="docutils literal notranslate"><span class="pre">open_browser=True</span></code> 可自动打开浏览器标签页；在远程机器上运行时，可通过 <code class="docutils literal notranslate"><span class="pre">ssh</span> <span class="pre">-L</span> <span class="pre">8080:localhost:8080</span></code> 转发该端口：</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>-m<span class="w"> </span>mujoco.studio.viewer<span class="w"> </span>--model<span class="o">=</span>humanoid.xml<span class="w"> </span>--gfx<span class="o">=</span>web
+</pre></div>
+</div>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">mujoco.studio</span><span class="w"> </span><span class="kn">import</span> <span class="n">app</span> <span class="k">as</span> <span class="n">studio_app</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">mujoco.studio</span><span class="w"> </span><span class="kn">import</span> <span class="n">launch_web</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">mujoco.studio</span><span class="w"> </span><span class="kn">import</span> <span class="n">viewer_protocol</span>
+
+<span class="n">config</span> <span class="o">=</span> <span class="n">viewer_protocol</span><span class="o">.</span><span class="n">ViewerConfig</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s1">'MuJoCo Studio'</span><span class="p">)</span>
+
+<span class="n">launch_web</span><span class="o">.</span><span class="n">run</span><span class="p">(</span>
+    <span class="n">config</span><span class="p">,</span>
+    <span class="n">model_path</span><span class="o">=</span><span class="s1">'humanoid.xml'</span><span class="p">,</span>
+    <span class="n">plugins</span><span class="o">=</span><span class="p">[</span><span class="n">studio_app</span><span class="o">.</span><span class="n">App</span><span class="p">(),</span> <span class="o">*</span><span class="n">studio_app</span><span class="o">.</span><span class="n">SIM_PLUGINS</span><span class="p">],</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<p>与 <a class="reference internal" href="native_viewers.html#studioexecutionmodes"><span class="std std-ref">launch_native</span></a> 类似，将 <code class="docutils literal notranslate"><span class="pre">WebViewer</span></code> 附加到现有仿真循环时，可通过 <code class="docutils literal notranslate"><span class="pre">launch_web.launch</span></code> 使用非阻塞模式；参见 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/python/mujoco/sample/studio/custom_sim_loop.py">custom_sim_loop.py</a>。</p>
+<p><code class="docutils literal notranslate"><span class="pre">studio_app.App</span></code> 本身是可选的：省略它会得到一个干净的 3D 视口，整个界面完全由你自己的<a class="reference internal" href="python_plugins.html#studiopythonplugins"><span class="std std-ref">插件</span></a>定义。例如，<a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/python/mujoco/sample/studio/overview/slideshow.py">overview/slideshow.py</a> 中的交互式幻灯片示例在不使用 <code class="docutils literal notranslate"><span class="pre">studio_app.App</span></code> 的情况下运行自定义查看器，将内置的播放和历史记录插件与一个极简的字幕卡片、时间轴拖动以及后台场景预取结合在一起。</p>
+</section>
+<section id="streaming-architecture">
+<h3>流式传输架构<a class="headerlink" href="web_viewers.html#streaming-architecture" title="Link to this heading">#</a></h3>
+<a class="only-light reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/webviewer_light.svg"><img alt="../_images/webviewer_light.svg" class="align-center only-light" src="https://mujoco.readthedocs.io/en/stable/_images/webviewer_light.svg" style="width: 100%;"/>
+</a>
+<a class="only-dark reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/webviewer_dark.svg"><img alt="../_images/webviewer_dark.svg" class="align-center only-dark" src="https://mujoco.readthedocs.io/en/stable/_images/webviewer_dark.svg" style="width: 100%;"/>
+</a>
+<p>Python 的 <a class="reference internal" href="architecture.html#studiomessaging"><span class="std std-ref">Message</span></a> 类型（<code class="docutils literal notranslate"><span class="pre">Snapshot</span></code> 和 <code class="docutils literal notranslate"><span class="pre">Event</span></code>）仅在 Python 仿真端点与查看器端点之间传输——主机到浏览器的线路协议是固定的，与自定义插件的消息类无关：</p>
+<ul class="simple">
+<li><p><strong>UI 流（</strong> <code class="docutils literal notranslate"><span class="pre">/ui</span></code> <strong>）</strong>：主机在无头 Dear ImGui 上下文中执行来自 <code class="docutils literal notranslate"><span class="pre">studio_app.App</span></code> 的所有 <code class="docutils literal notranslate"><span class="pre">BuildGuiEvent</span></code> 处理器以及自定义 Python <code class="docutils literal notranslate"><span class="pre">ViewerPlugin</span></code> 窗口，并通过 Studio 的 UI 线路编解码器流式传输紧凑的 2D 顶点/索引绘制列表。由于大多数 UI 面板和控件在帧与帧之间保持静态，该编解码器采用按窗口的增量压缩——将每个窗口的顶点、索引和绘制命令缓冲区与上一帧进行比较，只传输发生变化的元素——在以浏览器原生分辨率渲染清晰矢量 UI 的同时，将 CPU 开销和带宽保持在每秒几 KB 的极低水平。在浏览器中捕获的鼠标点击、拖动、滚轮事件和键盘输入会通过 <code class="docutils literal notranslate"><span class="pre">/ui</span></code> 回传给主机。</p></li>
+<li><p><strong>场景与模型流（</strong> <code class="docutils literal notranslate"><span class="pre">/model</span></code> <strong>、</strong> <code class="docutils literal notranslate"><span class="pre">/state</span></code> <strong>、</strong> <code class="docutils literal notranslate"><span class="pre">/drop</span></code> <strong>）</strong>：模型加载时，主机通过 <code class="docutils literal notranslate"><span class="pre">/model</span></code> 提供已编译的 <a class="reference internal" href="../APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a>（<code class="docutils literal notranslate"><span class="pre">.mjb</span></code>）和打包的资源，并通过 <code class="docutils literal notranslate"><span class="pre">/state</span></code> 以“最新优先”语义流式传输每帧的积分状态、相机变换、<a class="reference internal" href="../APIreference/APItypes.html#mjvoption"><span class="std std-ref">mjvOption</span></a> 标志、<a class="reference internal" href="../APIreference/APItypes.html#mjvperturb"><span class="std std-ref">mjvPerturb</span></a> 状态以及 <code class="docutils literal notranslate"><span class="pre">extra_geoms</span></code>，这样浏览器的 WebAssembly 客户端就能运行 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-forward"><span class="std std-ref">mj_forward</span></a> 并通过 Filament WebGL 2.0 渲染。仿真插件通过 <code class="docutils literal notranslate"><span class="pre">PreloadModelEvent</span></code> 提前声明的模型（例如播放列表中的后续场景）也会按内容哈希提供，浏览器会在后台下载它们，这样之后切换到这些模型时无需再下载。拖放到浏览器画布上的模型文件或文件夹会通过 <code class="docutils literal notranslate"><span class="pre">/drop</span></code> 上传到主机，并在仿真线程上触发 <code class="docutils literal notranslate"><span class="pre">LoadModelEvent</span></code>。</p></li>
+</ul>
+</section>
+<section id="multi-viewer-sessions">
+<h3>多查看器会话<a class="headerlink" href="web_viewers.html#multi-viewer-sessions" title="Link to this heading">#</a></h3>
+<p>多个浏览器可以同时连接到同一个 <code class="docutils literal notranslate"><span class="pre">WebViewer</span></code> URL，并通过 <strong>Role</strong> 指示器 UI 进行协调：</p>
+<ul class="simple">
+<li><p><strong>控制者与观察者</strong>：同一时间只有<strong>一个</strong>浏览器持有<strong>控制者（Controller）</strong>角色（<code class="docutils literal notranslate"><span class="pre">CONTROLLING</span></code>），它拥有 <code class="docutils literal notranslate"><span class="pre">/ui</span></code> 流，可以看到 Dear ImGui 面板并与之交互、扰动刚体，还能将模型拖放到页面上。其他浏览器作为<strong>观察者（Spectators）</strong>（<code class="docutils literal notranslate"><span class="pre">SPECTATING</span></code>）加入：它们只接收 <code class="docutils literal notranslate"><span class="pre">/model</span></code> 包和 <code class="docutils literal notranslate"><span class="pre">/state</span></code> 仿真流，没有 <code class="docutils literal notranslate"><span class="pre">/ui</span></code> 流量，并且可以在 Role UI 中将本地相机切换为 <code class="docutils literal notranslate"><span class="pre">Free:</span> <span class="pre">tumble</span></code>、<code class="docutils literal notranslate"><span class="pre">Free:</span> <span class="pre">wasd</span></code> 和 <code class="docutils literal notranslate"><span class="pre">Follow</span> <span class="pre">Controller</span></code>。</p></li>
+<li><p><strong>控制队列与 Steal Control</strong>：观察者可以在 Role UI 中点击 <strong>Request control</strong> 加入先进先出的控制队列，此时控制者的 Role 指示器会以橙色闪烁并显示等待人数；也可以点击 <strong>Leave Queue</strong> 取消。当控制者点击 <strong>Release control</strong> 或关闭标签页时，服务器会把控制权授予队首。排队中的观察者还可以点击 <strong>Steal Control</strong> 插队并立即获得控制权，当前控制者则被降级为观察者。</p></li>
+<li><p><strong>最大观察者数与出站带宽</strong>：由于服务器会向每个已连接的浏览器流式传输 60 Hz 的 <code class="docutils literal notranslate"><span class="pre">/state</span></code> 负载，仿真数据的总出站带宽会随查看器数量增长，并在 Role UI 中以 <code class="docutils literal notranslate"><span class="pre">Sim</span> <span class="pre">Data</span> <span class="pre">Rate</span></code> 显示。控制者可以在运行时将 <strong>Max Spectators</strong> 在 <code class="docutils literal notranslate"><span class="pre">0</span></code> 到 <code class="docutils literal notranslate"><span class="pre">32</span></code> 之间调整（默认为 <code class="docutils literal notranslate"><span class="pre">8</span></code>），以限制出站的仿真状态流量；超出的观察者会按最新加入者优先的顺序被断开，并显示 <em>Session is full</em> 提示，之后自动重试，直到有空位为止。</p></li>
+<li><p><strong>空闲断开与重新连接</strong>：被隐藏或置于后台的浏览器标签页会暂停其渲染循环并停止发送流量。如果控制端标签页在控制队列中有人等待时，<strong>90 秒</strong>内没有发送任何输入，控制权会被自动移交；如果旁观端标签页在 <strong>5 分钟</strong>内没有发送 30 秒心跳，则会被断开以释放其占用的名额，并在该标签页再次获得焦点时自动重新连接。每个客户端还会确认 <code class="docutils literal notranslate"><span class="pre">/state</span></code> 帧，因此在慢速链路上最多只有一个状态载荷在传输中；如果 Python 进程停止或卡住，客户端会显示 <em>Viewer server is not reachable</em> 提示。</p></li>
+</ul>
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p><code class="docutils literal notranslate"><span class="pre">WebViewer</span></code> 提供未经身份验证和加密的普通 HTTP 与 WebSocket 服务，并且目前会监听所有网络接口——任何能够访问该端口的人都可以获取或抢夺控制权、上传文件，并查看主机日志、异常消息和文件路径。在可用性和访问控制改进完成之前，<code class="docutils literal notranslate"><span class="pre">WebViewer</span></code> 只是一个开发工具，<strong>不为不受信任的网络提供安全保证</strong>。请在 <code class="docutils literal notranslate"><span class="pre">localhost</span></code>、受信任的网络上运行它，或通过经过身份验证的隧道运行，例如 <code class="docutils literal notranslate"><span class="pre">ssh</span> <span class="pre">-L</span> <span class="pre">8080:localhost:8080</span></code>。</p>
+</div>
+</section>
+</section>
+<section id="browser-sandboxing">
+<span id="studiobrowsersandboxing"></span><h2>浏览器沙箱<a class="headerlink" href="web_viewers.html#browser-sandboxing" title="Link to this heading">#</a></h2>
+<p>与原生桌面应用程序不同，Web 浏览器在安全沙箱中执行页面，沙箱会限制多线程、网络请求、文件系统访问和内存，并且会让 WebAssembly 模块在页面的整个生命周期内常驻，而不是为每个会话运行一个新的操作系统进程。下面总结了这些浏览器行为对 <code class="docutils literal notranslate"><span class="pre">WebViewer</span></code> 和 <code class="docutils literal notranslate"><span class="pre">MuJoCo</span> <span class="pre">Live</span></code> 的影响：</p>
+<ul class="simple">
+<li><p><strong>COOP/COEP 标头与 WebAssembly 多线程</strong>（<code class="docutils literal notranslate"><span class="pre">WebViewer</span></code> <em>和</em> <code class="docutils literal notranslate"><span class="pre">MuJoCo</span> <span class="pre">Live</span></code> <em>均适用</em>）：在 WebAssembly 中，C++ 线程（POSIX <code class="docutils literal notranslate"><span class="pre">pthreads</span></code>）由通过 <code class="docutils literal notranslate"><span class="pre">SharedArrayBuffer</span></code> 共享内存的浏览器 Web Worker 支持。为了缓解旁路计时攻击，除非页面是<em>跨源隔离的</em>，否则浏览器会阻止 <code class="docutils literal notranslate"><span class="pre">SharedArrayBuffer</span></code>——也就是说，HTTP 服务器需要发送 <code class="docutils literal notranslate"><span class="pre">Cross-Origin-Opener-Policy:</span> <span class="pre">same-origin</span></code>（COOP）和 <code class="docutils literal notranslate"><span class="pre">Cross-Origin-Embedder-Policy:</span> <span class="pre">require-corp</span></code>（COEP）。</p>
+<ul>
+<li><p>在 <strong>WebViewer</strong> 中，浏览器端的 WebAssembly 渲染客户端（<code class="docutils literal notranslate"><span class="pre">web_client</span></code>）是使用 <code class="docutils literal notranslate"><span class="pre">pthreads</span></code> 编译的，因此 <code class="docutils literal notranslate"><span class="pre">WebViewer</span></code> 内置的 Python 服务器会自动为每个 HTTP 响应和 WebSocket 升级握手附加 <code class="docutils literal notranslate"><span class="pre">COOP</span></code> 和 <code class="docutils literal notranslate"><span class="pre">COEP</span></code> 标头。</p></li>
+<li><p>在 <strong>MuJoCo Live</strong> 中，如果静态 Web 主机不提供 <code class="docutils literal notranslate"><span class="pre">COOP</span></code> 和 <code class="docutils literal notranslate"><span class="pre">COEP</span></code> 标头，或者在 iOS WebKit 等移动浏览器上（<code class="docutils literal notranslate"><span class="pre">MuJoCo</span> <span class="pre">Live</span></code> 会加载专用的单线程构建版本），<code class="docutils literal notranslate"><span class="pre">SharedArrayBuffer</span></code> 将不可用，仿真会在浏览器主线程上以单线程方式运行，并且 <em>Threads</em> 滑块会被禁用。</p></li>
+</ul>
+</li>
+<li><p><strong>安全上下文要求（</strong> <code class="docutils literal notranslate"><span class="pre">localhost</span></code> <strong>或 HTTPS）</strong>（<code class="docutils literal notranslate"><span class="pre">WebViewer</span></code> <em>和自托管的</em> <code class="docutils literal notranslate"><span class="pre">MuJoCo</span> <span class="pre">Live</span></code>）：浏览器仅在<em>安全上下文</em>中启用 <code class="docutils literal notranslate"><span class="pre">SharedArrayBuffer</span></code>，即 <code class="docutils literal notranslate"><span class="pre">http://localhost</span></code>、<code class="docutils literal notranslate"><span class="pre">127.0.0.1</span></code> 或 <code class="docutils literal notranslate"><span class="pre">https://</span></code>。通过普通的 <code class="docutils literal notranslate"><span class="pre">http://&lt;remote-ip&gt;:&lt;port&gt;</span></code> 打开远程 <code class="docutils literal notranslate"><span class="pre">WebViewer</span></code> 会禁用 <code class="docutils literal notranslate"><span class="pre">SharedArrayBuffer</span></code>，并导致 WebAssembly 客户端无法初始化。在远程工作站或无头服务器上运行 <code class="docutils literal notranslate"><span class="pre">WebViewer</span></code> 时，请通过 <code class="docutils literal notranslate"><span class="pre">ssh</span> <span class="pre">-L</span> <span class="pre">8080:localhost:8080</span></code> 将端口转发到本地计算机，然后打开 <code class="docutils literal notranslate"><span class="pre">http://localhost:8080</span></code>；或者将服务器置于 <code class="docutils literal notranslate"><span class="pre">https://</span></code> 反向代理之后，并让该代理在 HTTP 和 WebSocket 响应中转发 <code class="docutils literal notranslate"><span class="pre">COOP</span></code> 和 <code class="docutils literal notranslate"><span class="pre">COEP</span></code> 标头。</p></li>
+<li><p><strong>跨源模型 URL（CORS &amp; CORP）</strong>（<code class="docutils literal notranslate"><span class="pre">MuJoCo</span> <span class="pre">Live</span></code>）：当 <code class="docutils literal notranslate"><span class="pre">MuJoCo</span> <span class="pre">Live</span></code> 通过 <code class="docutils literal notranslate"><span class="pre">?model=&lt;url&gt;</span></code> 加载外部模型时，浏览器会直接从远程服务器获取 XML 以及所引用的任何网格或纹理。远程服务器必须通过 <code class="docutils literal notranslate"><span class="pre">Access-Control-Allow-Origin</span></code> 允许跨源请求（<code class="docutils literal notranslate"><span class="pre">raw.githubusercontent.com</span></code> 上的 <code class="docutils literal notranslate"><span class="pre">github:</span></code> URL 就是如此）；并且如果托管页面启用了 <code class="docutils literal notranslate"><span class="pre">COEP:</span> <span class="pre">require-corp</span></code>，跨源资源还必须包含宽松的 <code class="docutils literal notranslate"><span class="pre">Cross-Origin-Resource-Policy</span></code> 响应头。</p></li>
+<li><p><strong>物理计算的运行位置与后台标签页</strong>（<code class="docutils literal notranslate"><span class="pre">WebViewer</span></code> <em>与</em> <code class="docutils literal notranslate"><span class="pre">MuJoCo</span> <span class="pre">Live</span></code>）：在 <strong>WebViewer</strong> 中，Python 代码、物理步进和 C++ 线程池都在主机上原生运行；最小化浏览器或切换到其他标签页只会暂停该标签页中的 3D 渲染，主机上的仿真仍会继续运行。在 <strong>MuJoCo Live</strong> 中，物理计算和渲染都在浏览器的 <code class="docutils literal notranslate"><span class="pre">requestAnimationFrame</span></code> 循环内执行，而不是在单独的后台线程中，因此标签页转入后台会暂停仿真。</p></li>
+<li><p><strong>文件系统访问与内存限制</strong>（<code class="docutils literal notranslate"><span class="pre">WebViewer</span></code> <em>与</em> <code class="docutils literal notranslate"><span class="pre">MuJoCo</span> <span class="pre">Live</span></code>）：浏览器标签页无法直接读取本地磁盘上的文件路径。在 <strong>WebViewer</strong> 中，主机 Python 代码可正常访问主机文件系统，拖放到浏览器画布上的文件或文件夹会通过 <code class="docutils literal notranslate"><span class="pre">/drop</span></code> 上传到主机的临时目录。在 <strong>MuJoCo Live</strong> 中，拖放的文件以及 <code class="docutils literal notranslate"><span class="pre">.zip</span></code> / <code class="docutils literal notranslate"><span class="pre">.mjz</span></code> 压缩包会被解压到内存虚拟文件系统中，该文件系统仅在标签页存续期间存在。同样，32 位 WebAssembly 将线性内存限制为桌面浏览器 4 GiB、iOS 512 MiB；在 <strong>WebViewer</strong> 中，该限制仅适用于浏览器的渲染场景，而仿真使用主机 RAM；而在 <strong>MuJoCo Live</strong> 中，整个仿真和历史缓冲区都位于浏览器的 WebAssembly 堆内。</p></li>
+<li><p><strong>WebAssembly 模块生命周期与持久的 C++ 状态</strong>（<code class="docutils literal notranslate"><span class="pre">MuJoCo</span> <span class="pre">Live</span></code> <em>以及连续的 Python 会话</em>）：独立桌面可执行程序在进程退出时，其整个地址空间会被操作系统回收；与之不同，只要页面保持模块已加载，已编译的 WebAssembly 模块及其线性内存就会一直驻留。当嵌入页面通过 JavaScript 的 <code class="docutils literal notranslate"><span class="pre">deinit</span></code> 和 <code class="docutils literal notranslate"><span class="pre">init</span></code> 调用停止并重启查看器时，所有 C++ 全局变量和 <code class="docutils literal notranslate"><span class="pre">static</span></code> 变量都会在多次运行之间保持：</p>
+<ul>
+<li><p><strong>全局 UI 上下文与单例</strong>：Dear ImGui 和 ImPlot 等库通过全局上下文指针跟踪其活动状态，创建新上下文并不会释放已有上下文——如果清理过程跳过了 <code class="docutils literal notranslate"><span class="pre">DestroyContext</span></code>，下一次 <code class="docutils literal notranslate"><span class="pre">CreateContext</span></code> 就会分配并泄漏一个新上下文，同时全局指针仍绑定在过期的旧上下文上（或者在全局指针被重新赋值时泄漏旧上下文的缓冲区）。Studio 会在窗口和应用清理阶段销毁其 UI 上下文，使每次 <code class="docutils literal notranslate"><span class="pre">init</span></code> 都从干净状态开始，并将释放的内存块归还给 WebAssembly 堆内的分配器；自定义 C++ 插件和绑定也必须以同样的方式重置任何全局或 <code class="docutils literal notranslate"><span class="pre">static</span></code> 状态。请注意，虽然 C++ 析构函数会使已释放的内存可在模块内复用，但 <code class="docutils literal notranslate"><span class="pre">WebAssembly.Memory</span></code> 缓冲区可以增长到浏览器上限，却不会缩小并归还给操作系统，直到标签页重新加载或丢弃对该模块的所有引用。</p></li>
+<li><p><strong>Python 中的行为相同</strong>：已编译的 C++ 扩展模块会一直保持加载在 Python 解释器进程中，不会在查看器窗口或 <code class="docutils literal notranslate"><span class="pre">with</span></code> 代码块关闭时卸载，因此在单个进程内，连续的查看器窗口、notebook 单元格和测试之间，C++ 全局和 <code class="docutils literal notranslate"><span class="pre">static</span></code> 状态会以完全相同的方式持续存在，并且在未被清理时发生泄漏。</p></li>
+</ul>
+</li>
+</ul>
+</section>
+</section>
+<p class="i18n-notice" style="margin:2.5rem 0 1rem;padding:.5rem .8rem;border-left:3px solid var(--color-brand-primary,#0a4bff);font-size:.85rem;opacity:.8">本页为 MuJoCo 官方文档的非官方中文翻译，内容以<a href="https://mujoco.readthedocs.io/en/stable/studio/web_viewers.html" rel="noopener" target="_blank">官方原文</a>为准。 原文 © DeepMind Technologies Limited，依 <a href="https://www.apache.org/licenses/LICENSE-2.0" rel="noopener" target="_blank">Apache License 2.0</a> 发布；本页为翻译修改后的版本。</p></article>
+</div>
+<footer>
+<div class="related-pages">
+<a class="next-page" href="native_viewers.html">
+<div class="page-info">
+<div class="context">
+<span>Next</span>
+</div>
+<div class="title">Native Viewers</div>
+</div>
+<svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+</a>
+<a class="prev-page" href="index.html">
+<svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+<div class="page-info">
+<div class="context">
+<span>Previous</span>
+</div>
+<div class="title">MuJoCo Studio</div>
+</div>
+</a>
+</div>
+<div class="bottom-of-page">
+<div class="left-details">
+<div class="copyright">
+                Copyright © DeepMind Technologies Limited
+            </div>
+            Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a class="muted-link" href="https://pradyunsg.me">@pradyunsg</a>'s
+            
+            <a href="https://github.com/pradyunsg/furo">Furo</a>
+</div>
+<div class="right-details">
+</div>
+</div>
+</footer>
+</div>
+<aside class="toc-drawer">
+<div class="toc-sticky toc-scroll">
+<div class="toc-title-container">
+<span class="toc-title">
+            On this page
+          </span>
+</div>
+<div class="toc-tree-container">
+<div class="toc-tree">
+<ul>
+<li><a class="reference internal" href="web_viewers.html#">Web 查看器</a><ul>
+<li><a class="reference internal" href="web_viewers.html#mujoco-live">MuJoCo Live</a></li>
+<li><a class="reference internal" href="web_viewers.html#webviewer">WebViewer</a><ul>
+<li><a class="reference internal" href="web_viewers.html#launching">启动</a></li>
+<li><a class="reference internal" href="web_viewers.html#streaming-architecture">流式架构</a></li>
+<li><a class="reference internal" href="web_viewers.html#multi-viewer-sessions">多查看器会话</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="web_viewers.html#browser-sandboxing">浏览器沙箱</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</div><script src="../_static/documentation_options.js@v=5929fcd5"></script>
+<script src="../_static/doctools.js@v=fd6eb6e6"></script>
+<script src="../_static/sphinx_highlight.js@v=6ffebe34"></script>
+<script src="../_static/scripts/furo.js@v=46bd48cc"></script>
+<script src="../_static/clipboard.min.js@v=a7894cd8"></script>
+<script src="../_static/copybutton.js@v=f281be69"></script>
+<script src="../_static/katex.min.js@v=5cc8ed51"></script>
+<script src="../_static/auto-render.min.js@v=af98beb9"></script>
+<script src="../_static/katex_autorenderer.js@v=ae454eff"></script>
+<script src="../_static/design-tabs.js@v=f930bc37"></script>
+<script src="../_static/linenumbers.js@v=70458f8d"></script>
+<script src="../_static/onthispage_mjwarp.js@v=7109a5a0"></script>
+
+<div id="i18n-fab" style="position:fixed;right:16px;bottom:16px;z-index:9999;font:14px/1.4 sans-serif">
+<div id="i18n-menu" role="menu" hidden style="position:absolute;min-width:150px;padding:4px;border-radius:8px;
+ background:var(--color-background-primary,var(--pst-color-surface,#fff));color:var(--color-foreground-primary,var(--pst-color-text-base,#222));
+ box-shadow:0 4px 16px rgba(0,0,0,.25);border:1px solid var(--color-background-border,var(--pst-color-border,#ddd))">
+<a id="i18n-toggle" role="menuitem" href="#" style="display:block;padding:6px 10px;border-radius:6px;color:inherit;text-decoration:none">切换到英文</a>
+<a id="i18n-src" role="menuitem" href="https://mujoco.readthedocs.io/en/stable/studio/web_viewers.html" target="_blank" rel="noopener" style="display:block;padding:6px 10px;border-radius:6px;color:inherit;text-decoration:none">查看官方原文</a></div>
+<button id="i18n-fab-btn" type="button" title="语言 / 官方原文（可拖动）" aria-haspopup="menu" aria-expanded="false"
+ style="width:44px;height:44px;border-radius:50%;border:none;background:var(--color-brand-primary,#0a4bff);color:#fff;font-weight:600;
+ box-shadow:0 2px 8px rgba(0,0,0,.3);cursor:grab;touch-action:none;user-select:none;opacity:.85">中</button>
+</div>
+<style>#i18n-menu a:hover{background:var(--color-background-hover,rgba(128,128,128,.15))} #i18n-fab-btn:hover{opacity:1}</style><script>(function(){
+var fab=document.getElementById("i18n-fab"), btn=document.getElementById("i18n-fab-btn"),
+    menu=document.getElementById("i18n-menu"), STORE="i18n-fab-pos", M=8;
+if(!fab||!btn) return;
+function clamp(v,lo,hi){return Math.max(lo,Math.min(hi,v));}
+function place(x,y){  /* x,y 为左上角像素，限制在视口内 */
+  var w=fab.offsetWidth, h=fab.offsetHeight;
+  x=clamp(x,M,window.innerWidth-w-M); y=clamp(y,M,window.innerHeight-h-M);
+  fab.style.left=x+"px"; fab.style.top=y+"px"; fab.style.right="auto"; fab.style.bottom="auto";
+}
+function save(){try{var r=fab.getBoundingClientRect();
+  localStorage.setItem(STORE,JSON.stringify({xr:r.left/Math.max(1,window.innerWidth-r.width),
+                                             yr:r.top/Math.max(1,window.innerHeight-r.height)}));}catch(e){}}
+function restore(){try{var p=JSON.parse(localStorage.getItem(STORE)||"null");
+  if(p) place(p.xr*(window.innerWidth-fab.offsetWidth), p.yr*(window.innerHeight-fab.offsetHeight));}catch(e){}}
+restore();
+window.addEventListener("resize",function(){if(fab.style.left){var r=fab.getBoundingClientRect(); place(r.left,r.top);}});
+/* 拖动：移动超过 5px 才算拖动，否则算点击 */
+var sx,sy,ox,oy,dragging=false,pressed=false,suppress=false;
+btn.addEventListener("pointerdown",function(e){if(e.button!==0)return; pressed=true; dragging=false;
+  var r=fab.getBoundingClientRect(); sx=e.clientX; sy=e.clientY; ox=r.left; oy=r.top; btn.setPointerCapture(e.pointerId);});
+btn.addEventListener("pointermove",function(e){if(!pressed)return;
+  var dx=e.clientX-sx, dy=e.clientY-sy;
+  if(!dragging&&Math.abs(dx)+Math.abs(dy)>5){dragging=true; close(); btn.style.cursor="grabbing";}
+  if(dragging) place(ox+dx,oy+dy);});
+btn.addEventListener("pointerup",function(){if(!pressed)return; pressed=false; btn.style.cursor="grab";
+  if(dragging){suppress=true; save();}});
+/* 菜单：朝有空间的方向展开 */
+function open(){var r=btn.getBoundingClientRect(); menu.hidden=false; btn.setAttribute("aria-expanded","true");
+  var up=r.top>window.innerHeight/2, right=r.left>window.innerWidth/2;
+  menu.style.top=up?"auto":"52px"; menu.style.bottom=up?"52px":"auto";
+  menu.style.left=right?"auto":"0"; menu.style.right=right?"0":"auto";}
+function close(){menu.hidden=true; btn.setAttribute("aria-expanded","false");}
+btn.addEventListener("click",function(){if(suppress){suppress=false;return;} menu.hidden?open():close();});
+document.addEventListener("click",function(e){if(!fab.contains(e.target))close();});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")close();});
+})();</script><script>(function(){
+var OFF=90, KEY="_pos", link=document.getElementById("i18n-toggle");
+if(!link) return;
+function target(){
+  /* 当前屏幕顶部所在的锚点：小节 / API 条目 / 标签。中英文页面锚点一致 */
+  var els=document.querySelectorAll("article section[id],article dt[id],article span[id]") /* ADAPTER: 正文锚点选择器 */, best=null, ratio=0;
+  for(var i=0;i<els.length;i++){var r=els[i].getBoundingClientRect(); if(r.top<=OFF){best=els[i];}}
+  if(best){var r=best.getBoundingClientRect(); ratio=r.height>0?Math.min(1,Math.max(0,(OFF-r.top)/r.height)):0;}
+  var q=new URLSearchParams(location.search); q.delete(KEY);
+  if(best) q.set(KEY, ratio.toFixed(3));
+  var qs=q.toString();
+  return location.pathname.replace("/zh/","/en/")+(qs?"?"+qs:"")+(best?"#"+encodeURIComponent(best.id):"");
+}
+link.href=location.pathname.replace("/zh/","/en/");
+link.addEventListener("mousedown",function(){link.href=target();});
+link.addEventListener("click",function(){link.href=target();});
+/* 从另一种语言切过来：定位到同一锚点，再按比例滚到节内相同位置 */
+var q=new URLSearchParams(location.search), pos=parseFloat(q.get(KEY));
+if(!isNaN(pos)&&location.hash){
+  var go=function(){var el=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if(el){var r=el.getBoundingClientRect(); window.scrollTo(0, window.scrollY+r.top+pos*r.height-OFF+1);}};
+  window.addEventListener("load",function(){go(); setTimeout(go,300);});
+  q.delete(KEY); var qs=q.toString();
+  history.replaceState(null,"",location.pathname+(qs?"?"+qs:"")+location.hash);
+}
+})();</script></body>
+</html>

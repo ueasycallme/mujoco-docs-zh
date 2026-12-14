@@ -7,17 +7,18 @@
 <link href="_static/favicons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="_static/favicons/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180" type="image/png"/>
 <link href="_static/favicons/favicon-180x180.png" rel="icon" sizes="180x180" type="image/png"/>
-<link href="_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="genindex.html" rel="index" title="Index"/><link href="search.html" rel="search" title="Search"/><link href="XMLreference.html" rel="next" title="XML Reference"/><link href="computation/fluid.html" rel="prev" title="Fluid forces"/>
-<!-- Generated with Sphinx 7.4.7 and Furo 2024.08.06 -->
+<link href="_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="genindex.html" rel="index" title="Index"/><link href="search.html" rel="search" title="Search"/><link href="XMLreference.html" rel="next" title="XML Reference"/><link href="computation/speculative.html" rel="prev" title="Speculative contacts"/>
+<link as="image" href="_static/banner.svg" rel="prefetch"/>
+<!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
 <title>建模 - MuJoCo 文档</title>
 <link href="_static/pygments.css@v=b86133f3.css" rel="stylesheet" type="text/css"/>
-<link href="_static/styles/furo.css@v=354aac6f.css" rel="stylesheet" type="text/css"/>
+<link href="_static/styles/furo.css@v=7bdb33bb.css" rel="stylesheet" type="text/css"/>
 <link href="_static/copybutton.css@v=76b2166b.css" rel="stylesheet" type="text/css"/>
-<link href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css" rel="stylesheet" type="text/css"/>
-<link href="_static/katex-math.css@v=91adb8b6.css" rel="stylesheet" type="text/css"/>
+<link href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" rel="stylesheet" type="text/css"/>
+<link href="_static/katex-math.css@v=05624691.css" rel="stylesheet" type="text/css"/>
 <link href="_static/sphinx-design.min.css@v=95c83b7e.css" rel="stylesheet" type="text/css"/>
-<link href="_static/styles/furo-extensions.css@v=302659d7.css" rel="stylesheet" type="text/css"/>
-<link href="_static/theme_overrides.css@v=9b8f763b.css" rel="stylesheet" type="text/css"/>
+<link href="_static/styles/furo-extensions.css@v=8dab3a3b.css" rel="stylesheet" type="text/css"/>
+<link href="_static/theme_overrides.css@v=8d83ad8c.css" rel="stylesheet" type="text/css"/>
 <link href="_static/theme_overrides_mjwarp.css@v=e08d3b36.css" rel="stylesheet" type="text/css"/>
 <style>
   body {
@@ -182,24 +183,33 @@
 </svg>
 </symbol>
 </svg>
-<input class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
-<input class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
-<label class="overlay sidebar-overlay" for="__navigation"><div class="visually-hidden">隐藏导航侧边栏</div></label>
-<label class="overlay toc-overlay" for="__toc"><div class="visually-hidden">隐藏目录侧边栏</div></label>
+<input aria-label="Toggle site navigation sidebar" class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
+<input aria-label="Toggle table of contents sidebar" class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
 <a class="skip-to-content muted-link" href="modeling.html#furo-main-content">Skip to content</a>
 <div class="page">
 <header class="mobile-header">
 <div class="header-left">
-<label class="nav-overlay-icon" for="__navigation"><div class="visually-hidden">切换站点导航侧边栏</div> <i class="icon"><svg><use href="#svg-menu"></use></svg></i></label>
+<label class="nav-overlay-icon" for="__navigation">
+<span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+</label>
 </div>
 <div class="header-center">
 <a href="index.html"><div class="brand">MuJoCo Documentation</div></a>
 </div>
 <div class="header-right">
 <div class="theme-toggle-container theme-toggle-header">
-<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
+<svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+<svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+<svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+<svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+</button>
 </div>
-<label class="toc-overlay-icon toc-header-icon" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+<label class="toc-overlay-icon toc-header-icon" for="__toc">
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+</label>
 </div>
 </header>
 <aside class="sidebar-drawer">
@@ -217,38 +227,50 @@
 <div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
 <ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="overview.html">概览</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="computation/index.html">计算</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">切换“计算”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="computation/index.html">计算</a><input aria-label="Toggle navigation of Computation" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="computation/fluid.html">流体力</a></li>
+<li class="toctree-l2"><a class="reference internal" href="computation/speculative.html">推测接触</a></li>
 </ul>
 </li>
 <li class="toctree-l1 current current-page"><a class="current reference internal" href="modeling.html#">建模</a></li>
 <li class="toctree-l1"><a class="reference internal" href="XMLreference.html">XML 参考</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="programming/index.html">编程</a><input class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><div class="visually-hidden">切换“编程”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="programming/index.html">编程</a><input aria-label="Toggle navigation of Programming" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="programming/simulation.html">仿真</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/visualization.html">可视化</a></li>
+<li class="toctree-l2"><a class="reference internal" href="programming/rendering.html">渲染</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/ui.html">用户界面</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/modeledit.html">模型编辑</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/samples.html">代码示例</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/extension.html">扩展</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="APIreference/index.html">API 参考</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">切换“API 参考”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="APIreference/index.html">API 参考</a><input aria-label="Toggle navigation of API Reference" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="APIreference/APItypes.html">类型</a></li>
 <li class="toctree-l2"><a class="reference internal" href="APIreference/APIfunctions.html">函数</a></li>
 <li class="toctree-l2"><a class="reference internal" href="APIreference/APIglobals.html">全局变量</a></li>
 </ul>
 </li>
+</ul>
+<ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="studio/index.html">Studio</a><input aria-label="Toggle navigation of Studio" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="studio/web_viewers.html">Web 查看器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="studio/native_viewers.html">原生查看器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="studio/architecture.html">架构</a></li>
+<li class="toctree-l2"><a class="reference internal" href="studio/python_plugins.html">Python 插件</a></li>
+<li class="toctree-l2"><a class="reference internal" href="studio/cpp.html">C++</a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="python.html">Python</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="mjx.html">MuJoCo XLA</a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">切换“MuJoCo XLA”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="mjx.html">MuJoCo XLA</a><input aria-label="Toggle navigation of MuJoCo XLA" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="mjx_api.html">API</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="mjwarp/index.html">MuJoCo Warp</a><input class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><div class="visually-hidden">切换“MuJoCo Warp”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="mjwarp/index.html">MuJoCo Warp</a><input aria-label="Toggle navigation of MuJoCo Warp" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="mjwarp/api.html">API</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="unity.html">Unity 插件</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="OpenUSD/index.html">OpenUSD</a><input class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><div class="visually-hidden">切换“OpenUSD”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="OpenUSD/index.html">OpenUSD</a><input aria-label="Toggle navigation of OpenUSD" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="OpenUSD/building.html">构建</a></li>
 <li class="toctree-l2"><a class="reference internal" href="OpenUSD/mjcPhysics.html">mjcPhysics</a></li>
 <li class="toctree-l2"><a class="reference internal" href="OpenUSD/mjcf_file_format_plugin.html">文件格式插件</a></li>
@@ -256,12 +278,16 @@
 <li class="toctree-l2"><a class="reference internal" href="OpenUSD/exporting.html">导出</a></li>
 </ul>
 </li>
+</ul>
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="models.html">模型库</a></li>
 <li class="toctree-l1"><a class="reference internal" href="changelog.html">更新日志</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">链接</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/google-deepmind/mujoco">GitHub</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://mujoco.org">mujoco.org</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://playground.mujoco.org">MuJoCo Playground</a></li>
 </ul>
 </div>
 </div>
@@ -278,16 +304,17 @@
 <span>Back to top</span>
 </a>
 <div class="content-icon-container">
-<div class="view-this-page">
-<a class="muted-link" href="https://mujoco.readthedocs.io/en/stable/_sources/modeling.rst.txt" title="View this page">
-<svg><use href="#svg-eye"></use></svg>
-<span class="visually-hidden">View this page</span>
-</a>
-</div>
 <div class="theme-toggle-container theme-toggle-content">
-<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
+<svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+<svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+<svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+<svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+</button>
 </div>
-<label class="toc-overlay-icon toc-content-icon" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+<label class="toc-overlay-icon toc-content-icon" for="__toc">
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+</label>
 </div>
 <article id="furo-main-content" role="main">
 <section id="modeling">
@@ -381,7 +408,7 @@
 <p>多个模型元素都关联有右手空间坐标系。除关节外，运动学树中定义的所有元素都是如此。空间坐标系由其位置和朝向定义。指定 3D 位置很简单，但指定 3D 朝向则可能颇具挑战。这正是 MJCF 提供多种替代机制的原因。无论用户选择哪种机制，坐标系朝向在内部始终会被转换为单位四元数。请回顾：绕单位向量 <span class="math">\((x, y, z)\)</span> 给定的轴旋转角度 <span class="math">\(a\)</span> 的 3D 旋转，对应于四元数 <span class="math">\((\cos(a/2), \: \sin(a/2) \cdot (x, y, z))\)</span>。另外请回顾：每个 3D 朝向都可以由绕某个轴旋转某个角度的单次 3D 旋转唯一确定。</p>
 <p>所有具有空间坐标系的 MJCF 元素都允许使用下面列出的五个属性。坐标系朝向至多使用其中一个属性来指定。<span class="at">quat</span> 属性的默认值对应于零旋转，而其他属性则初始化为特殊的未定义状态。因此，如果用户没有指定其中任何一个属性，则坐标系不会旋转。</p>
 <dl class="simple">
-<dt><span class="at">quat</span>: <span class="at-val">real(4), “1 0 0 0”</span></dt><dd><p>如果四元数已知，这是指定坐标系朝向的首选方式，因为它不涉及转换。编译时，它会被归一化为单位长度并复制到 mjModel 中。将模型保存为 MJCF 时，所有坐标系朝向都使用此属性以四元数形式表示。</p>
+<dt><span class="at">quat</span>: <span class="at-val">real(4), “1 0 0 0”</span></dt><dd><p>如果已知四元数，这是指定坐标系朝向的首选方式，因为它不涉及转换。编译期间，它会被归一化为单位长度并复制到 mjModel 中。当模型以规范表示法（<a class="reference internal" href="XMLreference.html#compiler-savecanonical"><span class="std std-ref">savecanonical</span></a>）或以编译所得的值（<a class="reference internal" href="XMLreference.html#compiler-savecompiled"><span class="std std-ref">savecompiled</span></a>）保存为 MJCF 时，所有坐标系朝向都会使用此属性以四元数形式表示；否则每个朝向按其原始写法保存。</p>
 </dd>
 <dt><span class="at">axisangle</span>: <span class="at-val">real(4), optional</span></dt><dd><p>这些就是上文提到的量 <span class="math">\((x, y, z, a)\)</span>。最后一个数是旋转角度，单位为度或弧度，由 <a class="reference internal" href="XMLreference.html#compiler"><span class="std std-ref">compiler</span></a> 的 <span class="at">angle</span> 属性指定。前三个数确定一个 3D 向量，即旋转轴。该向量在编译期间会被归一化为单位长度，因此用户可以指定任意非零长度的向量。请注意，旋转遵循右手定则；如果向量 <span class="math">\((x, y, z)\)</span> 的方向反转，将得到相反的旋转。改变 <span class="math">\(a\)</span> 的符号同样可以指定相反的旋转。</p>
 </dd>
@@ -423,15 +450,15 @@
 \]</div>
 </div>
 <p>第 4 和第 5 个值 <span class="math">\(\text{midpoint}\)</span> 和 <span class="math">\(\text{power}\)</span> 控制在 <span class="math">\(d_0\)</span> 与 <span class="math">\(d_\mathrm{w}\)</span> 之间插值的 S 形函数的形状，如下图所示。图中显示了两条镜像的 S 形曲线，因为阻抗 <span class="math">\(d(r)\)</span> 取决于 <span class="math">\(r\)</span> 的绝对值。<span class="math">\(\text{power}\)</span>（用于生成该函数的多项式样条的幂次）必须大于等于 1。<span class="math">\(\text{midpoint}\)</span>（指定拐点）必须介于 0 和 1 之间，以 <span class="math">\(\text{width}\)</span> 为单位表示。请注意，当 <span class="math">\(\text{power}\)</span> 为 1 时，无论 <span class="math">\(\text{midpoint}\)</span> 取何值，该函数都是线性的。</p>
-<a class="only-light reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/impedance.svg"><img alt="Impedance curves with midpoint 0.2, 0.5 and 0.8 by row and power 1, 2 and 6 by column. The negative-residual half is shaded; dotted lines mark midpoint times width." class="only-light align-center" src="https://mujoco.readthedocs.io/en/stable/_images/impedance.svg" style="width: 99%;"/>
+<a class="only-light reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/impedance.svg"><img alt="Impedance curves with midpoint 0.2, 0.5 and 0.8 by row and power 1, 2 and 6 by column. The negative-residual half is shaded; dotted lines mark midpoint times width." class="align-center only-light" src="https://mujoco.readthedocs.io/en/stable/_images/impedance.svg" style="width: 99%;"/>
 </a>
-<a class="only-dark reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/impedance_dark.svg"><img alt="Impedance curves with midpoint 0.2, 0.5 and 0.8 by row and power 1, 2 and 6 by column. The negative-residual half is shaded; dotted lines mark midpoint times width." class="only-dark align-center" src="https://mujoco.readthedocs.io/en/stable/_images/impedance_dark.svg" style="width: 99%;"/>
+<a class="only-dark reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/impedance_dark.svg"><img alt="Impedance curves with midpoint 0.2, 0.5 and 0.8 by row and power 1, 2 and 6 by column. The negative-residual half is shaded; dotted lines mark midpoint times width." class="align-center only-dark" src="https://mujoco.readthedocs.io/en/stable/_images/impedance_dark.svg" style="width: 99%;"/>
 </a>
 <p>这些图显示了阻抗 <span class="math">\(d(r)\)</span> 随约束违反量 <span class="math">\(r\)</span> 的变化。对于等式约束，<span class="math">\(r\)</span> 就是约束违反量本身。对于限位、椭圆锥的法向以及金字塔锥的所有方向，<span class="math">\(r\)</span> 是距离减去约束变为激活时的边界值（接触的 <a class="reference internal" href="XMLreference.html#body-geom-margin"><span class="std std-ref">margin</span></a> 属性）。这些单边约束仅在 <span class="math">\(r&lt;0\)</span> 时激活，如阴影区域所示。</p>
 <p>关于摩擦约束，请参见<a class="reference internal" href="modeling.html#csolverfriction"><span class="std std-ref">摩擦</span></a>。</p>
 <div class="tip admonition" id="solimp0">
 <p class="admonition-title">平滑性与可微性</p>
-<p>对于完全平滑（可微）的动力学，限位和接触应取 <span class="math">\(d_0=0\)</span>（<code class="docutils literal notranslate"><span class="pre">solimp[0]=0</span></code>）。特别是对于接触，需要注意与几何体相关联的求解器参数的<a class="reference internal" href="modeling.html#solmixing"><span class="std std-ref">混合规则</span></a>。另请参阅<a class="reference internal" href="computation/index.html#derivatives"><span class="std std-ref">计算章节</span></a>以及 <a class="reference internal" href="APIreference/APIfunctions.html#mjd-transitionfd"><span class="std std-ref">mjd_transitionFD</span></a> 文档中关于导数的讨论。</p>
+<p>对于完全光滑（可微）的动力学，限位和接触应取 <span class="math">\(d_0=0\)</span>（<code class="docutils literal notranslate"><span class="pre">solimp[0]=0</span></code>）。特别是对于接触，请注意旧版默认值 <code class="docutils literal notranslate"><span class="pre">option/solmix="average"</span></code> 会将 <span class="math">\(d_0=0\)</span> 与默认几何体的 <code class="docutils literal notranslate"><span class="pre">0.9</span></code> 平均为 <code class="docutils literal notranslate"><span class="pre">0.45</span></code>，从而在接触起始时引入力的跳变；将 <a class="reference internal" href="XMLreference.html#option-solmix"><span class="std std-ref">option/solmix</span></a> 设为 <code class="docutils literal notranslate"><span class="pre">"series"</span></code> 可保持 <span class="math">\(d_0=0\)</span>（即使与 <code class="docutils literal notranslate"><span class="pre">width="0"</span></code> 的平坦阻抗几何体混合也是如此）。请参阅<a class="reference internal" href="modeling.html#solmixing"><span class="std std-ref">混合规则</span></a>、<a class="reference internal" href="computation/index.html#derivatives"><span class="std std-ref">计算章节</span></a>中关于导数的讨论，以及 <a class="reference internal" href="APIreference/APIfunctions.html#mjd-transitionfd"><span class="std std-ref">mjd_transitionFD</span></a> 文档。</p>
 </div>
 </dd>
 </dl>
@@ -503,19 +530,54 @@ k &amp;= \text{stiffness} \cdot d(r) / d_\mathrm{w}^2 \\
 </section>
 <section id="contact-parameters">
 <span id="ccontact"></span><h3>接触参数<a class="headerlink" href="modeling.html#contact-parameters" title="Link to this heading">#</a></h3>
-<p>每个接触的参数已在计算章节的<a class="reference internal" href="computation/index.html#cocontact"><span class="std std-ref">接触</span></a>一节中描述。这里我们说明这些参数是如何设置的。如果几何体对是通过 XML 元素 <a class="reference internal" href="XMLreference.html#contact-pair"><span class="std std-ref">pair</span></a> 显式定义的，则该元素带有直接指定所有接触参数的属性。在这种情况下，各个几何体自身的参数会被忽略。反之，如果接触是由动态机制生成的，则需要根据接触对中的两个几何体推断其参数。如果两个几何体的参数相同，则无需处理；但如果它们的参数不同呢？此时我们使用几何体属性 <span class="at">solmix</span> 和 <span class="at">priority</span> 来决定如何组合它们。各接触参数的组合规则如下：</p>
+<p>每个接触的参数已在计算章节的<a class="reference internal" href="computation/index.html#cocontact"><span class="std std-ref">接触</span></a>一节中介绍。这里我们说明这些参数是如何设定的。如果几何体对是通过 XML 元素 <a class="reference internal" href="XMLreference.html#contact-pair"><span class="std std-ref">pair</span></a> 显式定义的，则该元素带有直接指定所有接触参数的属性，此时各个几何体自身的参数会被忽略。反之，如果接触是由动态机制生成的，则需要根据接触对中的两个几何体推断其参数。如果两个几何体的参数相同，则无需处理；但如果参数不同呢？这时我们使用几何体属性 <span class="at">priority</span>，并结合全局的 <a class="reference internal" href="XMLreference.html#option-fricmix"><span class="std std-ref">option/fricmix</span></a> 和 <a class="reference internal" href="XMLreference.html#option-solmix"><span class="std std-ref">option/solmix</span></a> 规则来决定如何组合它们。各接触参数的组合规则如下：</p>
 <dl>
 <dt><strong>condim</strong></dt><dd><p>如果两个几何体中有一个的优先级更高，则使用其 condim。如果两个几何体优先级相同，则取两者 condim 的最大值。这样，无摩擦几何体与有摩擦几何体会形成有摩擦接触，除非无摩擦几何体的优先级更高。后一种做法在例如粒子系统中是有益的，因为我们可能不希望粒子粘在任何物体上。</p>
 </dd>
 <dt><strong>friction</strong></dt><dd><p>回顾一下，接触最多可以有 5 个摩擦系数：两个切向、一个扭转、两个滚动。mjData.contact 中的每个接触实际上都包含全部 5 个，即使 condim 小于 6、并非所有系数都被用到。相比之下，几何体只有 3 个摩擦系数：切向（两个轴相同）、扭转、滚动（两个轴相同）。这些由摩擦系数组成的 3 维向量，通过复制切向和滚动分量，被扩展为 5 维摩擦系数向量。关于切向、扭转和滚动系数含义的直观描述，请参阅计算章节中的<a class="reference internal" href="computation/index.html#cocontact"><span class="std std-ref">接触</span></a>一节。</p>
-<p>接触摩擦系数随后按以下规则计算：如果两个几何体中有一个的优先级更高，则使用其摩擦系数。否则，对每个摩擦系数，取两个几何体的<strong>逐元素最大值</strong>。</p>
+<p>接触摩擦系数按以下规则计算：如果两个几何体中有一个优先级更高，则使用其摩擦系数。否则，两个几何体的摩擦系数按 <a class="reference internal" href="XMLreference.html#option-fricmix"><span class="std std-ref">option/fricmix</span></a> 逐元素组合：最大值（<span class="at-val">max</span>，默认）、几何平均值（<span class="at-val">geometric</span>）或最小值（<span class="at-val">min</span>）。</p>
 <p>每个接触有 5 个系数而每个几何体只有 3 个，原因如下。对于接触对，我们希望允许求解器所能处理的最灵活的模型。如前所述，可以利用各向异性摩擦来模拟滑冰等效应。但这需要知道接触切平面的两个轴是如何取向的。对于预定义的接触对，我们事先知道两个几何体的类型，相应的碰撞函数总是以相同方式生成接触坐标系的朝向——这里不作描述，但可以在可视化器中看到。而对于单个几何体，我们不知道它们可能与哪些其他几何体碰撞，也不知道那些几何体的类型，因此在指定单个几何体时无法知道接触切平面将如何取向。这就是为什么 MuJoCo 不允许在单个几何体的设置中使用各向异性摩擦，而只允许在显式的接触对设置中使用。</p>
 </dd>
 <dt><strong>margin</strong>、<strong>gap</strong></dt><dd><p>使用两个几何体的 margin（或 gap）之和。这里忽略几何体的优先级，因为 margin 和 gap 是距离属性，单侧指定没有多大意义。请参阅 <a class="reference internal" href="computation/index.html#comargingap"><span class="std std-ref">margin 和 gap</span></a>。</p>
 </dd>
 </dl>
-<dl class="simple" id="solmixing">
-<dt><strong>solref</strong>、<strong>solimp</strong></dt><dd><p>如果两个几何体中有一个的<a class="reference internal" href="XMLreference.html#body-geom-priority"><span class="std std-ref">优先级</span></a>更高，则使用其 solref 和 solimp 参数。如果两个几何体优先级相同，则使用加权平均值。权重与 solmix 属性成正比，即 weight1 = solmix1 / (solmix1 + solmix2)，weight2 同理。此加权平均规则有一个重要的例外：如果任一几何体的 solref 为非正值，即采用直接格式，则无论 solmix 如何，都使用逐元素最小值。这是因为对不同格式的 solref 参数取平均没有意义。</p>
+<dl id="solmixing">
+<dt><strong>solref</strong>、<strong>solimp</strong></dt><dd><p>如果两个几何体中有一个具有更高的 <a class="reference internal" href="XMLreference.html#body-geom-priority"><span class="std std-ref">priority</span></a>，则使用其 <span class="at">solref</span> 和 <span class="at">solimp</span> 参数。如果两个几何体优先级相同，则按照全局 <a class="reference internal" href="XMLreference.html#option-solmix"><span class="std std-ref">option/solmix</span></a> 规则（<a class="reference internal" href="APIreference/APItypes.html#mjtsolmix"><span class="std std-ref">mjtSolMix</span></a>）组合参数。两种模式都是对称且幂等的（两个相同的几何体会还原出各自的参数）。</p>
+<ul>
+<li><p><span class="at-val">average</span> <em>（默认，旧版行为）</em>：对于 <span class="at">solref</span>，当两个几何体都使用标准格式（<code class="docutils literal notranslate"><span class="pre">solref[0]</span> <span class="pre">&gt;</span> <span class="pre">0</span></code>）时，使用逐元素算术平均值；如果其中任一个使用直接格式（非正值），则使用逐元素最小值（对于两个直接值，这会选取较大的刚度和较大的阻尼；对于混合格式，则选取直接值）。对于 <span class="at">solimp</span>，使用全部五个分量的逐元素算术平均值。</p></li>
+<li><p><span class="at-val">series</span> <em>（粘弹性柔度串联；更软的表面起主导作用）</em>：在复模量 <span class="math">\(E^* = E(1 + 2 i \zeta)\)</span> 下对两个串联的柔性表面建模（经过归一化，使两个相同的表面保持其参数不变）。首先，将 <span class="at">solref</span> 转换为加速度空间的刚度和阻尼 <span class="math">\((k, b)\)</span>（在 <a class="reference internal" href="modeling.html#equation-eq-solref-standard">(2)</a> 和 <a class="reference internal" href="modeling.html#equation-eq-solref-direct">(3)</a> 中应用 <span class="math">\(d_\mathrm{w}\)</span> 缩放之前），从而统一标准格式和直接格式：</p>
+<div class="math-wrapper docutils container">
+<div class="math">
+\[\begin{aligned}
+k_i &amp;= \begin{cases} (\tau_i \zeta_i)^{-2} &amp; \text{standard } (\tau_i, \zeta_i) &gt; 0 \\ -\text{solref}_i[0] &amp; \text{direct } \le 0 \end{cases} \\
+b_i &amp;= \begin{cases} 2 / \tau_i &amp; \text{standard } (\tau_i, \zeta_i) &gt; 0 \\ -\text{solref}_i[1] &amp; \text{direct } \le 0 \end{cases}
+\end{aligned}
+
+\]</div>
+</div>
+<p>组合后的参数为：</p>
+<div class="math-wrapper docutils container">
+<div class="math">
+\[k = \frac{2 k_1 k_2}{k_1 + k_2},
+\qquad
+\zeta = \frac{k_2 \zeta_1 + k_1 \zeta_2}{k_1 + k_2},
+\qquad
+b = 2 \sqrt{k}\,\zeta
+
+\]</div>
+</div>
+<p>其中 <span class="math">\(\zeta_i = b_i / (2\sqrt{k_i})\)</span>。当两个输入均为标准格式时，组合后的 <span class="math">\((k, b)\)</span> 会转换回标准格式 <span class="math">\((\tau, \zeta) = (2/b,\; b / (2\sqrt{k}))\)</span>（保留 <a class="reference internal" href="XMLreference.html#option-flag-refsafe"><span class="std std-ref">refsafe</span></a>）；当任一输入为直接格式，或 <span class="math">\(k = 0\)</span> 或 <span class="math">\(b = 0\)</span> 时，则以直接格式 <span class="math">\((-k, -b)\)</span> 写出。当两个表面都处于临界阻尼（<span class="math">\(\zeta_1 = \zeta_2 = 1\)</span>）时，这会保持 <span class="math">\(\zeta = 1\)</span>，并化简为均方根时间常数 <span class="math">\(\tau = \sqrt{(\tau_1^2 + \tau_2^2)/2}\)</span>。按各表面所占弹性应变能的份额对 <span class="math">\(\zeta\)</span> 加权（表面 1 的权重为 <span class="math">\(k_2 / (k_1 + k_2)\)</span>），意味着有弹性的物体会从几乎不变形的刚性阻尼地面上反弹，而在吸收变形的柔软阻尼垫上则会静止下来。纯阻尼器的边界情况：如果某个表面的 <span class="math">\(k_i = 0\)</span>，则接触的 <span class="math">\(k = 0\)</span>，并采用该表面的阻尼；如果两者都有 <span class="math">\(k = 0\)</span>，则 <span class="math">\(b\)</span> 使用调和平均值。</p>
+<p>对于 <span class="at">solimp</span>，在 MuJoCo 的原始形式（<a class="reference internal" href="computation/index.html#equation-eq-impedance-r">(12)</a>）中，正则化项 <span class="math">\(R = \frac{1 - d}{d}\hat{A}\)</span> 是逆变形惯量。对两个串联柔度取平均 <span class="math">\(R = \frac{1}{2}(R_1 + R_2)\)</span>，对于 <span class="math">\(d_0\)</span> 和 <span class="math">\(d_\mathrm{w}\)</span> 而言，可恒等化简为<strong>阻抗的调和平均值</strong>：</p>
+<div class="math-wrapper docutils container">
+<div class="math">
+\[d = \frac{2 d_1 d_2}{d_1 + d_2} \quad (d = 0 \text{ if either } d_i = 0)
+
+\]</div>
+</div>
+<p>（混合之后，阻抗会被限制在 <code class="docutils literal notranslate"><span class="pre">[mjMINIMP,</span> <span class="pre">mjMAXIMP]</span></code> 范围内。）Sigmoid 形状参数（<span class="math">\(\text{width}\)</span>、<span class="math">\(\text{midpoint}\)</span>、<span class="math">\(\text{power}\)</span>）使用算术平均值，这样平坦的刚性几何体（<span class="math">\(\text{width} = 0\)</span>）就不会使柔和或可微的过渡曲线塌缩，并且 <span class="math">\(\text{midpoint}\)</span> 仍围绕 <code class="docutils literal notranslate"><span class="pre">0.5</span></code> 保持对称。</p>
+</li>
+</ul>
+<p><strong>接触可微性</strong>：在 <span class="at-val">series</span> 下，平滑的接触起始得以保留：如果任一几何体具有 <span class="math">\(d_0 = 0\)</span>（且 <span class="math">\(\text{width}\)</span> 为正），那么即使与默认（<code class="docutils literal notranslate"><span class="pre">d_0</span> <span class="pre">=</span> <span class="pre">0.9</span></code>）或平坦阻抗（<code class="docutils literal notranslate"><span class="pre">width</span> <span class="pre">=</span> <span class="pre">0</span></code>）的几何体接触，组合后的接触仍具有 <span class="math">\(d_0 = 0\)</span> 和正的 <span class="math">\(\text{width}\)</span>。在旧版 <span class="at-val">average</span> 模式下，<code class="docutils literal notranslate"><span class="pre">0</span></code> 和 <code class="docutils literal notranslate"><span class="pre">0.9</span></code> 的平均值为 <code class="docutils literal notranslate"><span class="pre">0.45</span></code>，会在接触起始处引入力的不连续。参见<a class="reference internal" href="modeling.html#solimp0"><span class="std std-ref">平滑性与可微性</span></a>以及“计算”一章的<a class="reference internal" href="computation/index.html#derivatives"><span class="std std-ref">导数</span></a>部分。</p>
 </dd>
 </dl>
 </section>
@@ -537,12 +599,21 @@ k &amp;= \text{stiffness} \cdot d(r) / d_\mathrm{w}^2 \\
 <ul class="simple">
 <li><p>约束雅可比矩阵在小型模型中应为稠密，在大型模型中应为稀疏。默认设置为“auto”：当自由度数量不超过 60 时解析为稠密，超过 60 时解析为稀疏。不过请注意，该阈值更合理的定义方式是活动约束的数量，而它取决于模型和行为。</p></li>
 <li><p>在金字塔形摩擦锥与椭圆形摩擦锥之间做选择属于建模选择，而非算法选择，即：它会产生一个不同的优化问题，只是用相同的算法来求解。椭圆锥更接近物理现实。不过，金字塔锥可以提升算法的性能，但并不总是如此。虽然默认是金字塔锥，但我们建议尝试椭圆锥。当接触滑移成为问题时，抑制滑移的最佳方式是使用椭圆锥、较大的 impratio，以及容差非常小的 Newton 算法。如果这样还不够，请启用 Noslip 求解器。</p></li>
-<li><p>对大多数模型而言，Newton 算法是最佳选择。它在全局最小值附近具有二次收敛性，只需出人意料地少的迭代次数即可到达，通常约为 5 次，很少超过 20 次。应当为其设置激进的容差值，例如 1e-10，因为它能够在不增加额外耗时的情况下达到很高的精度（这得益于末段的二次收敛）。我们所见过的唯一会使其变慢的情形，是带有椭圆锥和大量滑移接触的大型模型。在这种情况下，Hessian 矩阵的分解需要大量更新。在一些大型模型中，如果模型元素的排序不理想，导致填充（fill-in）很高，它也可能变慢（计算最优消元顺序是 NP 难问题，因此我们依赖启发式方法）。请注意，分解后的 Hessian 矩阵中非零元素的数量可以在性能分析器（profiler）中监控。</p></li>
-<li><p>在上述 Newton 变慢的情形下，CG 算法表现良好。总体而言，CG 呈线性收敛，且收敛速率不错，但在迭代次数方面无法与 Newton 相比，尤其是在需要高精度时。不过，它的每次迭代要快得多，并且不受填充或椭圆锥所带来的复杂度增加的影响。如果 Newton 被证明太慢，请接着尝试 CG。</p></li>
+<li><p>Newton 算法是大多数模型的最佳选择。它在全局最小值附近具有二次收敛性，所需迭代次数出人意料地少——通常约为 5 次，很少超过 20 次。应当配合较严格的容差值使用，例如 1e-10，因为它能够在不增加额外延迟的情况下达到很高的精度（得益于末段的二次收敛）。稀疏 Newton 将椭圆摩擦锥并入 Hessian 矩阵，对 Cholesky 更新进行批处理，并自动对 <span class="el">flex</span> 的自由度重新排序，因此只有在非常大的场景中才会出现明显的性能下降，此时稀疏 Cholesky 的填充（fill-in）仍占主导（例如未重新排序的刚性中枢刚体；见下文 <a class="reference internal" href="modeling.html#cbodyordering"><span class="std std-ref">刚体排序与填充</span></a>），或者在大量滑动接触导致活动集频繁变化的情况下。请注意，分解后的 Hessian 矩阵中的非零元素个数可以在分析器（profiler）中监控。</p></li>
+<li><p>在这些规模非常大或填充很高的情形下，CG 算法可能更快。一般而言，CG 呈线性收敛且收敛率良好，但它所需的迭代次数远多于 Newton，尤其是在要求高精度时。不过，每次迭代的开销很小，且不受 Cholesky 填充或椭圆锥 Hessian 更新的影响，因此当 Hessian 分解主导了每步耗时时，CG 是一个有用的替代方案。</p></li>
 <li><p>当自由度数量大于约束数量时，PGS 求解器是最佳选择。PGS 求解的是带约束的优化问题，根据我们的经验其收敛是次线性的，但通常在最初几次迭代中进展迅速。因此，当可以容忍不精确的解时，它是不错的选择。对于质量比很大或存在其他导致病态条件的模型属性的系统，PGS 的收敛往往相当缓慢。请记住，PGS 执行的是顺序更新，因此会在物理上本应对称的系统中破坏对称性。相比之下，CG 和 Newton 执行并行更新，能够保持对称性。</p></li>
 <li><p>NoSlip 求解器是一种经过修改的 PGS 求解器。它作为后处理步骤，在主求解器（可以是 Newton、CG 或 PGS）之后执行。主求解器会更新所有未知量。相比之下，NoSlip 求解器只更新摩擦维度上的约束力，并忽略约束正则化。这样做的效果是抑制由软约束模型引起的漂移或滑移。然而，这种级联的优化步骤不再是在求解一个定义明确的优化问题（或任何其他问题），而只是一种临时性的机制。虽然它通常能完成任务，但我们在多个接触之间存在更复杂相互作用的模型中见到过一些不稳定现象。</p></li>
 <li><p>PGS 在计算约束空间中的逆惯量时有一笔准备开销（以 CPU 时间计）。类似地，Newton 在对 Hessian 矩阵做初始分解时有准备开销，并且根据之后需要多少次分解更新而产生额外的分解开销。CG 没有任何准备开销。由于 NoSlip 求解器同样是一种 PGS 求解器，因此只要启用 NoSlip，即使主求解器是 CG 或 Newton，也需要支付 PGS 的准备开销。主 PGS 和 NoSlip PGS 的准备操作是相同的，因此当两者都启用时，准备开销只需支付一次。</p></li>
 </ul>
+<section id="body-ordering-and-fill-in">
+<span id="cbodyordering"></span><h4>刚体排序与填充<a class="headerlink" href="modeling.html#body-ordering-and-fill-in" title="Link to this heading">#</a></h4>
+<div class="admonition tip">
+<p class="admonition-title">提示</p>
+<p>在 <span class="el">worldbody</span> 中，应将具有大量接触的运动刚体声明在与其交互的物体<em>之前</em>，这样它们会获得较低的自由度索引，从而避免稠密的 Cholesky 填充。</p>
+</div>
+<p>在稀疏模式下，Newton 求解器使用逆序 Cholesky 对 Hessian 矩阵 <span class="math">\(H = \widehat{M} + J^T D J\)</span> 进行分解，即从最后一个自由度到第一个自由度依次消元（从 <span class="math">\(\nv - 1\)</span> 到 <span class="math">\(0\)</span>，也就是从叶节点到根节点）。仅对于树状结构的矩阵 <span class="math">\(\widehat{M}\)</span>，这一消元顺序是<a class="reference external" href="https://link.springer.com/book/10.1007/978-1-4899-7560-7">最优的，且不产生填充</a>。接触、肌腱和相等约束会在 <span class="math">\(J^T D J\)</span> 中引入非树状耦合：当消去自由度 <span class="math">\(r\)</span> 时，会在当前与 <span class="math">\(r\)</span> 耦合的<strong>所有较低索引自由度</strong>（<span class="math">\(c &lt; r\)</span>）之间产生填充，在它们之间形成一个稠密团。</p>
+<p>因此，<span class="el">worldbody</span> 中刚体的声明顺序会在不改变物理行为的情况下显著影响求解器速度。同时与许多其他刚体接触的运动“中枢”刚体——例如受驱动的托盘、筛子、容器或平台——应声明在放置于其上或其内部的物体<em>之前</em>。如果先声明运动托盘（低自由度索引），再声明 <span class="math">\(N\)</span> 个自由刚体（高自由度索引），则自由刚体会先被消元，并且只会填充到托盘的自由度中，形成零填充的箭头形稀疏模式，分解代价为 <span class="math">\(O(N)\)</span>。如果托盘声明在<em>最后</em>，它会最先被消元，并将全部 <span class="math">\(N\)</span> 个刚体耦合成一个稠密块，代价为 <span class="math">\(O(N^3)\)</span>。直接附加在 <span class="el">worldbody</span> 或焊接刚体上的静态几何体没有自由度，不受排序影响。当模型包含 <span class="el">flex</span> 元素时，只要重排带来的分解代价降低足以抵消重排开销，稀疏 <code class="docutils literal notranslate"><span class="pre">Newton</span></code> 就会自动计算最小度自由度置换，因此无需手动调整 XML 中 flex 刚体或顶点的顺序。</p>
+</section>
 </section>
 <section id="actuators">
 <span id="cactuators"></span><h3>执行器<a class="headerlink" href="modeling.html#actuators" title="Link to this heading">#</a></h3>
@@ -551,14 +622,13 @@ k &amp;= \text{stiffness} \cdot d(r) / d_\mathrm{w}^2 \\
 <span id="cactdisable"></span><h4>分组禁用<a class="headerlink" href="modeling.html#group-disable" title="Link to this heading">#</a></h4>
 <p><a class="reference internal" href="XMLreference.html#option-actuatorgroupdisable"><span class="std std-ref">actuatorgroupdisable</span></a> 属性可以在运行时通过设置 <a class="reference internal" href="APIreference/APItypes.html#mjoption"><span class="std std-ref">mjOption.disableactuator</span></a> 整数位域来更改，它允许用户按照执行器的 <a class="reference internal" href="XMLreference.html#actuator-general-group"><span class="std std-ref">group</span></a> 禁用某些执行器集合。当希望为同一运动学树使用多种类型的执行器时，此功能十分方便。例如，考虑一个固件支持多种控制模式（如力矩控制和位置控制）的机器人。此时，可以在同一个 MJCF 模型中定义这两种执行器，将一种类型的执行器分配到组 0，另一种分配到组 1。</p>
 <div class="video_wrapper align-right" style="padding-bottom: 20.000000%; padding-top: 30px; position: relative; text-align: right; width: 40%">
-<iframe allowfullscreen="true" src="https://www.youtube.com/embed/H9qG9Zf2W44" style="border: 0; height: 100%; left: 0; position: absolute; top: 0; width: 100%">
+<iframe allowfullscreen="true" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/H9qG9Zf2W44" style="border: 0; height: 100%; left: 0; position: absolute; top: 0; width: 100%">
 </iframe></div><p><a class="reference internal" href="XMLreference.html#option-actuatorgroupdisable"><span class="std std-ref">actuatorgroupdisable</span></a> MJCF 属性用于选择默认禁用哪些组，而 <a class="reference internal" href="APIreference/APItypes.html#mjoption"><span class="std std-ref">mjOption.disableactuator</span></a> 可在运行时设置，以切换当前启用的集合。请注意，执行器总数 <code class="docutils literal notranslate"><span class="pre">mjModel.nu</span></code> 保持不变，执行器索引也保持不变，因此用户需要自行知晓：被禁用执行器对应的 <code class="docutils literal notranslate"><span class="pre">mjData.ctrl</span></code> 值将被忽略，且不会产生力。<a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/test/engine/testdata/actuation/actuator_group_disable.xml">这个示例模型</a>包含三个执行器组，可在 <a class="reference internal" href="programming/samples.html#sasimulate"><span class="std std-ref">simulate</span></a> 交互式查看器中于运行时切换。请参阅右侧的<a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/test/engine/testdata/actuation/actuator_group_disable.xml">示例模型</a>及相关屏幕录制。</p>
 </section>
 <section id="shortcuts">
 <span id="cactshortcuts"></span><h4>快捷方式<a class="headerlink" href="modeling.html#shortcuts" title="Link to this heading">#</a></h4>
-<p>正如计算章节中的<a class="reference internal" href="computation/index.html#geactuation"><span class="std std-ref">执行器模型</span></a>一节所述，MuJoCo 提供了灵活的执行器模型，其传动、激活动力学和力生成三个组成部分可以独立指定。通过 XML 元素 <a class="reference internal" href="XMLreference.html#actuator-general"><span class="std std-ref">general</span></a> 可以使用全部功能，用户可借此创建各种自定义执行器。此外，MJCF 还为常用执行器的配置提供了快捷方式，即 XML 元素 <a class="reference internal" href="XMLreference.html#actuator-motor"><span class="std std-ref">motor</span></a>、<a class="reference internal" href="XMLreference.html#actuator-position"><span class="std std-ref">position</span></a>、<a class="reference internal" href="XMLreference.html#actuator-velocity"><span class="std std-ref">velocity</span></a>、<a class="reference internal" href="XMLreference.html#actuator-intvelocity"><span class="std std-ref">intvelocity</span></a>、<a class="reference internal" href="XMLreference.html#actuator-damper"><span class="std std-ref">damper</span></a>、<a class="reference internal" href="XMLreference.html#actuator-cylinder"><span class="std std-ref">cylinder</span></a>、<a class="reference internal" href="XMLreference.html#actuator-muscle"><span class="std std-ref">muscle</span></a>、<a class="reference internal" href="XMLreference.html#actuator-adhesion"><span class="std std-ref">adhesion</span></a> 和 <a class="reference internal" href="XMLreference.html#actuator-dcmotor"><span class="std std-ref">dcmotor</span></a>。它们<em>并不是</em>独立的模型元素。MuJoCo 内部只支持一种执行器类型，因此保存 MJCF 模型时，所有执行器都会被写成 <span class="el">general</span>。快捷方式会隐式创建通用执行器，把其属性设置为合适的值，并暴露其中一部分属性（名称可能有所不同）。例如，<span class="el">position</span> 会创建一个位置伺服，其属性 <span class="at">kp</span> 即伺服增益；而 <span class="el">general</span> 并没有 <span class="at">kp</span> 属性，解析器会以协调一致的方式调整通用执行器的增益和偏置参数，从而模拟位置伺服。同样的效果也可以直接使用 <span class="el">general</span> 并按下文所述把其属性设置为特定值来实现。</p>
-<p>执行器快捷方式还会与默认值相互影响。回想一下，<a class="reference internal" href="modeling.html#cdefault"><span class="std std-ref">默认设置</span></a>机制涉及若干类，每个类都包含一整套虚拟元素（每种元素类型各一个），用于初始化实际模型元素的属性。具体来说，每个默认类只有一个通用执行器元素。如果在同一个默认类中先指定 <span class="el">position</span>、后指定 <span class="el">velocity</span>，会发生什么？XML 元素按顺序处理，每遇到一个与执行器相关的元素，就会设置该唯一通用执行器的属性，因此 <span class="el">velocity</span> 优先。而如果在默认类中指定 <span class="el">general</span>，它只会设置显式给出的属性，其余保持不变。创建实际模型元素时也会出现类似的复杂情况。假设当前生效的默认类指定了 <span class="el">position</span>，此时用 <span class="el">general</span> 创建一个执行器并省略其部分属性，那么缺失的属性会被设置为用于模拟位置伺服的取值，即便这个执行器并不打算用作位置伺服。</p>
-<p>鉴于这些潜在的复杂情况，我们建议采用一种简单的做法：在默认类和实际模型元素的创建中使用相同的执行器快捷方式。如果某个模型需要不同的执行器，可以创建多个默认类，或者不对执行器使用默认值，而是显式指定它们的全部属性。</p>
+<p>如计算章节中的<a class="reference internal" href="computation/index.html#geactuation"><span class="std std-ref">执行器模型</span></a>一节所述，MuJoCo 提供了灵活的执行器模型，其传动、激活动力学和力生成组件可以独立指定。通过 XML 元素 <a class="reference internal" href="XMLreference.html#actuator-general"><span class="std std-ref">general</span></a> 可以使用完整功能，用户可借此创建各种自定义执行器。此外，MJCF 还提供了配置常见执行器的快捷方式，即通过 XML 元素 <a class="reference internal" href="XMLreference.html#actuator-motor"><span class="std std-ref">motor</span></a>、<a class="reference internal" href="XMLreference.html#actuator-position"><span class="std std-ref">position</span></a>、<a class="reference internal" href="XMLreference.html#actuator-velocity"><span class="std std-ref">velocity</span></a>、<a class="reference internal" href="XMLreference.html#actuator-intvelocity"><span class="std std-ref">intvelocity</span></a>、<a class="reference internal" href="XMLreference.html#actuator-orientation"><span class="std std-ref">orientation</span></a>、<a class="reference internal" href="XMLreference.html#actuator-pid"><span class="std std-ref">pid</span></a>、<a class="reference internal" href="XMLreference.html#actuator-damper"><span class="std std-ref">damper</span></a>、<a class="reference internal" href="XMLreference.html#actuator-cylinder"><span class="std std-ref">cylinder</span></a>、<a class="reference internal" href="XMLreference.html#actuator-muscle"><span class="std std-ref">muscle</span></a>、<a class="reference internal" href="XMLreference.html#actuator-adhesion"><span class="std std-ref">adhesion</span></a> 和 <a class="reference internal" href="XMLreference.html#actuator-dcmotor"><span class="std std-ref">dcmotor</span></a>。它们<em>并非</em>独立的模型元素。MuJoCo 内部只支持一种执行器类型。快捷方式会隐式创建 general 执行器，将其属性设置为合适的值，并暴露其中一部分属性，这些属性的名称可能有所不同。当模型以其编写时所用的记法保存时，如果读回快捷方式能得到相同的执行器，则该执行器以其快捷方式写出，否则写为 <span class="el">general</span>；在规范记法中，每个执行器都是 <span class="el">general</span>。例如，<span class="el">position</span> 会创建一个位置伺服，其属性 <span class="at">kp</span> 为伺服增益。但是，<span class="el">general</span> 并没有属性 <span class="at">kp</span>。解析器会以协调一致的方式调整 general 执行器的增益和偏置参数，以模拟位置伺服。同样的效果也可以通过直接使用 <span class="el">general</span> 并按下文所述将其属性设置为特定值来实现。</p>
+<p>执行器快捷方式也会与默认值相互作用。回想一下，<a class="reference internal" href="modeling.html#cdefault"><span class="std std-ref">默认设置</span></a>机制涉及类，每个类都有一整套虚拟元素（每种元素类型各一个），用于初始化实际模型元素的属性。具体而言，每个默认类只有一个执行器默认值，可以用 <span class="el">general</span> 或其中一个快捷方式来编写。执行器会继承其所属类的全部执行器默认值，包括 <span class="at">ctrlrange</span> 和 <span class="at">gear</span> 等力学属性。快捷方式参数（<span class="at">kp</span>、<span class="at">kv</span>、<span class="at">area</span>……）继承自用相同快捷方式编写的默认值，或继承自增益类型与该快捷方式相同的 <span class="el">general</span> 默认值（其原始增益和偏置参数会被当作该快捷方式的参数来读取）；它们不会继承自用其他快捷方式编写的默认值。在这种情况下，会使用最近的、该快捷方式可以从中继承的祖先类的默认值；如果没有这样的类，则使用该快捷方式自身文档中给出的默认值。因此，在默认值为 <span class="el">position</span> 的类中，<span class="el">motor</span> 是带有该类 <span class="at">ctrlrange</span> 的普通电机，而不是位置伺服；在默认值为 <span class="el">general</span> 且 <span class="at">gainprm</span> 为“400”的类中，<span class="el">position</span> 的 <span class="at">kp</span> 为 400；在默认值为 <span class="el">velocity</span> 的子类中，<span class="el">position</span> 的 <span class="at">kp</span> 取自父类的 <span class="el">position</span> 默认值。<span class="el">general</span> 本身会继承任何默认值的原始增益、偏置和动力学参数，因此在具有 <span class="el">position</span> 默认值的类中，省略这些属性的 <span class="el">general</span> 就是位置伺服。如果一个类中给出了多个执行器元素，则会按顺序处理：每个快捷方式都会重置增益、偏置和动力学参数以及激活布局，而 <span class="el">general</span> 只设置显式给出的属性。</p>
 </section>
 <section id="force-limits">
 <span id="cforcerange"></span><h4>力限制<a class="headerlink" href="modeling.html#force-limits" title="Link to this heading">#</a></h4>
@@ -568,24 +638,24 @@ k &amp;= \text{stiffness} \cdot d(r) / d_\mathrm{w}^2 \\
 </dd>
 <dt>使用 <a class="reference internal" href="XMLreference.html#actuator-general-forcerange"><span class="std std-ref">forcerange</span></a> 在执行器输出端进行力截断：</dt><dd><p>如果设置了该执行器属性，执行器的输出力将被截断。该属性适用于例如<a class="reference internal" href="XMLreference.html#actuator-position"><span class="std std-ref">位置执行器</span></a>，可将力保持在限定范围内。请注意，位置执行器通常还需要控制范围截断，以避免触及关节限位。</p>
 </dd>
-<dt>使用 <a class="reference internal" href="XMLreference.html#body-joint-actuatorfrcrange"><span class="std std-ref">joint/actuatorfrcrange</span></a> 在关节输入端进行力截断：</dt><dd><p>该关节属性会对作用于该关节的所有执行器经<a class="reference internal" href="computation/index.html#getransmission"><span class="std std-ref">传动</span></a>后的输入力进行截断。如果传动是平凡的（执行器与关节之间一一对应），在关节处截断执行器力就等价于在执行器处截断。然而，当多个执行器作用于同一个关节，或一个执行器作用于多个关节，而实际力矩却由关节处的单个物理执行器施加时，就需要在关节本身处截断力。下面是三个适合在关节而非执行器处截断执行器力的例子：</p>
+<dt>使用 <a class="reference internal" href="XMLreference.html#body-joint-actuatorfrcrange"><span class="std std-ref">joint/actuatorfrcrange</span></a> 在关节输入端进行力截断：</dt><dd><p>这个关节属性会对作用于该关节的所有执行器经过<a class="reference internal" href="computation/index.html#getransmission"><span class="std std-ref">传动</span></a>后的总力进行限幅。它源于每个执行器只有单个输入的时期，当时要用多个指令来建模一个物理执行器（例如位置伺服加速度伺服，或电机加速度反馈），就需要在关节上叠加多个执行器并对它们的和进行限幅。建议改用单个多输入执行器：带有所需 <code class="docutils literal notranslate"><span class="pre">pos</span></code>、<code class="docutils literal notranslate"><span class="pre">vel</span></code> 和 <code class="docutils literal notranslate"><span class="pre">ff</span></code> <a class="reference internal" href="XMLreference.html#actuator-pid-input"><span class="std std-ref">输入</span></a>子集的 <a class="reference internal" href="XMLreference.html#actuator-pid"><span class="std std-ref">pid</span></a> 或 <a class="reference internal" href="XMLreference.html#actuator-dcmotor"><span class="std std-ref">dcmotor</span></a>，其输出由 <a class="reference internal" href="XMLreference.html#actuator-general-forcerange"><span class="std std-ref">forcerange</span></a> 限定。这样可以把限制保留在产生力的执行器上，并且 <a class="reference internal" href="XMLreference.html#sensor-actuatorfrc"><span class="std std-ref">actuatorfrc</span></a> 传感器报告的就是实际施加的力。</p>
+<p>当传动跨关节组合执行器力，而每个关节由单个力矩受限的电机驱动时，关节限幅仍然有用：</p>
 <ul class="simple">
-<li><p>在<a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/test/engine/testdata/actuation/joint_force_clamp.xml">这个示例模型</a>中，两个执行器（一个 <a class="reference internal" href="XMLreference.html#actuator-motor"><span class="std std-ref">motor</span></a> 和一个 <a class="reference internal" href="XMLreference.html#actuator-damper"><span class="std std-ref">damper</span></a>）作用于同一个关节。</p></li>
 <li><p>在<a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/model/car/car.xml">这个示例模型</a>（类似“Dubin’s Car”）中，两个执行器通过<a class="reference internal" href="XMLreference.html#tendon-fixed"><span class="std std-ref">固定肌腱</span></a>传动作用于两个轮子，以施加对称（前进/后退滚动）和反对称（右转/左转）力矩。</p></li>
 <li><p>在<a class="reference external" href="https://github.com/google-deepmind/mujoco/tree/main/test/engine/testdata/actuation/refsite.xml">这个示例模型</a>中，<a class="reference internal" href="XMLreference.html#actuator-general-refsite"><span class="std std-ref">站点传动</span></a>实现了机械臂末端执行器的笛卡尔控制器。为了使计算得到的力矩能由各个力矩受限的关节电机实现，需要在关节处对其进行截断。</p></li>
 </ul>
 <p>请注意，在这种由传动来合成力/力矩的情况下，应使用 <a class="reference internal" href="XMLreference.html#sensor-jointactuatorfrc"><span class="std std-ref">jointactuatorfrc</span></a> 传感器来报告作用于关节的总执行器力。标准的 <a class="reference internal" href="XMLreference.html#sensor-actuatorfrc"><span class="std std-ref">actuatorfrc</span></a> 传感器仍会报告截断前的执行器力。</p>
 </dd>
-<dt>使用 <a class="reference internal" href="XMLreference.html#tendon-spatial-actuatorfrcrange"><span class="std std-ref">tendon/actuatorfrcrange</span></a> 对肌腱输入端的力进行限幅：</dt><dd><p>该肌腱属性会对作用于该肌腱的所有执行器的输入力进行限幅。</p>
+<dt>使用 <a class="reference internal" href="XMLreference.html#tendon-spatial-actuatorfrcrange"><span class="std std-ref">tendon/actuatorfrcrange</span></a> 对肌腱输入端的力进行限幅：</dt><dd><p>这个肌腱属性会对作用于该肌腱的所有执行器的输入力进行限幅。与关节相同的考虑同样适用：建议使用单个多输入执行器，而不是对多个执行器之和进行限幅。</p>
 </dd>
 </dl>
-<p>上述限幅选项并不互斥，可根据需要组合使用。</p>
+<p>上述限幅选项并不互斥，可以根据需要组合使用。处于饱和状态的 <span class="at">forcerange</span> 或肌腱 <span class="at">actuatorfrcrange</span> 不会产生隐式阻尼，因为被限幅的力不依赖于速度。</p>
 </section>
 <section id="length-range">
 <span id="clengthrange"></span><h4>长度范围<a class="headerlink" href="modeling.html#length-range" title="Link to this heading">#</a></h4>
 <p>字段 <code class="docutils literal notranslate"><span class="pre">mjModel.actuator_lengthrange</span></code> 包含执行器可行长度的范围（更准确地说，是执行器传动机构的长度）。模拟<a class="reference internal" href="modeling.html#cmuscle"><span class="std std-ref">肌肉执行器</span></a>时需要用到该字段。这里我们重点说明 actuator_lengthrange 的含义以及如何设置它。</p>
 <p>与 mjModel 的其他所有字段都是精确的物理量或几何量不同，actuator_lengthrange 是一个近似值。直观上，它对应执行器传动机构在模型所有“可行”配置下所能达到的最小和最大长度。然而，MuJoCo 的约束是软约束，因此原则上任何配置都是可行的。但在肌肉建模中我们需要一个定义明确的范围。设置该范围有三种方式：(1) 使用所有执行器都具有的 lengthrange 属性显式给出；(2) 从执行器所连接的关节或肌腱的限位中复制；(3) 自动计算，详见本节其余部分。这里有许多选项，由 XML 元素 <a class="reference internal" href="XMLreference.html#compiler-lengthrange"><span class="std std-ref">lengthrange</span></a> 控制。</p>
-<p>执行器长度范围的自动计算在编译时完成，结果存储在已编译模型的 mjModel.actuator_lengthrange 中。如果随后保存该模型（保存为 XML 或 MJB），下次加载时就无需重复计算。这一点很重要，因为对于大型肌肉骨骼模型，该计算可能会拖慢模型编译器。事实上，我们为了加速这一操作，专门把编译器做成了多线程（不同的执行器在不同的线程中并行处理）。</p>
+<p>执行器长度范围的自动计算在编译时完成，结果存储在已编译模型的 mjModel.actuator_lengthrange 中。如果随后将模型保存为 MJB，或保存为包含编译所得值的 XML（<a class="reference internal" href="XMLreference.html#compiler-savecompiled"><span class="std std-ref">savecompiled</span></a>），则下次加载时无需重复计算；如果按原样写出保存，模型会保留用于计算这些范围的设置，并会再次进行计算。这一点很重要，因为对于大型肌肉骨骼模型，该计算可能会拖慢模型编译器。实际上，我们已将编译器设为多线程，正是为了加速这一操作（不同的执行器在不同线程中并行处理）。</p>
 <p>自动计算依赖于经过修改的物理仿真。对每个执行器，我们通过其传动机构施加力（计算最小值时为负，计算最大值时为正），在避免不稳定的阻尼状态下推进仿真，留出足够的时间使其稳定，然后记录结果。这与带动量的梯度下降相关，事实上我们也尝试过显式的基于梯度的优化，但问题在于，由于存在多种软约束的混合，并不清楚应该优化什么目标。通过使用仿真，我们本质上是让物理本身告诉我们该优化什么。不过请记住，这仍然是一个优化过程，因此它带有可能需要调整的参数。我们提供了适用于大多数模型的保守默认值，如果不适用，请使用 <a class="reference internal" href="XMLreference.html#compiler-lengthrange"><span class="std std-ref">lengthrange</span></a> 的属性进行微调。</p>
 <p>使用此功能时，务必牢记模型的几何结构。这里的隐含假设是执行器的可行长度确实是有限的。此外，我们不把接触视为限制因素（事实上，在该仿真内部我们会禁用接触，同时禁用被动力、重力、摩擦损失和执行器力）。这是因为带有接触的模型可能会缠结在一起并产生许多局部极小值。因此，执行器应当受到模型中定义的关节限位或肌腱限位（在该仿真期间会启用）的限制，或者受到几何结构的限制。为说明后一种情况，设想一根肌腱，一端固定在世界上，另一端连接到一个绕着固定在世界上的铰链关节旋转的物体上。在这种情况下，即使用户没有为关节或肌腱定义任何限位，肌腱的最小和最大长度也是定义明确的，取决于连接点在空间中描出的圆的大小。但如果执行器连接到关节，或连接到与该关节等价的固定肌腱，则它是无限制的。此时编译器会返回错误，但它无法判断该错误是由于未收敛，还是由于执行器长度无限制。以上听起来过于复杂，从我们考虑了所有可能的极端情况这个意义上说确实如此。实际上，长度范围几乎总是用于连接到空间肌腱的肌肉执行器，而且模型中会定义关节限位，从而有效地限制肌肉执行器的长度。如果在这样的模型中遇到收敛错误，最可能的原因是忘了加入关节限位。</p>
 </section>
@@ -661,9 +731,9 @@ V &amp;= \texttt{actuator\_velocity} / L_0 \\
 \]</div>
 </div>
 <p>缩放量的优势在于，在这种表示下所有肌肉的行为都很相似。这种行为由许多实验论文中测得的力-长度-速度（<span class="math">\(\text{\small FLV}\)</span>）函数描述。我们按如下方式近似该函数：</p>
-<a class="only-light reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/musclemodel.png"><img alt="_images/musclemodel.png" class="only-light align-center" src="https://mujoco.readthedocs.io/en/stable/_images/musclemodel.png" style="width: 650px;"/>
+<a class="only-light reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/musclemodel.png"><img alt="_images/musclemodel.png" class="align-center only-light" src="https://mujoco.readthedocs.io/en/stable/_images/musclemodel.png" style="width: 650px;"/>
 </a>
-<a class="only-dark reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/musclemodel_dark.png"><img alt="_images/musclemodel_dark.png" class="only-dark align-center" src="https://mujoco.readthedocs.io/en/stable/_images/musclemodel_dark.png" style="width: 650px;"/>
+<a class="only-dark reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/musclemodel_dark.png"><img alt="_images/musclemodel_dark.png" class="align-center only-dark" src="https://mujoco.readthedocs.io/en/stable/_images/musclemodel_dark.png" style="width: 650px;"/>
 </a>
 <p>该函数的形式为：</p>
 <div class="math-wrapper docutils container">
@@ -689,9 +759,9 @@ V &amp;= \texttt{actuator\_velocity} / L_0 \\
 <p>量 <span class="math">\(\texttt{actuator\_acc0}\)</span> 由模型编译器预先计算。它是单位力作用于执行器传动时所引起的关节加速度的范数。直观地说，<span class="math">\(\text{scale}\)</span> 决定了肌肉“平均而言”有多强，而其实际强度取决于整个模型的几何和惯性属性。</p>
 <p>到目前为止，我们遇到了定义单个肌肉属性的三个常量：<span class="math">\(L_T, L_0, F_0\)</span>。此外，函数 <span class="math">\(\text{\small FLV}\)</span> 本身还有上图所示的若干参数：<span class="math">\(l_\text{min}, l_\text{max}, v_\text{max}, f_\text{pmax}, f_\text{vmax}\)</span>。这些参数理应对所有肌肉相同，但不同的实验论文给出了不同形状的 FLV 函数，因此熟悉相关文献的用户可能希望对其进行调整。我们提供了 MATLAB 函数 <a class="reference external" href="_static/FLV.m">FLV.m</a>，上图即由它生成，它也展示了我们如何计算 <span class="math">\(\text{\small FLV}\)</span> 函数。</p>
 <p>在着手设计更精确的 <span class="math">\(\text{\small FLV}\)</span> 函数之前，请先考虑这样一个事实：肌肉的工作范围比 <span class="math">\(\text{\small FLV}\)</span> 函数的形状影响更大，而在许多情况下这个参数是未知的。下面是一个图示：</p>
-<a class="only-light reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/musclerange.png"><img alt="_images/musclerange.png" class="only-light align-center" src="https://mujoco.readthedocs.io/en/stable/_images/musclerange.png" style="width: 500px;"/>
+<a class="only-light reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/musclerange.png"><img alt="_images/musclerange.png" class="align-center only-light" src="https://mujoco.readthedocs.io/en/stable/_images/musclerange.png" style="width: 500px;"/>
 </a>
-<a class="only-dark reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/musclerange_dark.png"><img alt="_images/musclerange_dark.png" class="only-dark align-center" src="https://mujoco.readthedocs.io/en/stable/_images/musclerange_dark.png" style="width: 500px;"/>
+<a class="only-dark reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/musclerange_dark.png"><img alt="_images/musclerange_dark.png" class="align-center only-dark" src="https://mujoco.readthedocs.io/en/stable/_images/musclerange_dark.png" style="width: 500px;"/>
 </a>
 <p>这种图的格式在生物力学文献中很常见，它将每块肌肉的工作范围叠加显示在归一化的 <span class="math">\(\text{FL}\)</span> 曲线上（请忽略纵向位移）。我们的默认范围以黑色表示。蓝色曲线是两块手臂肌肉的实验数据。可以找到范围较小的肌肉、范围较大的肌肉、范围跨越 <span class="math">\(\text{FL}\)</span> 曲线上升段的肌肉、跨越下降段的肌肉，或两者兼有的肌肉。现在假设你有一个包含 50 块肌肉的模型。你相信有人做过细致的实验，并且考虑了该肌肉跨越的所有关节，测量了模型中每块肌肉的工作范围吗？如果不是，那么更好的看法是：肌肉骨骼模型与生物系统具有相同的总体行为，但在各种细节上有所不同，其中也包括某些研究群体非常关注的细节。对于建模者通常视为恒定且已知的大多数肌肉属性，都有实验论文表明它们在某些条件下会发生变化。这并不是要劝阻人们建立精确的模型，而是要劝阻人们过分相信自己的模型。</p>
 <p>回到我们的肌肉模型，其中有肌肉激活 <code class="docutils literal notranslate"><span class="pre">act</span></code>。它是一个一阶非线性滤波器的状态，该滤波器的输入是控制信号。滤波器的动力学为：</p>
@@ -738,10 +808,109 @@ V &amp;= \texttt{actuator\_velocity} / L_0 \\
 <p><span class="math">\(\text{\small FLV}\)</span> 函数并不完全相同，但 MuJoCo 和 OpenSim 都是对相同的实验数据进行近似，因此非常接近。关于 OpenSim 模型的描述以及相关实验数据的总结，请参见 <a class="reference external" href="https://doi.org/10.1115/1.4023390">Millard et al. (2013)</a>。</p>
 <p>我们假设肌腱无弹性，而 OpenSim 可以对肌腱弹性建模。我们决定不这样做，是因为肌腱弹性需要快速平衡假设，这又需要各种调整，并且容易导致仿真不稳定。实际上肌腱相当刚硬，其影响可以通过拉伸与无弹性情形对应的 <span class="math">\(\text{FL}\)</span> 曲线来近似（<a class="reference external" href="https://pubmed.ncbi.nlm.nih.gov/2676342/">Zajac (1989)</a>）。在 MuJoCo 中，这可以通过缩短肌肉工作范围来实现。</p>
 <p>MuJoCo 中没有对羽状角（即肌肉与力线之间的夹角）建模，并假定其为 0。这一效应可以通过按比例减小肌肉力并同时调整工作范围来近似。</p>
-<p>MuJoCo 中的肌腱缠绕也更为有限。我们允许球体和无限长圆柱体作为缠绕对象，并要求两个缠绕对象之间在肌腱路径中由一个固定站点隔开，以避免对肌腱路径进行迭代计算。我们还允许将“侧站点（side site）”放置在球体或圆柱体内部，这会产生反向缠绕：肌腱路径被约束为穿过该对象，而不是绕过它。这可以替代 OpenSim 中用于将肌腱路径限制在给定区域内的环面缠绕对象。总体而言，肌腱缠绕是将 OpenSim 模型转换为 MuJoCo 模型时最具挑战性的部分，需要一些手动工作。好的一面是，实际使用的高质量 OpenSim 模型数量不多，因此一旦转换完成就一劳永逸了。</p>
-<p>下面展示了可用的四种肌腱缠绕类型。请注意，缠绕肌腱的弯曲部分被渲染为直线，但几何计算流水线使用的是实际曲线，并以解析方式计算其长度和力矩：</p>
-<p><a class="reference internal" href="https://mujoco.readthedocs.io/en/stable/_images/tendonwraps.png"><img alt="image3" src="https://mujoco.readthedocs.io/en/stable/_images/tendonwraps.png" style="width: 500px;"/></a></p>
+<p>MuJoCo 中的肌腱缠绕也更为有限，参见<a class="reference internal" href="modeling.html#cwrap"><span class="std std-ref">肌腱缠绕</span></a>。我们允许使用球体和无限长圆柱体作为缠绕对象；球体之间必须由肌腱路径中的站点隔开，而带有侧站点的平行圆柱体可以形成具有脱离（lift-off）行为的<a class="reference internal" href="modeling.html#cwrapchain"><span class="std std-ref">缠绕链</span></a>。放置在球体或圆柱体内部的侧站点可以替代 OpenSim 中使用的环面缠绕对象，以将肌腱路径保持在给定区域内。总体而言，肌腱缠绕是将 OpenSim 模型转换为 MuJoCo 模型时最具挑战性的部分，需要一些手动工作。好的一面是，实际使用的高质量 OpenSim 模型数量不多，因此一旦转换完成就大功告成了。</p>
 </section>
+</section>
+</section>
+<section id="tendon-wrapping">
+<span id="cwrap"></span><h3>肌腱缠绕<a class="headerlink" href="modeling.html#tendon-wrapping" title="Link to this heading">#</a></h3>
+<p><a class="reference internal" href="XMLreference.html#tendon-spatial"><span class="std std-ref">空间肌腱</span></a>是一条最短路径，它依次穿过一系列<a class="reference internal" href="XMLreference.html#spatial-site"><span class="std std-ref">站点</span></a>，并绕过放置在这些站点之间的<a class="reference internal" href="XMLreference.html#spatial-geom"><span class="std std-ref">几何体</span></a>。路径中的几何体相当于障碍物：如果其前后两个站点之间的直线段与该几何体不相交，肌腱就沿直线走；否则，肌腱沿几何体表面按最短路径绕行。我们允许使用球体和无限长圆柱体作为缠绕对象。球体在肌腱路径中的前后都必须有一个站点。圆柱体之间也可以直接相邻、中间不放站点，从而形成<a class="reference internal" href="modeling.html#cwrapchain"><span class="std std-ref">缠绕链</span></a>。在这两种情况下，几何计算流程都以解析方式计算曲线路径、长度和力矩，无需迭代计算。</p>
+<p><a class="reference internal" href="XMLreference.html#spatial-geom-sidesite"><span class="std std-ref">侧站点</span></a>用于选择肌腱从几何体的哪一侧经过，从而避免路径在构型变化时从一侧突然跳到另一侧。我们也允许把侧站点放在球体或圆柱体内部，这会产生内侧缠绕：肌腱路径被约束为穿过该物体，而不是绕过它。</p>
+<a class="reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/tendonwraps.png"><img alt="_images/tendonwraps.png" class="align-right" src="https://mujoco.readthedocs.io/en/stable/_images/tendonwraps.png" style="width: 450px;"/>
+</a>
+<p>右侧展示了由此得到的四种肌腱缠绕类型：绕过和穿过球体（左）以及圆柱体（右）。</p>
+<div class="custom-clear docutils container">
+<div style="clear: both;"></div></div>
+<section id="wrapping-chains">
+<span id="cwrapchain"></span><h4>缠绕链<a class="headerlink" href="modeling.html#wrapping-chains" title="Link to this heading">#</a></h4>
+<p><em>缠绕链</em>是空间肌腱路径中一串连续的圆柱<a class="reference internal" href="XMLreference.html#spatial-geom"><span class="std std-ref">几何体</span></a>，它们之间没有站点。这些圆柱体的轴必须相互平行，且每个圆柱体在 <code class="docutils literal notranslate"><span class="pre">qpos0</span></code> 中都需要在其外部有一个<a class="reference internal" href="XMLreference.html#spatial-geom-sidesite"><span class="std std-ref">侧站点</span></a>；它们之间的刚体只能通过滑动关节以及与轴平行的铰链关节相连，且不能是 mocap 刚体，以保证这些圆柱体位于同一平面内。每个几何体在缠绕链中只能出现一次。编译器会检查这些要求。缠绕链用于建模肌腱越过多个导向轮的情形，随着构型变化，肌腱与每个导向轮接触或脱离。</p>
+<div class="highlight-xml notranslate"><div class="highlight"><pre><span></span><span class="nt">&lt;geom</span><span class="w"> </span><span class="na">name=</span><span class="s">"idler1"</span><span class="w"> </span><span class="na">type=</span><span class="s">"cylinder"</span><span class="w"> </span><span class="na">size=</span><span class="s">".15 .03"</span><span class="w"> </span><span class="na">pos=</span><span class="s">"1 0 0"</span><span class="nt">/&gt;</span>
+<span class="nt">&lt;site</span><span class="w"> </span><span class="na">name=</span><span class="s">"side1"</span><span class="w"> </span><span class="na">pos=</span><span class="s">"1 .25 0"</span><span class="nt">/&gt;</span>
+<span class="nt">&lt;site</span><span class="w"> </span><span class="na">name=</span><span class="s">"origin"</span><span class="w"> </span><span class="na">pos=</span><span class="s">".2 .05 0"</span><span class="nt">/&gt;</span>
+<span class="nt">&lt;body</span><span class="w"> </span><span class="na">name=</span><span class="s">"forearm"</span><span class="w"> </span><span class="na">pos=</span><span class="s">"1 0 0"</span><span class="nt">&gt;</span>
+<span class="w">  </span><span class="nt">&lt;joint</span><span class="w"> </span><span class="na">name=</span><span class="s">"elbow"</span><span class="w"> </span><span class="na">axis=</span><span class="s">"0 0 1"</span><span class="nt">/&gt;</span>
+<span class="w">  </span><span class="nt">&lt;geom</span><span class="w"> </span><span class="na">name=</span><span class="s">"idler2"</span><span class="w"> </span><span class="na">type=</span><span class="s">"cylinder"</span><span class="w"> </span><span class="na">size=</span><span class="s">".15 .03"</span><span class="w"> </span><span class="na">pos=</span><span class="s">".45 0 0"</span><span class="nt">/&gt;</span>
+<span class="w">  </span><span class="nt">&lt;site</span><span class="w"> </span><span class="na">name=</span><span class="s">"side2"</span><span class="w"> </span><span class="na">pos=</span><span class="s">".45 .25 0"</span><span class="nt">/&gt;</span>
+<span class="w">  </span><span class="nt">&lt;site</span><span class="w"> </span><span class="na">name=</span><span class="s">"insertion"</span><span class="w"> </span><span class="na">pos=</span><span class="s">".9 -.1 0"</span><span class="nt">/&gt;</span>
+<span class="nt">&lt;/body&gt;</span>
+
+<span class="nt">&lt;tendon&gt;</span>
+<span class="w">  </span><span class="nt">&lt;spatial&gt;</span>
+<span class="w">    </span><span class="nt">&lt;site</span><span class="w"> </span><span class="na">site=</span><span class="s">"origin"</span><span class="nt">/&gt;</span>
+<span class="w">    </span><span class="nt">&lt;geom</span><span class="w"> </span><span class="na">geom=</span><span class="s">"idler1"</span><span class="w"> </span><span class="na">sidesite=</span><span class="s">"side1"</span><span class="nt">/&gt;</span>
+<span class="w">    </span><span class="nt">&lt;geom</span><span class="w"> </span><span class="na">geom=</span><span class="s">"idler2"</span><span class="w"> </span><span class="na">sidesite=</span><span class="s">"side2"</span><span class="nt">/&gt;</span>
+<span class="w">    </span><span class="nt">&lt;site</span><span class="w"> </span><span class="na">site=</span><span class="s">"insertion"</span><span class="nt">/&gt;</span>
+<span class="w">  </span><span class="nt">&lt;/spatial&gt;</span>
+<span class="nt">&lt;/tendon&gt;</span>
+</pre></div>
+</div>
+<p>肌腱从导向轮之前的站点（即<em>起点</em>）出发，到导向轮之后的站点（即<em>止点</em>）结束。每个侧站点选择肌腱从其导向轮的哪一侧经过，而肌腱就是从起点到止点、并且在该侧经过每个导向轮的最短路径。准确地说，它是在导向轮所在平面内、去除圆柱体后，与经过各侧站点（分别投影到其圆柱体上）的折线同伦的最短路径。下图展示了<a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/model/tendon/idler_elbow.xml">导向轮肘部</a>示例中屈肌在肘部三个角度（a-c）下的情形，以及侧站点的作用（d）。</p>
+<a class="only-light reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/tendon_wrap_chain_light.svg" id="cwrapchainfigure"><img alt="_images/tendon_wrap_chain_light.svg" class="align-center only-light" id="cwrapchainfigure" src="https://mujoco.readthedocs.io/en/stable/_images/tendon_wrap_chain_light.svg" style="width: 100%;"/>
+</a>
+<a class="only-dark reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/tendon_wrap_chain_dark.svg"><img alt="_images/tendon_wrap_chain_dark.svg" class="align-center only-dark" src="https://mujoco.readthedocs.io/en/stable/_images/tendon_wrap_chain_dark.svg" style="width: 100%;"/>
+</a>
+<p>路径接触导向轮的地方，肌腱缠绕在该导向轮上（a）。如果导向轮两侧最近的接触元素之间的直线段在其侧站点所在一侧避开了该导向轮，则该导向轮被脱离（b）；当肌腱不接触任何导向轮时，它从起点到止点为直线（c）。导向轮在该直线段与其相切处脱离或重新接触，因此肌腱长度及其力臂在脱离和接触时保持连续。在（d）中，该示例的屈肌和伸肌从相反的两侧经过相同的导向轮，各自位于其自身侧站点所在的一侧。与单个几何体一样，路径以闭式解计算。参见<a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/model/tendon/idler_elbow.xml">导向轮肘部</a>和<a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/test/engine/testdata/core_smooth/tendon_wrap_chain.xml">缠绕链</a>示例。</p>
+<p>存在以下限制：</p>
+<ul class="simple">
+<li><p>只有圆柱体才能构成缠绕链，且缠绕链中不允许使用位于圆柱体内部的侧站点（内侧缠绕）。编译器只在 <code class="docutils literal notranslate"><span class="pre">qpos0</span></code> 中检查侧站点；侧站点之后移入其圆柱体并不算错误，此时肌腱从侧站点所在的那一侧经过圆柱体。<a class="reference internal" href="modeling.html#cspool"><span class="std std-ref">卷轴</span></a>只能作为缠绕链的第一个几何体。</p></li>
+<li><p>包含起点或止点的导向轮，或位于另一个导向轮内部的导向轮，会被跳过。当这种情况开始出现时（例如止点移入某个导向轮），肌腱长度会发生跳变。</p></li>
+<li><p>起点和止点不必位于导向轮所在的平面内：沿轴方向的偏移会把整个缠绕链展开为螺距恒定的螺旋线，与单个圆柱体的情形相同。</p></li>
+<li><p>肌腱按导向轮被列出的顺序依次经过它们。请沿路径按该顺序放置导向轮，并使经过侧站点的折线避开其他导向轮；否则肌腱可能比预期多绕或少绕某个导向轮一圈。</p></li>
+<li><p>侧站点还决定肌腱如何经过其导向轮的相邻导向轮。如果某个侧站点在其导向轮上的投影相对于相邻导向轮移动，并越过了从相邻导向轮中心出发、与该导向轮自身侧站点投影方向相反的射线，肌腱就会跳到相邻导向轮的另一侧，同时长度发生跳变。在该示例中，这种情况发生在 100° 之后，而肘部的范围 ±80° 与其保留了一定余量。</p></li>
+<li><p>当肌腱从相反两侧经过的圆柱体发生重叠时，会在单个点处夹住肌腱。处于夹持状态时，力臂与长度导数之间相差一个与重叠量成正比的量，并且 <a class="reference internal" href="APIreference/APIfunctions.html#mj-rnepostconstraint"><span class="std std-ref">mj_rnePostConstraint</span></a>（<code class="docutils literal notranslate"><span class="pre">cfrc_ext</span></code>、<code class="docutils literal notranslate"><span class="pre">cfrc_int</span></code> 以及力/力矩传感器）会省略位于不同刚体上的被夹持圆柱体之间的零长度桥接段。请避免让肌腱从相反两侧经过的导向轮发生重叠，例如使用关节限位。</p></li>
+<li><p>与肌腱路径中的其他几何体一样，缠绕链不能与肌腱的<a class="reference internal" href="XMLreference.html#tendon-spatial-armature"><span class="std std-ref">电枢（armature）</span></a>组合使用。</p></li>
+</ul>
+</section>
+<section id="spools">
+<span id="cspool"></span><h4>卷轴<a class="headerlink" href="modeling.html#spools" title="Link to this heading">#</a></h4>
+<p>上述封装沿几何体周围的最短路径走线，覆盖的范围不足一圈。绞车的卷筒或绞盘传动的卷筒可以容纳多圈，具体圈数取决于运动的历史。这样的卷筒被建模为<em>卷轴（spool）</em>：即一个位于带有铰链关节的刚体上的圆柱体 <a class="reference internal" href="XMLreference.html#spatial-geom"><span class="std std-ref">geom</span></a>，它通过 <a class="reference internal" href="XMLreference.html#spatial-geom-turns"><span class="std std-ref">turns</span></a> 属性位于肌腱路径中。肌腱锚定在圆柱体上，铰链的角度决定了圆柱体上缠绕的圈数。</p>
+<div class="highlight-xml notranslate"><div class="highlight"><pre><span></span><span class="nt">&lt;body</span><span class="w"> </span><span class="na">name=</span><span class="s">"drum"</span><span class="nt">&gt;</span>
+<span class="w">  </span><span class="nt">&lt;joint</span><span class="w"> </span><span class="na">name=</span><span class="s">"drum"</span><span class="w"> </span><span class="na">axis=</span><span class="s">"0 1 0"</span><span class="nt">/&gt;</span>
+<span class="w">  </span><span class="nt">&lt;geom</span><span class="w"> </span><span class="na">name=</span><span class="s">"drum"</span><span class="w"> </span><span class="na">type=</span><span class="s">"cylinder"</span><span class="w"> </span><span class="na">size=</span><span class="s">".04 .03"</span><span class="w"> </span><span class="na">zaxis=</span><span class="s">"0 1 0"</span><span class="nt">/&gt;</span>
+<span class="w">  </span><span class="nt">&lt;site</span><span class="w"> </span><span class="na">name=</span><span class="s">"anchor"</span><span class="w"> </span><span class="na">pos=</span><span class="s">"0 0 .04"</span><span class="nt">/&gt;</span>
+<span class="nt">&lt;/body&gt;</span>
+
+<span class="nt">&lt;tendon&gt;</span>
+<span class="w">  </span><span class="nt">&lt;spatial&gt;</span>
+<span class="w">    </span><span class="nt">&lt;site</span><span class="w"> </span><span class="na">site=</span><span class="s">"anchor"</span><span class="nt">/&gt;</span>
+<span class="w">    </span><span class="nt">&lt;geom</span><span class="w"> </span><span class="na">geom=</span><span class="s">"drum"</span><span class="w"> </span><span class="na">turns=</span><span class="s">"5"</span><span class="nt">/&gt;</span>
+<span class="w">    </span><span class="nt">&lt;site</span><span class="w"> </span><span class="na">site=</span><span class="s">"fairlead"</span><span class="nt">/&gt;</span>
+<span class="w">    </span><span class="nt">&lt;site</span><span class="w"> </span><span class="na">site=</span><span class="s">"hook"</span><span class="nt">/&gt;</span>
+<span class="w">  </span><span class="nt">&lt;/spatial&gt;</span>
+<span class="nt">&lt;/tendon&gt;</span>
+</pre></div>
+</div>
+<p>肌腱锚定在卷筒上位于几何体之前的站点处，即<em>锚点（anchor）</em>，它位于卷筒所在的刚体中。肌腱从该处沿圆柱体表面绕行，然后离开圆柱体，朝向几何体之后的元素；该元素要么是站点，即<em>导缆器（fairlead）</em>，要么是<a class="reference internal" href="modeling.html#cwrapchain"><span class="std std-ref">封装链</span></a>的第一个惰轮。导缆器是铰链不会移动的任意站点，可位于固定或运动的刚体上，肌腱沿与其相切的方向离开卷筒。用于计圈数的点，即<em>参考点（reference）</em>，是导缆器，或者是所列第一个惰轮的中心。下图沿铰链轴线方向展示了一个卷筒，导缆器固定，铰链处于三个角度（a-c），以及导缆器沿轴线发生位移的情形（d）。</p>
+<a class="only-light reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/tendon_spool_light.svg" id="cspoolfigure"><img alt="_images/tendon_spool_light.svg" class="align-center only-light" id="cspoolfigure" src="https://mujoco.readthedocs.io/en/stable/_images/tendon_spool_light.svg" style="width: 100%;"/>
+</a>
+<a class="only-dark reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/tendon_spool_dark.svg"><img alt="_images/tendon_spool_dark.svg" class="align-center only-dark" src="https://mujoco.readthedocs.io/en/stable/_images/tendon_spool_dark.svg" style="width: 100%;"/>
+</a>
+<p>卷轴需要铰链关节：卷筒所在刚体的最后一个关节必须是铰链，且平行于圆柱体的轴线。圈数不是状态变量。<span class="at">turns</span> 属性给出的是模型参考构型 <code class="docutils literal notranslate"><span class="pre">qpos0</span></code> 下的圈数；在任何其他构型下，圈数由铰链相对其参考角度转过的角度决定。在 <code class="docutils literal notranslate"><span class="pre">qpos0</span></code> 中，肌腱取锚点和参考点所允许的、圈数最接近 <span class="at">turns</span> 的路径。<a class="reference internal" href="APIreference/APIfunctions.html#mj-setconst"><span class="std std-ref">mj_setConst</span></a> 会重新计算该路径，取圈数最接近先前圈数的路径。因此，在 <a class="reference internal" href="APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a> 中移动锚点、参考点或卷筒之后，只要该编辑使锚点相对于参考点绕轴线移动不足半圈，调用它就会保持圈数；若一步移动更大，则圈数会偏移一圈。圈数按铰链的方向存储，因此反转圆柱体的轴线会保持圈数不变，而反转铰链的轴线则会反转圈数的方向，这与使用相同的 <span class="at">turns</span> 重新编译的效果一样。</p>
+<p>当肌腱处于缠绕状态（a）时，其长度的变化量等于圆柱体半径乘以铰链角度，这与铰链上的<a class="reference internal" href="XMLreference.html#tendon-fixed"><span class="std std-ref">固定肌腱</span></a>相同。在（a）中，铰链轴线指向观察者，圈数为正：铰链的正向旋转会使肌腱缠绕上去。肌腱张力在肌腱离开卷筒的位置拉动卷筒，因此铰链受到的力矩等于张力乘以半径 <span class="math">\(r\)</span>，卷筒的轴承承受该拉力。与固定肌腱不同，该肌腱可能会放尽。当肌腱全部放出时，它从锚点直接走向导缆器（b）；如果卷筒继续转动，它会向另一个方向缠绕（c）。在此过渡过程中，肌腱的长度及其力臂保持连续。</p>
+<p>当卷筒后面跟随惰轮时，惰轮终止于下一个站点，即<em>末端站点（end site）</em>，而卷筒是封装链的第一个圆柱体：</p>
+<div class="highlight-xml notranslate"><div class="highlight"><pre><span></span><span class="nt">&lt;spatial&gt;</span>
+<span class="w">  </span><span class="nt">&lt;site</span><span class="w"> </span><span class="na">site=</span><span class="s">"anchor"</span><span class="nt">/&gt;</span>
+<span class="w">  </span><span class="nt">&lt;geom</span><span class="w"> </span><span class="na">geom=</span><span class="s">"drum"</span><span class="w"> </span><span class="na">turns=</span><span class="s">"5"</span><span class="nt">/&gt;</span>
+<span class="w">  </span><span class="nt">&lt;geom</span><span class="w"> </span><span class="na">geom=</span><span class="s">"idler"</span><span class="w"> </span><span class="na">sidesite=</span><span class="s">"side"</span><span class="nt">/&gt;</span>
+<span class="w">  </span><span class="nt">&lt;site</span><span class="w"> </span><span class="na">site=</span><span class="s">"hook"</span><span class="nt">/&gt;</span>
+<span class="nt">&lt;/spatial&gt;</span>
+</pre></div>
+</div>
+<p>当肌腱处于缠绕状态时，它沿与其接触的第一个惰轮的公切线离开卷筒；如果没有接触任何惰轮，则沿通向末端站点的公切线离开。惰轮则从该处起采用封装链所对应的路径。圈数围绕所列第一个惰轮的中心计算，无论其是否接触（见下图中的 a）。惰轮脱离和重新接触时，长度和力臂都保持连续（b）。当肌腱全部放出时，封装链改为从锚点开始，就像普通封装链从原点开始一样（c），在此过渡过程中，长度和力臂保持连续。每个惰轮的侧边由从卷筒中心出发、经过各侧站点的折线决定，肌腱放出时同样如此。封装链的规则适用于卷筒：其轴线与惰轮的轴线平行，卷筒与惰轮之间的关节为平行于轴线的铰链或滑动关节。惰轮和末端站点必须位于铰链不会移动的刚体中。参见 <a class="reference external" href="https://github.com/google-deepmind/mujoco/tree/main/model/tendon">winch</a> 和 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/test/engine/testdata/core_smooth/tendon_wrap_spool.xml">spool</a> 示例。</p>
+<a class="only-light reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/tendon_spool_idler_light.svg" id="cspoolidlerfigure"><img alt="_images/tendon_spool_idler_light.svg" class="align-center only-light" id="cspoolidlerfigure" src="https://mujoco.readthedocs.io/en/stable/_images/tendon_spool_idler_light.svg" style="width: 100%;"/>
+</a>
+<a class="only-dark reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/tendon_spool_idler_dark.svg"><img alt="_images/tendon_spool_idler_dark.svg" class="align-center only-dark" src="https://mujoco.readthedocs.io/en/stable/_images/tendon_spool_idler_dark.svg" style="width: 100%;"/>
+</a>
+<p>存在以下限制：</p>
+<ul class="simple">
+<li><p>铰链角度是圈数的唯一记忆。参考点与其在 <code class="docutils literal notranslate"><span class="pre">qpos0</span></code> 中的位置之间绕圆柱体轴线的夹角，在铰链父级的坐标系中测量（因此铰链上游的任何平行关节都会计入其中），必须小于半圈：参考点不得越过其在 <code class="docutils literal notranslate"><span class="pre">qpos0</span></code> 中位置的反向射线，即<a class="reference internal" href="modeling.html#cspoolfigure"><span class="std std-ref">第一幅图</span></a>（b）中的虚线。如果它绕卷筒转得更远，肌腱长度会跳变一圈。存在惰轮时，肌腱离开卷筒的点绕卷筒轴线也必须保持在参考点的半圈范围内。出于同样的原因，铰链角度不得被回绕：给它加上 <span class="math">\(2\pi\)</span> 就会增加一圈。</p></li>
+<li><p>锚点不能位于圆柱体的轴线上。位于圆柱体内部的锚点被视为位于其表面上：在肌腱缠绕时，它会沿径向投影到表面上，肌腱从锚点延伸到该投影点；当肌腱放尽时，它直接从锚点延伸出去，因此在放出时长度会发生跳变。</p></li>
+<li><p>导缆孔必须位于卷筒无限长圆柱之外：如果它到圆柱轴线的距离小于半径（即使超出几何体的轴向两端），在 <code class="docutils literal notranslate"><span class="pre">qpos0</span></code> 或之后，该缠绕会被跳过，肌腱从锚点直接连到导缆孔。存在惰轮时，一旦所有惰轮都被抬离，且末端站点位于卷筒的无限长圆柱内部，卷筒缠绕同样会被跳过。</p></li>
+<li><p>存在惰轮时，如果某个惰轮包含已放出肌腱的锚点，则该惰轮会被跳过，这与缠绕链的起点情形相同，因此当锚点扫入惰轮时，长度会发生跳变。此外，如果卷筒外的锚点从卷筒中心看被某个惰轮遮挡，也就是说从中心到锚点的线段穿过某个惰轮，那么在放出肌腱时长度也会发生跳变。</p></li>
+<li><p>如果导缆孔位于锚点所在的、垂直于圆柱轴线的平面内，则所有圈都位于同一个圆上。如果它沿轴线发生了位移（d），则这些圈会在锚点与肌腱离开圆柱的点之间形成螺旋线，这与其他<a class="reference internal" href="XMLreference.html#spatial-geom"><span class="std std-ref">圆柱缠绕</span></a>相同。螺旋线是最短路径，因此轴向偏移会均匀分摊到各圈上：随着肌腱被放出，其螺距会发生变化，并且它们可能超出几何体的端部，因为就缠绕而言，圆柱没有端面。这里没有真实卷筒上那样的整齐排绕。</p></li>
+<li><p>所有圈都位于圆柱表面：肌腱没有厚度，各圈不会堆叠。</p></li>
+<li><p>与肌腱路径中的其他几何体一样，卷轴不能与肌腱<a class="reference internal" href="XMLreference.html#tendon-spatial-armature"><span class="std std-ref">电枢</span></a>组合使用。</p></li>
+</ul>
 </section>
 </section>
 <section id="sensors">
@@ -839,16 +1008,17 @@ V &amp;= \texttt{actuator\_velocity} / L_0 \\
 <li><p>不带 <a class="reference internal" href="modeling.html#sensor-interval"><span class="std std-ref">interval</span></a> 的<strong>传感器时间戳</strong>：<code class="docutils literal notranslate"><span class="pre">[...,</span> <span class="pre">-2*dt,</span> <span class="pre">-dt]</span></code>。</p></li>
 <li><p><strong>带 <a class="reference internal" href="modeling.html#sensor-interval"><span class="std std-ref">interval</span></a> 的传感器时间戳</strong>：采样点按 <code class="docutils literal notranslate"><span class="pre">period</span></code> 间隔而非 <code class="docutils literal notranslate"><span class="pre">dt</span></code> 间隔排布。连续时间的时间戳 <code class="docutils literal notranslate"><span class="pre">[...,</span> <span class="pre">phase-2*period,</span> <span class="pre">phase-period,</span> <span class="pre">phase]</span></code> 会向上取整到最近的 <code class="docutils literal notranslate"><span class="pre">dt</span></code> 的整数倍，因为这才是样本可能被计算出来的时刻。如果 <code class="docutils literal notranslate"><span class="pre">phase</span> <span class="pre">=</span> <span class="pre">0</span></code>（默认值），则将其解释为 <code class="docutils literal notranslate"><span class="pre">-period</span></code>，即第一个样本在 <code class="docutils literal notranslate"><span class="pre">t</span> <span class="pre">=</span> <span class="pre">0</span></code> 时计算。</p></li>
 </ul>
+<p>历史缓冲区要求<a class="reference internal" href="XMLreference.html#option-timestep"><span class="std std-ref">时间步长</span></a>为正；违反此要求的模型会被编译器拒绝。如果之后将时间步长设为非正值，<a class="reference internal" href="APIreference/APIfunctions.html#mj-resetdata"><span class="std std-ref">mj_resetData</span></a> 会发出警告，且历史缓冲区的行为未定义。</p>
 <p><strong>因果性与插值</strong></p>
 <p>最常见的正延迟值是 <code class="docutils literal notranslate"><span class="pre">delay</span> <span class="pre">=</span> <span class="pre">timestep</span> <span class="pre">*</span> <span class="pre">nsample</span></code>，它实现了一个简单的历史缓冲区，不存在因果性问题。</p>
 <div class="admonition warning">
 <p class="admonition-title">警告</p>
 <p>如果 <code class="docutils literal notranslate"><span class="pre">delay</span> <span class="pre">&gt;</span> <span class="pre">timestep</span> <span class="pre">*</span> <span class="pre">nsample</span></code>，则会读取到早于缓冲区最早边界的数据，导致非因果外推：使用了在实际记录之前的值。这种情况不会引发运行时错误，因此需要用户自行避免。</p>
 </div>
-<p>设置 <code class="docutils literal notranslate"><span class="pre">delay</span> <span class="pre">&lt;</span> <span class="pre">timestep</span> <span class="pre">*</span> <span class="pre">nsample</span></code> 没有问题，并且对系统辨识和随机延迟很有用。在这些用例中，应选择一个最大可能的 <code class="docutils literal notranslate"><span class="pre">delay_max</span></code>，并设置 <code class="docutils literal notranslate"><span class="pre">nsample</span> <span class="pre">=</span> <span class="pre">ceil(delay_max</span> <span class="pre">/</span> <span class="pre">timestep)</span></code>。之后在运行时或系统辨识时，只要不超过 <code class="docutils literal notranslate"><span class="pre">delay_max</span></code>，就可以安全地修改 <a class="reference internal" href="APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a> 的 <code class="docutils literal notranslate"><span class="pre">actuator_delay</span></code> 或 <code class="docutils literal notranslate"><span class="pre">sensor_delay</span></code> 字段。</p>
-<a class="only-light reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/delay_buffer_light.svg"><img alt="_images/delay_buffer_light.svg" class="only-light align-right" src="https://mujoco.readthedocs.io/en/stable/_images/delay_buffer_light.svg" style="width: 50%;"/>
+<p>设置 <code class="docutils literal notranslate"><span class="pre">delay</span> <span class="pre">&lt;</span> <span class="pre">timestep</span> <span class="pre">*</span> <span class="pre">nsample</span></code> 没有问题，并且对<a class="reference internal" href="python.html#pysysid"><span class="std std-ref">系统辨识</span></a>和随机延迟很有用。在这些使用场景中，应选择一个可能的最大 <code class="docutils literal notranslate"><span class="pre">delay_max</span></code>，并设置 <code class="docutils literal notranslate"><span class="pre">nsample</span> <span class="pre">=</span> <span class="pre">ceil(delay_max</span> <span class="pre">/</span> <span class="pre">timestep)</span></code>。之后在运行时或系统辨识时，只要不超过 <code class="docutils literal notranslate"><span class="pre">delay_max</span></code>，就可以安全地修改 <a class="reference internal" href="APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a> 的 <code class="docutils literal notranslate"><span class="pre">actuator_delay</span></code> 或 <code class="docutils literal notranslate"><span class="pre">sensor_delay</span></code> 字段。</p>
+<a class="only-light reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/delay_buffer_light.svg"><img alt="_images/delay_buffer_light.svg" class="align-right only-light" src="https://mujoco.readthedocs.io/en/stable/_images/delay_buffer_light.svg" style="width: 50%;"/>
 </a>
-<a class="only-dark reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/delay_buffer_dark.svg"><img alt="_images/delay_buffer_dark.svg" class="only-dark align-right" src="https://mujoco.readthedocs.io/en/stable/_images/delay_buffer_dark.svg" style="width: 50%;"/>
+<a class="only-dark reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/delay_buffer_dark.svg"><img alt="_images/delay_buffer_dark.svg" class="align-right only-dark" src="https://mujoco.readthedocs.io/en/stable/_images/delay_buffer_dark.svg" style="width: 50%;"/>
 </a>
 <p>这两种用例正是引入 <span class="at">interp</span> 属性（<a class="reference internal" href="XMLreference.html#actuator-general-interp"><span class="std std-ref">执行器</span></a>、<a class="reference internal" href="modeling.html#sensor-interp"><span class="std std-ref">传感器</span></a>）的原因。现实世界中的外生延迟通常是零阶保持现象，但这意味着不连续：延迟的微小变化不会产生任何影响，直到越过时间步长阈值为止。例如，当 <code class="docutils literal notranslate"><span class="pre">dt</span> <span class="pre">=</span> <span class="pre">0.1</span></code> 且 <code class="docutils literal notranslate"><span class="pre">nsample</span> <span class="pre">=</span> <span class="pre">2</span></code> 时，<code class="docutils literal notranslate"><span class="pre">delay</span> <span class="pre">=</span> <span class="pre">0.2</span></code> 与 <code class="docutils literal notranslate"><span class="pre">delay</span> <span class="pre">=</span> <span class="pre">0.101</span></code> 在功能上没有差别（都读取最旧的样本），但从 <code class="docutils literal notranslate"><span class="pre">delay</span> <span class="pre">=</span> <span class="pre">0.101</span></code> 变为 <code class="docutils literal notranslate"><span class="pre">delay</span> <span class="pre">=</span> <span class="pre">0.1</span></code> 就会越过阈值并改变行为。通过允许更高阶的插值，延迟的影响会变得连续（<code class="docutils literal notranslate"><span class="pre">interp</span> <span class="pre">=</span> <span class="pre">linear</span></code>）且可微（<code class="docutils literal notranslate"><span class="pre">interp</span> <span class="pre">=</span> <span class="pre">cubic</span></code>）。</p>
 <p>注意，插值对某些类型的传感器没有意义，例如报告整数值的传感器（如 <a class="reference internal" href="XMLreference.html#sensor-insidesite"><span class="std std-ref">insidesite</span></a>）。</p>
@@ -866,46 +1036,18 @@ V &amp;= \texttt{actuator\_velocity} / L_0 \\
 </dd>
 </dl>
 </section>
-<section id="composite-objects">
-<span id="ccomposite"></span><h3>复合对象<a class="headerlink" href="modeling.html#composite-objects" title="Link to this heading">#</a></h3>
-<p>复合对象（Composite objects）是现有元素的集合，最初用于模拟粒子系统、绳索、布料和软体。随着时间推移，其中大多数类型已被 <a class="reference internal" href="XMLreference.html#replicate"><span class="std std-ref">replicate</span></a>（用于重复对象）和 <a class="reference internal" href="XMLreference.html#body-flexcomp"><span class="std std-ref">flexcomp</span></a>（用于软体对象）取代。因此，目前唯一受支持的复合类型是 <code class="docutils literal notranslate"><span class="pre">cable</span></code>，它生成一条由球关节连接的刚体组成的不可伸长链。</p>
-<p>复合对象由常规的 MuJoCo 刚体组成，在此语境下我们称之为“元素刚体”。元素刚体的集合由模型编译器自动生成。用户通过 XML 元素 <a class="reference internal" href="XMLreference.html#body-composite"><span class="std std-ref">composite</span></a> 及其属性和子元素，在较高层次上配置自动生成器，详见 XML 参考章节。如果随后保存编译后的模型，<span class="el">composite</span> 将不再存在，取而代之的是自动生成的常规模型元素集合。因此，可以把它看作一个由模型编译器展开的宏。元素刚体被创建为 <span class="el">composite</span> 所在刚体的子刚体；因此复合对象出现在 XML 中原本可以定义常规子刚体的位置。每个自动生成的元素刚体都附有一个几何体。我们尽可能让复合对象生成器具有直观的高层控制，但同时它也提供了大量相互影响的选项，这些选项会对最终的物理行为产生深远影响。因此，用户在某个阶段需要仔细阅读<a class="reference internal" href="XMLreference.html#body-composite"><span class="std std-ref">参考文档</span></a>。</p>
-<p>除了设置物理特性之外，复合对象生成器还会创建合适的渲染效果。对象可以渲染为<a class="reference internal" href="XMLreference.html#asset-skin"><span class="std std-ref">蒙皮</span></a>。蒙皮是自动生成的，可以添加纹理，也可以使用双三次插值进行细分。实际的物理计算，尤其是碰撞检测，基于元素刚体及其几何体，而蒙皮纯粹是一种可视化对象。不过在某些情况下，我们更倾向于查看蒙皮表示，如<a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/model/plugin/elasticity/belt.xml">此模型</a>，其蒙皮是一张连续的柔性表面，而不是一组不连续的薄盒体。但在微调模型并试图理解其背后的物理原理时，能够渲染几何体是很有用的。要切换渲染样式，请禁用蒙皮的渲染，并为几何体和肌腱启用组 3。</p>
-<p><strong>缆绳（Cable）</strong>。</p>
-<p>作为快速入门，MuJoCo 自带了复合缆绳的示例。在所有示例中，我们都有一个包含在模型中的静态场景，后面跟着一个复合对象。下面的 XML 片段只是复合对象的定义；完整示例请参见发行版中的 XML 模型文件。</p>
-<p><a class="reference internal" href="https://mujoco.readthedocs.io/en/stable/_images/coil.png"><img alt="coil" src="https://mujoco.readthedocs.io/en/stable/_images/coil.png" style="width: 300px;"/></a></p>
-<div class="highlight-xml notranslate"><div class="highlight"><pre><span></span><span class="nt">&lt;extension&gt;</span>
-<span class="w">   </span><span class="nt">&lt;plugin</span><span class="w"> </span><span class="na">plugin=</span><span class="s">"mujoco.elasticity.cable"</span><span class="nt">/&gt;</span>
-<span class="nt">&lt;/extension&gt;</span>
-
-<span class="nt">&lt;worldbody&gt;</span>
-<span class="w">   </span><span class="nt">&lt;composite</span><span class="w"> </span><span class="na">prefix=</span><span class="s">"actuated"</span><span class="w"> </span><span class="na">type=</span><span class="s">"cable"</span><span class="w"> </span><span class="na">curve=</span><span class="s">"cos(s) sin(s) s"</span><span class="w"> </span><span class="na">count=</span><span class="s">"41 1 1"</span>
-<span class="w">              </span><span class="na">size=</span><span class="s">"0.25 .1 4"</span><span class="w"> </span><span class="na">offset=</span><span class="s">"0.25 0 .05"</span><span class="w"> </span><span class="na">initial=</span><span class="s">"none"</span><span class="nt">&gt;</span>
-<span class="w">      </span><span class="nt">&lt;plugin</span><span class="w"> </span><span class="na">plugin=</span><span class="s">"mujoco.elasticity.cable"</span><span class="nt">&gt;</span>
-<span class="w">         </span><span class="cm">&lt;!--Units are in Pa (SI)--&gt;</span>
-<span class="w">         </span><span class="nt">&lt;config</span><span class="w"> </span><span class="na">key=</span><span class="s">"twist"</span><span class="w"> </span><span class="na">value=</span><span class="s">"5e8"</span><span class="nt">/&gt;</span>
-<span class="w">         </span><span class="nt">&lt;config</span><span class="w"> </span><span class="na">key=</span><span class="s">"bend"</span><span class="w"> </span><span class="na">value=</span><span class="s">"15e8"</span><span class="nt">/&gt;</span>
-<span class="w">         </span><span class="nt">&lt;config</span><span class="w"> </span><span class="na">key=</span><span class="s">"vmax"</span><span class="w"> </span><span class="na">value=</span><span class="s">"0"</span><span class="nt">/&gt;</span>
-<span class="w">      </span><span class="nt">&lt;/plugin&gt;</span>
-<span class="w">      </span><span class="nt">&lt;joint</span><span class="w"> </span><span class="na">kind=</span><span class="s">"main"</span><span class="w"> </span><span class="na">damping=</span><span class="s">"0.15"</span><span class="w"> </span><span class="na">armature=</span><span class="s">"0.01"</span><span class="nt">/&gt;</span>
-<span class="w">      </span><span class="nt">&lt;geom</span><span class="w"> </span><span class="na">type=</span><span class="s">"capsule"</span><span class="w"> </span><span class="na">size=</span><span class="s">".005"</span><span class="w"> </span><span class="na">rgba=</span><span class="s">".8 .2 .1 1"</span><span class="nt">/&gt;</span>
-<span class="w">   </span><span class="nt">&lt;/composite&gt;</span>
-<span class="nt">&lt;/worldbody&gt;</span>
-</pre></div>
-</div>
-<p>缆绳模拟的是一种具有扭转刚度和弯曲刚度的不可伸长弹性一维对象。它使用一系列胶囊体或盒体进行离散化。其刚度和惯性属性直接由给定参数和截面形状计算得出，因此可以表现出各向异性行为，例如皮带或计算机线缆中常见的那种。它是单一的运动学树，因此无需额外约束即可做到精确不可伸长，从而可以使用较大的时间步长。该弹性模型在几何上是精确的，基于计算中心线（即穿过截面中心的直线）的 Bishop 标架（也称无扭转标架）。几何体的朝向相对于该标架表示，然后分解为扭转分量和弯曲分量，因此可以独立设置不同的刚度。此外，还可以指定无应力构型是平直的还是弯曲的，例如螺旋弹簧的情形。缆绳需要使用一个官方自带的<a class="reference internal" href="programming/extension.html#explugin"><span class="std std-ref">引擎插件</span></a>，未来该插件可能会直接集成到引擎中。</p>
-<p><strong>已弃用的类型</strong>。</p>
-<p>除 <code class="docutils literal notranslate"><span class="pre">cable</span></code> 之外的所有复合类型均已被弃用或移除。重复对象（例如粒子系统）请使用 <a class="reference internal" href="XMLreference.html#replicate"><span class="std std-ref">replicate</span></a>，软体（绳索、布料、体积实体）请使用 <a class="reference internal" href="modeling.html#cdeformable"><span class="std std-ref">flex</span></a> 可变形对象。</p>
-</section>
 <section id="deformable-objects">
 <span id="cdeformable"></span><h3>可变形对象<a class="headerlink" href="modeling.html#deformable-objects" title="Link to this heading">#</a></h3>
-<p>前面介绍的<a class="reference internal" href="modeling.html#ccomposite"><span class="std std-ref">复合对象</span></a>，旨在于本质上是刚体模拟器的系统中模拟软体。这之所以可行，是因为 MuJoCo 的约束是柔性的，但其功能和建模能力仍然有限。在 MuJoCo 3.0 中，我们引入了真正的可变形对象，并新增了相应的模型元素。前面介绍的<a class="reference internal" href="XMLreference.html#deformable-skin"><span class="std std-ref">蒙皮</span></a>实际上就是其中一种元素，但它仅用于可视化。现在我们有了相关的元素 <a class="reference internal" href="XMLreference.html#deformable-flex"><span class="std std-ref">flex</span></a>，它会根据需要生成接触力、约束力和被动力，以对各种可变形实体进行建模。蒙皮和 flex 现在都定义在 XML 中一个名为 <a class="reference internal" href="XMLreference.html#deformable"><span class="std std-ref">deformable</span></a> 的新分组元素之内。flex 是一种底层元素，指定了运行时所需的一切，但在建模阶段难以设计。为了辅助建模，我们进一步引入了元素 <a class="reference internal" href="XMLreference.html#body-flexcomp"><span class="std std-ref">flexcomp</span></a>，它可以自动创建底层 flex，类似于 <a class="reference internal" href="XMLreference.html#body-composite"><span class="std std-ref">composite</span></a> 自动创建模拟软体所需的（一组）MuJoCo 对象。flex 最终可能会取代 composite，但目前两者在用途上各有侧重，都很有用。</p>
+<p>在 MuJoCo 3.0 中，我们引入了涉及新模型元素的真正可变形对象。前面介绍的<a class="reference internal" href="XMLreference.html#deformable-skin"><span class="std std-ref">蒙皮</span></a>其实就是其中一种元素，但它仅用于可视化。我们现在有一个相关元素 <a class="reference internal" href="XMLreference.html#deformable-flex"><span class="std std-ref">flex</span></a>，它可按需生成接触力、约束力和被动力，以建模各种可变形实体。蒙皮和 flex 现在都定义在 XML 中一个名为 <a class="reference internal" href="XMLreference.html#deformable"><span class="std std-ref">deformable</span></a> 的新分组元素内。flex 是一种底层元素，指定了运行时所需的一切，但在建模时难以设计。为辅助建模，我们进一步引入了元素 <a class="reference internal" href="XMLreference.html#body-flexcomp"><span class="std std-ref">flexcomp</span></a>，它可自动创建底层 flex。</p>
 <p>flex 是由无质量的可拉伸元素连接起来的一组 MuJoCo 刚体。这些元素可以是胶囊体（1D flex）、三角形（2D flex）或四面体（3D flex）。在所有情况下都允许设置半径，这使元素表面变得光滑，并使 1D 和 2D 元素具有体积。基本元素如下图所示：</p>
 <a class="reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/flexelem.png"><img alt="_images/flexelem.png" class="align-center" src="https://mujoco.readthedocs.io/en/stable/_images/flexelem.png" style="width: 600px;"/>
 </a>
 <p>到这里为止，它们看起来还像几何体。但关键区别在于它们会发生形变：当刚体（顶点）彼此独立运动时，元素的形状会实时变化。碰撞和接触力也相应地被推广，以处理这些可变形的几何元素。请注意，当两个这样的元素发生碰撞时，接触不再只涉及两个刚体，而是最多可涉及 8 个刚体（如果两个元素都是四面体）。接触力的计算方式与之前相同，即根据接触坐标系以及在该坐标系中表示的相关量来计算。但随后，接触力会分配给所有参与相互作用的刚体。接触雅可比的概念变得更加复杂，因为接触点不能被视为固定在任何一个刚体坐标系中。为此，我们采用一种加权方案，将每个接触点“分配”给多个刚体。也可以通过把所有顶点分配给同一个刚体来创建刚性 flex。这是一种复用新的 flex 碰撞机制来实现刚性非凸网格碰撞的方式（与为碰撞目的而被凸化的网格几何体不同）。</p>
 <p><strong>形变模型</strong>。</p>
 <p>为了（以柔性的方式）保持 flex 的形状，我们需要产生被动力或约束力。在 MuJoCo 3.0 之前，这需要用到大量肌腱，以及作用于肌腱和关节的约束。这在这里仍然可行，但当 flex 规模较大时，无论在建模还是仿真方面都效率低下。因此，我们的设计思路是使用同一组参数，并提供两种建模选择：一种是新的（软）等式约束类型，它作用于给定 flex 的所有边，允许使用较大的时间步长；另一种是离散化的连续体表示，其中每个元素处于恒定应力状态，这等价于分段线性有限元，并能获得更高的真实感和精度。基于边的模型可以看作一种“集总”刚度模型，其中形变模式（例如剪切和体积形变）的正确耦合被平均为单一的量。而连续体模型则允许借助材料的<a class="reference external" href="https://en.wikipedia.org/wiki/Poisson%27s_ratio">泊松比</a>分别指定剪切刚度和体积刚度。更多细节请参阅 <a class="reference external" href="https://en.wikipedia.org/wiki/Hyperelastic_material#Saint_Venant%E2%80%93Kirchhoff_model">Saint Venant-Kirchhoff</a> 超弹性模型。</p>
+<p id="crod"><strong>杆</strong>。</p>
+<p>对于一维 flex，<a class="reference internal" href="XMLreference.html#flex-elasticity"><span class="std std-ref">elasticity</span></a> 实现了弯曲与扭转的<a class="reference external" href="https://www.cs.columbia.edu/cg/pdfs/143-rods.pdf">离散弹性杆</a>（DER）模型。对于至少有两个单元的开链（<strong>circle</strong> 和 <strong>box</strong> 两种<a class="reference internal" href="XMLreference.html#flex-elasticity-section"><span class="std std-ref">截面</span></a>均适用），<a class="reference internal" href="XMLreference.html#body-flexcomp"><span class="std std-ref">flexcomp</span></a> 会为每条边创建扭转刚体和铰链关节（<code class="docutils literal notranslate"><span class="pre">&lt;name&gt;_twist_0</span></code>、…、<code class="docutils literal notranslate"><span class="pre">&lt;name&gt;_twist</span></code>；当第一条边通过 <code class="docutils literal notranslate"><span class="pre">&lt;pin</span> <span class="pre">id="0</span> <span class="pre">1"/&gt;</span></code> 夹紧到某个刚体时，省略 <code class="docutils literal notranslate"><span class="pre">&lt;name&gt;_twist_0</span></code>；当至少有三个单元的杆的最后两个点被固定时，省略 <code class="docutils literal notranslate"><span class="pre">&lt;name&gt;_twist</span></code>）。每条边带有一个材料坐标系，它相对于每条边的参考坐标系 <code class="docutils literal notranslate"><span class="pre">(t_old,</span> <span class="pre">u_old)</span></code> 绕其切线旋转角度 <span class="math">\(\theta_e\)</span>；该参考坐标系随时间平行输运，并与各内部顶点跨步展开的参考扭转一起存储在 <code class="docutils literal notranslate"><span class="pre">mjData.plastic</span></code>（<code class="docutils literal notranslate"><span class="pre">mjSTATE_PLASTIC</span></code>）中。夹紧的一端会将该端的材料坐标系固定到固定它的刚体上，该刚体会受到杆的反作用力矩；而未夹紧的 <code class="docutils literal notranslate"><span class="pre">&lt;name&gt;_twist</span></code> 则控制或驱动末端材料角。时间平行输运使扭转和弯曲的参考曲率在杆于三维空间中盘绕、扭动或翻滚时保持连续且无漂移（如 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/model/flex/cable.xml">cable.xml</a>、<a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/model/flex/belt.xml">belt.xml</a> 和 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/model/flex/curved_rods.xml">curved_rods.xml</a> 中所示）；同时，摩擦接触力通过其横截面力臂耦合到每条边的扭转自由度，因此圆形线缆可在表面上滚动并在夹爪中扭转，而矩形（<strong>box</strong>）带状体则耦合了各向异性弯曲、扭转和有向盒体接触。</p>
+<p>对于闭合圆环（例如 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/model/flex/curved_rods.xml">curved_rods.xml</a> 中的圆环），或参考构型 <code class="docutils literal notranslate"><span class="pre">qpos0</span></code> 中相邻弯曲顶点（弯曲角度超过 <span class="math">\(10^{-4}\)</span> rad）且不含扭转关节的原始 <code class="docutils literal notranslate"><span class="pre">&lt;flex</span> <span class="pre">dim="1"&gt;</span></code> 元素，相邻的弯曲顶点会跨其共享边配对：每个顶点的弯曲刚度在其各个配对之间平均分配，并且它们的密切平面绕共享边的二面角扭转会相对于其在 <code class="docutils literal notranslate"><span class="pre">qpos0</span></code> 中的参考值受到惩罚，从而保持三维静止曲率和挠率。</p>
 <p><strong>参数化类型</strong>。</p>
 <p><span class="el">flexcomp</span> 的默认行为会生成“完整”的 flex，其中每个节点都对应一个 MuJoCo 刚体，但它也为体积对象支持专门的<a class="reference internal" href="XMLreference.html#body-flexcomp-dof"><span class="std std-ref">参数化</span></a>方式：<strong>trilinear</strong>（三线性）和 <strong>quadratic</strong>（二次）。这些选项不直接仿真所有节点，而是定义一个由单元组成的背景网格，内部顶点的位置通过对单元角点位置进行插值来计算。三线性 flex 使用 8 节点六面体单元，沿每个轴进行线性插值；二次 flex 则使用 27 节点单元，进行二次插值，从而允许曲线形变模式。这些基于网格的参数化方式所需的自由度比完整 flex 更少，可以显著加快仿真速度，对于大型体积软体尤其如此。</p>
 <p><strong>创建与可视化</strong>。</p>
@@ -947,6 +1089,7 @@ V &amp;= \texttt{actuator\_velocity} / L_0 \\
 <section id="urdf-extensions">
 <span id="curdf"></span><h3>URDF 扩展<a class="headerlink" href="modeling.html#urdf-extensions" title="Link to this heading">#</a></h3>
 <p>统一机器人描述格式（Unified Robot Description Format，URDF）是一种流行的 XML 文件格式，许多现有机器人都已用它建模。这就是我们实现 URDF 支持的原因，尽管它只能表示 MuJoCo 中可用模型元素的一个子集。除标准 URDF 文件外，MuJoCo 还可以加载包含自定义（从 URDF 的角度看）<span class="el">mujoco</span> 元素的文件，该元素作为顶层元素 <span class="el">robot</span> 的子元素。这个自定义元素可以包含子元素 <a class="reference internal" href="XMLreference.html#compiler"><span class="std std-ref">compiler</span></a>、<a class="reference internal" href="XMLreference.html#option"><span class="std std-ref">option</span></a>、<a class="reference internal" href="XMLreference.html#size"><span class="std std-ref">size</span></a>，其功能与 MJCF 中相同，只是默认的编译器设置经过修改，以适应 URDF 的建模约定。其中 <a class="reference internal" href="XMLreference.html#compiler"><span class="std std-ref">compiler</span></a> 扩展尤其有用，事实上它的若干属性正是因为许多现有 URDF 模型含有非物理的动力学参数才被引入的，若不加修改，MuJoCo 内置的编译器会拒绝这些参数。该扩展还需要用于指定网格目录。另请注意，编译器属性 <a class="reference internal" href="XMLreference.html#compiler-strippath"><span class="std std-ref">strippath</span></a>、<a class="reference internal" href="XMLreference.html#compiler-angle"><span class="std std-ref">angle</span></a>、<a class="reference internal" href="XMLreference.html#compiler-fusestatic"><span class="std std-ref">fusestatic</span></a> 和 <a class="reference internal" href="XMLreference.html#compiler-discardvisual"><span class="std std-ref">discardvisual</span></a> 在 URDF 与 MJCF 中的默认值不同。</p>
+<p>URDF 对关节指定了力（effort）限制，并且没有执行器模型，因此关节的 <code class="docutils literal notranslate"><span class="pre">&lt;limit</span> <span class="pre">effort="..."&gt;</span></code> 会变成其 <a class="reference internal" href="XMLreference.html#body-joint-actuatorfrcrange"><span class="std std-ref">actuatorfrcrange</span></a>。在向转换后的 MJCF 添加执行器时，可以保留这种关节级别的限幅，也可以将该限制移到执行器的 <a class="reference internal" href="XMLreference.html#actuator-general-forcerange"><span class="std std-ref">forcerange</span></a>（参见 <a class="reference internal" href="modeling.html#cforcerange"><span class="std std-ref">Force limits</span></a>）。</p>
 <p>注意，MJCF 模型会被解析器依据自定义 XML 模式进行检查，而 URDF 模型则不会。即使是嵌入在 URDF 文件中的 MuJoCo 专有元素也不会被检查。因此，拼写错误的属性名会被静默忽略，如果这类笔误一直没有被发现，可能会造成严重的困惑。</p>
 <p>下面是一个 URDF 模型的扩展部分示例：</p>
 <div class="highlight-xml notranslate"><div class="highlight"><pre><span></span><span class="nt">&lt;robot</span><span class="w"> </span><span class="na">name=</span><span class="s">"darwin"</span><span class="nt">&gt;</span>
@@ -982,42 +1125,31 @@ V &amp;= \texttt{actuator\_velocity} / L_0 \\
 <li><p>接触和与约束相关的数组从 <code class="docutils literal notranslate"><span class="pre">arena</span></code> 的起始处开始布局。</p></li>
 <li><p><a class="reference internal" href="programming/simulation.html#sistack"><span class="std std-ref">堆栈（stack）</span></a>数组从 <code class="docutils literal notranslate"><span class="pre">arena</span></code> 的末尾开始布局。</p></li>
 </ul>
-<p>通过从 <code class="docutils literal notranslate"><span class="pre">arena</span></code> 空间的两端分配动态量，可变大小的内存分配只由一个数字控制：<a class="reference internal" href="XMLreference.html#size"><span class="std std-ref">size</span></a> MJCF 元素的 <span class="at">memory</span> 属性。与 <code class="docutils literal notranslate"><span class="pre">buffer</span></code> 中的固定大小数组不同，arena 中的可变大小数组可以为 <code class="docutils literal notranslate"><span class="pre">NULL</span></code>，例如在调用 <a class="reference internal" href="APIreference/APIfunctions.html#mj-resetdata"><span class="std std-ref">mj_resetData</span></a> 之后。当 <code class="docutils literal notranslate"><span class="pre">arena</span></code> 内存耗尽时，根据所请求的内存类型，会发生以下三种情况之一：</p>
+<p>通过从 <code class="docutils literal notranslate"><span class="pre">arena</span></code> 空间的两端分配动态量，可变大小的内存分配由单个数值控制：<a class="reference internal" href="XMLreference.html#size"><span class="std std-ref">size</span></a> MJCF 元素的 <span class="at">memory</span> 属性。与 <code class="docutils literal notranslate"><span class="pre">buffer</span></code> 中的固定大小数组不同，arena 中的可变大小数组可以为 <code class="docutils literal notranslate"><span class="pre">NULL</span></code>，例如在调用 <a class="reference internal" href="APIreference/APIfunctions.html#mj-resetdata"><span class="std std-ref">mj_resetData</span></a> 之后。当 <code class="docutils literal notranslate"><span class="pre">arena</span></code> 内存耗尽时，会发生以下四种情况之一，具体取决于所请求的内存类型：</p>
 <ul class="simple">
 <li><p>如果在接触分配期间内存耗尽，将发出警告，本步中后续的接触不会被添加，但仿真照常继续。</p></li>
 <li><p>如果在与约束相关的分配期间内存耗尽，将发出警告，本步中约束求解器将被禁用，但仿真照常继续。请注意，没有约束求解器的物理行为通常会大不相同，但允许仿真继续仍然有用，例如在场景初始化期间，许多刚体暂时相互重叠的情况。</p></li>
+<li><p>如果在牛顿求解器构造或重新分解其 Hessian/Cholesky 因子时内存耗尽（例如，在可变形 <code class="docutils literal notranslate"><span class="pre">flex</span></code> 上出现大量接触填充的情况下），将触发 <code class="docutils literal notranslate"><span class="pre">mjWARN_CNSTRFULL</span></code>，并且求解器在该步会回退到 CG（或增量式秩 1 锥更新）。如果该警告反复出现，则每一步在回退之前仍会进行符号 Hessian 计数，因此应增大 <span class="at">memory</span>。</p></li>
 <li><p>如果在栈数组分配期间内存耗尽，将发生硬错误。</p></li>
 </ul>
-<p>与 <code class="docutils literal notranslate"><span class="pre">buffer</span></code> 的大小不同，<code class="docutils literal notranslate"><span class="pre">arena</span></code> 的大小无法预先计算，因为接触的数量和栈的使用量事先未知。那么应该如何选择呢？目前使用如下简单的启发式方法（将来可能会改进）：在最坏情况下，分配足够容纳 100 个接触和 500 个标量约束的内存。如果这一启发式方法不够用，我们建议按以下步骤操作：使用 <span class="at">memory</span> 属性大幅增加 <code class="docutils literal notranslate"><span class="pre">arena</span></code> 内存，并在运行时检查实际使用的内存量。<code class="docutils literal notranslate"><span class="pre">mjData.maxuse_arena</span></code> 记录自上次重置以来 <code class="docutils literal notranslate"><span class="pre">arena</span></code> 内存的最大使用量。<a class="reference internal" href="programming/samples.html#sasimulate"><span class="std std-ref">simulate</span></a> 查看器会以占 arena 总空间的比例显示这个数值（在左下角的信息窗口中）。因此，可以先设一个较大的数值，仿真一段时间，如果占比很小，再回到 XML 中减小分配大小。不过请记住，内存使用量在仿真过程中可能会发生剧烈变化，这取决于有多少约束处于激活状态以及使用了哪种约束求解器。CG 求解器的内存效率最高，其次是 Newton 求解器，而 PGS 求解器的内存占用最大。设计模型时，我们通常以在探索模型过程中遇到的最坏情况下达到 50% 的使用率为目标。如果只打算使用 CG 求解器，则可以将 arena 的分配量设置得小得多。</p>
+<p>与 <code class="docutils literal notranslate"><span class="pre">buffer</span></code> 的大小不同，<code class="docutils literal notranslate"><span class="pre">arena</span></code> 的大小无法预先计算，因为接触数量和栈使用量事先未知。那么应该如何选择呢？目前使用如下启发式方法：对于刚性自由度，会在最坏的稠密情况下为 100 个接触和 500 个标量约束分配足够的内存；对于可变形的 <code class="docutils literal notranslate"><span class="pre">flex</span></code> 自由度，则根据静态 flex 网格拓扑上的符号逆向 Cholesky 计数（带 1.5 倍安全余量），再加上为发生碰撞的 flex 接触预留的有限额度，来估计稀疏牛顿 Hessian 和 Cholesky 因子。如果该启发式方法不够用，我们建议采用以下步骤。使用 <span class="at">memory</span> 属性大幅增加 <code class="docutils literal notranslate"><span class="pre">arena</span></code> 内存，并检查运行时实际使用的内存。<code class="docutils literal notranslate"><span class="pre">mjData.maxuse_arena</span></code> 会记录自上次重置以来 <code class="docutils literal notranslate"><span class="pre">arena</span></code> 内存利用率的最大值。<a class="reference internal" href="programming/samples.html#sasimulate"><span class="std std-ref">simulate</span></a> 查看器会将该数值显示为占 arena 总空间的比例（位于左下角的信息窗口中）。因此可以先从一个较大的数值开始，模拟一段时间，如果比例很小，再回到 XML 中减小分配大小。但请记住，内存利用率在模拟过程中可能发生显著变化，取决于有多少约束处于激活状态以及使用了哪种约束求解器。CG 求解器的内存效率最高，其次是牛顿求解器，而 PGS 求解器的内存占用最大。在设计模型时，我们通常以探索模型期间遇到的最坏情况下 50% 的利用率为目标。如果您只打算使用 CG 求解器，则可以将 arena 的分配大小设置得小得多。</p>
+</section>
+<section id="assets-by-reference">
+<span id="cassetreference"></span><h3>按引用的资源<a class="headerlink" href="modeling.html#assets-by-reference" title="Link to this heading">#</a></h3>
+<p><a class="reference internal" href="APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a> 中的资源在其数据载荷位于模型缓冲区中时为<em>嵌入</em>（默认方式）；当模型保存的是已解析的路径以及使用方加载它所需的参数、且不含数据载荷时，则为<em>按引用</em>。纹理是第一种可以按引用的资源类型；编译器从不读取纹理，因此不将其放入模型可以节省解码时间和像素占用的内存，而在纹理密集的场景中，像素占了模型的大部分。该模式由 <a class="reference internal" href="XMLreference.html#compiler"><span class="std std-ref">compiler</span></a> 的 <a class="reference internal" href="XMLreference.html#compiler-passthrough"><span class="std std-ref">passthrough</span></a> 属性控制，并可由每个纹理的 <a class="reference internal" href="XMLreference.html#asset-texture-embed"><span class="std std-ref">embed</span></a> 覆盖（在 <a class="reference internal" href="APIreference/APItypes.html#mjspec"><span class="std std-ref">mjSpec</span></a> 中分别为 <code class="docutils literal notranslate"><span class="pre">mjsCompiler.passthrough</span></code> 和 <code class="docutils literal notranslate"><span class="pre">mjsTexture.embed</span></code>）。</p>
+<p>当 <code class="docutils literal notranslate"><span class="pre">tex_adr[i]</span> <span class="pre">==</span> <span class="pre">-1</span></code> 时，<a class="reference internal" href="APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a> 的纹理 <code class="docutils literal notranslate"><span class="pre">i</span></code> 为按引用。此时：</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">tex_width[i]</span></code> 和 <code class="docutils literal notranslate"><span class="pre">tex_height[i]</span></code> 为 0，因为不读取文件就无法知道尺寸。<code class="docutils literal notranslate"><span class="pre">tex_type</span></code>、<code class="docutils literal notranslate"><span class="pre">tex_colorspace</span></code> 和 <code class="docutils literal notranslate"><span class="pre">tex_nchannel</span></code> 与所编写的内容一致，只是 KTX 与嵌入时一样为 1 个通道；特别是，<a class="reference internal" href="XMLreference.html#asset-texture-colorspace"><span class="std std-ref">colorspace</span></a> 为 “auto” 时仍保持为 <code class="docutils literal notranslate"><span class="pre">mjCOLORSPACE_AUTO</span></code>，由解码该文件的一方来解析。<code class="docutils literal notranslate"><span class="pre">ntexdata</span></code> 不包含该纹理。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">paths</span> <span class="pre">+</span> <span class="pre">tex_pathadr[i]</span></code> 是文件的解析后路径：由模型文件所在目录、<a class="reference internal" href="XMLreference.html#compiler-texturedir"><span class="std std-ref">texturedir</span></a> 以及 <a class="reference internal" href="XMLreference.html#asset-texture-file"><span class="std std-ref">file</span></a> 属性经过 <a class="reference internal" href="XMLreference.html#compiler-strippath"><span class="std std-ref">strippath</span></a> 处理后组成，除非该文件是绝对路径，或带有由<a class="reference internal" href="programming/extension.html#exprovider"><span class="std std-ref">资源提供器（resource provider）</span></a>处理的协议（例如 <code class="docutils literal notranslate"><span class="pre">https://</span></code>）。与所有资产一样，无论纹理是否按引用方式处理，这一点都成立。<code class="docutils literal notranslate"><span class="pre">paths</span> <span class="pre">+</span> <span class="pre">tex_contenttypeadr[i]</span></code> 是所编写的 <a class="reference internal" href="XMLreference.html#asset-texture-content-type"><span class="std std-ref">content_type</span></a>；若 <code class="docutils literal notranslate"><span class="pre">tex_contenttypeadr[i]</span> <span class="pre">==</span> <span class="pre">-1</span></code>，则根据扩展名推断。</p></li>
+<li><p>文件的字节通过 <a class="reference internal" href="APIreference/APIfunctions.html#mju-openresource"><span class="std std-ref">mju_openResource</span></a> 和 <a class="reference internal" href="APIreference/APIfunctions.html#mju-readresource"><span class="std std-ref">mju_readResource</span></a> 在该路径上读取，不使用虚拟文件系统。编译器不会检查文件是否存在，也不会检查能否解码；无法解析的路径对读取它的一方而言是一个错误。<a class="reference internal" href="APIreference/APIfunctions.html#mj-loadtexture"><span class="std std-ref">mj_loadTexture</span></a> 将纹理解码为像素，两种纹理均适用：对于按引用的纹理，它读取并解码文件，解析 “auto” 色彩空间，并返回编译时本会存储的完全相同的字节；对于嵌入的纹理，它返回一份副本。内置渲染器通过它在 <a class="reference internal" href="APIreference/APIfunctions.html#mjr-makecontext"><span class="std std-ref">mjr_makeContext</span></a> 和 <a class="reference internal" href="APIreference/APIfunctions.html#mjr-uploadtexture"><span class="std std-ref">mjr_uploadTexture</span></a> 中加载按引用的纹理，因此无法解析或解码的文件只会产生警告，并得到无纹理的材质，而不是错误。Filament 渲染器同样通过 <a class="reference internal" href="APIreference/APIfunctions.html#mj-loadtexture"><span class="std std-ref">mj_loadTexture</span></a> 加载它们，上传数据的方式与嵌入纹理的数据相同（KTX 文件即其字节，由 Filament 解码），并且对于共享同一文件及解码参数的所有纹理，该文件只上传一次。</p></li>
+</ul>
+<p>按引用的纹理始终是使用方会读取的那个文件。编译器需要变换的纹理保持嵌入，这样模型就不需要描述该变换的字段：翻转的纹理、复合<a class="reference internal" href="XMLreference.html#asset-texture-gridsize"><span class="std std-ref">网格布局（grids）</span></a>、由六个<a class="reference internal" href="XMLreference.html#asset-texture-fileright"><span class="std std-ref">独立文件</span></a>构成的立方体、<a class="reference internal" href="XMLreference.html#asset-texture-builtin"><span class="std std-ref">程序化</span></a>纹理，以及以缓冲区形式给出的纹理。由<a class="reference internal" href="APIreference/APIfunctions.html#virtualfilesystem"><span class="std std-ref">虚拟文件系统</span></a>从内存提供的文件也保持嵌入，因为该内存的生命周期不会超出编译过程。</p>
+<p>编译不会修改 <a class="reference internal" href="APIreference/APItypes.html#mjspec"><span class="std std-ref">mjSpec</span></a>：解析后的路径在写出模型时计算，纹理元素保留其 <span class="at">file</span> 和 <span class="at">embed</span> 属性，并且每个 spec 纹理恰好对应一个模型纹理，id 和名称相同，无论是否按引用。更改策略后重新编译会切换其表示方式。<a class="reference internal" href="APIreference/APIfunctions.html#mj-savemodel"><span class="std std-ref">mj_saveModel</span></a> 按模型原样写出，因此 MJB 文件会将按引用的纹理保留为引用，并在路径可解析的任何位置加载。<a class="reference internal" href="APIreference/APIfunctions.html#mj-embedassets"><span class="std std-ref">mj_embedAssets</span></a> 会生成一个新模型，其中每个按引用的纹理都已加载进去，等同于对同一 spec 进行急切编译；密封的 MJB 文件即 <a class="reference internal" href="APIreference/APIfunctions.html#mj-embedassets"><span class="std std-ref">mj_embedAssets</span></a>、<a class="reference internal" href="APIreference/APIfunctions.html#mj-savemodel"><span class="std std-ref">mj_saveModel</span></a>、<a class="reference internal" href="APIreference/APIfunctions.html#mj-deletemodel"><span class="std std-ref">mj_deleteModel</span></a>。</p>
 </section>
 </section>
 <section id="tips-and-tricks">
 <span id="tips"></span><h2>技巧与窍门<a class="headerlink" href="modeling.html#tips-and-tricks" title="Link to this heading">#</a></h2>
 <p>这里提供一些完成常见建模任务的指导。这里没有新的内容，也就是说，本节中的所有内容都可以从文档的其余部分推断出来。不过，推断过程并不总是显而易见，因此把它明确写出来可能会有帮助。</p>
-<section id="performance-tuning">
-<span id="cperformance"></span><h3>性能调优<a class="headerlink" href="modeling.html#performance-tuning" title="Link to this heading">#</a></h3>
-<p>下面列出了可以用来最大化仿真吞吐量的步骤。所有建议都涉及参数调整。建议在查看 <a class="reference internal" href="programming/samples.html#sasimulate"><span class="std std-ref">simulate</span></a> 工具内置分析器的同时，以交互方式进行这些调整。<a class="reference internal" href="programming/samples.html#satestspeed"><span class="std std-ref">testspeed</span></a> 工具还会报告更详细、有时更有用的性能分析。在着手执行下面较为复杂的步骤时，请针对分析器报告的最耗时的流水线组件。请注意，其中一些步骤对 MJX 略有不同，参见其中的专门章节 <a class="reference internal" href="mjx.html#mjxperformance"><span class="std std-ref">此处</span></a>。</p>
-<ol class="arabic simple">
-<li><p><a class="reference internal" href="XMLreference.html#option-timestep"><span class="std std-ref">时间步长</span></a>：尝试增大仿真时间步长。正如 <a class="reference internal" href="computation/index.html#geintegration"><span class="std std-ref">数值积分</span></a> 一节末尾所述，时间步长是任何模型中最重要的单个参数。默认值是出于稳定性而非效率选择的，通常可以增大。增大到某个程度后会导致发散，因此最优时间步长是永远不会发散或极少发散的最大时间步长。实际取值取决于模型。</p></li>
-<li><p><a class="reference internal" href="XMLreference.html#option-integrator"><span class="std std-ref">积分器</span></a>：请根据 <a class="reference internal" href="computation/index.html#geintegration"><span class="std std-ref">数值积分</span></a> 一节末尾的建议选择积分器。默认推荐的选择是 <code class="docutils literal notranslate"><span class="pre">implicitfast</span></code> 积分器。</p></li>
-<li><p><a class="reference internal" href="XMLreference.html#option-jacobian"><span class="std std-ref">约束雅可比矩阵</span></a>：尝试在“dense”和“sparse”之间切换雅可比矩阵设置。这两个选项使用分别基于稠密或稀疏代数的不同代码路径，但在计算上完全等价，因此总是优先选择更快的那个。默认的“auto”启发式方法并不总是做出正确的选择。</p></li>
-<li><p><strong>约束求解器：</strong>如果分析器报告大量时间花在求解器上，请考虑以下几点：</p>
-<ul class="simple">
-<li><p><a class="reference internal" href="XMLreference.html#option-solver"><span class="std std-ref">求解器</span></a>：默认的 Newton 通常是最快的求解器，因为它收敛所需的迭代次数最少。对于大型模型，CG 求解器可能更快；对于自由度多于约束的模型，PGS 求解器最快，不过这种情况并不常见。</p></li>
-<li><p><a class="reference internal" href="XMLreference.html#option-iterations"><span class="std std-ref">iterations</span></a> 和 <a class="reference internal" href="XMLreference.html#option-tolerance"><span class="std std-ref">tolerance</span></a>：尝试减少迭代次数，或等价地提高求解器的终止容差。对于 Newton 求解器尤其如此：它通常只需 2-3 次（开销较大的）迭代就能达到数值收敛，而最后一次迭代只是把精度提高到没有明显影响的程度，可以省略。</p></li>
-</ul>
-</li>
-<li><p><strong>碰撞：</strong>如果分析器（profiler）显示碰撞检测占用了大部分计算时间，可以考虑以下步骤：</p>
-<ul class="simple">
-<li><p>使用 <a class="reference internal" href="XMLreference.html#body-geom-contype"><span class="std std-ref">contype</span></a> / <a class="reference internal" href="XMLreference.html#body-geom-conaffinity"><span class="std std-ref">conaffinity</span></a> 机制减少需要检查的碰撞，详见 <a class="reference internal" href="computation/index.html#collision"><span class="std std-ref">碰撞检测</span></a> 一节。</p></li>
-<li><p>修改碰撞几何体，用开销更低的基本体之间的碰撞取代开销高的碰撞检测（例如网格与网格之间）。经验法则是：在 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/src/engine/engine_collision_driver.c">engine_collision_driver.c</a> 顶部的碰撞表中拥有自定义配对函数的碰撞，其开销明显低于使用通用凸体-凸体碰撞器 <code class="docutils literal notranslate"><span class="pre">mjc_Convex</span></code> 的碰撞。开销最大的碰撞是涉及 SDF 几何体的碰撞。</p></li>
-<li><p>如果无法用基本体替换碰撞网格，请尽可能对网格进行简化（decimate）。trimesh、Blender、MeshLab 和 CoACD 等开源工具在这方面非常有用。</p></li>
-</ul>
-</li>
-<li><p><a class="reference internal" href="XMLreference.html#option-cone"><span class="std std-ref">摩擦锥</span></a>：椭圆锥更精确，在 <a class="reference internal" href="XMLreference.html#option-impratio"><span class="std std-ref">impratio</span></a> 较高时能更好地防止滑移，但开销更大。如果不需要精确的摩擦，可以尝试切换为金字塔锥。</p></li>
-<li><p>对于自定义构建，MuJoCo 可以使用 32 位浮点精度（而非默认的 64 位）进行编译。对于内存带宽是瓶颈的大型模型，这可以提升性能。更多信息请参见 <a class="reference internal" href="APIreference/APItypes.html#mjtnum"><span class="std std-ref">mjtNum</span></a>。请注意，在典型模型中，float32 很少能带来可测量的加速。</p></li>
-</ol>
-</section>
 <section id="preventing-slip">
 <span id="cslippage"></span><h3>防止滑移<a class="headerlink" href="modeling.html#preventing-slip" title="Link to this heading">#</a></h3>
 <p>下面列出了诊断和解决接触滑移问题的一些步骤，这在操作任务中尤其棘手。为了诊断滑移，建议使用 <a class="reference internal" href="programming/samples.html#sasimulate"><span class="std std-ref">simulate</span></a> 工具内置的可视化选项来检查接触和接触力。调整接触和力的可视化大小（使用全局的 <a class="reference internal" href="XMLreference.html#statistic-meansize"><span class="std std-ref">meansize</span></a>，或特定的 <a class="reference internal" href="XMLreference.html#visual-scale-contactwidth"><span class="std std-ref">contactwidth</span></a>、<a class="reference internal" href="XMLreference.html#visual-scale-contactheight"><span class="std std-ref">contactheight</span></a> 和 <a class="reference internal" href="XMLreference.html#visual-scale-forcewidth"><span class="std std-ref">forcewidth</span></a> 属性）以及 <a class="reference internal" href="XMLreference.html#visual-map-force"><span class="std std-ref">force scaling</span></a> 属性，通常有助于更好地观察和理解接触配置及其产生的力。</p>
@@ -1025,7 +1157,7 @@ V &amp;= \texttt{actuator\_velocity} / L_0 \\
 <dt><strong>防止滑移的接触力位于摩擦锥之外</strong></dt><dd><p>这意味着物理上根本无法防止滑移，即使在原理上也是如此。这种情况出现在以下几种情形：</p>
 <ol class="loweralpha simple">
 <li><p><em>法向力太小。</em>请确保夹爪所能施加的最大力乘以滑动摩擦系数后，显著大于物体的重量。</p></li>
-<li><p><em>滑动摩擦系数太低。</em>请增大滑动 <a class="reference internal" href="XMLreference.html#body-geom-friction"><span class="std std-ref">friction</span></a> 系数。</p></li>
+<li><p><em>滑动摩擦系数过低。</em>请增大滑动<a class="reference internal" href="XMLreference.html#body-geom-friction"><span class="std std-ref">摩擦</span></a>系数。在 <code class="docutils literal notranslate"><span class="pre">option/fricmix="min"</span></code> 下，两个系数中较小者起决定作用，因此需要同时提高两个表面的摩擦（或使用 <a class="reference internal" href="XMLreference.html#body-geom-priority"><span class="std std-ref">priority</span></a>）。</p></li>
 <li><p><em>扭转摩擦不足以施加所需的力矩。</em>将 <a class="reference internal" href="XMLreference.html#body-geom-condim"><span class="std std-ref">condim</span></a> 增大到 4 或 6，并选择合适的摩擦系数。<strong>condim 4</strong> 启用扭转摩擦，防止绕法线的旋转。<strong>condim 6</strong> 还会启用滚动摩擦，防止绕切线方向的旋转。这些系数的详细信息和具体语义请参见 <a class="reference internal" href="computation/index.html#cocontact"><span class="std std-ref">接触</span></a> 一节。</p></li>
 </ol>
 </dd>
@@ -1048,6 +1180,14 @@ V &amp;= \texttt{actuator\_velocity} / L_0 \\
 </ol>
 </dd>
 </dl>
+</section>
+<section id="preventing-tunneling">
+<span id="ctunneling"></span><h3>防止穿透<a class="headerlink" href="modeling.html#preventing-tunneling" title="Link to this heading">#</a></h3>
+<p>碰撞检测只检查离散时间步长处的几何体位姿，因此薄的或快速移动的几何体（板、墙、抛射体、摆动的连杆）可能在单个时间步内相互穿过。与其缩小<a class="reference internal" href="XMLreference.html#option-timestep"><span class="std std-ref">时间步长</span></a>或加厚几何体，不如启用 <a class="reference internal" href="XMLreference.html#option-flag-speculative"><span class="std std-ref">speculative</span></a> 标志，它会在碰撞前添加接触，其碰撞开销往往可由它所允许的更大时间步长抵消。不支持高度场、SDF 和 flex。详情请参阅<a class="reference internal" href="computation/index.html#cospeculative"><span class="std std-ref">推测性接触（Speculative contacts）</span></a>，示例见 <a class="reference external" href="https://github.com/google-deepmind/mujoco/tree/main/model/speculative">model/speculative/</a>。</p>
+<div class="attention admonition">
+<p class="admonition-title">新功能</p>
+<p>推测性接触于 2026 年 10 月加入；其行为可能仍会改变。</p>
+</div>
 </section>
 <section id="backlash">
 <span id="cbacklash"></span><h3>齿隙<a class="headerlink" href="modeling.html#backlash" title="Link to this heading">#</a></h3>
@@ -1082,6 +1222,157 @@ V &amp;= \texttt{actuator\_velocity} / L_0 \\
 <p>如果您怀疑编译时的近似对您的模型不够精确，可以启用 <a class="reference internal" href="XMLreference.html#option-flag-diagexact"><span class="std std-ref">diagexact</span></a> 标志，在运行时计算精确的对角线。有关其底层机制和性能影响的详细信息，请参阅<a class="reference internal" href="computation/index.html#soexactdiag"><span class="std std-ref">对角线近似</span></a>。</p>
 </section>
 </section>
+<section id="model-tuning">
+<span id="cperformance"></span><span id="ctuning"></span><h2>模型调优<a class="headerlink" href="modeling.html#model-tuning" title="Link to this heading">#</a></h2>
+<p>物理保真度与仿真速度是同一枚硬币的两面：几乎每一项提高精度的改动都要消耗算力，而放宽精度则以牺牲真实感为代价换取吞吐量。模型调优就是针对给定任务，在这一速度与保真度的权衡中选择合适的点，同时利用少数<em>两者</em>都能改善的改动。</p>
+<p>在调整参数之前，请先在 <a class="reference internal" href="studio/native_viewers.html#studioapp"><span class="std std-ref">MuJoCo Studio</span></a>（或 <a class="reference internal" href="programming/samples.html#sasimulate"><span class="std std-ref">simulate</span></a>）中以暂停状态加载模型，排除那些伪装成接触问题的建模错误：<code class="docutils literal notranslate"><span class="pre">t</span> <span class="pre">=</span> <span class="pre">0</span></code> 时相交的几何体（切换显示接触点/接触力）、视觉与碰撞几何体不匹配（切换几何体组）、凹形碰撞网格被其<a class="reference internal" href="computation/index.html#cochecking"><span class="std std-ref">凸包</span></a>替代（切换显示凸包；参见<a class="reference internal" href="computation/index.html#codecomposition"><span class="std std-ref">凸分解</span></a>）、不合理的 CAD/URDF 惯量（切换显示等效惯量盒）、毫米/米<a class="reference internal" href="overview.html#units"><span class="std std-ref">单位或缩放</span></a>不一致（检查 <a class="reference internal" href="XMLreference.html#asset-mesh-scale"><span class="std std-ref">mesh/scale</span></a> 和总质量）、角度/弧度或关节轴不一致（切换显示关节轴；<a class="reference internal" href="XMLreference.html#compiler-angle"><span class="std std-ref">compiler/angle</span></a> 默认为 <code class="docutils literal notranslate"><span class="pre">"degree"</span></code>），以及位置目标超出关节限位或驱动进入表面。通过加硬接触来掩盖这些问题可能导致抖振或发散。模型确认无误后，可借助查看器的接触力和性能分析器叠加层进行交互式调参，并使用 <a class="reference internal" href="programming/samples.html#satestspeed"><span class="std std-ref">testspeed</span></a> 测量无界面吞吐量，从而使改动针对占据步进耗时的主要阶段。</p>
+<section id="tuning-defaults">
+<span id="ctuningdefaults"></span><h3>调参默认值<a class="headerlink" href="modeling.html#tuning-defaults" title="Link to this heading">#</a></h3>
+<dl class="simple">
+<dt><strong>不理想的默认值</strong>：</dt><dd><p>MuJoCo 的若干内部默认值（例如 <code class="docutils literal notranslate"><span class="pre">integrator="Euler"</span></code>、<code class="docutils literal notranslate"><span class="pre">cone="pyramidal"</span></code>、<code class="docutils literal notranslate"><span class="pre">solref="0.02</span> <span class="pre">1"</span></code>、<code class="docutils literal notranslate"><span class="pre">fricmix="max"</span></code>、<code class="docutils literal notranslate"><span class="pre">solmix="average"</span></code>）可追溯到引擎的早期版本，如今我们并不推荐将其用于新模型。更改物理默认值很困难，因为这会悄然改变所有省略该属性的现有模型的仿真轨迹。我们可能会在未来版本中修改其中一些默认值，但目前出于向后兼容性考虑，它们保持不变。</p>
+</dd>
+<dt><strong>依赖上下文的默认值</strong>：</dt><dd><p>其他默认值（例如 <code class="docutils literal notranslate"><span class="pre">damping="0"</span></code>、<code class="docutils literal notranslate"><span class="pre">condim="3"</span></code>、<code class="docutils literal notranslate"><span class="pre">contype=conaffinity="1"</span></code>）是合理的基线，但在真实机器人上通常需要覆盖，因此我们在下表中列出。</p>
+</dd>
+</dl>
+<p>在项目开始时覆盖这些默认值（通常在 <a class="reference internal" href="XMLreference.html#option"><span class="std std-ref">option</span></a> 和顶层 <a class="reference internal" href="modeling.html#cdefault"><span class="std std-ref">default</span></a> 类中设置一次），可以避免最常见的建模陷阱：</p>
+<div class="table-wrapper colwidths-given docutils container">
+<table class="docutils align-default">
+<colgroup>
+<col style="width: 24.0%"/>
+<col style="width: 18.0%"/>
+<col style="width: 22.0%"/>
+<col style="width: 36.0%"/>
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>设置</p></th>
+<th class="head"><p>内部默认值</p></th>
+<th class="head"><p>推荐初始值</p></th>
+<th class="head"><p>原因</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><a class="reference internal" href="XMLreference.html#option-integrator"><span class="std std-ref">integrator</span></a></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">"Euler"</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">"implicitfast"</span></code>（对于柔性体弹性或刚硬的弹簧/伺服，使用 <code class="docutils literal notranslate"><span class="pre">"discrete"</span></code>；见下方说明）</p></td>
+<td><p>以较低开销对与速度相关的力进行隐式积分。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="XMLreference.html#option-cone"><span class="std std-ref">cone</span></a>、<a class="reference internal" href="XMLreference.html#option-impratio"><span class="std std-ref">impratio</span></a></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">"pyramidal"</span></code>, <code class="docutils literal notranslate"><span class="pre">"1"</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">"elliptic"</span></code>, <code class="docutils literal notranslate"><span class="pre">"10"</span></code></p></td>
+<td><p>各向同性摩擦锥，以及更强的切向抗滑移能力。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="modeling.html#csolver"><span class="std std-ref">solref[0]</span></a></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">"0.02"</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">"0.004"</span></code> — <code class="docutils literal notranslate"><span class="pre">"0.01"</span></code></p></td>
+<td><p>更清晰的刚性接触和更紧的等式约束。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="modeling.html#csolver"><span class="std std-ref">solimp[0]</span></a></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">"0.9"</span></code></p></td>
+<td><p>保持不变，必要时使用 <code class="docutils literal notranslate"><span class="pre">"0.95"</span></code></p></td>
+<td><p>使静止穿透和蠕变减半，代价是需要更多求解器迭代次数。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="XMLreference.html#option-solmix"><span class="std std-ref">solmix</span></a></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">"average"</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">"series"</span></code></p></td>
+<td><p>软表面在物理上占主导（钢 + 泡沫表现得像泡沫），标准/直接 <code class="docutils literal notranslate"><span class="pre">solref</span></code> 的混合保持一致，并且 <code class="docutils literal notranslate"><span class="pre">solimp[0]="0"</span></code> 相对于默认几何体仍然可微。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="XMLreference.html#body-geom-contype"><span class="std std-ref">contype</span></a>、<a class="reference internal" href="XMLreference.html#body-geom-conaffinity"><span class="std std-ref">conaffinity</span></a></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">"1"</span></code>, <code class="docutils literal notranslate"><span class="pre">"1"</span></code></p></td>
+<td><p>分离视觉类与碰撞类</p></td>
+<td><p>避免精细的视觉网格参与碰撞检测。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="XMLreference.html#body-geom-condim"><span class="std std-ref">condim</span></a></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">"3"</span></code></p></td>
+<td><p>抓取垫和滚动物体上使用 <code class="docutils literal notranslate"><span class="pre">"4"</span></code> 或 <code class="docutils literal notranslate"><span class="pre">"6"</span></code></p></td>
+<td><p>增加扭转（和滚动）摩擦，使捏取抓握稳定，并使物体在平坦表面上更容易静止。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="XMLreference.html#option-fricmix"><span class="std std-ref">fricmix</span></a></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">"max"</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">"geometric"</span></code>（或 <code class="docutils literal notranslate"><span class="pre">"min"</span></code>）</p></td>
+<td><p>同优先级的接触不再继承较高的摩擦（<code class="docutils literal notranslate"><span class="pre">friction="1"</span></code> 的地面上的光滑物体仍保持其较低的摩擦）。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="XMLreference.html#body-joint-armature"><span class="std std-ref">joint/armature</span></a>、<a class="reference internal" href="XMLreference.html#body-joint-damping"><span class="std std-ref">damping</span></a></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">"0"</span></code>, <code class="docutils literal notranslate"><span class="pre">"0"</span></code></p></td>
+<td><p>非零转子惯量和轻微阻尼</p></td>
+<td><p>改善质量矩阵的条件数，并以隐式阻尼免费抑制抖振。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="XMLreference.html#actuator-position"><span class="std std-ref">actuator/position</span></a></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">kv="0"</span></code>，力无限制</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">dampratio="1"</span></code>（或 <code class="docutils literal notranslate"><span class="pre">kv</span></code>）+ <span class="at">forcerange</span></p></td>
+<td><p>临界阻尼的伺服响应和有界的接触冲量。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>下面的列表按调参时的大致重要性顺序，逐一介绍全局和模型级的调节项。</p>
+</section>
+<section id="global-options">
+<span id="ctuningglobal"></span><h3>全局选项<a class="headerlink" href="modeling.html#global-options" title="Link to this heading">#</a></h3>
+<dl>
+<dt><strong>时间步长</strong>（<a class="reference internal" href="XMLreference.html#option-timestep"><span class="std std-ref">timestep</span></a>：<code class="docutils literal notranslate"><span class="pre">"0.002"</span></code>）：</dt><dd><p>参见 <a class="reference internal" href="computation/index.html#gechoosingtimestepintegrator"><span class="std std-ref">Numerical Integration</span></a> 下的说明。这是在速度与保真度之间权衡的主要参数：吞吐量与 <span class="at">timestep</span> 呈线性增长，直到仿真发散的稳定性极限。对于接触密集的操作任务，<code class="docutils literal notranslate"><span class="pre">2</span> <span class="pre">ms</span></code> 通常合理，或略偏大（刚性夹爪、高增益或薄物体通常更适合 <code class="docutils literal notranslate"><span class="pre">0.5–2</span> <span class="pre">ms</span></code>），而 <code class="docutils literal notranslate"><span class="pre">5–15</span> <span class="pre">ms</span></code> 则适用于运动控制（locomotion）。启用 <a class="reference internal" href="XMLreference.html#option-flag-refsafe"><span class="std std-ref">refsafe</span></a> 时，标准积分器会将有效的 <code class="docutils literal notranslate"><span class="pre">solref[0]</span></code> 钳制为至少 <code class="docutils literal notranslate"><span class="pre">2</span> <span class="pre">*</span> <span class="pre">timestep</span></code>（在 <code class="docutils literal notranslate"><span class="pre">discrete</span></code> 下，等式约束和摩擦行不会被钳制，而该步长无法解析的接触和限位弹簧会被钳制为对应 <span class="at">timestep</span> 的最刚性零恢复弹簧），因此将 <span class="at">timestep</span> 提高到超过钳制阈值也会使接触变软。如果在较大的时间步长下，薄的或快速移动的几何体开始相互穿透，请启用<a class="reference internal" href="modeling.html#ctunneling"><span class="std std-ref">推测接触</span></a>，而不是减小时间步长。</p>
+</dd>
+<dt><strong>积分器</strong>（<a class="reference internal" href="XMLreference.html#option-integrator"><span class="std std-ref">integrator</span></a>：<code class="docutils literal notranslate"><span class="pre">"Euler"</span></code>）：</dt><dd><p>参见 <a class="reference internal" href="computation/index.html#gechoosingtimestepintegrator"><span class="std std-ref">Numerical Integration</span></a> 下的说明。大多数模型请使用 <code class="docutils literal notranslate"><span class="pre">implicitfast</span></code>：它的单步开销与 <code class="docutils literal notranslate"><span class="pre">Euler</span></code> 几乎相同（对称 Cholesky 分解），同时可隐式积分执行器速度反馈（<span class="at">kv</span>、<span class="at">dampratio</span>）、肌腱阻尼和流体粘性，并对独立的自由刚体施加精确的<a class="reference internal" href="computation/index.html#gefreebody"><span class="std std-ref">陀螺导数</span></a>（<code class="docutils literal notranslate"><span class="pre">Euler</span></code> 仅隐式处理关节 <span class="at">damping</span>）。对于近似能量守恒或翻滚的系统，请使用 <code class="docutils literal notranslate"><span class="pre">RK4</span></code>（每步开销为 4 倍）；对于科里奥利导数很重要的高速旋转耦合多连杆链，请使用 <code class="docutils literal notranslate"><span class="pre">implicit</span></code>（非对称 LU）。带有柔性体<a class="reference internal" href="XMLreference.html#flex-elasticity"><span class="std std-ref">弹性</span></a>或被动柔性体接触的模型需要使用 <code class="docutils literal notranslate"><span class="pre">discrete</span></code>（在 <code class="docutils literal notranslate"><span class="pre">implicit</span></code> 和 <code class="docutils literal notranslate"><span class="pre">implicitfast</span></code> 下会报错）；参见 <a class="reference internal" href="modeling.html#ctuningdeformable"><span class="std std-ref">Deformables</span></a>。</p>
+<div class="admonition note">
+<p class="admonition-title">注意</p>
+<p>我们目前正在试用 <span class="at">discrete</span>，将其作为取代 <code class="docutils literal notranslate"><span class="pre">implicitfast</span></code> 成为推荐积分器的候选。<code class="docutils literal notranslate"><span class="pre">discrete</span></code> 将位置刚度（关节和肌腱弹簧、柔性体弹性以及执行器 <span class="at">kp</span>）与约束一起折叠为单一的有效度量 <span class="math">\(\widehat{M} = M + hD + h^2K\)</span>，当刚性伺服或弹簧与接触相互作用时，可在大得多的时间步长下保持稳定；详情和当前限制请参见 <a class="reference internal" href="computation/index.html#geintegrators"><span class="std std-ref">Integrators</span></a>。</p>
+</div>
+</dd>
+<dt><strong>求解器、迭代次数和容差</strong>（<a class="reference internal" href="XMLreference.html#option-solver"><span class="std std-ref">solver</span></a>：<code class="docutils literal notranslate"><span class="pre">"Newton"</span></code>，<a class="reference internal" href="XMLreference.html#option-iterations"><span class="std std-ref">iterations</span></a>：<code class="docutils literal notranslate"><span class="pre">"100"</span></code>，<a class="reference internal" href="XMLreference.html#option-tolerance"><span class="std std-ref">tolerance</span></a>：<code class="docutils literal notranslate"><span class="pre">"1e-8"</span></code>）：</dt><dd><p>参见 <a class="reference internal" href="modeling.html#calgorithms"><span class="std std-ref">Solver settings</span></a>。<code class="docutils literal notranslate"><span class="pre">Newton</span></code> 是大多数模型的最佳选择，约在 2–3 次迭代内二次收敛。由于默认启用了 <a class="reference internal" href="XMLreference.html#option-flag-warmstart"><span class="std std-ref">warmstart</span></a> 和提前终止，很少会达到 <code class="docutils literal notranslate"><span class="pre">100</span></code> 次迭代上限：收紧 <span class="at">tolerance</span>（例如 <code class="docutils literal notranslate"><span class="pre">1e-10</span></code>）可以低成本地提高约束精度，而在追求最高速度时，将 <span class="at">iterations</span> 限制为 <code class="docutils literal notranslate"><span class="pre">2–4</span></code>（或放宽 <span class="at">tolerance</span>）会跳过最后的修整步骤。仅当 Hessian 分解主导单步时间时才切换到 <code class="docutils literal notranslate"><span class="pre">CG</span></code>，例如在超大粒子场景或高填充（fill-in）场景中，或在大量滑动接触造成严重的活动集抖动时。<code class="docutils literal notranslate"><span class="pre">PGS</span></code> 很少有必要使用，但接触较少的场景（约 <code class="docutils literal notranslate"><span class="pre">ncon</span> <span class="pre">&lt;</span> <span class="pre">nv</span></code>）如足式运动除外。</p>
+</dd>
+<dt><strong>摩擦锥、impratio 和 NoSlip</strong>（<a class="reference internal" href="XMLreference.html#option-cone"><span class="std std-ref">cone</span></a>：<code class="docutils literal notranslate"><span class="pre">"pyramidal"</span></code>，<a class="reference internal" href="XMLreference.html#option-impratio"><span class="std std-ref">impratio</span></a>：<code class="docutils literal notranslate"><span class="pre">"1"</span></code>，<a class="reference internal" href="XMLreference.html#option-noslip-iterations"><span class="std std-ref">noslip_iterations</span></a>：<code class="docutils literal notranslate"><span class="pre">"0"</span></code>）：</dt><dd><p><code class="docutils literal notranslate"><span class="pre">elliptic</span></code> 锥体可建模各向同性库仑摩擦，并将切向阻抗与法向阻抗解耦，相比 <code class="docutils literal notranslate"><span class="pre">pyramidal</span></code> 锥体只需少量额外开销。当抓取稳定性或足部在斜坡上的打滑很重要时（参见 <a class="reference internal" href="modeling.html#cslippage"><span class="std std-ref">防止打滑</span></a>），请设置 <code class="docutils literal notranslate"><span class="pre">cone="elliptic"</span></code> 并提高 <span class="at">impratio</span>（操作任务用 <code class="docutils literal notranslate"><span class="pre">10</span></code>，足式运动用 <code class="docutils literal notranslate"><span class="pre">10–100</span></code>），这样无需提高摩擦系数即可增强切向阻力（对 <code class="docutils literal notranslate"><span class="pre">pyramidal</span></code> 锥体应避免使用过大的 <span class="at">impratio</span>）。对于残余的<a class="reference internal" href="modeling.html#cslowslippage"><span class="std std-ref">缓慢滑移</span></a>，将 <code class="docutils literal notranslate"><span class="pre">noslip_iterations</span></code> 设为 <code class="docutils literal notranslate"><span class="pre">1–3</span></code> 可显著抑制漂移，但代价是步进时间大约增加到 2 倍、逆向动力学不再良定义，并且在过约束的抓取中偶尔会出现抖动。</p>
+</dd>
+<dt><strong>雅可比稀疏性</strong>（<a class="reference internal" href="XMLreference.html#option-jacobian"><span class="std std-ref">jacobian</span></a>：<code class="docutils literal notranslate"><span class="pre">"auto"</span></code>）：</dt><dd><p><code class="docutils literal notranslate"><span class="pre">dense</span></code> 和 <code class="docutils literal notranslate"><span class="pre">sparse</span></code> 计算出的物理结果完全相同。<code class="docutils literal notranslate"><span class="pre">auto</span></code> 阈值（<code class="docutils literal notranslate"><span class="pre">nv</span> <span class="pre">=</span> <span class="pre">60</span></code>）通常足够好，不过对于中等规模的模型，值得分别计时比较两种方式。在刚性场景中使用 <code class="docutils literal notranslate"><span class="pre">sparse</span></code> <code class="docutils literal notranslate"><span class="pre">Newton</span></code> 时，应将与许多物体接触的运动刚体（例如托盘）声明在 <span class="el">worldbody</span> 中这些物体<em>之前</em>，以避免 Cholesky 填充（含有 <span class="el">flex</span> 元素的模型在有益时会自动重排自由度）；参见 <a class="reference internal" href="modeling.html#cbodyordering"><span class="std std-ref">刚体顺序与填充</span></a>。</p>
+</dd>
+<dt><strong>特定场景标志与覆盖项</strong>：</dt><dd><ul class="simple">
+<li><p><a class="reference internal" href="XMLreference.html#option-flag-sleep"><span class="std std-ref">sleep</span></a>（<code class="docutils literal notranslate"><span class="pre">"disable"</span></code>）：冻结低于 <a class="reference internal" href="XMLreference.html#option-sleep-tolerance"><span class="std std-ref">sleep_tolerance</span></a> 的已静止运动学树，在存在静置杂物或堆叠物体的场景中可带来大幅加速。</p></li>
+<li><p><a class="reference internal" href="XMLreference.html#option-flag-diagexact"><span class="std std-ref">diagexact</span></a>（<code class="docutils literal notranslate"><span class="pre">"disable"</span></code>）：在运行时计算精确的约束空间惯量对角线，而非编译时基于 <code class="docutils literal notranslate"><span class="pre">qpos0</span></code> 的近似；当刚体远离 <code class="docutils literal notranslate"><span class="pre">qpos0</span></code> 运行或惯量具有强各向异性时很有用（参见 <a class="reference internal" href="modeling.html#cconstraintimpedance"><span class="std std-ref">约束精度</span></a>）。</p></li>
+<li><p><a class="reference internal" href="modeling.html#coverride"><span class="std std-ref">接触覆盖</span></a>（<a class="reference internal" href="XMLreference.html#option-flag-override"><span class="std std-ref">override</span></a>：<code class="docutils literal notranslate"><span class="pre">"disable"</span></code>、<span class="at">o_solref</span>、<span class="at">o_solimp</span>、<span class="at">o_margin</span>、<span class="at">o_friction</span>）：在运行时全局替换接触参数，适合在编辑默认值之前，在 <a class="reference internal" href="studio/native_viewers.html#studioapp"><span class="std std-ref">Studio</span></a> 中交互式地扫描接触柔软度。</p></li>
+</ul>
+</dd>
+</dl>
+</section>
+<section id="model-parameters">
+<span id="ctuningmodel"></span><h3>模型参数<a class="headerlink" href="modeling.html#model-parameters" title="Link to this heading">#</a></h3>
+<dl class="simple">
+<dt><strong>求解器参数</strong>（<a class="reference internal" href="modeling.html#csolver"><span class="std std-ref">solref</span></a>：<code class="docutils literal notranslate"><span class="pre">"0.02</span> <span class="pre">1"</span></code>，<a class="reference internal" href="modeling.html#csolver"><span class="std std-ref">solimp</span></a>：<code class="docutils literal notranslate"><span class="pre">"0.9</span> <span class="pre">0.95</span> <span class="pre">0.001</span> <span class="pre">0.5</span> <span class="pre">2"</span></code>）：</dt><dd><ul class="simple">
+<li><p><span class="at">solref</span>：默认的 <code class="docutils literal notranslate"><span class="pre">20</span> <span class="pre">ms</span></code> 时间常数（<code class="docutils literal notranslate"><span class="pre">solref[0]</span> <span class="pre">=</span> <span class="pre">0.02</span></code>）是默认 <code class="docutils literal notranslate"><span class="pre">2</span> <span class="pre">ms</span></code> 时间步长的 10 倍，对刚性接触和闭环 <span class="el">equality</span> 约束往往过软（大致相当于硬橡胶表面）。刚性接触通常宜将其降至 <code class="docutils literal notranslate"><span class="pre">0.004–0.01</span></code>，闭环降至 <code class="docutils literal notranslate"><span class="pre">0.004–0.005</span></code>，并保持 <code class="docutils literal notranslate"><span class="pre">solref[0]</span> <span class="pre">&gt;=</span> <span class="pre">2</span> <span class="pre">*</span> <span class="pre">timestep</span></code>。请注意，在 <code class="docutils literal notranslate"><span class="pre">(timeconst,</span> <span class="pre">dampratio)</span></code> 格式下，在固定 <code class="docutils literal notranslate"><span class="pre">timeconst</span></code> 时提高 <code class="docutils literal notranslate"><span class="pre">dampratio</span></code> 会降低刚度（<span class="math">\(k \propto 1/(\tau^2 \zeta^2)\)</span>），而不是增加阻尼；若要独立调节刚度和阻尼（例如用于<a class="reference internal" href="modeling.html#crestitution"><span class="std std-ref">恢复系数</span></a>或<a class="reference internal" href="python.html#pysysid"><span class="std std-ref">系统辨识</span></a>），请使用直接的 <code class="docutils literal notranslate"><span class="pre">-stiffness</span> <span class="pre">-damping</span></code> 格式。</p></li>
+<li><p><span class="at">solimp</span>：静止穿透量和静摩擦蠕变都与 <code class="docutils literal notranslate"><span class="pre">1</span> <span class="pre">-</span> <span class="pre">d_0</span></code> 成比例（静摩擦的位置残差为零，因此只使用 <code class="docutils literal notranslate"><span class="pre">solimp[0]</span></code>；参见 <a class="reference internal" href="modeling.html#csolverfriction"><span class="std std-ref">摩擦</span></a>），所以将 <code class="docutils literal notranslate"><span class="pre">d_0</span></code> 从 <code class="docutils literal notranslate"><span class="pre">0.9</span></code> 提高到 <code class="docutils literal notranslate"><span class="pre">0.95</span></code> 可使两者减半，但会增加求解器迭代次数，尤其是使用 <code class="docutils literal notranslate"><span class="pre">CG</span></code> 和 <code class="docutils literal notranslate"><span class="pre">PGS</span></code> 时。降低 <span class="at">solref</span> 以及改用 <code class="docutils literal notranslate"><span class="pre">elliptic</span></code> 摩擦锥是效果强得多的手段，因此应优先尝试。<code class="docutils literal notranslate"><span class="pre">d_w</span></code>（<code class="docutils literal notranslate"><span class="pre">solimp[1]</span></code>）仅在穿透量接近 <code class="docutils literal notranslate"><span class="pre">width</span></code>（<code class="docutils literal notranslate"><span class="pre">solimp[2]</span></code>，默认 <code class="docutils literal notranslate"><span class="pre">1</span> <span class="pre">mm</span></code>）时才起作用；请根据柔顺层或物体的尺寸来缩放 <code class="docutils literal notranslate"><span class="pre">width</span></code>，并且不要混淆 <span class="at">solimp</span> 与 <span class="at">solref</span>（<code class="docutils literal notranslate"><span class="pre">solimp="0.01</span> <span class="pre">1</span> <span class="pre">..."</span></code> 会设置 <code class="docutils literal notranslate"><span class="pre">d_0</span> <span class="pre">=</span> <span class="pre">0.01</span></code>，几乎等于禁用该约束）。</p></li>
+</ul>
+</dd>
+<dt><strong>碰撞检测与过滤</strong>（<a class="reference internal" href="XMLreference.html#body-geom-contype"><span class="std std-ref">contype</span></a>：<code class="docutils literal notranslate"><span class="pre">"1"</span></code>，<a class="reference internal" href="XMLreference.html#body-geom-conaffinity"><span class="std std-ref">conaffinity</span></a>：<code class="docutils literal notranslate"><span class="pre">"1"</span></code>）：</dt><dd><p>参见<a class="reference internal" href="computation/index.html#collision"><span class="std std-ref">碰撞检测</span></a>。默认情况下，每个几何体既参与渲染也参与碰撞；请将视觉网格放入带有 <code class="docutils literal notranslate"><span class="pre">contype="0"</span> <span class="pre">conaffinity="0"</span></code> 的 <a class="reference internal" href="modeling.html#cdefault"><span class="std std-ref">default</span></a> 类中，使其不参与碰撞检测。从几何体推断惯性时，请使用 <a class="reference internal" href="XMLreference.html#compiler-inertiagrouprange"><span class="std std-ref">inertiagrouprange</span></a> 或 <code class="docutils literal notranslate"><span class="pre">density="0"</span></code>，仅根据视觉网格或碰撞几何体之一来计算惯性，而不是将两者都计入。用基本几何体（<code class="docutils literal notranslate"><span class="pre">sphere</span></code>、<code class="docutils literal notranslate"><span class="pre">capsule</span></code>、<code class="docutils literal notranslate"><span class="pre">box</span></code>、<code class="docutils literal notranslate"><span class="pre">cylinder</span></code>）替换碰撞网格，可以<em>同时</em>提升速度和接触法线质量：专用的配对函数（参见 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/src/engine/engine_collision_driver.c">engine_collision_driver.c</a>）比通用的凸体 <code class="docutils literal notranslate"><span class="pre">mjc_Convex</span></code> CCD 开销小得多，比 <code class="docutils literal notranslate"><span class="pre">sdf</span></code> 碰撞更是便宜得多。在无法避免使用网格时，请对其进行抽稀或<a class="reference internal" href="computation/index.html#codecomposition"><span class="std std-ref">凸分解</span></a>，限制 <a class="reference internal" href="XMLreference.html#asset-mesh-maxhullvert"><span class="std std-ref">maxhullvert</span></a>，通过 <span class="at">contype</span>/<span class="at">conaffinity</span> 或 <a class="reference internal" href="XMLreference.html#contact-exclude"><span class="std std-ref">exclude</span></a> 裁剪碰撞对，并在窄相检测占主导时使用 <a class="reference internal" href="APIreference/APIfunctions.html#mju-threadpool"><span class="std std-ref">mju_threadpool</span></a> 挂接线程池。对于快速移动或较薄的凸几何体，<a class="reference internal" href="XMLreference.html#option-flag-speculative"><span class="std std-ref">speculative</span></a> 标志（<code class="docutils literal notranslate"><span class="pre">"disable"</span></code>）会在碰撞发生前添加接触以防止穿隧，但会带来取决于场景的碰撞开销（参见<a class="reference internal" href="modeling.html#ctunneling"><span class="std std-ref">防止穿隧</span></a>）。</p>
+</dd>
+<dt><strong>接触维度、摩擦与混合</strong>（<a class="reference internal" href="modeling.html#ccontact"><span class="std std-ref">接触参数</span></a>）：</dt><dd><ul class="simple">
+<li><p><a class="reference internal" href="XMLreference.html#body-geom-condim"><span class="std std-ref">condim</span></a>（<code class="docutils literal notranslate"><span class="pre">"3"</span></code>）：<code class="docutils literal notranslate"><span class="pre">"3"</span></code> 仅建模滑动摩擦。对于指尖、抓取垫以及应当稳定停在平面上而不是无休止滚动的曲面物体，请设置 <code class="docutils literal notranslate"><span class="pre">"4"</span></code>（扭转）或 <code class="docutils literal notranslate"><span class="pre">"6"</span></code>（扭转 + 滚动）（必要时可将滚动摩擦 <code class="docutils literal notranslate"><span class="pre">friction[2]</span></code> 从默认值 <code class="docutils literal notranslate"><span class="pre">0.0001</span></code> 提高），其他位置保持 <code class="docutils literal notranslate"><span class="pre">"3"</span></code>；注意 <code class="docutils literal notranslate"><span class="pre">friction[1]</span></code> 和 <code class="docutils literal notranslate"><span class="pre">friction[2]</span></code> 的单位是<em>长度</em>（接触面半径）。对于无摩擦接触，请使用 <code class="docutils literal notranslate"><span class="pre">condim="1"</span></code>，而不是接近零的 <code class="docutils literal notranslate"><span class="pre">friction</span></code>（在 <code class="docutils literal notranslate"><span class="pre">pyramidal</span></code> 摩擦锥下，棱面正则化按 <span class="math">\(\mu^2\)</span> 缩放，会使极小摩擦的接触严重病态；如果需要极低的摩擦，请使用 <code class="docutils literal notranslate"><span class="pre">cone="elliptic"</span></code>）。</p></li>
+<li><p><a class="reference internal" href="XMLreference.html#body-geom-priority"><span class="std std-ref">priority</span></a>（<code class="docutils literal notranslate"><span class="pre">"0"</span></code>）与混合：优先级相同的几何体会根据 <a class="reference internal" href="XMLreference.html#option-solmix"><span class="std std-ref">option/solmix</span></a>（默认 <code class="docutils literal notranslate"><span class="pre">"average"</span></code>；对于物理上的多材料柔顺性和平滑的接触起始，建议使用 <code class="docutils literal notranslate"><span class="pre">"series"</span></code>）来组合 <span class="at">solref</span>/<span class="at">solimp</span>，并取<strong>最大</strong>的 <span class="at">condim</span>，默认还会逐元素取<strong>最大</strong>的 <span class="at">friction</span>（因此，低摩擦物体放在 <code class="docutils literal notranslate"><span class="pre">friction="1"</span></code> 的地面上时，会得到 <code class="docutils literal notranslate"><span class="pre">"1"</span></code>）。设置 <a class="reference internal" href="XMLreference.html#option-fricmix"><span class="std std-ref">option/fricmix</span></a>（<code class="docutils literal notranslate"><span class="pre">"geometric"</span></code> 或 <code class="docutils literal notranslate"><span class="pre">"min"</span></code>）可更改成对摩擦的混合方式，或在应起主导作用的几何体上设置 <code class="docutils literal notranslate"><span class="pre">priority="1"</span></code>。</p></li>
+<li><p><a class="reference internal" href="XMLreference.html#body-geom-margin"><span class="std std-ref">margin</span></a> 和 <a class="reference internal" href="XMLreference.html#body-geom-gap"><span class="std std-ref">gap</span></a>（<code class="docutils literal notranslate"><span class="pre">"0"</span></code>）：除非与匹配的 <code class="docutils literal notranslate"><span class="pre">gap</span></code> 配对使用，否则请保持 <code class="docutils literal notranslate"><span class="pre">margin="0"</span></code>，不然接触力会在一定距离外就被激活，物体会悬浮 <code class="docutils literal notranslate"><span class="pre">margin</span> <span class="pre">-</span> <span class="pre">gap</span></code> 的距离。</p></li>
+</ul>
+</dd>
+<dt><strong>关节：armature、damping 和 frictionloss</strong>（<a class="reference internal" href="XMLreference.html#body-joint-armature"><span class="std std-ref">armature</span></a>：<code class="docutils literal notranslate"><span class="pre">"0"</span></code>，<a class="reference internal" href="XMLreference.html#body-joint-damping"><span class="std std-ref">damping</span></a>：<code class="docutils literal notranslate"><span class="pre">"0"</span></code>，<a class="reference internal" href="XMLreference.html#body-joint-frictionloss"><span class="std std-ref">frictionloss</span></a>：<code class="docutils literal notranslate"><span class="pre">"0"</span></code>）：</dt><dd><p>带减速器的执行器会引入折算转子惯量（<span class="math">\(I_{\text{rotor}} N^2\)</span>），其数值通常超过手腕、手指和脚踝的连杆惯量；加入真实的 <span class="at">armature</span> 可以免费提升真实感、质量矩阵的条件数和时间步长稳定性。关节的粘性 <span class="at">damping</span> 同样会隐式进入 <span class="math">\(M + hD\)</span>（即使使用 <code class="docutils literal notranslate"><span class="pre">Euler</span></code> 也是如此），可以在不增加求解器开销的情况下抑制抖振；而干摩擦 <span class="at">frictionloss</span> 会为每个关节增加一个活动约束行，应仅用于库仑静摩擦确实重要的关节。</p>
+</dd>
+<dt><strong>执行器增益和力限制</strong>（<a class="reference internal" href="XMLreference.html#actuator-position"><span class="std std-ref">position</span></a>、<a class="reference internal" href="XMLreference.html#actuator-general-forcerange"><span class="std std-ref">forcerange</span></a>）：</dt><dd><p>参见 <a class="reference internal" href="modeling.html#cactshortcuts"><span class="std std-ref">快捷方式</span></a>。<span class="el">position</span> 执行器默认 <code class="docutils literal notranslate"><span class="pre">kv="0"</span></code>，且力不受限。请将 <code class="docutils literal notranslate"><span class="pre">dampratio="1"</span></code>（在 <code class="docutils literal notranslate"><span class="pre">qpos0</span></code> 处根据包含 <span class="at">armature</span> 的折算惯量计算，或直接设置 <span class="at">kv</span>）与 <code class="docutils literal notranslate"><span class="pre">implicitfast</span></code> 搭配使用，并通过 <span class="at">forcerange</span> 限制输出，使较大的设定值阶跃不会注入过大的接触冲量；对于位置、速度或前馈的组合指令，请使用单个 <a class="reference internal" href="XMLreference.html#actuator-pid"><span class="std std-ref">pid</span></a>，而不是叠加多个执行器并在关节处对其总和进行截断（参见 <a class="reference internal" href="modeling.html#cforcerange"><span class="std std-ref">力限制</span></a>）。当 <span class="at">forcerange</span>（或关节的 <a class="reference internal" href="XMLreference.html#body-joint-actuatorfrcrange"><span class="std std-ref">actuatorfrcrange</span></a>）处于饱和状态时，执行器不再提供隐式阻尼，因此单个时间步内可使轻质连杆加速最多 <code class="docutils literal notranslate"><span class="pre">h</span> <span class="pre">*</span> <span class="pre">forcerange</span> <span class="pre">/</span> <span class="pre">M</span></code>；请为这类关节设置一定的 <span class="at">armature</span> 和被动关节 <span class="at">damping</span>（饱和期间它仍保持隐式），或使用更小的时间步长。请让 <span class="at">ctrlrange</span> 保持在关节 <span class="at">range</span> 之内，以免伺服机构与关节限位相互对抗；夹爪除外，对夹爪而言，略微超出夹垫接触位置可使闭合指令在薄物体上产生夹持力。</p>
+</dd>
+<dt><strong>质量和惯量</strong>（<a class="reference internal" href="XMLreference.html#body-inertial"><span class="std std-ref">inertial</span></a>、<a class="reference internal" href="XMLreference.html#body-geom-mass"><span class="std std-ref">mass</span></a>、<a class="reference internal" href="XMLreference.html#body-geom-density"><span class="std std-ref">density</span></a>：<code class="docutils literal notranslate"><span class="pre">"1000"</span></code>）：</dt><dd><p>当省略 <span class="el">inertial</span> 和几何体 <span class="at">mass</span> 时，MuJoCo 会按水的 <span class="at">density</span>（<code class="docutils literal notranslate"><span class="pre">1000</span> <span class="pre">kg/m^3</span></code>）根据几何体体积推算质量和惯量，这可能会严重误估空心壳体或高密度金属连杆（对于薄的二维或非水密网格，请在 <span class="el">mesh</span> 上设置 <a class="reference internal" href="XMLreference.html#asset-mesh-inertia"><span class="std std-ref">inertia</span></a> <code class="docutils literal notranslate"><span class="pre">="shell"</span></code>，以免编译时体积计算失败）。跨接触或关节的质量或惯量比 <code class="docutils literal notranslate"><span class="pre">&gt;</span> <span class="pre">1000:1</span></code>（例如重型机器人抓取克级物体，或惯量为 <code class="docutils literal notranslate"><span class="pre">1e-6</span></code> 的 URDF 虚拟连杆）同样会降低求解器的条件数和精度；请从源头修正不合理的 CAD/URDF 惯量，或在编译时使用 <a class="reference internal" href="XMLreference.html#compiler-boundmass"><span class="std std-ref">boundmass</span></a> 和 <a class="reference internal" href="XMLreference.html#compiler-boundinertia"><span class="std std-ref">boundinertia</span></a> 限制杂乱导入数据的取值。</p>
+</dd>
+</dl>
+</section>
+<section id="deformables">
+<span id="ctuningdeformable"></span><h3>可变形体<a class="headerlink" href="modeling.html#deformables" title="Link to this heading">#</a></h3>
+<dl class="simple">
+<dt><strong>参数化</strong>（<a class="reference internal" href="XMLreference.html#body-flexcomp-dof"><span class="std std-ref">dof</span></a>：<code class="docutils literal notranslate"><span class="pre">"full"</span></code>）：</dt><dd><p>可变形刚体以无限多个自由度近似连续体，因此其离散化是速度与保真度权衡中最尖锐的体现：同一形状既可以用几十个自由度表示，也可以用数万个自由度表示，而开销随自由度数量快速增长。默认的 <code class="docutils literal notranslate"><span class="pre">full</span></code> 为每个顶点分配三个自由度，因此开销随网格分辨率而增长。插值式的 <code class="docutils literal notranslate"><span class="pre">trilinear</span></code> 和 <code class="docutils literal notranslate"><span class="pre">quadratic</span></code> flex 则使用粗糙的节点网格（可通过 <a class="reference internal" href="XMLreference.html#body-flexcomp-cellcount"><span class="std std-ref">cellcount</span></a> 细化）来驱动网格运动，使开销与网格分辨率解耦，而碰撞仍使用完整网格。除非刚体确实是细杆或薄板，或者会发生包含大量弯曲的极大变形，否则请使用 <code class="docutils literal notranslate"><span class="pre">trilinear</span></code>；<code class="docutils literal notranslate"><span class="pre">quadratic</span></code> 能在不出现剪切锁定的情况下捕捉弯曲，但开销更高。请将细杆建模为带有弹性 <span class="at">section</span> 的 <code class="docutils literal notranslate"><span class="pre">dim="1"</span></code> flex，将薄板建模为 <code class="docutils literal notranslate"><span class="pre">dim="2"</span></code> 壳体，这比三维体积便宜得多。父刚体带有关节的 flex 必须将至少一个顶点 <a class="reference internal" href="XMLreference.html#flexcomp-pin"><span class="std std-ref">pin</span></a> 到该刚体上。</p>
+</dd>
+<dt><strong>积分器和求解器</strong>（<a class="reference internal" href="XMLreference.html#option-integrator"><span class="std std-ref">integrator</span></a>：<code class="docutils literal notranslate"><span class="pre">"discrete"</span></code>，<a class="reference internal" href="XMLreference.html#option-solver"><span class="std std-ref">solver</span></a>：<code class="docutils literal notranslate"><span class="pre">"Newton"</span></code>）：</dt><dd><p>Flex <a class="reference internal" href="XMLreference.html#flex-elasticity"><span class="std std-ref">elasticity</span></a> 通常是可变形模型中最刚硬的力，只有 <code class="docutils literal notranslate"><span class="pre">discrete</span></code> 会在位置上对其进行隐式积分。在 <code class="docutils literal notranslate"><span class="pre">implicit</span></code> 和 <code class="docutils literal notranslate"><span class="pre">implicitfast</span></code> 下会引发运行时错误，而 <code class="docutils literal notranslate"><span class="pre">Euler</span></code> 对其进行显式积分，需要亚毫秒级的时间步长；使用 <code class="docutils literal notranslate"><span class="pre">discrete</span></code> 时，典型值为 <code class="docutils literal notranslate"><span class="pre">1–4</span> <span class="pre">ms</span></code>。<code class="docutils literal notranslate"><span class="pre">Newton</span></code>（默认值）对无约束光滑求解（<code class="docutils literal notranslate"><span class="pre">qacc_smooth</span></code>）和约束求解均使用直接 Cholesky 分解，因此在 <code class="docutils literal notranslate"><span class="pre">discrete</span></code> 下，它是刚硬的杆、壳、布料、铰接或插值 flex 以及 <a class="reference internal" href="XMLreference.html#option-flag-ipc"><span class="std std-ref">ipc</span></a> 接触的最佳选择——通常搭配 <span class="at">tolerance</span> <code class="docutils literal notranslate"><span class="pre">1e-6</span></code>。在两种情况下优先使用 <code class="docutils literal notranslate"><span class="pre">CG</span></code>（它对光滑求解和约束求解均使用迭代式的无矩阵 / block-SGS 预条件 CG，通常搭配 <span class="at">tolerance</span> <code class="docutils literal notranslate"><span class="pre">1e-5</span></code>–<code class="docutils literal notranslate"><span class="pre">1e-6</span></code>）：多单元 <code class="docutils literal notranslate"><span class="pre">equality="strain"</span></code> 网格（其稠密的逐单元约束块会导致严重的 Cholesky 填充），以及规模大但相对较软的 3D 四面体网格（此时 <code class="docutils literal notranslate"><span class="pre">CG</span></code> 只需几次廉价的迭代扫描即可收敛，无需承担 3D Cholesky 填充的代价）。flex 不支持 <code class="docutils literal notranslate"><span class="pre">PGS</span></code> 和 <span class="at">noslip_iterations</span>；当前的限制请参阅<a class="reference internal" href="computation/index.html#geintegrators"><span class="std std-ref">积分器</span></a>。</p>
+</dd>
+<dt><strong>刚度与阻尼</strong>（<a class="reference internal" href="XMLreference.html#flex-elasticity"><span class="std std-ref">elasticity</span></a>、<a class="reference internal" href="XMLreference.html#flexcomp-edge-equality"><span class="std std-ref">edge</span></a>）：</dt><dd><p>对于快速但近似的仿真，边等式约束（<code class="docutils literal notranslate"><span class="pre">true</span></code>，对于插值 flex 则为 <code class="docutils literal notranslate"><span class="pre">strain</span></code>）可在 <code class="docutils literal notranslate"><span class="pre">implicitfast</span></code> 或 <code class="docutils literal notranslate"><span class="pre">Euler</span></code> 下工作，但通常比其所代表的材料更软；它们不继承 <span class="el">equality</span> 的默认值，因此请在 <span class="el">edge</span> 上显式设置 <span class="at">solref</span>。若要获得精确的形变，请使用连续体 <span class="at">young</span>/<span class="at">poisson</span>（壳还需加上 <span class="at">thickness</span> 和 <span class="at">elastic2d</span>），并在 <code class="docutils literal notranslate"><span class="pre">discrete</span></code> 下配合 Rayleigh <a class="reference internal" href="XMLreference.html#flex-elasticity-damping"><span class="std std-ref">阻尼</span></a>（时间单位，<code class="docutils literal notranslate"><span class="pre">0.002</span></code>–<code class="docutils literal notranslate"><span class="pre">0.05</span></code>）；由于一维弹性仅包含弯曲，杆需将其与边等式约束结合以处理拉伸。请避免使用 edge 的 <span class="at">stiffness</span> 和 <span class="at">damping</span>，它们是显式的，会被 <code class="docutils literal notranslate"><span class="pre">discrete</span></code> 拒绝。</p>
+</dd>
+<dt><strong>接触</strong>（<a class="reference internal" href="XMLreference.html#flex-contact-selfcollide"><span class="std std-ref">selfcollide</span></a>：<code class="docutils literal notranslate"><span class="pre">"auto"</span></code>，<a class="reference internal" href="XMLreference.html#flex-contact-passive"><span class="std std-ref">passive</span></a>：<code class="docutils literal notranslate"><span class="pre">"false"</span></code>）：</dt><dd><p>除非 flex 会自身折叠，否则请设置 <code class="docutils literal notranslate"><span class="pre">selfcollide="none"</span></code>。<code class="docutils literal notranslate"><span class="pre">passive="true"</span></code> 会用隐式惩罚力取代 flex 与 flex、自身以及 flex 与几何体之间的接触行，在堆叠的布料中开销更低且更稳定；对于 <code class="docutils literal notranslate"><span class="pre">condim</span> <span class="pre">&gt;=</span> <span class="pre">3</span></code>，它模拟滞后的库仑滑动摩擦（在 <code class="docutils literal notranslate"><span class="pre">1e-3</span></code> m/s 以下经过正则化，因此持续的切向载荷会缓慢蠕变）。实验性的 <a class="reference internal" href="XMLreference.html#option-flag-ipc"><span class="std std-ref">ipc</span></a> 标志可为薄的 2D flex 提供无相交接触，并带有相同的滞后库仑摩擦，需使用 <code class="docutils literal notranslate"><span class="pre">Newton</span></code> 或 <code class="docutils literal notranslate"><span class="pre">CG</span></code>。</p>
+</dd>
+</dl>
+</section>
+<section id="system-identification">
+<span id="ctuningsysid"></span><h3>系统辨识<a class="headerlink" href="modeling.html#system-identification" title="Link to this heading">#</a></h3>
+<p>交互式调参可确立数值稳定性、吞吐量和定性行为，而匹配<em>特定物理系统</em>（sim-to-real）则最好转化为针对硬件日志的优化问题。与其手动调节关节的 <span class="at">armature</span>、<span class="at">damping</span>、<span class="at">frictionloss</span>、执行器增益（<span class="at">kp</span>、<span class="at">kv</span>）、连杆惯量或<a class="reference internal" href="modeling.html#cdelay"><span class="std std-ref">延迟</span></a>，不如使用 Python 的 <a class="reference internal" href="python.html#pysysid"><span class="std std-ref">mujoco.sysid</span></a> 工具箱，通过对批量并行轨迹推演进行带边界约束的非线性最小二乘，直接根据记录的控制和传感器轨迹拟合这些参数。</p>
+</section>
+</section>
 </section>
 <p class="i18n-notice" style="margin:2.5rem 0 1rem;padding:.5rem .8rem;border-left:3px solid var(--color-brand-primary,#0a4bff);font-size:.85rem;opacity:.8">本页为 MuJoCo 官方文档的非官方中文翻译，内容以<a href="https://mujoco.readthedocs.io/en/stable/modeling.html" rel="noopener" target="_blank">官方原文</a>为准。 原文 © DeepMind Technologies Limited，依 <a href="https://www.apache.org/licenses/LICENSE-2.0" rel="noopener" target="_blank">Apache License 2.0</a> 发布；本页为翻译修改后的版本。</p></article>
 </div>
@@ -1096,13 +1387,13 @@ V &amp;= \texttt{actuator\_velocity} / L_0 \\
 </div>
 <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
 </a>
-<a class="prev-page" href="computation/fluid.html">
+<a class="prev-page" href="computation/speculative.html">
 <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
 <div class="page-info">
 <div class="context">
 <span>Previous</span>
 </div>
-<div class="title">Fluid forces</div>
+<div class="title">Speculative contacts</div>
 </div>
 </a>
 </div>
@@ -1151,7 +1442,10 @@ V &amp;= \texttt{actuator\_velocity} / L_0 \\
 <li><a class="reference internal" href="modeling.html#contact-parameters">接触参数</a></li>
 <li><a class="reference internal" href="modeling.html#contact-override">接触覆盖</a></li>
 <li><a class="reference internal" href="modeling.html#user-parameters">用户参数</a></li>
-<li><a class="reference internal" href="modeling.html#solver-settings">求解器设置</a></li>
+<li><a class="reference internal" href="modeling.html#solver-settings">求解器设置</a><ul>
+<li><a class="reference internal" href="modeling.html#body-ordering-and-fill-in">刚体顺序与填充</a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="modeling.html#actuators">执行器</a><ul>
 <li><a class="reference internal" href="modeling.html#group-disable">分组禁用</a></li>
 <li><a class="reference internal" href="modeling.html#shortcuts">快捷方式</a></li>
@@ -1164,24 +1458,37 @@ V &amp;= \texttt{actuator\_velocity} / L_0 \\
 </li>
 </ul>
 </li>
+<li><a class="reference internal" href="modeling.html#tendon-wrapping">肌腱缠绕</a><ul>
+<li><a class="reference internal" href="modeling.html#wrapping-chains">缠绕链</a></li>
+<li><a class="reference internal" href="modeling.html#spools">卷轴</a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="modeling.html#sensors">传感器</a></li>
 <li><a class="reference internal" href="modeling.html#delays">延迟</a></li>
 <li><a class="reference internal" href="modeling.html#cameras">相机</a></li>
-<li><a class="reference internal" href="modeling.html#composite-objects">复合对象</a></li>
 <li><a class="reference internal" href="modeling.html#deformable-objects">可变形对象</a></li>
 <li><a class="reference internal" href="modeling.html#including-files">包含文件</a></li>
 <li><a class="reference internal" href="modeling.html#naming-elements">元素命名</a></li>
 <li><a class="reference internal" href="modeling.html#urdf-extensions">URDF 扩展</a></li>
 <li><a class="reference internal" href="modeling.html#mocap-bodies">MoCap 刚体</a></li>
 <li><a class="reference internal" href="modeling.html#memory-allocation">内存分配</a></li>
+<li><a class="reference internal" href="modeling.html#assets-by-reference">按引用的资源</a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="modeling.html#tips-and-tricks">技巧与窍门</a><ul>
-<li><a class="reference internal" href="modeling.html#performance-tuning">性能调优</a></li>
 <li><a class="reference internal" href="modeling.html#preventing-slip">防止滑动</a></li>
+<li><a class="reference internal" href="modeling.html#preventing-tunneling">防止穿隧</a></li>
 <li><a class="reference internal" href="modeling.html#backlash">间隙</a></li>
 <li><a class="reference internal" href="modeling.html#restitution">恢复系数</a></li>
 <li><a class="reference internal" href="modeling.html#constraint-accuracy">约束精度</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="modeling.html#model-tuning">模型调优</a><ul>
+<li><a class="reference internal" href="modeling.html#tuning-defaults">调优默认值</a></li>
+<li><a class="reference internal" href="modeling.html#global-options">全局选项</a></li>
+<li><a class="reference internal" href="modeling.html#model-parameters">模型参数</a></li>
+<li><a class="reference internal" href="modeling.html#deformables">可变形体</a></li>
+<li><a class="reference internal" href="modeling.html#system-identification">系统辨识</a></li>
 </ul>
 </li>
 </ul>
@@ -1193,16 +1500,16 @@ V &amp;= \texttt{actuator\_velocity} / L_0 \\
 </aside>
 </div>
 </div><script src="_static/documentation_options.js@v=5929fcd5"></script>
-<script src="_static/doctools.js@v=9a2dae69"></script>
-<script src="_static/sphinx_highlight.js@v=dc90522c"></script>
-<script src="_static/scripts/furo.js@v=5fa4622c"></script>
+<script src="_static/doctools.js@v=fd6eb6e6"></script>
+<script src="_static/sphinx_highlight.js@v=6ffebe34"></script>
+<script src="_static/scripts/furo.js@v=46bd48cc"></script>
 <script src="_static/clipboard.min.js@v=a7894cd8"></script>
 <script src="_static/copybutton.js@v=f281be69"></script>
-<script src="_static/katex.min.js@v=1ff01101"></script>
-<script src="_static/auto-render.min.js@v=8b9f325c"></script>
+<script src="_static/katex.min.js@v=5cc8ed51"></script>
+<script src="_static/auto-render.min.js@v=af98beb9"></script>
 <script src="_static/katex_autorenderer.js@v=ae454eff"></script>
 <script src="_static/design-tabs.js@v=f930bc37"></script>
-<script src="_static/linenumbers.js@v=0c413467"></script>
+<script src="_static/linenumbers.js@v=70458f8d"></script>
 <script src="_static/onthispage_mjwarp.js@v=7109a5a0"></script>
 
 <div id="i18n-fab" style="position:fixed;right:16px;bottom:16px;z-index:9999;font:14px/1.4 sans-serif">

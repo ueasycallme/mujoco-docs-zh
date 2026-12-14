@@ -8,16 +8,17 @@
 <link href="../_static/favicons/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180" type="image/png"/>
 <link href="../_static/favicons/favicon-180x180.png" rel="icon" sizes="180x180" type="image/png"/>
 <link href="../_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="../genindex.html" rel="index" title="Index"/><link href="../search.html" rel="search" title="Search"/><link href="simulation.html" rel="next" title="Simulation"/><link href="../XMLreference.html" rel="prev" title="XML Reference"/>
-<!-- Generated with Sphinx 7.4.7 and Furo 2024.08.06 -->
+<link as="image" href="../_static/banner.svg" rel="prefetch"/>
+<!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
 <title>Programming - MuJoCo Documentation</title>
 <link href="../_static/pygments.css@v=b86133f3.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/styles/furo.css@v=354aac6f.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo.css@v=7bdb33bb.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/copybutton.css@v=76b2166b.css" rel="stylesheet" type="text/css"/>
-<link href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/katex-math.css@v=91adb8b6.css" rel="stylesheet" type="text/css"/>
+<link href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/katex-math.css@v=05624691.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/sphinx-design.min.css@v=95c83b7e.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/styles/furo-extensions.css@v=302659d7.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/theme_overrides.css@v=9b8f763b.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo-extensions.css@v=8dab3a3b.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/theme_overrides.css@v=8d83ad8c.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/theme_overrides_mjwarp.css@v=e08d3b36.css" rel="stylesheet" type="text/css"/>
 <style>
   body {
@@ -182,21 +183,16 @@
 </svg>
 </symbol>
 </svg>
-<input class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
-<input class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
-<label class="overlay sidebar-overlay" for="__navigation">
-<div class="visually-hidden">Hide navigation sidebar</div>
-</label>
-<label class="overlay toc-overlay" for="__toc">
-<div class="visually-hidden">Hide table of contents sidebar</div>
-</label>
+<input aria-label="Toggle site navigation sidebar" class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
+<input aria-label="Toggle table of contents sidebar" class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
 <a class="skip-to-content muted-link" href="index.html#furo-main-content">Skip to content</a>
 <div class="page">
 <header class="mobile-header">
 <div class="header-left">
 <label class="nav-overlay-icon" for="__navigation">
-<div class="visually-hidden">Toggle site navigation sidebar</div>
-<i class="icon"><svg><use href="#svg-menu"></use></svg></i>
+<span class="icon"><svg><use href="#svg-menu"></use></svg></span>
 </label>
 </div>
 <div class="header-center">
@@ -204,8 +200,7 @@
 </div>
 <div class="header-right">
 <div class="theme-toggle-container theme-toggle-header">
-<button class="theme-toggle">
-<div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
 <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
 <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
 <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -213,8 +208,7 @@
 </button>
 </div>
 <label class="toc-overlay-icon toc-header-icon" for="__toc">
-<div class="visually-hidden">Toggle table of contents sidebar</div>
-<i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
 </label>
 </div>
 </header>
@@ -233,38 +227,50 @@
 <div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
 <ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="../overview.html">Overview</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../computation/index.html">Computation</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">Toggle navigation of Computation</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../computation/index.html">Computation</a><input aria-label="Toggle navigation of Computation" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../computation/fluid.html">Fluid forces</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../computation/speculative.html">Speculative contacts</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../modeling.html">Modeling</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../XMLreference.html">XML Reference</a></li>
-<li class="toctree-l1 current has-children current-page"><a class="current reference internal" href="index.html#">Programming</a><input checked="" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><div class="visually-hidden">Toggle navigation of Programming</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 current has-children current-page"><a class="current reference internal" href="index.html#">Programming</a><input aria-label="Toggle navigation of Programming" checked="" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="simulation.html">Simulation</a></li>
 <li class="toctree-l2"><a class="reference internal" href="visualization.html">Visualization</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rendering.html">Rendering</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ui.html">User Interface</a></li>
 <li class="toctree-l2"><a class="reference internal" href="modeledit.html">Model Editing</a></li>
 <li class="toctree-l2"><a class="reference internal" href="samples.html">Code samples</a></li>
 <li class="toctree-l2"><a class="reference internal" href="extension.html">Extensions</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../APIreference/index.html">API Reference</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">Toggle navigation of API Reference</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../APIreference/index.html">API Reference</a><input aria-label="Toggle navigation of API Reference" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APItypes.html">Types</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APIfunctions.html">Functions</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APIglobals.html">Globals</a></li>
 </ul>
 </li>
+</ul>
+<ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../studio/index.html">Studio</a><input aria-label="Toggle navigation of Studio" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../studio/web_viewers.html">Web Viewers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/native_viewers.html">Native Viewers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/architecture.html">Architecture</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/python_plugins.html">Python Plugins</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/cpp.html">C++</a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="../python.html">Python</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../mjx.html">MuJoCo XLA</a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">Toggle navigation of MuJoCo XLA</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjx.html">MuJoCo XLA</a><input aria-label="Toggle navigation of MuJoCo XLA" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../mjx_api.html">API</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../mjwarp/index.html">MuJoCo Warp</a><input class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><div class="visually-hidden">Toggle navigation of MuJoCo Warp</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjwarp/index.html">MuJoCo Warp</a><input aria-label="Toggle navigation of MuJoCo Warp" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../mjwarp/api.html">API</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../unity.html">Unity Plug-in</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../OpenUSD/index.html">OpenUSD</a><input class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><div class="visually-hidden">Toggle navigation of OpenUSD</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../OpenUSD/index.html">OpenUSD</a><input aria-label="Toggle navigation of OpenUSD" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/building.html">Building</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcPhysics.html">mjcPhysics</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcf_file_format_plugin.html">File Format Plugin</a></li>
@@ -272,12 +278,16 @@
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/exporting.html">Exporting</a></li>
 </ul>
 </li>
+</ul>
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="../models.html">Model Gallery</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../changelog.html">Changelog</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Links</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/google-deepmind/mujoco">GitHub</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://mujoco.org">mujoco.org</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://playground.mujoco.org">MuJoCo Playground</a></li>
 </ul>
 </div>
 </div>
@@ -294,15 +304,8 @@
 <span>Back to top</span>
 </a>
 <div class="content-icon-container">
-<div class="view-this-page">
-<a class="muted-link" href="https://mujoco.readthedocs.io/en/stable/_sources/programming/index.rst.txt" title="View this page">
-<svg><use href="#svg-eye"></use></svg>
-<span class="visually-hidden">View this page</span>
-</a>
-</div>
 <div class="theme-toggle-container theme-toggle-content">
-<button class="theme-toggle">
-<div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
 <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
 <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
 <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -310,8 +313,7 @@
 </button>
 </div>
 <label class="toc-overlay-icon toc-content-icon" for="__toc">
-<div class="visually-hidden">Toggle table of contents sidebar</div>
-<i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
 </label>
 </div>
 <article id="furo-main-content" role="main">
@@ -336,14 +338,14 @@ mjModel C structure used at runtime.</p>
 <dt>Thread</dt><dd><p>The threading framework is written in C++ and exposed in C. It provides a thread pool interface
 to process tasks asynchronously. To enable use in MuJoCo, call <code class="docutils literal notranslate"><span class="pre">mju_threadpool</span></code>.</p>
 </dd>
-<dt>Rendering</dt><dd><p>There are two rendering libraries provided by MuJoCo. The <a class="reference internal" href="../APIreference/APIfunctions.html#openglrendering"><span class="std std-ref">classic rendering</span></a> library is
-written in C and uses OpenGL 1.5. It provides a simple and efficient way to visualize MuJoCo models. The
-<a class="reference internal" href="visualization.html#filamentrendering"><span class="std std-ref">filament rendering</span></a> library is written in C++ and uses the externally-devloped Filament
-rendering engine. It provides more modern and feature-rich real-time rendering capabilities.</p>
+<dt>Abstract visualizer</dt><dd><p>The abstract visualizer is written in C and is independent of any graphics library. It provides abstract mouse
+hooks for camera and perturbation control, object selection, visualization options, and generates a list of
+abstract geometric entities representing the simulation state and its decorations. It is shared by both renderers.</p>
 </dd>
-<dt>Abstract visualizer</dt><dd><p>The abstract visualizer is written in C. It generates a list of abstract geometric entities representing the
-simulation state, with all information needed for rendering with the Classic renderer. It also provides abstract
-mouse hooks for camera and perturbation control.</p>
+<dt>Rendering</dt><dd><p>There are two rendering libraries provided by MuJoCo. The <a class="reference internal" href="rendering.html#classicrendering"><span class="std std-ref">classic rendering</span></a> library is
+written in C and uses OpenGL 1.5. It provides a simple and efficient way to visualize MuJoCo models. The
+<a class="reference internal" href="rendering.html#filamentrendering"><span class="std std-ref">filament rendering</span></a> library is written in C++ and uses the externally-developed Filament
+rendering engine. It provides more modern and feature-rich real-time rendering capabilities.</p>
 </dd>
 <dt>UI framework</dt><dd><p>The UI framework is written in C and is designed to work with the <a class="reference internal" href="../APIreference/APIfunctions.html#openglrendering"><span class="std std-ref">classic OpenGL renderer</span></a>.
 UI elements are rendered in OpenGL. It has its own event mechanism and abstract hooks for keyboard and mouse input.
@@ -353,6 +355,9 @@ The code samples use it with GLFW, but it can also be used with other window lib
 </section>
 <section id="getting-started">
 <span id="instart"></span><h2>Getting started<a class="headerlink" href="index.html#getting-started" title="Link to this heading">#</a></h2>
+<p>To try MuJoCo in your browser with nothing to install, visit <a class="reference external" href="https://mujoco.org">mujoco.org</a>, or open and drag and
+drop your own models at <a class="reference external" href="https://live.mujoco.org">live.mujoco.org</a>, which runs the WebAssembly version of the
+<a class="reference internal" href="../studio/index.html#studio"><span class="std std-ref">MuJoCo Studio</span></a> app.</p>
 <p>MuJoCo is an open-source project. Pre-built dynamic libraries are available for x86_64 and arm64 machines running
 Windows, Linux, and macOS. These can be downloaded from the <a class="reference external" href="https://github.com/google-deepmind/mujoco/releases">GitHub Releases page</a>. Users who do not intend to develop or modify core MuJoCo code
 are encouraged to use our pre-built libraries, as these come bundled with the same versions of dependencies that we
@@ -360,16 +365,20 @@ regularly test against, and benefit from build flags that have been tuned for pe
 almost entirely self-contained and do not require any other library to be present, outside the standard C runtime. We
 also hide all symbols apart from those that form MuJoCo’s public API, thus ensuring that it can coexist with any other
 libraries that may be loaded into the process (including other versions of libraries that MuJoCo depends on).</p>
-<p>The pre-built distribution is a single .zip on Windows, .dmg on macOS, and .tar.gz on Linux. There is no installer.
-On Windows and Linux, simply extract the archive in a directory of your choice. From the <code class="docutils literal notranslate"><span class="pre">bin</span></code> subdirectory, you can
-now run the precompiled code samples, for example:</p>
-<div class="highlight-Text notranslate"><div class="highlight"><pre><span></span>Windows:           simulate ..\model\humanoid\humanoid.xml
-Linux and macOS:   ./simulate ../model/humanoid/humanoid.xml
+<p>The pre-built distribution is a single <code class="docutils literal notranslate"><span class="pre">.dmg</span></code> on macOS, <code class="docutils literal notranslate"><span class="pre">.zip</span></code> on Windows, and <code class="docutils literal notranslate"><span class="pre">.tar.gz</span></code> on Linux; there is no
+installer. On macOS and Windows, both <a class="reference internal" href="../studio/native_viewers.html#studioapp"><span class="std std-ref">MuJoCo Studio</span></a> and <a class="reference internal" href="samples.html#sasimulate"><span class="std std-ref">simulate</span></a> are packaged as
+standalone desktop applications (<code class="docutils literal notranslate"><span class="pre">MuJoCoStudio.app</span></code> and <code class="docutils literal notranslate"><span class="pre">MuJoCo.app</span></code> in the macOS <code class="docutils literal notranslate"><span class="pre">.dmg</span></code>;
+<code class="docutils literal notranslate"><span class="pre">bin\mujoco_studio.exe</span></code> and <code class="docutils literal notranslate"><span class="pre">bin\simulate.exe</span></code> in the Windows <code class="docutils literal notranslate"><span class="pre">.zip</span></code>) that you can double-click to launch and
+drop model files onto.</p>
+<p>On Windows and Linux, extract the archive in a directory of your choice. From a terminal in the <code class="docutils literal notranslate"><span class="pre">bin</span></code> subdirectory,
+you can also run <a class="reference internal" href="../studio/native_viewers.html#studioapp"><span class="std std-ref">MuJoCo Studio</span></a> or the precompiled code samples such as <a class="reference internal" href="samples.html#sasimulate"><span class="std std-ref">simulate</span></a>:</p>
+<div class="highlight-Text notranslate"><div class="highlight"><pre><span></span>Windows:   mujoco_studio ..\model\humanoid\humanoid.xml
+Linux:     ./mujoco_studio ../model/humanoid/humanoid.xml
 </pre></div>
 </div>
-<p>The directory structure is shown below. Users can re-organize it if needed, as well as install the dynamic libraries in
-other directories and set the path accordingly. The only file created automatically is MUJOCO_LOG.TXT in the executable
-directory; it contains error and warning messages, and can be deleted at any time.</p>
+<p>The directory structure of the Windows and Linux archives is shown below. Users can re-organize it if needed, as well as
+install the dynamic libraries in other directories and set the path accordingly. The only file created automatically is
+MUJOCO_LOG.TXT in the executable directory; it contains error and warning messages, and can be deleted at any time.</p>
 <div class="highlight-Text notranslate"><div class="highlight"><pre><span></span>bin     - dynamic libraries, executables, MUJOCO_LOG.TXT
 doc     - README.txt and REFERENCE.txt
 include - header files needed to develop with MuJoCo
@@ -380,9 +389,10 @@ sample  - code samples and CMakeLists.txt needed to build them
 <p>After verifying that the simulator works, you may also want to re-compile the code samples to ensure that you have a
 working development environment. We provide a cross-platform <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/sample/CMakeLists.txt">CMake</a> setup that can be used to build sample
 applications independently of the MuJoCo library itself.</p>
-<p>On macOS, the DMG disk image contains <code class="docutils literal notranslate"><span class="pre">MuJoCo.app</span></code>, which you can double-click to launch the <code class="docutils literal notranslate"><span class="pre">simulate</span></code> GUI. You can
-also drag <code class="docutils literal notranslate"><span class="pre">MuJoCo.app</span></code> into the <code class="docutils literal notranslate"><span class="pre">/Applications</span></code> on your system, as you would to install any other app. As well as the
-<code class="docutils literal notranslate"><span class="pre">MuJoCo.app</span></code> <a class="reference external" href="https://developer.apple.com/go/?id=bundle-structure">Application Bundle</a>, the DMG includes the <code class="docutils literal notranslate"><span class="pre">mujoco.framework</span></code> subdirectory containing the MuJoCo dynamic library and all of
+<p>On macOS, you can drag <code class="docutils literal notranslate"><span class="pre">MuJoCoStudio.app</span></code> and <code class="docutils literal notranslate"><span class="pre">MuJoCo.app</span></code> from the <code class="docutils literal notranslate"><span class="pre">.dmg</span></code> into <code class="docutils literal notranslate"><span class="pre">/Applications</span></code> to install them
+like any other <a class="reference external" href="https://developer.apple.com/go/?id=bundle-structure">application bundle</a> (their executables inside
+<code class="docutils literal notranslate"><span class="pre">Contents/MacOS/</span></code> can also be run from a terminal). Alongside the app bundles, the DMG includes the
+<code class="docutils literal notranslate"><span class="pre">mujoco.framework</span></code> subdirectory containing the MuJoCo dynamic library and all of
 its public headers. If you are using Xcode, you can import it as a framework dependency on your project. (This also
 works for Swift projects without any modification). If you are building manually, you can use <code class="docutils literal notranslate"><span class="pre">-F</span></code> and
 <code class="docutils literal notranslate"><span class="pre">-framework</span> <span class="pre">mujoco</span></code> to specify the header search path and the library search path respectively.</p>
@@ -421,6 +431,63 @@ later is installed (see <a class="extlink-issue reference external" href="https:
 <p>As a reference, a working build configuration can be found in MuJoCo’s
 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/.github/workflows/build.yml">continuous integration setup</a> on
 GitHub.</p>
+</div>
+</section>
+<section id="building-with-bazel">
+<span id="inbuildbazel"></span><h2>Building with Bazel<a class="headerlink" href="index.html#building-with-bazel" title="Link to this heading">#</a></h2>
+<p>MuJoCo can also be built with <a class="reference external" href="https://bazel.build/">Bazel</a> 8.0 or later. The Bazel version it is tested with is
+pinned in <code class="docutils literal notranslate"><span class="pre">.bazelversion</span></code>, which <a class="reference external" href="https://github.com/bazelbuild/bazelisk">Bazelisk</a> uses automatically. To build
+and test MuJoCo from the root of the cloned repository:</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>bazel<span class="w"> </span>build<span class="w"> </span>//...
+bazel<span class="w"> </span><span class="nb">test</span><span class="w"> </span>//...
+</pre></div>
+</div>
+<p>To use MuJoCo from your own Bazel module, add it to your <code class="docutils literal notranslate"><span class="pre">MODULE.bazel</span></code>. MuJoCo isn’t in the
+<a class="reference external" href="https://registry.bazel.build/">Bazel Central Registry</a> yet, so use an override, for example:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">bazel_dep</span><span class="p">(</span><span class="n">name</span> <span class="o">=</span> <span class="s2">"mujoco"</span><span class="p">)</span>
+<span class="n">git_override</span><span class="p">(</span>
+    <span class="n">module_name</span> <span class="o">=</span> <span class="s2">"mujoco"</span><span class="p">,</span>
+    <span class="n">remote</span> <span class="o">=</span> <span class="s2">"https://github.com/google-deepmind/mujoco.git"</span><span class="p">,</span>
+    <span class="n">commit</span> <span class="o">=</span> <span class="s2">"&lt;commit&gt;"</span><span class="p">,</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<p>The main targets are:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">@mujoco</span></code>: the MuJoCo library. Its headers are included as <code class="docutils literal notranslate"><span class="pre">#include</span> <span class="pre">&lt;mujoco/mujoco.h&gt;</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">@mujoco//:mujoco_shared</span></code>: MuJoCo as a shared library (<code class="docutils literal notranslate"><span class="pre">libmujoco.so</span></code>, or <code class="docutils literal notranslate"><span class="pre">libmujoco.dylib</span></code> on macOS) which,
+like the one built with CMake, exports only the MuJoCo API. Add it to the <code class="docutils literal notranslate"><span class="pre">dynamic_deps</span></code> of a <code class="docutils literal notranslate"><span class="pre">cc_binary</span></code> or
+<code class="docutils literal notranslate"><span class="pre">cc_shared_library</span></code> that depends on <code class="docutils literal notranslate"><span class="pre">@mujoco</span></code> to link MuJoCo dynamically, for example to share one copy of MuJoCo
+with the Python bindings.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">@mujoco//plugin/&lt;name&gt;:register</span></code>, where <code class="docutils literal notranslate"><span class="pre">&lt;name&gt;</span></code> is <code class="docutils literal notranslate"><span class="pre">actuator</span></code>, <code class="docutils literal notranslate"><span class="pre">elasticity</span></code>, <code class="docutils literal notranslate"><span class="pre">sdf</span></code> or <code class="docutils literal notranslate"><span class="pre">sensor</span></code>: the
+bundled plugins, which register themselves when linked in.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">@mujoco//python/mujoco</span></code>: the Python bindings, see <a class="reference internal" href="../python.html#pybuildbazel"><span class="std std-ref">Building with Bazel</span></a>.</p></li>
+</ul>
+<p>To build your own <a class="reference internal" href="extension.html#explugin"><span class="std std-ref">plugin</span></a> as a shared library, like the bundled ones, use the <code class="docutils literal notranslate"><span class="pre">mujoco_plugin</span></code> macro.
+The library links against <code class="docutils literal notranslate"><span class="pre">@mujoco//:mujoco_shared</span></code> and exports no symbols; load it at run time with
+<a class="reference internal" href="../APIreference/APIfunctions.html#mj-loadpluginlibrary"><span class="std std-ref">mj_loadPluginLibrary</span></a>, which runs its <a class="reference internal" href="extension.html#exregistration"><span class="std std-ref">registration</span></a> code:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">load</span><span class="p">(</span><span class="s2">"@mujoco//plugin:mujoco_plugin.bzl"</span><span class="p">,</span> <span class="s2">"mujoco_plugin"</span><span class="p">)</span>
+
+<span class="n">cc_library</span><span class="p">(</span>
+    <span class="n">name</span> <span class="o">=</span> <span class="s2">"my_plugin_lib"</span><span class="p">,</span>
+    <span class="n">srcs</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"my_plugin.cc"</span><span class="p">],</span>
+    <span class="n">deps</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"@mujoco"</span><span class="p">],</span>
+    <span class="n">alwayslink</span> <span class="o">=</span> <span class="kc">True</span><span class="p">,</span>
+<span class="p">)</span>
+
+<span class="c1"># Builds libmy_plugin.so (libmy_plugin.dylib on macOS).</span>
+<span class="n">mujoco_plugin</span><span class="p">(</span>
+    <span class="n">name</span> <span class="o">=</span> <span class="s2">"my_plugin"</span><span class="p">,</span>
+    <span class="n">deps</span> <span class="o">=</span> <span class="p">[</span><span class="s2">":my_plugin_lib"</span><span class="p">],</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<p>To use single-precision floating point (<code class="docutils literal notranslate"><span class="pre">mjUSESINGLE</span></code>), build with <code class="docutils literal notranslate"><span class="pre">--@mujoco//:single_precision</span></code>.</p>
+<p>The Bazel build is tested on Linux and macOS, and covers the MuJoCo library, <code class="docutils literal notranslate"><span class="pre">simulate</span></code>, the plugins, the samples and
+the core Python bindings.</p>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p>The <code class="docutils literal notranslate"><span class="pre">sample</span></code> directory is a standalone Bazel module that depends on MuJoCo this way.</p>
 </div>
 </section>
 <section id="building-the-docs">
@@ -556,6 +623,8 @@ custom callbacks by setting these global pointers to user-defined functions.</p>
 </dd>
 <dt><code class="docutils literal notranslate"><span class="pre">mjs_</span></code></dt><dd><p>Functions for <a class="reference internal" href="modeledit.html"><span class="doc">procedural model editing</span></a>, for example <a class="reference internal" href="../APIreference/APIfunctions.html#mjs-addjoint"><span class="std std-ref">mjs_addJoint</span></a>.</p>
 </dd>
+<dt><code class="docutils literal notranslate"><span class="pre">mjb_</span></code></dt><dd><p>Functions for <a class="reference internal" href="simulation.html#sibatch"><span class="std std-ref">batched simulation</span></a>, declared in <code class="docutils literal notranslate"><span class="pre">mujoco/mjbatch.h</span></code>, for example <a class="reference internal" href="../APIreference/APIfunctions.html#mjb-step"><span class="std std-ref">mjb_step</span></a>.</p>
+</dd>
 </dl>
 <div class="toctree-wrapper compound">
 </div>
@@ -612,6 +681,7 @@ custom callbacks by setting these global pointers to user-defined functions.</p>
 <li><a class="reference internal" href="index.html#introduction">Introduction</a></li>
 <li><a class="reference internal" href="index.html#getting-started">Getting started</a></li>
 <li><a class="reference internal" href="index.html#building-from-source">Building from source</a></li>
+<li><a class="reference internal" href="index.html#building-with-bazel">Building with Bazel</a></li>
 <li><a class="reference internal" href="index.html#building-the-docs">Building the docs</a></li>
 <li><a class="reference internal" href="index.html#header-files">Header files</a></li>
 <li><a class="reference internal" href="index.html#versions-and-compatibility">Versions and compatibility</a></li>
@@ -625,16 +695,16 @@ custom callbacks by setting these global pointers to user-defined functions.</p>
 </aside>
 </div>
 </div><script src="../_static/documentation_options.js@v=5929fcd5"></script>
-<script src="../_static/doctools.js@v=9a2dae69"></script>
-<script src="../_static/sphinx_highlight.js@v=dc90522c"></script>
-<script src="../_static/scripts/furo.js@v=5fa4622c"></script>
+<script src="../_static/doctools.js@v=fd6eb6e6"></script>
+<script src="../_static/sphinx_highlight.js@v=6ffebe34"></script>
+<script src="../_static/scripts/furo.js@v=46bd48cc"></script>
 <script src="../_static/clipboard.min.js@v=a7894cd8"></script>
 <script src="../_static/copybutton.js@v=f281be69"></script>
-<script src="../_static/katex.min.js@v=1ff01101"></script>
-<script src="../_static/auto-render.min.js@v=8b9f325c"></script>
+<script src="../_static/katex.min.js@v=5cc8ed51"></script>
+<script src="../_static/auto-render.min.js@v=af98beb9"></script>
 <script src="../_static/katex_autorenderer.js@v=ae454eff"></script>
 <script src="../_static/design-tabs.js@v=f930bc37"></script>
-<script src="../_static/linenumbers.js@v=0c413467"></script>
+<script src="../_static/linenumbers.js@v=70458f8d"></script>
 <script src="../_static/onthispage_mjwarp.js@v=7109a5a0"></script>
 
 <div id="i18n-fab" style="position:fixed;right:16px;bottom:16px;z-index:9999;font:14px/1.4 sans-serif">

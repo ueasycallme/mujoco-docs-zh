@@ -8,16 +8,17 @@
 <link href="_static/favicons/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180" type="image/png"/>
 <link href="_static/favicons/favicon-180x180.png" rel="icon" sizes="180x180" type="image/png"/>
 <link href="_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="genindex.html" rel="index" title="Index"/><link href="search.html" rel="search" title="Search"/><link href="OpenUSD/index.html" rel="next" title="OpenUSD"/><link href="mjwarp/api.html" rel="prev" title="MuJoCo Warp API"/>
-<!-- Generated with Sphinx 7.4.7 and Furo 2024.08.06 -->
+<link as="image" href="_static/banner.svg" rel="prefetch"/>
+<!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
 <title>Unity 插件 - MuJoCo 文档</title>
 <link href="_static/pygments.css@v=b86133f3.css" rel="stylesheet" type="text/css"/>
-<link href="_static/styles/furo.css@v=354aac6f.css" rel="stylesheet" type="text/css"/>
+<link href="_static/styles/furo.css@v=7bdb33bb.css" rel="stylesheet" type="text/css"/>
 <link href="_static/copybutton.css@v=76b2166b.css" rel="stylesheet" type="text/css"/>
-<link href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css" rel="stylesheet" type="text/css"/>
-<link href="_static/katex-math.css@v=91adb8b6.css" rel="stylesheet" type="text/css"/>
+<link href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" rel="stylesheet" type="text/css"/>
+<link href="_static/katex-math.css@v=05624691.css" rel="stylesheet" type="text/css"/>
 <link href="_static/sphinx-design.min.css@v=95c83b7e.css" rel="stylesheet" type="text/css"/>
-<link href="_static/styles/furo-extensions.css@v=302659d7.css" rel="stylesheet" type="text/css"/>
-<link href="_static/theme_overrides.css@v=9b8f763b.css" rel="stylesheet" type="text/css"/>
+<link href="_static/styles/furo-extensions.css@v=8dab3a3b.css" rel="stylesheet" type="text/css"/>
+<link href="_static/theme_overrides.css@v=8d83ad8c.css" rel="stylesheet" type="text/css"/>
 <link href="_static/theme_overrides_mjwarp.css@v=e08d3b36.css" rel="stylesheet" type="text/css"/>
 <style>
   body {
@@ -182,24 +183,33 @@
 </svg>
 </symbol>
 </svg>
-<input class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
-<input class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
-<label class="overlay sidebar-overlay" for="__navigation"><div class="visually-hidden">隐藏导航侧边栏</div></label>
-<label class="overlay toc-overlay" for="__toc"><div class="visually-hidden">隐藏目录侧边栏</div></label>
+<input aria-label="Toggle site navigation sidebar" class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
+<input aria-label="Toggle table of contents sidebar" class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
 <a class="skip-to-content muted-link" href="unity.html#furo-main-content">Skip to content</a>
 <div class="page">
 <header class="mobile-header">
 <div class="header-left">
-<label class="nav-overlay-icon" for="__navigation"><div class="visually-hidden">切换站点导航侧边栏</div> <i class="icon"><svg><use href="#svg-menu"></use></svg></i></label>
+<label class="nav-overlay-icon" for="__navigation">
+<span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+</label>
 </div>
 <div class="header-center">
 <a href="index.html"><div class="brand">MuJoCo Documentation</div></a>
 </div>
 <div class="header-right">
 <div class="theme-toggle-container theme-toggle-header">
-<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
+<svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+<svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+<svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+<svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+</button>
 </div>
-<label class="toc-overlay-icon toc-header-icon" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+<label class="toc-overlay-icon toc-header-icon" for="__toc">
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+</label>
 </div>
 </header>
 <aside class="sidebar-drawer">
@@ -215,40 +225,52 @@
 <input name="area" type="hidden" value="default"/>
 </form>
 <div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
-<ul class="current">
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="overview.html">概览</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="computation/index.html">计算</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">切换“计算”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="computation/index.html">计算</a><input aria-label="Toggle navigation of Computation" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="computation/fluid.html">流体力</a></li>
+<li class="toctree-l2"><a class="reference internal" href="computation/speculative.html">推测接触</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="modeling.html">建模</a></li>
 <li class="toctree-l1"><a class="reference internal" href="XMLreference.html">XML 参考</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="programming/index.html">编程</a><input class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><div class="visually-hidden">切换“编程”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="programming/index.html">编程</a><input aria-label="Toggle navigation of Programming" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="programming/simulation.html">仿真</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/visualization.html">可视化</a></li>
+<li class="toctree-l2"><a class="reference internal" href="programming/rendering.html">渲染</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/ui.html">用户界面</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/modeledit.html">模型编辑</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/samples.html">代码示例</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/extension.html">扩展</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="APIreference/index.html">API 参考</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">切换“API 参考”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="APIreference/index.html">API 参考</a><input aria-label="Toggle navigation of API Reference" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="APIreference/APItypes.html">类型</a></li>
 <li class="toctree-l2"><a class="reference internal" href="APIreference/APIfunctions.html">函数</a></li>
 <li class="toctree-l2"><a class="reference internal" href="APIreference/APIglobals.html">全局变量</a></li>
 </ul>
 </li>
+</ul>
+<ul class="current">
+<li class="toctree-l1 has-children"><a class="reference internal" href="studio/index.html">Studio</a><input aria-label="Toggle navigation of Studio" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="studio/web_viewers.html">Web 查看器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="studio/native_viewers.html">原生查看器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="studio/architecture.html">架构</a></li>
+<li class="toctree-l2"><a class="reference internal" href="studio/python_plugins.html">Python 插件</a></li>
+<li class="toctree-l2"><a class="reference internal" href="studio/cpp.html">C++</a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="python.html">Python</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="mjx.html">MuJoCo XLA</a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">切换“MuJoCo XLA”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="mjx.html">MuJoCo XLA</a><input aria-label="Toggle navigation of MuJoCo XLA" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="mjx_api.html">API</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="mjwarp/index.html">MuJoCo Warp</a><input class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><div class="visually-hidden">切换“MuJoCo Warp”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="mjwarp/index.html">MuJoCo Warp</a><input aria-label="Toggle navigation of MuJoCo Warp" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="mjwarp/api.html">API</a></li>
 </ul>
 </li>
 <li class="toctree-l1 current current-page"><a class="current reference internal" href="unity.html#">Unity 插件</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="OpenUSD/index.html">OpenUSD</a><input class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><div class="visually-hidden">切换“OpenUSD”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="OpenUSD/index.html">OpenUSD</a><input aria-label="Toggle navigation of OpenUSD" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="OpenUSD/building.html">构建</a></li>
 <li class="toctree-l2"><a class="reference internal" href="OpenUSD/mjcPhysics.html">mjcPhysics</a></li>
 <li class="toctree-l2"><a class="reference internal" href="OpenUSD/mjcf_file_format_plugin.html">文件格式插件</a></li>
@@ -256,12 +278,16 @@
 <li class="toctree-l2"><a class="reference internal" href="OpenUSD/exporting.html">导出</a></li>
 </ul>
 </li>
+</ul>
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="models.html">模型库</a></li>
 <li class="toctree-l1"><a class="reference internal" href="changelog.html">更新日志</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">链接</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/google-deepmind/mujoco">GitHub</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://mujoco.org">mujoco.org</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://playground.mujoco.org">MuJoCo Playground</a></li>
 </ul>
 </div>
 </div>
@@ -278,16 +304,17 @@
 <span>Back to top</span>
 </a>
 <div class="content-icon-container">
-<div class="view-this-page">
-<a class="muted-link" href="https://mujoco.readthedocs.io/en/stable/_sources/unity.rst.txt" title="View this page">
-<svg><use href="#svg-eye"></use></svg>
-<span class="visually-hidden">View this page</span>
-</a>
-</div>
 <div class="theme-toggle-container theme-toggle-content">
-<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
+<svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+<svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+<svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+<svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+</button>
 </div>
-<label class="toc-overlay-icon toc-content-icon" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+<label class="toc-overlay-icon toc-content-icon" for="__toc">
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+</label>
 </div>
 <article id="furo-main-content" role="main">
 <section id="unity-plug-in">
@@ -303,11 +330,11 @@
 <p>在 Unity 2020.2 及更高版本上，导入软件包时，Package Manager 会查找原生库文件并将其复制到软件包目录。你也可以手动将原生库复制到软件包目录并重命名，参见下方各平台的说明。该库也可以复制到项目 Assets 目录下的任意位置。</p>
 <section id="macos">
 <h3>MacOS<a class="headerlink" href="unity.html#macos" title="Link to this heading">#</a></h3>
-<p>在原生库可以使用之前，MuJoCo 应用需要至少运行一次，以便将该库注册为受信任的二进制文件。然后，从 <code class="docutils literal notranslate"><span class="pre">/Applications/MuJoCo.app/Contents/Frameworks/mujoco.framework/Versions/Current/libmujoco.3.14.0.dylib</span></code> 复制动态库文件（可通过浏览 <code class="docutils literal notranslate"><span class="pre">MuJoCo.app</span></code> 的内容找到），并将其重命名为 <code class="docutils literal notranslate"><span class="pre">mujoco.dylib</span></code>。</p>
+<p>必须先至少运行一次 MuJoCo 应用，才能使用原生库，以便将该库注册为受信任的二进制文件。然后，从 <code class="docutils literal notranslate"><span class="pre">/Applications/MuJoCo.app/Contents/Frameworks/mujoco.framework/Versions/Current/libmujoco.4.1.0.dylib</span></code> 复制动态库文件（可通过浏览 <code class="docutils literal notranslate"><span class="pre">MuJoCo.app</span></code> 的内容找到），并将其重命名为 <code class="docutils literal notranslate"><span class="pre">mujoco.dylib</span></code>。</p>
 </section>
 <section id="linux">
 <h3>Linux<a class="headerlink" href="unity.html#linux" title="Link to this heading">#</a></h3>
-<p>将 <code class="docutils literal notranslate"><span class="pre">tar.gz</span></code> 压缩包解压到 <code class="docutils literal notranslate"><span class="pre">~/.mujoco</span></code>。然后从 <code class="docutils literal notranslate"><span class="pre">~/.mujoco/mujoco-3.14.0/lib/libmujoco.so.3.14.0</span></code> 复制动态库，并将其重命名为 <code class="docutils literal notranslate"><span class="pre">libmujoco.so</span></code>。</p>
+<p>将 <code class="docutils literal notranslate"><span class="pre">tar.gz</span></code> 压缩包解压到 <code class="docutils literal notranslate"><span class="pre">~/.mujoco</span></code>。然后从 <code class="docutils literal notranslate"><span class="pre">~/.mujoco/mujoco-4.1.0/lib/libmujoco.so.4.1.0</span></code> 复制动态库，并将其重命名为 <code class="docutils literal notranslate"><span class="pre">libmujoco.so</span></code>。</p>
 </section>
 <section id="windows">
 <h3>Windows<a class="headerlink" href="unity.html#windows" title="Link to this heading">#</a></h3>
@@ -638,7 +665,7 @@
 </section>
 <section id="mujoco-plugins">
 <h3>MuJoCo 插件<a class="headerlink" href="unity.html#mujoco-plugins" title="Link to this heading">#</a></h3>
-<p>当前版本的 Unity 包不支持加载使用 <a class="reference internal" href="programming/extension.html#explugin"><span class="std std-ref">MuJoCo 插件</span></a>（例如 <a class="reference external" href="https://github.com/google-deepmind/mujoco/tree/main/plugin/elasticity#readme">elasticity</a>）的 MJCF 场景。实现这一基本功能将是后续版本的一部分。</p>
+<p>当前版本的 Unity 包不支持加载使用 <a class="reference internal" href="programming/extension.html#explugin"><span class="std std-ref">MuJoCo 插件</span></a>（如 <a class="reference external" href="https://github.com/google-deepmind/mujoco/tree/main/plugin/actuator#readme">执行器</a>）的 MJCF 场景。后续版本将加入实现该功能的基础支持。</p>
 </section>
 <section id="interaction-with-external-processes">
 <h3>与外部进程的交互<a class="headerlink" href="unity.html#interaction-with-external-processes" title="Link to this heading">#</a></h3>
@@ -730,16 +757,16 @@
 </aside>
 </div>
 </div><script src="_static/documentation_options.js@v=5929fcd5"></script>
-<script src="_static/doctools.js@v=9a2dae69"></script>
-<script src="_static/sphinx_highlight.js@v=dc90522c"></script>
-<script src="_static/scripts/furo.js@v=5fa4622c"></script>
+<script src="_static/doctools.js@v=fd6eb6e6"></script>
+<script src="_static/sphinx_highlight.js@v=6ffebe34"></script>
+<script src="_static/scripts/furo.js@v=46bd48cc"></script>
 <script src="_static/clipboard.min.js@v=a7894cd8"></script>
 <script src="_static/copybutton.js@v=f281be69"></script>
-<script src="_static/katex.min.js@v=1ff01101"></script>
-<script src="_static/auto-render.min.js@v=8b9f325c"></script>
+<script src="_static/katex.min.js@v=5cc8ed51"></script>
+<script src="_static/auto-render.min.js@v=af98beb9"></script>
 <script src="_static/katex_autorenderer.js@v=ae454eff"></script>
 <script src="_static/design-tabs.js@v=f930bc37"></script>
-<script src="_static/linenumbers.js@v=0c413467"></script>
+<script src="_static/linenumbers.js@v=70458f8d"></script>
 <script src="_static/onthispage_mjwarp.js@v=7109a5a0"></script>
 
 <div id="i18n-fab" style="position:fixed;right:16px;bottom:16px;z-index:9999;font:14px/1.4 sans-serif">

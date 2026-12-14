@@ -8,16 +8,17 @@
 <link href="../_static/favicons/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180" type="image/png"/>
 <link href="../_static/favicons/favicon-180x180.png" rel="icon" sizes="180x180" type="image/png"/>
 <link href="../_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="../genindex.html" rel="index" title="Index"/><link href="../search.html" rel="search" title="Search"/><link href="samples.html" rel="next" title="Code samples"/><link href="ui.html" rel="prev" title="User Interface"/>
-<!-- Generated with Sphinx 7.4.7 and Furo 2024.08.06 -->
+<link as="image" href="../_static/banner.svg" rel="prefetch"/>
+<!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
 <title>Model Editing - MuJoCo Documentation</title>
 <link href="../_static/pygments.css@v=b86133f3.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/styles/furo.css@v=354aac6f.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo.css@v=7bdb33bb.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/copybutton.css@v=76b2166b.css" rel="stylesheet" type="text/css"/>
-<link href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/katex-math.css@v=91adb8b6.css" rel="stylesheet" type="text/css"/>
+<link href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/katex-math.css@v=05624691.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/sphinx-design.min.css@v=95c83b7e.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/styles/furo-extensions.css@v=302659d7.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/theme_overrides.css@v=9b8f763b.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo-extensions.css@v=8dab3a3b.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/theme_overrides.css@v=8d83ad8c.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/theme_overrides_mjwarp.css@v=e08d3b36.css" rel="stylesheet" type="text/css"/>
 <style>
   body {
@@ -182,21 +183,16 @@
 </svg>
 </symbol>
 </svg>
-<input class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
-<input class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
-<label class="overlay sidebar-overlay" for="__navigation">
-<div class="visually-hidden">Hide navigation sidebar</div>
-</label>
-<label class="overlay toc-overlay" for="__toc">
-<div class="visually-hidden">Hide table of contents sidebar</div>
-</label>
+<input aria-label="Toggle site navigation sidebar" class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
+<input aria-label="Toggle table of contents sidebar" class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
 <a class="skip-to-content muted-link" href="modeledit.html#furo-main-content">Skip to content</a>
 <div class="page">
 <header class="mobile-header">
 <div class="header-left">
 <label class="nav-overlay-icon" for="__navigation">
-<div class="visually-hidden">Toggle site navigation sidebar</div>
-<i class="icon"><svg><use href="#svg-menu"></use></svg></i>
+<span class="icon"><svg><use href="#svg-menu"></use></svg></span>
 </label>
 </div>
 <div class="header-center">
@@ -204,8 +200,7 @@
 </div>
 <div class="header-right">
 <div class="theme-toggle-container theme-toggle-header">
-<button class="theme-toggle">
-<div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
 <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
 <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
 <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -213,8 +208,7 @@
 </button>
 </div>
 <label class="toc-overlay-icon toc-header-icon" for="__toc">
-<div class="visually-hidden">Toggle table of contents sidebar</div>
-<i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
 </label>
 </div>
 </header>
@@ -233,38 +227,50 @@
 <div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
 <ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="../overview.html">Overview</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../computation/index.html">Computation</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">Toggle navigation of Computation</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../computation/index.html">Computation</a><input aria-label="Toggle navigation of Computation" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../computation/fluid.html">Fluid forces</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../computation/speculative.html">Speculative contacts</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../modeling.html">Modeling</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../XMLreference.html">XML Reference</a></li>
-<li class="toctree-l1 current has-children"><a class="reference internal" href="index.html">Programming</a><input checked="" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><div class="visually-hidden">Toggle navigation of Programming</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul class="current">
+<li class="toctree-l1 current has-children"><a class="reference internal" href="index.html">Programming</a><input aria-label="Toggle navigation of Programming" checked="" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
 <li class="toctree-l2"><a class="reference internal" href="simulation.html">Simulation</a></li>
 <li class="toctree-l2"><a class="reference internal" href="visualization.html">Visualization</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rendering.html">Rendering</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ui.html">User Interface</a></li>
 <li class="toctree-l2 current current-page"><a class="current reference internal" href="modeledit.html#">Model Editing</a></li>
 <li class="toctree-l2"><a class="reference internal" href="samples.html">Code samples</a></li>
 <li class="toctree-l2"><a class="reference internal" href="extension.html">Extensions</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../APIreference/index.html">API Reference</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">Toggle navigation of API Reference</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../APIreference/index.html">API Reference</a><input aria-label="Toggle navigation of API Reference" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APItypes.html">Types</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APIfunctions.html">Functions</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APIglobals.html">Globals</a></li>
 </ul>
 </li>
+</ul>
+<ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../studio/index.html">Studio</a><input aria-label="Toggle navigation of Studio" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../studio/web_viewers.html">Web Viewers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/native_viewers.html">Native Viewers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/architecture.html">Architecture</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/python_plugins.html">Python Plugins</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/cpp.html">C++</a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="../python.html">Python</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../mjx.html">MuJoCo XLA</a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">Toggle navigation of MuJoCo XLA</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjx.html">MuJoCo XLA</a><input aria-label="Toggle navigation of MuJoCo XLA" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../mjx_api.html">API</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../mjwarp/index.html">MuJoCo Warp</a><input class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><div class="visually-hidden">Toggle navigation of MuJoCo Warp</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjwarp/index.html">MuJoCo Warp</a><input aria-label="Toggle navigation of MuJoCo Warp" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../mjwarp/api.html">API</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../unity.html">Unity Plug-in</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../OpenUSD/index.html">OpenUSD</a><input class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><div class="visually-hidden">Toggle navigation of OpenUSD</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../OpenUSD/index.html">OpenUSD</a><input aria-label="Toggle navigation of OpenUSD" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/building.html">Building</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcPhysics.html">mjcPhysics</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcf_file_format_plugin.html">File Format Plugin</a></li>
@@ -272,12 +278,16 @@
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/exporting.html">Exporting</a></li>
 </ul>
 </li>
+</ul>
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="../models.html">Model Gallery</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../changelog.html">Changelog</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Links</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/google-deepmind/mujoco">GitHub</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://mujoco.org">mujoco.org</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://playground.mujoco.org">MuJoCo Playground</a></li>
 </ul>
 </div>
 </div>
@@ -294,15 +304,8 @@
 <span>Back to top</span>
 </a>
 <div class="content-icon-container">
-<div class="view-this-page">
-<a class="muted-link" href="https://mujoco.readthedocs.io/en/stable/_sources/programming/modeledit.rst.txt" title="View this page">
-<svg><use href="#svg-eye"></use></svg>
-<span class="visually-hidden">View this page</span>
-</a>
-</div>
 <div class="theme-toggle-container theme-toggle-content">
-<button class="theme-toggle">
-<div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
 <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
 <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
 <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -310,8 +313,7 @@
 </button>
 </div>
 <label class="toc-overlay-icon toc-content-icon" for="__toc">
-<div class="visually-hidden">Toggle table of contents sidebar</div>
-<i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
 </label>
 </div>
 <article id="furo-main-content" role="main">
@@ -389,6 +391,30 @@ cannot be decompiled back to XML. Requires a compiled <code class="docutils lite
 <li><p><strong>TXT</strong> (<code class="docutils literal notranslate"><span class="pre">.txt</span></code>): Writes a human-readable text dump via <a class="reference internal" href="../APIreference/APIfunctions.html#mj-printmodel"><span class="std std-ref">mj_printModel</span></a>. Useful for diffing and debugging.
 Requires a compiled <code class="docutils literal notranslate"><span class="pre">model</span></code>; does <strong>not</strong> serialize anything from <code class="docutils literal notranslate"><span class="pre">spec</span></code>.</p></li>
 </ul>
+<p>A spec is saved as MJCF in one of two ways, selected by its compiler attribute
+<a class="reference internal" href="../XMLreference.html#compiler-savecompiled"><span class="std std-ref">savecompiled</span></a>:</p>
+<ul class="simple">
+<li><p>“true”, the default: the values which the last compilation made of the model, in the canonical notation. For
+example a body which is <a class="reference internal" href="../XMLreference.html#body-freejoint-align"><span class="std std-ref">aligned</span></a> with its free joint is saved with its aligned pose, and
+a geom which was fitted to a mesh with the size of the fit. The spec must have been compiled.</p></li>
+<li><p>“false”: the model as it is written in the spec. Poses are those of the elements in their <a class="reference internal" href="../XMLreference.html#frame"><span class="std std-ref">frames</span></a>,
+attributes which were written with their default values are kept, and every number is saved exactly. Orientations,
+angles and <code class="docutils literal notranslate"><span class="pre">fromto</span></code> are saved in the notation in which they were written, unless
+<a class="reference internal" href="../XMLreference.html#compiler-savecanonical"><span class="std std-ref">savecanonical</span></a> is “true”. The spec need not have been compiled.</p></li>
+</ul>
+<p>In both cases the saved file compiles to the same model, except where MJCF cannot say what the spec holds. For example,
+the elements of an attached model are compiled with its own compiler settings, while the saved file has one
+<a class="reference internal" href="../XMLreference.html#compiler"><span class="std std-ref">compiler</span></a> element. Saved as written, the angle unit and the Euler sequence of an attached model are
+converted, and a difference in a setting which changes what compilation infers, such as
+<a class="reference internal" href="../XMLreference.html#compiler-inertiafromgeom"><span class="std std-ref">inertiafromgeom</span></a>, is an error which says so; saved as compiled values, such a model may
+compile differently. What the parser does not keep in a spec is not saved: comments other than the one at the top of
+the file, the <a class="reference internal" href="../XMLreference.html#include"><span class="std std-ref">include</span></a> elements, and the elements which it expands into others, such as
+<a class="reference internal" href="../XMLreference.html#replicate"><span class="std std-ref">replicate</span></a>, <a class="reference internal" href="../XMLreference.html#body-flexcomp"><span class="std std-ref">flexcomp</span></a>, <a class="reference internal" href="../XMLreference.html#body-attach"><span class="std std-ref">attach</span></a> and the actuator shortcuts.</p>
+<p>A spec which is saved as written needs a compilation in two cases. The inertials which compilation calculates,
+which <a class="reference internal" href="../XMLreference.html#compiler-saveinertial"><span class="std std-ref">saveinertial</span></a> saves, are those of the last compilation, which must follow any
+structural edit (elements added, deleted or attached), as for compiled values. And <a class="reference internal" href="../XMLreference.html#keyframe"><span class="std std-ref">keyframes</span></a> which
+await compilation, as they do once <a class="reference internal" href="../APIreference/APIfunctions.html#mjs-attach"><span class="std std-ref">mjs_attach</span></a> or <a class="reference internal" href="../APIreference/APIfunctions.html#mjs-delete"><span class="std std-ref">mjs_delete</span></a> changed the kinematic tree of a spec which
+has keyframes, are saved once compilation has assembled their vectors.</p>
 <p>Importantly, saved XML will take into account any defined defaults. This is useful when a model has many repeated
 values, for example if loaded from URDF, which does not support defaults. In such a case one can add default classes,
 set the class of the relevant elements, and save; the resulting XML will use the defaults and be more human-readable.</p>
@@ -468,6 +494,10 @@ default values.</p>
 procedurally, default classes are passed in explicitly to element constructors. The global defaults of all elements
 (used when no default class is passed in) can be inspected in
 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/src/user/user_init.c">user_init.c</a>.</p>
+<p>Elements are referenced by name, and names are set with <a class="reference internal" href="../APIreference/APIfunctions.html#mjs-setname"><span class="std std-ref">mjs_setName</span></a>. Assets are no exception: a mesh, texture or
+height field added with <a class="reference internal" href="../APIreference/APIfunctions.html#mjs-addmesh"><span class="std std-ref">mjs_addMesh</span></a>, <a class="reference internal" href="../APIreference/APIfunctions.html#mjs-addtexture"><span class="std std-ref">mjs_addTexture</span></a> or <a class="reference internal" href="../APIreference/APIfunctions.html#mjs-addhfield"><span class="std std-ref">mjs_addHField</span></a> must be given a name, even
+when it is loaded from a file. Naming an asset after its file when the name is omitted is a convenience of the XML
+parser only.</p>
 </section>
 <section id="memory-management">
 <span id="mememory"></span><h3>Memory management<a class="headerlink" href="modeledit.html#memory-management" title="Link to this heading">#</a></h3>
@@ -514,17 +544,22 @@ while parsing XMLs. It is possible to <a class="reference internal" href="../API
 corresponding to the <a class="reference internal" href="../XMLreference.html#compiler-angle"><span class="std std-ref">compiler/angle</span></a> attribute, specifying the units in which angles are
 interpreted. Compiler flags are carried over during attachment, so the child model will be compiled using the child
 flags, while the parent will be compiled using the parent flags.</p>
-<p>Note also that once a child is attached by reference to a parent, the child cannot be compiled on its own.</p>
+<p>Note also that once a child is attached by reference to a parent, the child cannot be compiled on its own or attached
+again as a whole. Its bodies and frames which are not attached yet can be attached, if they contain nothing which is
+attached already. An element of the parent, including one attached to it by reference, can be attached to the parent
+only as a copy, see <a class="reference internal" href="../APIreference/APIfunctions.html#mjs-setdeepcopy"><span class="std std-ref">mjs_setDeepCopy</span></a>.</p>
 <div class="note admonition">
 <p class="admonition-title">Known issues</p>
 <p>The following known limitations exist:</p>
 <ul class="simple">
 <li><p>All assets from the child model will be copied in, whether they are referenced or not, if the parent and the child
 are not the same mjSpec.</p></li>
+<li><p>A child attached by reference more than once moves its assets to the parent with the first attachment. The elements
+of a later attachment find them only if it has the same prefix and suffix.</p></li>
 <li><p>Circular references are not checked for and will lead to infinite loops.</p></li>
-<li><p>When attaching a model with <a class="reference internal" href="../XMLreference.html#keyframe"><span class="std std-ref">keyframes</span></a>, model compilation is required for the re-indexing to be
-finalized. If a second attachment is performed without compilation, the keyframes from the first attachment will be
-lost.</p></li>
+<li><p>When attaching a model with <a class="reference internal" href="../XMLreference.html#keyframe"><span class="std std-ref">keyframes</span></a>, its keyframes are added to the parent right away, but
+their vectors, and those of the keyframes of the parent, are assembled for the combined model only by the next
+compilation. Until then they are empty.</p></li>
 </ul>
 </div>
 </section>
@@ -701,16 +736,16 @@ allows model editing to occur <strong>during simulation</strong>, for example ad
 </aside>
 </div>
 </div><script src="../_static/documentation_options.js@v=5929fcd5"></script>
-<script src="../_static/doctools.js@v=9a2dae69"></script>
-<script src="../_static/sphinx_highlight.js@v=dc90522c"></script>
-<script src="../_static/scripts/furo.js@v=5fa4622c"></script>
+<script src="../_static/doctools.js@v=fd6eb6e6"></script>
+<script src="../_static/sphinx_highlight.js@v=6ffebe34"></script>
+<script src="../_static/scripts/furo.js@v=46bd48cc"></script>
 <script src="../_static/clipboard.min.js@v=a7894cd8"></script>
 <script src="../_static/copybutton.js@v=f281be69"></script>
-<script src="../_static/katex.min.js@v=1ff01101"></script>
-<script src="../_static/auto-render.min.js@v=8b9f325c"></script>
+<script src="../_static/katex.min.js@v=5cc8ed51"></script>
+<script src="../_static/auto-render.min.js@v=af98beb9"></script>
 <script src="../_static/katex_autorenderer.js@v=ae454eff"></script>
 <script src="../_static/design-tabs.js@v=f930bc37"></script>
-<script src="../_static/linenumbers.js@v=0c413467"></script>
+<script src="../_static/linenumbers.js@v=70458f8d"></script>
 <script src="../_static/onthispage_mjwarp.js@v=7109a5a0"></script>
 
 <div id="i18n-fab" style="position:fixed;right:16px;bottom:16px;z-index:9999;font:14px/1.4 sans-serif">

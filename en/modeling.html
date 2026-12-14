@@ -7,17 +7,18 @@
 <link href="_static/favicons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="_static/favicons/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180" type="image/png"/>
 <link href="_static/favicons/favicon-180x180.png" rel="icon" sizes="180x180" type="image/png"/>
-<link href="_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="genindex.html" rel="index" title="Index"/><link href="search.html" rel="search" title="Search"/><link href="XMLreference.html" rel="next" title="XML Reference"/><link href="computation/fluid.html" rel="prev" title="Fluid forces"/>
-<!-- Generated with Sphinx 7.4.7 and Furo 2024.08.06 -->
+<link href="_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="genindex.html" rel="index" title="Index"/><link href="search.html" rel="search" title="Search"/><link href="XMLreference.html" rel="next" title="XML Reference"/><link href="computation/speculative.html" rel="prev" title="Speculative contacts"/>
+<link as="image" href="_static/banner.svg" rel="prefetch"/>
+<!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
 <title>Modeling - MuJoCo Documentation</title>
 <link href="_static/pygments.css@v=b86133f3.css" rel="stylesheet" type="text/css"/>
-<link href="_static/styles/furo.css@v=354aac6f.css" rel="stylesheet" type="text/css"/>
+<link href="_static/styles/furo.css@v=7bdb33bb.css" rel="stylesheet" type="text/css"/>
 <link href="_static/copybutton.css@v=76b2166b.css" rel="stylesheet" type="text/css"/>
-<link href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css" rel="stylesheet" type="text/css"/>
-<link href="_static/katex-math.css@v=91adb8b6.css" rel="stylesheet" type="text/css"/>
+<link href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" rel="stylesheet" type="text/css"/>
+<link href="_static/katex-math.css@v=05624691.css" rel="stylesheet" type="text/css"/>
 <link href="_static/sphinx-design.min.css@v=95c83b7e.css" rel="stylesheet" type="text/css"/>
-<link href="_static/styles/furo-extensions.css@v=302659d7.css" rel="stylesheet" type="text/css"/>
-<link href="_static/theme_overrides.css@v=9b8f763b.css" rel="stylesheet" type="text/css"/>
+<link href="_static/styles/furo-extensions.css@v=8dab3a3b.css" rel="stylesheet" type="text/css"/>
+<link href="_static/theme_overrides.css@v=8d83ad8c.css" rel="stylesheet" type="text/css"/>
 <link href="_static/theme_overrides_mjwarp.css@v=e08d3b36.css" rel="stylesheet" type="text/css"/>
 <style>
   body {
@@ -182,21 +183,16 @@
 </svg>
 </symbol>
 </svg>
-<input class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
-<input class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
-<label class="overlay sidebar-overlay" for="__navigation">
-<div class="visually-hidden">Hide navigation sidebar</div>
-</label>
-<label class="overlay toc-overlay" for="__toc">
-<div class="visually-hidden">Hide table of contents sidebar</div>
-</label>
+<input aria-label="Toggle site navigation sidebar" class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
+<input aria-label="Toggle table of contents sidebar" class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
 <a class="skip-to-content muted-link" href="modeling.html#furo-main-content">Skip to content</a>
 <div class="page">
 <header class="mobile-header">
 <div class="header-left">
 <label class="nav-overlay-icon" for="__navigation">
-<div class="visually-hidden">Toggle site navigation sidebar</div>
-<i class="icon"><svg><use href="#svg-menu"></use></svg></i>
+<span class="icon"><svg><use href="#svg-menu"></use></svg></span>
 </label>
 </div>
 <div class="header-center">
@@ -204,8 +200,7 @@
 </div>
 <div class="header-right">
 <div class="theme-toggle-container theme-toggle-header">
-<button class="theme-toggle">
-<div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
 <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
 <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
 <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -213,8 +208,7 @@
 </button>
 </div>
 <label class="toc-overlay-icon toc-header-icon" for="__toc">
-<div class="visually-hidden">Toggle table of contents sidebar</div>
-<i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
 </label>
 </div>
 </header>
@@ -233,38 +227,50 @@
 <div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
 <ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="overview.html">Overview</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="computation/index.html">Computation</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">Toggle navigation of Computation</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="computation/index.html">Computation</a><input aria-label="Toggle navigation of Computation" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="computation/fluid.html">Fluid forces</a></li>
+<li class="toctree-l2"><a class="reference internal" href="computation/speculative.html">Speculative contacts</a></li>
 </ul>
 </li>
 <li class="toctree-l1 current current-page"><a class="current reference internal" href="modeling.html#">Modeling</a></li>
 <li class="toctree-l1"><a class="reference internal" href="XMLreference.html">XML Reference</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="programming/index.html">Programming</a><input class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><div class="visually-hidden">Toggle navigation of Programming</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="programming/index.html">Programming</a><input aria-label="Toggle navigation of Programming" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="programming/simulation.html">Simulation</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/visualization.html">Visualization</a></li>
+<li class="toctree-l2"><a class="reference internal" href="programming/rendering.html">Rendering</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/ui.html">User Interface</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/modeledit.html">Model Editing</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/samples.html">Code samples</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/extension.html">Extensions</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="APIreference/index.html">API Reference</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">Toggle navigation of API Reference</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="APIreference/index.html">API Reference</a><input aria-label="Toggle navigation of API Reference" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="APIreference/APItypes.html">Types</a></li>
 <li class="toctree-l2"><a class="reference internal" href="APIreference/APIfunctions.html">Functions</a></li>
 <li class="toctree-l2"><a class="reference internal" href="APIreference/APIglobals.html">Globals</a></li>
 </ul>
 </li>
+</ul>
+<ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="studio/index.html">Studio</a><input aria-label="Toggle navigation of Studio" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="studio/web_viewers.html">Web Viewers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="studio/native_viewers.html">Native Viewers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="studio/architecture.html">Architecture</a></li>
+<li class="toctree-l2"><a class="reference internal" href="studio/python_plugins.html">Python Plugins</a></li>
+<li class="toctree-l2"><a class="reference internal" href="studio/cpp.html">C++</a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="python.html">Python</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="mjx.html">MuJoCo XLA</a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">Toggle navigation of MuJoCo XLA</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="mjx.html">MuJoCo XLA</a><input aria-label="Toggle navigation of MuJoCo XLA" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="mjx_api.html">API</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="mjwarp/index.html">MuJoCo Warp</a><input class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><div class="visually-hidden">Toggle navigation of MuJoCo Warp</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="mjwarp/index.html">MuJoCo Warp</a><input aria-label="Toggle navigation of MuJoCo Warp" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="mjwarp/api.html">API</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="unity.html">Unity Plug-in</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="OpenUSD/index.html">OpenUSD</a><input class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><div class="visually-hidden">Toggle navigation of OpenUSD</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="OpenUSD/index.html">OpenUSD</a><input aria-label="Toggle navigation of OpenUSD" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="OpenUSD/building.html">Building</a></li>
 <li class="toctree-l2"><a class="reference internal" href="OpenUSD/mjcPhysics.html">mjcPhysics</a></li>
 <li class="toctree-l2"><a class="reference internal" href="OpenUSD/mjcf_file_format_plugin.html">File Format Plugin</a></li>
@@ -272,12 +278,16 @@
 <li class="toctree-l2"><a class="reference internal" href="OpenUSD/exporting.html">Exporting</a></li>
 </ul>
 </li>
+</ul>
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="models.html">Model Gallery</a></li>
 <li class="toctree-l1"><a class="reference internal" href="changelog.html">Changelog</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Links</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/google-deepmind/mujoco">GitHub</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://mujoco.org">mujoco.org</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://playground.mujoco.org">MuJoCo Playground</a></li>
 </ul>
 </div>
 </div>
@@ -294,15 +304,8 @@
 <span>Back to top</span>
 </a>
 <div class="content-icon-container">
-<div class="view-this-page">
-<a class="muted-link" href="https://mujoco.readthedocs.io/en/stable/_sources/modeling.rst.txt" title="View this page">
-<svg><use href="#svg-eye"></use></svg>
-<span class="visually-hidden">View this page</span>
-</a>
-</div>
 <div class="theme-toggle-container theme-toggle-content">
-<button class="theme-toggle">
-<div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
 <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
 <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
 <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -310,8 +313,7 @@
 </button>
 </div>
 <label class="toc-overlay-icon toc-content-icon" for="__toc">
-<div class="visually-hidden">Toggle table of contents sidebar</div>
-<i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
 </label>
 </div>
 <article id="furo-main-content" role="main">
@@ -475,7 +477,9 @@ specified by the user, the frame is not rotated.</p>
 <dl class="simple">
 <dt><span class="at">quat</span>: <span class="at-val">real(4), “1 0 0 0”</span></dt><dd><p>If the quaternion is known, this is the preferred was to specify the frame orientation because it does not involve
 conversions. Instead it is normalized to unit length and copied into mjModel during compilation. When a model is
-saved as MJCF, all frame orientations are expressed as quaternions using this attribute.</p>
+saved as MJCF in the canonical notation (<a class="reference internal" href="XMLreference.html#compiler-savecanonical"><span class="std std-ref">savecanonical</span></a>), or with the values which
+compilation made (<a class="reference internal" href="XMLreference.html#compiler-savecompiled"><span class="std std-ref">savecompiled</span></a>), all frame orientations are expressed as quaternions
+using this attribute; otherwise each is saved as it was written.</p>
 </dd>
 <dt><span class="at">axisangle</span>: <span class="at-val">real(4), optional</span></dt><dd><p>These are the quantities <span class="math">\((x, y, z, a)\)</span> mentioned above. The last number is the angle of rotation, in degrees
 or radians as specified by the <span class="at">angle</span> attribute of <a class="reference internal" href="XMLreference.html#compiler"><span class="std std-ref">compiler</span></a>. The first three numbers determine
@@ -559,9 +563,9 @@ value of <span class="math">\(r\)</span>. The <span class="math">\(\text{power}\
 greater. The <span class="math">\(\text{midpoint}\)</span> (specifying the inflection point) must be between 0 and 1, and is expressed in
 units of <span class="math">\(\text{width}\)</span>. Note that when <span class="math">\(\text{power}\)</span> is 1, the function is linear regardless of the
 <span class="math">\(\text{midpoint}\)</span>.</p>
-<a class="only-light reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/impedance.svg"><img alt="Impedance curves with midpoint 0.2, 0.5 and 0.8 by row and power 1, 2 and 6 by column. The negative-residual half is shaded; dotted lines mark midpoint times width." class="only-light align-center" src="https://mujoco.readthedocs.io/en/stable/_images/impedance.svg" style="width: 99%;"/>
+<a class="only-light reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/impedance.svg"><img alt="Impedance curves with midpoint 0.2, 0.5 and 0.8 by row and power 1, 2 and 6 by column. The negative-residual half is shaded; dotted lines mark midpoint times width." class="align-center only-light" src="https://mujoco.readthedocs.io/en/stable/_images/impedance.svg" style="width: 99%;"/>
 </a>
-<a class="only-dark reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/impedance_dark.svg"><img alt="Impedance curves with midpoint 0.2, 0.5 and 0.8 by row and power 1, 2 and 6 by column. The negative-residual half is shaded; dotted lines mark midpoint times width." class="only-dark align-center" src="https://mujoco.readthedocs.io/en/stable/_images/impedance_dark.svg" style="width: 99%;"/>
+<a class="only-dark reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/impedance_dark.svg"><img alt="Impedance curves with midpoint 0.2, 0.5 and 0.8 by row and power 1, 2 and 6 by column. The negative-residual half is shaded; dotted lines mark midpoint times width." class="align-center only-dark" src="https://mujoco.readthedocs.io/en/stable/_images/impedance_dark.svg" style="width: 99%;"/>
 </a>
 <p>These plots show the impedance <span class="math">\(d(r)\)</span> as a function of the constraint violation <span class="math">\(r\)</span>. For equality
 constraints, <span class="math">\(r\)</span> is the constraint violation itself. For limits, normal directions of elliptic cones and all
@@ -572,9 +576,11 @@ directions of pyramidal cones, <span class="math">\(r\)</span> is the distance m
 <div class="tip admonition" id="solimp0">
 <p class="admonition-title">Smoothness and differentiability</p>
 <p>For completely smooth (differentiable) dynamics, limits and contacts should have <span class="math">\(d_0=0\)</span> (<code class="docutils literal notranslate"><span class="pre">solimp[0]=0</span></code>).
-Specifically for contacts, the <a class="reference internal" href="modeling.html#solmixing"><span class="std std-ref">mixing rules</span></a> of geom-associated solver parameters should be kept
-in mind. See also discussion of derivatives in the <a class="reference internal" href="computation/index.html#derivatives"><span class="std std-ref">Computation chapter</span></a> and in the
-<a class="reference internal" href="APIreference/APIfunctions.html#mjd-transitionfd"><span class="std std-ref">mjd_transitionFD</span></a> documentation.</p>
+Specifically for contacts, note that the legacy default <code class="docutils literal notranslate"><span class="pre">option/solmix="average"</span></code> averages <span class="math">\(d_0=0\)</span> with a
+default geom’s <code class="docutils literal notranslate"><span class="pre">0.9</span></code> to <code class="docutils literal notranslate"><span class="pre">0.45</span></code>, introducing a force jump at contact onset; setting
+<a class="reference internal" href="XMLreference.html#option-solmix"><span class="std std-ref">option/solmix</span></a> to <code class="docutils literal notranslate"><span class="pre">"series"</span></code> preserves <span class="math">\(d_0=0\)</span> (even against flat-impedance geoms
+with <code class="docutils literal notranslate"><span class="pre">width="0"</span></code>). See <a class="reference internal" href="modeling.html#solmixing"><span class="std std-ref">mixing rules</span></a>, the discussion of derivatives in the
+<a class="reference internal" href="computation/index.html#derivatives"><span class="std std-ref">Computation chapter</span></a>, and the <a class="reference internal" href="APIreference/APIfunctions.html#mjd-transitionfd"><span class="std std-ref">mjd_transitionFD</span></a> documentation.</p>
 </div>
 </dd>
 </dl>
@@ -689,9 +695,10 @@ chapter. Here we explain how these parameters are set. If the geom pair is expli
 <a class="reference internal" href="XMLreference.html#contact-pair"><span class="std std-ref">pair</span></a>, it has attributes specifying all contact parameters directly. In that case the
 parameters of the individual geoms are ignored. If on the other hand the contact is generated by the dynamic mechanism,
 its parameters need to be inferred from the two geoms in the contact pair. If the two geoms have identical parameters
-there is nothing to do, but what if their parameters are different? In that case we use the geom attributes
-<span class="at">solmix</span> and <span class="at">priority</span> to decide how to combine them. The combination rules for each contact parameter
-are as follows:</p>
+there is nothing to do, but what if their parameters are different? In that case we use the geom attribute
+<span class="at">priority</span>, along with the global <a class="reference internal" href="XMLreference.html#option-fricmix"><span class="std std-ref">option/fricmix</span></a> and <a class="reference internal" href="XMLreference.html#option-solmix"><span class="std std-ref">option/solmix</span></a>
+rules, to decide how to combine them. The
+combination rules for each contact parameter are as follows:</p>
 <dl>
 <dt><strong>condim</strong></dt><dd><p>If one of the two geoms has higher priority, its condim is used. If both geoms have the same priority, the maximum of
 the two condims is used. In this way a frictionless geom and a frictional geom form a frictional contact, unless the
@@ -705,8 +712,9 @@ axes). Each of these 3D vectors of friction coefficients is expanded into a 5D v
 replicating the tangential and rolling components. See the <a class="reference internal" href="computation/index.html#cocontact"><span class="std std-ref">Contact</span></a> section in the Computation
 chapter for an intuitive description of the semantics of tangential, torsional and rolling coefficients.</p>
 <p>The contact friction coefficients are then computed according to the following rule: if one of the two geoms has
-higher priority, its friction coefficients are used. Otherwise the <strong>element-wise maximum</strong> of each friction
-coefficient over the two geoms is used.</p>
+higher priority, its friction coefficients are used. Otherwise, the friction coefficients of the two geoms are
+combined element-wise according to <a class="reference internal" href="XMLreference.html#option-fricmix"><span class="std std-ref">option/fricmix</span></a>: maximum (<span class="at-val">max</span>, the default),
+geometric mean (<span class="at-val">geometric</span>), or minimum (<span class="at-val">min</span>).</p>
 <p>The reason for having 5 coefficients per contact and only 3 per geom is as follows. For a contact pair, we want to
 allow the most flexible model our solver can handle. As mentioned earlier, anisotropic friction can be exploited to
 model effects such as skating. This however requires knowing how the two axes of the contact tangent plane are
@@ -722,13 +730,75 @@ margin and gap are distance properties and a one-sided specification makes littl
 See <a class="reference internal" href="computation/index.html#comargingap"><span class="std std-ref">margin and gap</span></a>.</p>
 </dd>
 </dl>
-<dl class="simple" id="solmixing">
-<dt><strong>solref</strong>, <strong>solimp</strong></dt><dd><p>If one of the two geoms has higher <a class="reference internal" href="XMLreference.html#body-geom-priority"><span class="std std-ref">priority</span></a>, its solref and solimp parameters are used. If
-both geoms have the same priority, the weighted average is used. The weights are proportional to the solmix
-attributes, i.e., weight1 = solmix1 / (solmix1 + solmix2) and similarly for weight2. There is one important exception
-to this weighted averaging rule. If solref for either geom is non-positive, i.e., it relies on the direct format,
-then the element-wise minimum is used regardless of solmix. This is because averaging solref parameters in different
-formats would be meaningless.</p>
+<dl id="solmixing">
+<dt><strong>solref</strong>, <strong>solimp</strong></dt><dd><p>If one of the two geoms has higher <a class="reference internal" href="XMLreference.html#body-geom-priority"><span class="std std-ref">priority</span></a>, its <span class="at">solref</span> and <span class="at">solimp</span> parameters
+are used. If both geoms have the same priority, the parameters are combined according to the global
+<a class="reference internal" href="XMLreference.html#option-solmix"><span class="std std-ref">option/solmix</span></a> rule (<a class="reference internal" href="APIreference/APItypes.html#mjtsolmix"><span class="std std-ref">mjtSolMix</span></a>). Both modes are symmetric and idempotent (two identical
+geoms reproduce their own parameters).</p>
+<ul>
+<li><p><span class="at-val">average</span> <em>(default, legacy)</em>:
+For <span class="at">solref</span>, uses the element-wise arithmetic average when both geoms use the standard format
+(<code class="docutils literal notranslate"><span class="pre">solref[0]</span> <span class="pre">&gt;</span> <span class="pre">0</span></code>); if either uses the direct format (non-positive), uses the element-wise minimum (for two direct
+values this selects the larger stiffness and larger damping; for mixed formats it selects the direct value). For
+<span class="at">solimp</span>, uses the element-wise arithmetic average of all five components.</p></li>
+<li><p><span class="at-val">series</span> <em>(viscoelastic compliance in series; softer surface dominates)</em>:
+Models two compliant surfaces in series under a complex modulus <span class="math">\(E^* = E(1 + 2 i \zeta)\)</span> (normalized so
+identical surfaces preserve their parameters). First, <span class="at">solref</span> is converted to acceleration-space stiffness and
+damping <span class="math">\((k, b)\)</span> (prior to the <span class="math">\(d_\mathrm{w}\)</span> scaling applied in <a class="reference internal" href="modeling.html#equation-eq-solref-standard">(2)</a> and
+<a class="reference internal" href="modeling.html#equation-eq-solref-direct">(3)</a>), unifying the standard and direct formats:</p>
+<div class="math-wrapper docutils container">
+<div class="math">
+\[\begin{aligned}
+k_i &amp;= \begin{cases} (\tau_i \zeta_i)^{-2} &amp; \text{standard } (\tau_i, \zeta_i) &gt; 0 \\ -\text{solref}_i[0] &amp; \text{direct } \le 0 \end{cases} \\
+b_i &amp;= \begin{cases} 2 / \tau_i &amp; \text{standard } (\tau_i, \zeta_i) &gt; 0 \\ -\text{solref}_i[1] &amp; \text{direct } \le 0 \end{cases}
+\end{aligned}
+
+\]</div>
+</div>
+<p>The combined parameters are then:</p>
+<div class="math-wrapper docutils container">
+<div class="math">
+\[k = \frac{2 k_1 k_2}{k_1 + k_2},
+\qquad
+\zeta = \frac{k_2 \zeta_1 + k_1 \zeta_2}{k_1 + k_2},
+\qquad
+b = 2 \sqrt{k}\,\zeta
+
+\]</div>
+</div>
+<p>where <span class="math">\(\zeta_i = b_i / (2\sqrt{k_i})\)</span>. The combined <span class="math">\((k, b)\)</span> is converted back to standard format
+<span class="math">\((\tau, \zeta) = (2/b,\; b / (2\sqrt{k}))\)</span> when both inputs are in standard format (preserving
+<a class="reference internal" href="XMLreference.html#option-flag-refsafe"><span class="std std-ref">refsafe</span></a>), and written in direct format <span class="math">\((-k, -b)\)</span> when either input is direct
+or when <span class="math">\(k = 0\)</span> or <span class="math">\(b = 0\)</span>. When both surfaces are critically damped (<span class="math">\(\zeta_1 = \zeta_2 = 1\)</span>),
+this preserves <span class="math">\(\zeta = 1\)</span> and reduces to the RMS time constant <span class="math">\(\tau = \sqrt{(\tau_1^2 + \tau_2^2)/2}\)</span>.
+Weighting <span class="math">\(\zeta\)</span> by each surface’s share of elastic strain energy (<span class="math">\(k_2 / (k_1 + k_2)\)</span> for surface 1)
+means a bouncy object rebounds off a rigid damped floor (which barely deforms) while coming to rest on a soft
+damped cushion (which absorbs the deformation). Pure-damper edge case: if one surface has <span class="math">\(k_i = 0\)</span>, the
+contact has <span class="math">\(k = 0\)</span> and takes that surface’s damping; if both have <span class="math">\(k = 0\)</span>, <span class="math">\(b\)</span> uses the harmonic
+mean.</p>
+<p>For <span class="at">solimp</span>, in MuJoCo’s primal formulation (<a class="reference internal" href="computation/index.html#equation-eq-impedance-r">(12)</a>) the regularizer
+<span class="math">\(R = \frac{1 - d}{d}\hat{A}\)</span> is the inverse deformation inertia. Averaging two series compliances
+<span class="math">\(R = \frac{1}{2}(R_1 + R_2)\)</span> simplifies identically to the <strong>harmonic mean of impedance</strong> for <span class="math">\(d_0\)</span> and
+<span class="math">\(d_\mathrm{w}\)</span>:</p>
+<div class="math-wrapper docutils container">
+<div class="math">
+\[d = \frac{2 d_1 d_2}{d_1 + d_2} \quad (d = 0 \text{ if either } d_i = 0)
+
+\]</div>
+</div>
+<p>(Impedance is clamped to <code class="docutils literal notranslate"><span class="pre">[mjMINIMP,</span> <span class="pre">mjMAXIMP]</span></code> after mixing.) The sigmoid shape parameters (<span class="math">\(\text{width}\)</span>,
+<span class="math">\(\text{midpoint}\)</span>, <span class="math">\(\text{power}\)</span>) use the arithmetic average so that a flat rigid geom
+(<span class="math">\(\text{width} = 0\)</span>) does not collapse a soft or differentiable ramp and <span class="math">\(\text{midpoint}\)</span> remains
+symmetric around <code class="docutils literal notranslate"><span class="pre">0.5</span></code>.</p>
+</li>
+</ul>
+<p><strong>Contact differentiability</strong>:
+Under <span class="at-val">series</span>, smooth contact onset is preserved: if either geom has <span class="math">\(d_0 = 0\)</span> (with positive
+<span class="math">\(\text{width}\)</span>), the combined contact has <span class="math">\(d_0 = 0\)</span> and positive <span class="math">\(\text{width}\)</span> even against
+default (<code class="docutils literal notranslate"><span class="pre">d_0</span> <span class="pre">=</span> <span class="pre">0.9</span></code>) or flat-impedance (<code class="docutils literal notranslate"><span class="pre">width</span> <span class="pre">=</span> <span class="pre">0</span></code>) geoms. Under the legacy <span class="at-val">average</span> mode, <code class="docutils literal notranslate"><span class="pre">0</span></code> and
+<code class="docutils literal notranslate"><span class="pre">0.9</span></code> average to <code class="docutils literal notranslate"><span class="pre">0.45</span></code>, introducing a force discontinuity at contact onset. See
+<a class="reference internal" href="modeling.html#solimp0"><span class="std std-ref">Smoothness and differentiability</span></a> and the <a class="reference internal" href="computation/index.html#derivatives"><span class="std std-ref">Derivatives</span></a> section of the
+Computation chapter.</p>
 </dd>
 </dl>
 </section>
@@ -800,15 +870,15 @@ tolerance. If that is not sufficient, enable the Noslip solver.</p></li>
 <li><p>The Newton algorithm is the best choice for most models. It has quadratic convergence near the global minimum and
 gets there in surprisingly few iterations – usually around 5, and rarely more than 20. It should be used with
 aggressive tolerance values, say 1e-10, because it is capable of achieving high accuracy without added delay (due to
-quadratic convergence at the end). The only situation where we have seen it slow down are large models with elliptic
-cones and many slipping contacts. In that regime the Hessian factorization needs a lot of updates. It may also slow
-down in some large models with unfortunate ordering of model elements that results in high fill-in (computing the
-optimal elimination order is NP-hard, so we are relying on a heuristic). Note that the number of non-zeros in the
-factorized Hessian can be monitored in the profiler.</p></li>
-<li><p>The CG algorithm works well in the situation described above where Newton slows down. In general CG shows linear
-convergence with a good rate, but it cannot compete with Newton in terms of number of iterations, especially when
-high accuracy is desired. However its iterations are much faster, and are not affected by fill-in or increased
-complexity due to elliptic cones. If Newton proves to be too slow, try CG next.</p></li>
+quadratic convergence at the end). Sparse Newton folds elliptic friction cones into the Hessian, batches Cholesky
+updates, and automatically reorders <span class="el">flex</span> DOFs, so slowdowns mainly occur in very large scenes where sparse
+Cholesky fill-in still dominates (for instance, un-reordered rigid hub bodies; see
+<a class="reference internal" href="modeling.html#cbodyordering"><span class="std std-ref">Body ordering and fill-in</span></a> below) or under heavy active-set churn across many slipping
+contacts. Note that the number of non-zeros in the factorized Hessian can be monitored in the profiler.</p></li>
+<li><p>The CG algorithm can be faster in those very large or high-fill-in regimes. In general CG shows linear convergence
+with a good rate, though it requires many more iterations than Newton, especially when high accuracy is desired.
+However each iteration is cheap and unaffected by Cholesky fill-in or elliptic-cone Hessian updates, making CG a
+useful alternative when Hessian factorization dominates step time.</p></li>
 <li><p>The PGS solver is best when the number of degrees of freedom is larger than the number of constraints. PGS solves a
 constrained optimization problem and has sub-linear convergence in our experience, however it usually makes rapid
 progress on the first few iterations. So it is a good choice when inaccurate solutions can be tolerated. For systems
@@ -829,6 +899,29 @@ PGS solver, the PGS setup cost will be paid whenever NoSlip is enabled, even if 
 setup operation for the main PGS and NoSlip PGS is the same, thus the setup cost is paid only once when both are
 enabled.</p></li>
 </ul>
+<section id="body-ordering-and-fill-in">
+<span id="cbodyordering"></span><h4>Body ordering and fill-in<a class="headerlink" href="modeling.html#body-ordering-and-fill-in" title="Link to this heading">#</a></h4>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p>Declare moving bodies with many contacts <em>before</em> the objects they interact with in <span class="el">worldbody</span>, so they receive
+lower DOF indices and avoid dense Cholesky fill-in.</p>
+</div>
+<p>In sparse mode, the Newton solver factorizes the Hessian <span class="math">\(H = \widehat{M} + J^T D J\)</span> using reverse-order Cholesky,
+eliminating degrees of freedom from last to first (<span class="math">\(\nv - 1\)</span> down to <span class="math">\(0\)</span>, i.e., from leaves to root). For
+the tree-structured matrix <span class="math">\(\widehat{M}\)</span> alone, this elimination order is <a class="reference external" href="https://link.springer.com/book/10.1007/978-1-4899-7560-7">optimal and produces zero fill-in</a>. Contacts, tendons, and equality constraints add off-tree
+couplings in <span class="math">\(J^T D J\)</span>: when DOF <span class="math">\(r\)</span> is eliminated, it creates fill-in between <strong>all lower-indexed DOFs</strong>
+(<span class="math">\(c &lt; r\)</span>) currently coupled to <span class="math">\(r\)</span>, forming a dense clique among them.</p>
+<p>Consequently, the declaration order of bodies in <span class="el">worldbody</span> can strongly affect solver speed without changing the
+physics. A moving “hub” body that simultaneously contacts many other bodies – such as an actuated tray, sieve,
+container, or platform – should be declared <em>before</em> the objects resting on or inside it. If a moving tray is declared
+first (low DOFs) and <span class="math">\(N\)</span> free bodies are declared after it (high DOFs), the free bodies are eliminated first and
+only fill into the tray’s DOFs, giving an arrowhead sparsity pattern with zero fill-in and <span class="math">\(O(N)\)</span> factorization
+cost. If the tray is declared <em>last</em>, it is eliminated first and couples all <span class="math">\(N\)</span> bodies into a single dense block
+with <span class="math">\(O(N^3)\)</span> cost. Static geoms attached directly to <span class="el">worldbody</span> or to welded bodies have no DOFs and are
+unaffected by ordering. When a model contains <span class="el">flex</span> elements, sparse <code class="docutils literal notranslate"><span class="pre">Newton</span></code> automatically computes a
+minimum-degree DOF permutation whenever it lowers factorization cost enough to amortize the reordering overhead, so
+manual XML ordering of flex bodies or vertices is unnecessary.</p>
+</section>
 </section>
 <section id="actuators">
 <span id="cactuators"></span><h3>Actuators<a class="headerlink" href="modeling.html#actuators" title="Link to this heading">#</a></h3>
@@ -843,7 +936,7 @@ actuators for the same kinematic tree. For example consider a robot with firmwar
 e.g., torque-control and position-control. In this case, one can define both types of actuators in the same MJCF
 model, assigning one type of actuator to group 0 and the other to group 1.</p>
 <div class="video_wrapper align-right" style="padding-bottom: 20.000000%; padding-top: 30px; position: relative; text-align: right; width: 40%">
-<iframe allowfullscreen="true" src="https://www.youtube.com/embed/H9qG9Zf2W44" style="border: 0; height: 100%; left: 0; position: absolute; top: 0; width: 100%">
+<iframe allowfullscreen="true" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/H9qG9Zf2W44" style="border: 0; height: 100%; left: 0; position: absolute; top: 0; width: 100%">
 </iframe></div><p>The <a class="reference internal" href="XMLreference.html#option-actuatorgroupdisable"><span class="std std-ref">actuatorgroupdisable</span></a> MJCF attribute selects which groups are disabled by
 default, and <a class="reference internal" href="APIreference/APItypes.html#mjoption"><span class="std std-ref">mjOption.disableactuator</span></a> can be set at runtime to switch the active set. Note that the
 total number of actuators <code class="docutils literal notranslate"><span class="pre">mjModel.nu</span></code> remains unchanged, as do the actuator indices, so it is up to the user to know
@@ -859,30 +952,34 @@ and associated screen-capture on the right.</p>
 actuator model with transmission, activation dynamics and force generation components that can be specified
 independently. The full functionality can be accessed via the XML element <a class="reference internal" href="XMLreference.html#actuator-general"><span class="std std-ref">general</span></a> which allows
 the user to create a variety of custom actuators. In addition, MJCF provides shortcuts for configuring common actuators.
-This is done via the XML elements <a class="reference internal" href="XMLreference.html#actuator-motor"><span class="std std-ref">motor</span></a>, <a class="reference internal" href="XMLreference.html#actuator-position"><span class="std std-ref">position</span></a>, <a class="reference internal" href="XMLreference.html#actuator-velocity"><span class="std std-ref">velocity</span></a>, <a class="reference internal" href="XMLreference.html#actuator-intvelocity"><span class="std std-ref">intvelocity</span></a>, <a class="reference internal" href="XMLreference.html#actuator-damper"><span class="std std-ref">damper</span></a>,
-<a class="reference internal" href="XMLreference.html#actuator-cylinder"><span class="std std-ref">cylinder</span></a>, <a class="reference internal" href="XMLreference.html#actuator-muscle"><span class="std std-ref">muscle</span></a>, <a class="reference internal" href="XMLreference.html#actuator-adhesion"><span class="std std-ref">adhesion</span></a>, and
-<a class="reference internal" href="XMLreference.html#actuator-dcmotor"><span class="std std-ref">dcmotor</span></a>. These are
-<em>not</em> separate model elements. Internally MuJoCo supports only one actuator type -which is why when an MJCF model is
-saved all actuators are written as <span class="el">general</span>. Shortcuts create general actuators implicitly, set their attributes to
-suitable values, and expose a subset of attributes with possibly different names. For example, <span class="el">position</span> creates a
+This is done via the XML elements <a class="reference internal" href="XMLreference.html#actuator-motor"><span class="std std-ref">motor</span></a>, <a class="reference internal" href="XMLreference.html#actuator-position"><span class="std std-ref">position</span></a>, <a class="reference internal" href="XMLreference.html#actuator-velocity"><span class="std std-ref">velocity</span></a>, <a class="reference internal" href="XMLreference.html#actuator-intvelocity"><span class="std std-ref">intvelocity</span></a>, <a class="reference internal" href="XMLreference.html#actuator-orientation"><span class="std std-ref">orientation</span></a>,
+<a class="reference internal" href="XMLreference.html#actuator-pid"><span class="std std-ref">pid</span></a>, <a class="reference internal" href="XMLreference.html#actuator-damper"><span class="std std-ref">damper</span></a>, <a class="reference internal" href="XMLreference.html#actuator-cylinder"><span class="std std-ref">cylinder</span></a>,
+<a class="reference internal" href="XMLreference.html#actuator-muscle"><span class="std std-ref">muscle</span></a>, <a class="reference internal" href="XMLreference.html#actuator-adhesion"><span class="std std-ref">adhesion</span></a>, and <a class="reference internal" href="XMLreference.html#actuator-dcmotor"><span class="std std-ref">dcmotor</span></a>. These are
+<em>not</em> separate model elements. Internally MuJoCo supports only one actuator type. Shortcuts create general actuators
+implicitly, set their attributes to suitable values, and expose a subset of attributes with possibly different names.
+When a model is saved in the notation it was written in, an actuator is written with its shortcut if reading the
+shortcut back gives the same actuator, and as <span class="el">general</span> otherwise; in the canonical notation every actuator is
+<span class="el">general</span>. For example, <span class="el">position</span> creates a
 position servo with attribute <span class="at">kp</span> which is the servo gain. However <span class="el">general</span> does not have an attribute
 <span class="at">kp</span>. Instead the parser adjusts the gain and bias parameters of the general actuator in a coordinated way so as to
 mimic a position servo. The same effect could have been achieved by using <span class="el">general</span> directly, and setting its
 attributes to certain values as described below.</p>
 <p>Actuator shortcuts also interact with defaults. Recall that the <a class="reference internal" href="modeling.html#cdefault"><span class="std std-ref">default setting</span></a> mechanism involves
 classes, each of which has a complete collection of dummy elements (one of each element type) used to initialize the
-attributes of the actual model elements. In particular, each defaults class has only one general actuator element.
-What happens if we specify <span class="el">position</span> and later <span class="el">velocity</span> in the same defaults class? The XML elements are
-processed in order, and the attributes of the single general actuator are set every time an actuator-related element
-is encountered. Thus <span class="el">velocity</span> has precedence. If however we specify <span class="el">general</span> in the defaults class, it will
-only set the attributes that are given explicitly, and leave the rest unchanged. A similar complication arises when
-creating actual model elements. Suppose the active defaults class specified <span class="el">position</span>, and now we create an
-actuator using <span class="el">general</span> and omit some of its attributes. The missing attributes will be set to whatever values
-are used to model a position servo, even though this actuator may not be intended as a position servo.</p>
-<p>In light of these potential complications, we recommend a simple approach: use the same actuator shortcut in both the
-defaults class and in the creation of actual model elements. If a given model requires different actuators, either
-create multiple defaults classes, or avoid using defaults for actuators and instead specify all their attributes
-explicitly.</p>
+attributes of the actual model elements. In particular, each defaults class has a single actuator default, written with
+<span class="el">general</span> or with one of the shortcuts. An actuator inherits all of its class’s actuator defaults, including
+mechanical attributes like <span class="at">ctrlrange</span> and <span class="at">gear</span>. Shortcut parameters (<span class="at">kp</span>, <span class="at">kv</span>, <span class="at">area</span>, …) are
+inherited from a default written with the same shortcut, or from a <span class="el">general</span> default with the shortcut’s gain type,
+whose raw gain and bias parameters are read as the shortcut’s; they are not inherited from a default written with
+another shortcut. In that case the nearest ancestor class whose default the shortcut can inherit from is used, and if
+there is none, the shortcut’s own documented defaults apply. So a <span class="el">motor</span> in a class whose default is
+<span class="el">position</span> is a plain motor with the class’s <span class="at">ctrlrange</span>, not a position servo; a <span class="el">position</span> in a class
+whose default is <span class="el">general</span> with <span class="at">gainprm</span> “400” has <span class="at">kp</span> 400; and a <span class="el">position</span> in a child class whose
+default is <span class="el">velocity</span> has the <span class="at">kp</span> of the parent class’s <span class="el">position</span> default. <span class="el">general</span> itself inherits
+the raw gain, bias and dynamics parameters of any default, so a <span class="el">general</span> which omits these attributes in a class
+with a <span class="el">position</span> default is a position servo. If several actuator elements are given in one class they are
+processed in order: each shortcut resets the gain, bias and dynamics parameters and the activation layout, while
+<span class="el">general</span> sets only the attributes given explicitly.</p>
 </section>
 <section id="force-limits">
 <span id="cforcerange"></span><h4>Force limits<a class="headerlink" href="modeling.html#force-limits" title="Link to this heading">#</a></h4>
@@ -895,16 +992,17 @@ clamping the control input is equivalent to clamping the force output.</p>
 <a class="reference internal" href="XMLreference.html#actuator-position"><span class="std std-ref">position actuators</span></a>, to keep the forces within bounds. Note that position actuators
 usually also require control range clamping to avoid hitting joint limits.</p>
 </dd>
-<dt>Force clamping at joint input with <a class="reference internal" href="XMLreference.html#body-joint-actuatorfrcrange"><span class="std std-ref">joint/actuatorfrcrange</span></a>:</dt><dd><p>This joint attribute clamps input forces from all actuators acting on the joint, after passing through the
-<a class="reference internal" href="computation/index.html#getransmission"><span class="std std-ref">transmission</span></a>. Clamping actuator forces at the joint is equivalent to clamping them at the
-actuator if the transmission is trivial (there is a one-to-one relationship between the actuator and the joint).
-However, in situations where multiple actuators act on one joint or one actuator acts on multiple joints—yet the
-actual torque is applied by a single physical actuator at the joint—it is desirable to clamp the forces at the joint
-itself. Below are three examples where it is desirable to clamp actuator forces at the joint, rather than the
-actuator:</p>
+<dt>Force clamping at joint input with <a class="reference internal" href="XMLreference.html#body-joint-actuatorfrcrange"><span class="std std-ref">joint/actuatorfrcrange</span></a>:</dt><dd><p>This joint attribute clamps the total force from all actuators acting on the joint, after passing through the
+<a class="reference internal" href="computation/index.html#getransmission"><span class="std std-ref">transmission</span></a>. It dates from when every actuator had a single input, so that modeling one
+physical actuator with several commands (e.g., a position servo plus a velocity servo, or a motor plus velocity
+feedback) required stacking actuators on the joint and clamping their sum. Prefer a single multi-input actuator
+instead: a <a class="reference internal" href="XMLreference.html#actuator-pid"><span class="std std-ref">pid</span></a> or <a class="reference internal" href="XMLreference.html#actuator-dcmotor"><span class="std std-ref">dcmotor</span></a> with the required subset of <code class="docutils literal notranslate"><span class="pre">pos</span></code>, <code class="docutils literal notranslate"><span class="pre">vel</span></code>
+and <code class="docutils literal notranslate"><span class="pre">ff</span></code> <a class="reference internal" href="XMLreference.html#actuator-pid-input"><span class="std std-ref">inputs</span></a>, its output bounded by <a class="reference internal" href="XMLreference.html#actuator-general-forcerange"><span class="std std-ref">forcerange</span></a>.
+This keeps the limit on the actuator that produces the force, and the <a class="reference internal" href="XMLreference.html#sensor-actuatorfrc"><span class="std std-ref">actuatorfrc</span></a> sensor
+reports the force actually applied.</p>
+<p>Joint clamping remains useful when the transmission combines actuator forces across joints, yet each joint is
+driven by a single torque-limited motor:</p>
 <ul class="simple">
-<li><p>In <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/test/engine/testdata/actuation/joint_force_clamp.xml">this example model</a> ,
-two actuators, a <a class="reference internal" href="XMLreference.html#actuator-motor"><span class="std std-ref">motor</span></a> and a <a class="reference internal" href="XMLreference.html#actuator-damper"><span class="std std-ref">damper</span></a>, act on a single joint.</p></li>
 <li><p>In <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/model/car/car.xml">this example model</a> (similar to a “Dubin’s
 Car”), two actuators act on two wheels via a <a class="reference internal" href="XMLreference.html#tendon-fixed"><span class="std std-ref">fixed tendon</span></a> transmission in order to apply
 symmetric (roll forward/back) and antisymmetric (turn right/left) torques.</p></li>
@@ -917,10 +1015,12 @@ clamped at the joints.</p></li>
 <a class="reference internal" href="XMLreference.html#sensor-jointactuatorfrc"><span class="std std-ref">jointactuatorfrc</span></a> sensor to report the total actuator force acting on a joint.
 The standard <a class="reference internal" href="XMLreference.html#sensor-actuatorfrc"><span class="std std-ref">actuatorfrc</span></a> sensor will continue to report the pre-clamped actuator force.</p>
 </dd>
-<dt>Force clamping at tendon input with <a class="reference internal" href="XMLreference.html#tendon-spatial-actuatorfrcrange"><span class="std std-ref">tendon/actuatorfrcrange</span></a>:</dt><dd><p>This tendon attribute clamps input forces from all actuators acting on the tendon.</p>
+<dt>Force clamping at tendon input with <a class="reference internal" href="XMLreference.html#tendon-spatial-actuatorfrcrange"><span class="std std-ref">tendon/actuatorfrcrange</span></a>:</dt><dd><p>This tendon attribute clamps input forces from all actuators acting on the tendon. The same considerations as for
+joints apply: prefer a single multi-input actuator over clamping the sum of several.</p>
 </dd>
 </dl>
-<p>The clamping options above are non-exclusive and can be combined as required.</p>
+<p>The clamping options above are non-exclusive and can be combined as required. A saturated <span class="at">forcerange</span> or tendon
+<span class="at">actuatorfrcrange</span> contributes no implicit damping, since the clamped force does not depend on velocity.</p>
 </section>
 <section id="length-range">
 <span id="clengthrange"></span><h4>Length range<a class="headerlink" href="modeling.html#length-range" title="Link to this heading">#</a></h4>
@@ -936,10 +1036,12 @@ limits of the joint or tendon to which the actuator is attached; (3) compute it 
 rest of this section. There are many options here, controlled with the XML element
 <a class="reference internal" href="XMLreference.html#compiler-lengthrange"><span class="std std-ref">lengthrange</span></a>.</p>
 <p>Automatic computation of actuator length ranges is done at compile time, and the results are stored in
-mjModel.actuator_lengthrange of the compiled model. If the model is then saved (either as XML or MJB), the computation
-does not need to be repeated at the next load. This is important because the computation can slow down the model
-compiler with large musculo-skeletal models. Indeed we have made the compiler multi-threaded just to speed up this
-operation (different actuators are processed in parallel in different threads).</p>
+mjModel.actuator_lengthrange of the compiled model. If the model is then saved as MJB, or as XML with the values which
+compilation made (<a class="reference internal" href="XMLreference.html#compiler-savecompiled"><span class="std std-ref">savecompiled</span></a>), the computation does not need to be repeated at the next
+load; saved as it is written, the model keeps the settings which compute the ranges, and computes them again. This is
+important because the computation can slow down the model compiler with large musculo-skeletal models. Indeed we have
+made the compiler multi-threaded just to speed up this operation (different actuators are processed in parallel in
+different threads).</p>
 <p>Automatic computation relies on modified physics simulation. For each actuator we apply force (negative when computing
 the minimum, positive when computing the maximum) through the actuator’s transmission, advance the simulation in a
 damped regime avoiding instabilities, give it enough time to settle and record the result. This is related to gradient
@@ -1073,9 +1175,9 @@ V &amp;= \texttt{actuator\_velocity} / L_0 \\
 <p>The advantage of the scaled quantities is that all muscles behave similarly in that representation. The behavior is
 captured by the Force-Length-Velocity (<span class="math">\(\text{\small FLV}\)</span>) function measured in many experimental papers. We
 approximate this function as follows:</p>
-<a class="only-light reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/musclemodel.png"><img alt="_images/musclemodel.png" class="only-light align-center" src="https://mujoco.readthedocs.io/en/stable/_images/musclemodel.png" style="width: 650px;"/>
+<a class="only-light reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/musclemodel.png"><img alt="_images/musclemodel.png" class="align-center only-light" src="https://mujoco.readthedocs.io/en/stable/_images/musclemodel.png" style="width: 650px;"/>
 </a>
-<a class="only-dark reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/musclemodel_dark.png"><img alt="_images/musclemodel_dark.png" class="only-dark align-center" src="https://mujoco.readthedocs.io/en/stable/_images/musclemodel_dark.png" style="width: 650px;"/>
+<a class="only-dark reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/musclemodel_dark.png"><img alt="_images/musclemodel_dark.png" class="align-center only-dark" src="https://mujoco.readthedocs.io/en/stable/_images/musclemodel_dark.png" style="width: 650px;"/>
 </a>
 <p>The function is in the form:</p>
 <div class="math-wrapper docutils container">
@@ -1120,9 +1222,9 @@ generate the above figure and shows how we compute the <span class="math">\(\tex
 <p>Before embarking on a mission to design more accurate <span class="math">\(\text{\small FLV}\)</span> functions, consider the fact that the
 operating range of the muscle has a bigger effect than the shape of the <span class="math">\(\text{\small FLV}\)</span> function, and in many
 cases this parameter is unknown. Below is a graphical illustration:</p>
-<a class="only-light reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/musclerange.png"><img alt="_images/musclerange.png" class="only-light align-center" src="https://mujoco.readthedocs.io/en/stable/_images/musclerange.png" style="width: 500px;"/>
+<a class="only-light reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/musclerange.png"><img alt="_images/musclerange.png" class="align-center only-light" src="https://mujoco.readthedocs.io/en/stable/_images/musclerange.png" style="width: 500px;"/>
 </a>
-<a class="only-dark reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/musclerange_dark.png"><img alt="_images/musclerange_dark.png" class="only-dark align-center" src="https://mujoco.readthedocs.io/en/stable/_images/musclerange_dark.png" style="width: 500px;"/>
+<a class="only-dark reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/musclerange_dark.png"><img alt="_images/musclerange_dark.png" class="align-center only-dark" src="https://mujoco.readthedocs.io/en/stable/_images/musclerange_dark.png" style="width: 500px;"/>
 </a>
 <p>This figure format is common in the biomechanics literature, showing the operating range of each muscle superimposed on
 the normalized <span class="math">\(\text{FL}\)</span> curve (ignore the vertical displacement). Our default range is shown in black. The blue
@@ -1212,18 +1314,213 @@ instability. In practice tendons are quite stiff, and their effect can be captur
 <span class="math">\(\text{FL}\)</span> curve corresponding to the inelastic case (<a class="reference external" href="https://pubmed.ncbi.nlm.nih.gov/2676342/">Zajac (1989)</a>). This can be done in MuJoCo by shortening the muscle operating range.</p>
 <p>Pennation angle (i.e., the angle between the muscle and the line of force) is not modeled in MuJoCo and is assumed to
 be 0. This effect can be approximated by scaling down the muscle force and also adjusting the operating range.</p>
-<p>Tendon wrapping is also more limited in MuJoCo. We allow spheres and infinite cylinders as wrapping objects, and require
-two wrapping objects to be separated by a fixed site in the tendon path. This is to avoid the need for iterative
-computations of tendon paths. We also allow “side sites” to be placed inside the sphere or cylinder,
-which causes an inverse wrap: the tendon path is constrained to pass through the object instead of going around it. This
-can replace torus wrapping objects used in OpenSim to keep the tendon path within a given area. Overall, tendon wrapping
-is the most challenging part of converting an OpenSim model to a MuJoCo model, and requires some manual work. On the
-bright side, there is a small number of high-quality OpenSim models in use, so once they are converted we are done.</p>
-<p>Below we illustrate the four types of tendon wrapping available. Note that the curved sections of the
-wrapping tendons are rendered as straight, but the geometry pipeline works with the actual curves and computes their
-lengths and moments analytically:</p>
-<p><a class="reference internal" href="https://mujoco.readthedocs.io/en/stable/_images/tendonwraps.png"><img alt="image3" src="https://mujoco.readthedocs.io/en/stable/_images/tendonwraps.png" style="width: 500px;"/></a></p>
+<p>Tendon wrapping is also more limited in MuJoCo, see <a class="reference internal" href="modeling.html#cwrap"><span class="std std-ref">Tendon wrapping</span></a>. We allow spheres and infinite
+cylinders as wrapping objects; spheres must be separated by sites in the tendon path, while parallel cylinders with side
+sites can form <a class="reference internal" href="modeling.html#cwrapchain"><span class="std std-ref">wrapping chains</span></a> with lift-off. Side sites placed inside the sphere or cylinder can
+replace torus wrapping objects used in OpenSim to keep the tendon path within a given area. Overall, tendon wrapping is
+the most challenging part of converting an OpenSim model to a MuJoCo model, and requires some manual work. On the bright
+side, there is a small number of high-quality OpenSim models in use, so once they are converted we are done.</p>
 </section>
+</section>
+</section>
+<section id="tendon-wrapping">
+<span id="cwrap"></span><h3>Tendon wrapping<a class="headerlink" href="modeling.html#tendon-wrapping" title="Link to this heading">#</a></h3>
+<p>A <a class="reference internal" href="XMLreference.html#tendon-spatial"><span class="std std-ref">spatial tendon</span></a> is a minimum-length path which passes through a sequence of
+<a class="reference internal" href="XMLreference.html#spatial-site"><span class="std std-ref">sites</span></a> and wraps around <a class="reference internal" href="XMLreference.html#spatial-geom"><span class="std std-ref">geoms</span></a> placed between them. A geom in the path is an
+obstacle: if the straight segment between the sites before and after it does not intersect the geom, the tendon goes
+straight; otherwise it follows the surface of the geom along the shortest path. We allow spheres and infinite cylinders
+as wrapping objects. A sphere must have a site before and after it in the tendon path. Cylinders can also follow each
+other with no sites between them, forming a <a class="reference internal" href="modeling.html#cwrapchain"><span class="std std-ref">wrapping chain</span></a>. In both cases the geometry pipeline
+computes the curved paths, lengths and moments analytically, with no iterative computations.</p>
+<p>A <a class="reference internal" href="XMLreference.html#spatial-geom-sidesite"><span class="std std-ref">side site</span></a> selects the side of the geom on which the tendon passes, which prevents the
+path from snapping from one side to the other as the configuration changes. We also allow side sites to be placed inside
+the sphere or cylinder, which causes an inside wrap: the tendon path is constrained to pass through the object instead
+of going around it.</p>
+<a class="reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/tendonwraps.png"><img alt="_images/tendonwraps.png" class="align-right" src="https://mujoco.readthedocs.io/en/stable/_images/tendonwraps.png" style="width: 450px;"/>
+</a>
+<p>On the right we illustrate the four types of tendon wrapping which this gives, around and through a sphere (left) and a
+cylinder (right).</p>
+<div class="custom-clear docutils container">
+<div style="clear: both;"></div></div>
+<section id="wrapping-chains">
+<span id="cwrapchain"></span><h4>Wrapping chains<a class="headerlink" href="modeling.html#wrapping-chains" title="Link to this heading">#</a></h4>
+<p>A <em>wrapping chain</em> is a run of consecutive cylinder <a class="reference internal" href="XMLreference.html#spatial-geom"><span class="std std-ref">geoms</span></a> in the path of a spatial tendon, with no
+sites between them. The cylinders must have parallel axes and each needs a <a class="reference internal" href="XMLreference.html#spatial-geom-sidesite"><span class="std std-ref">side site</span></a>
+outside it in <code class="docutils literal notranslate"><span class="pre">qpos0</span></code>; the bodies between them can only be connected by slide joints and by hinge joints parallel to
+the axes, and cannot be mocap bodies, so that the cylinders stay in one plane. Each geom can appear only once in a
+wrapping chain. The compiler checks these requirements. A wrapping chain models a tendon running over several idlers,
+each of which the tendon touches or lifts off as the configuration changes.</p>
+<div class="highlight-xml notranslate"><div class="highlight"><pre><span></span><span class="nt">&lt;geom</span><span class="w"> </span><span class="na">name=</span><span class="s">"idler1"</span><span class="w"> </span><span class="na">type=</span><span class="s">"cylinder"</span><span class="w"> </span><span class="na">size=</span><span class="s">".15 .03"</span><span class="w"> </span><span class="na">pos=</span><span class="s">"1 0 0"</span><span class="nt">/&gt;</span>
+<span class="nt">&lt;site</span><span class="w"> </span><span class="na">name=</span><span class="s">"side1"</span><span class="w"> </span><span class="na">pos=</span><span class="s">"1 .25 0"</span><span class="nt">/&gt;</span>
+<span class="nt">&lt;site</span><span class="w"> </span><span class="na">name=</span><span class="s">"origin"</span><span class="w"> </span><span class="na">pos=</span><span class="s">".2 .05 0"</span><span class="nt">/&gt;</span>
+<span class="nt">&lt;body</span><span class="w"> </span><span class="na">name=</span><span class="s">"forearm"</span><span class="w"> </span><span class="na">pos=</span><span class="s">"1 0 0"</span><span class="nt">&gt;</span>
+<span class="w">  </span><span class="nt">&lt;joint</span><span class="w"> </span><span class="na">name=</span><span class="s">"elbow"</span><span class="w"> </span><span class="na">axis=</span><span class="s">"0 0 1"</span><span class="nt">/&gt;</span>
+<span class="w">  </span><span class="nt">&lt;geom</span><span class="w"> </span><span class="na">name=</span><span class="s">"idler2"</span><span class="w"> </span><span class="na">type=</span><span class="s">"cylinder"</span><span class="w"> </span><span class="na">size=</span><span class="s">".15 .03"</span><span class="w"> </span><span class="na">pos=</span><span class="s">".45 0 0"</span><span class="nt">/&gt;</span>
+<span class="w">  </span><span class="nt">&lt;site</span><span class="w"> </span><span class="na">name=</span><span class="s">"side2"</span><span class="w"> </span><span class="na">pos=</span><span class="s">".45 .25 0"</span><span class="nt">/&gt;</span>
+<span class="w">  </span><span class="nt">&lt;site</span><span class="w"> </span><span class="na">name=</span><span class="s">"insertion"</span><span class="w"> </span><span class="na">pos=</span><span class="s">".9 -.1 0"</span><span class="nt">/&gt;</span>
+<span class="nt">&lt;/body&gt;</span>
+
+<span class="nt">&lt;tendon&gt;</span>
+<span class="w">  </span><span class="nt">&lt;spatial&gt;</span>
+<span class="w">    </span><span class="nt">&lt;site</span><span class="w"> </span><span class="na">site=</span><span class="s">"origin"</span><span class="nt">/&gt;</span>
+<span class="w">    </span><span class="nt">&lt;geom</span><span class="w"> </span><span class="na">geom=</span><span class="s">"idler1"</span><span class="w"> </span><span class="na">sidesite=</span><span class="s">"side1"</span><span class="nt">/&gt;</span>
+<span class="w">    </span><span class="nt">&lt;geom</span><span class="w"> </span><span class="na">geom=</span><span class="s">"idler2"</span><span class="w"> </span><span class="na">sidesite=</span><span class="s">"side2"</span><span class="nt">/&gt;</span>
+<span class="w">    </span><span class="nt">&lt;site</span><span class="w"> </span><span class="na">site=</span><span class="s">"insertion"</span><span class="nt">/&gt;</span>
+<span class="w">  </span><span class="nt">&lt;/spatial&gt;</span>
+<span class="nt">&lt;/tendon&gt;</span>
+</pre></div>
+</div>
+<p>The tendon runs from the site before the idlers, the <em>origin</em>, to the site after them, the <em>insertion</em>. Each side site
+selects the side of its idler that the tendon passes, and the tendon is the shortest path from the origin to the
+insertion that passes every idler on that side. Precisely, it is the shortest path that is homotopic to the polyline
+through the side sites (each projected onto its cylinder), in the plane of the idlers with the cylinders removed. The
+figure below shows the flexor of the
+<a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/model/tendon/idler_elbow.xml">idler elbow</a> example at three
+angles of the elbow (a-c), and the role of the side sites (d).</p>
+<a class="only-light reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/tendon_wrap_chain_light.svg" id="cwrapchainfigure"><img alt="_images/tendon_wrap_chain_light.svg" class="align-center only-light" id="cwrapchainfigure" src="https://mujoco.readthedocs.io/en/stable/_images/tendon_wrap_chain_light.svg" style="width: 100%;"/>
+</a>
+<a class="only-dark reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/tendon_wrap_chain_dark.svg"><img alt="_images/tendon_wrap_chain_dark.svg" class="align-center only-dark" src="https://mujoco.readthedocs.io/en/stable/_images/tendon_wrap_chain_dark.svg" style="width: 100%;"/>
+</a>
+<p>Where the path touches an idler, the tendon is wrapped on it (a). Where the straight segment between the nearest touched
+elements on either side of an idler clears it on the side of its side site, the idler is lifted off (b), and when the
+tendon touches no idler it is straight from the origin to the insertion (c). An idler lifts off, and touches down again,
+where that straight segment is tangent to it, so the length of the tendon and its moment arm are continuous through
+lift-off and touchdown. In (d) the flexor and the extensor of the example pass the same idlers on opposite sides, each
+on the side of its own side sites. As for single geoms, the path is computed in closed form. See the
+<a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/model/tendon/idler_elbow.xml">idler elbow</a> and
+<a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/test/engine/testdata/core_smooth/tendon_wrap_chain.xml">wrapping chain</a>
+examples.</p>
+<p>The following limitations apply:</p>
+<ul class="simple">
+<li><p>Only cylinders can form a wrapping chain, and a side site inside a cylinder (an inside wrap) is not allowed in it. The
+compiler checks the side sites in <code class="docutils literal notranslate"><span class="pre">qpos0</span></code> only; a side site that later moves into its cylinder is not an error, and
+the tendon passes the side of the cylinder that the side site is on. A <a class="reference internal" href="modeling.html#cspool"><span class="std std-ref">spool</span></a> can only be the first geom
+of a wrapping chain.</p></li>
+<li><p>An idler that contains the origin or the insertion, or that lies inside another idler, is skipped. When this starts,
+for example when the insertion moves into an idler, the length of the tendon jumps.</p></li>
+<li><p>The origin and the insertion need not lie in the plane of the idlers: an offset along the axes unrolls the whole
+wrapping chain into a helix of constant pitch, as for a single cylinder.</p></li>
+<li><p>The tendon passes the idlers in the order in which they are listed. Place the idlers in that order along the path,
+and keep the polyline through the side sites clear of the other idlers; otherwise the tendon can wind around an idler
+once more or less than intended.</p></li>
+<li><p>A side site also determines how the tendon passes the neighbors of its idler. If the projection of a side site onto
+its idler moves relative to a neighboring idler and crosses the ray from that idler’s center opposite the projection
+of the idler’s own side site, the tendon jumps to the other side of the neighbor, with a jump in length. In the
+example this happens beyond 100°, and the range of the elbow, ±80°, keeps a margin from it.</p></li>
+<li><p>Cylinders that overlap while the tendon passes them on opposite sides pinch the tendon at a single point. While
+pinched, the moment arm differs from the derivative of the length by an amount proportional to the overlap, and
+<a class="reference internal" href="APIreference/APIfunctions.html#mj-rnepostconstraint"><span class="std std-ref">mj_rnePostConstraint</span></a> (<code class="docutils literal notranslate"><span class="pre">cfrc_ext</span></code>, <code class="docutils literal notranslate"><span class="pre">cfrc_int</span></code>, and force/torque sensors) omits the zero-length bridge
+segment between pinched cylinders on different bodies. Keep idlers that the tendon passes on opposite sides from
+overlapping, for example with joint limits.</p></li>
+<li><p>Like other geoms in a tendon path, a wrapping chain cannot be combined with tendon
+<a class="reference internal" href="XMLreference.html#tendon-spatial-armature"><span class="std std-ref">armature</span></a>.</p></li>
+</ul>
+</section>
+<section id="spools">
+<span id="cspool"></span><h4>Spools<a class="headerlink" href="modeling.html#spools" title="Link to this heading">#</a></h4>
+<p>The wraps described above follow the shortest path around the geom, which covers less than one turn. The drum of a winch
+or of a capstan drive holds many turns, and how many depends on the history of the motion. Such a drum is modeled as a
+<em>spool</em>: a cylinder <a class="reference internal" href="XMLreference.html#spatial-geom"><span class="std std-ref">geom</span></a> on a body with a hinge joint, which is in the tendon path with the
+<a class="reference internal" href="XMLreference.html#spatial-geom-turns"><span class="std std-ref">turns</span></a> attribute. The tendon is anchored to the cylinder, and the angle of the hinge
+determines how many turns are wound on it.</p>
+<div class="highlight-xml notranslate"><div class="highlight"><pre><span></span><span class="nt">&lt;body</span><span class="w"> </span><span class="na">name=</span><span class="s">"drum"</span><span class="nt">&gt;</span>
+<span class="w">  </span><span class="nt">&lt;joint</span><span class="w"> </span><span class="na">name=</span><span class="s">"drum"</span><span class="w"> </span><span class="na">axis=</span><span class="s">"0 1 0"</span><span class="nt">/&gt;</span>
+<span class="w">  </span><span class="nt">&lt;geom</span><span class="w"> </span><span class="na">name=</span><span class="s">"drum"</span><span class="w"> </span><span class="na">type=</span><span class="s">"cylinder"</span><span class="w"> </span><span class="na">size=</span><span class="s">".04 .03"</span><span class="w"> </span><span class="na">zaxis=</span><span class="s">"0 1 0"</span><span class="nt">/&gt;</span>
+<span class="w">  </span><span class="nt">&lt;site</span><span class="w"> </span><span class="na">name=</span><span class="s">"anchor"</span><span class="w"> </span><span class="na">pos=</span><span class="s">"0 0 .04"</span><span class="nt">/&gt;</span>
+<span class="nt">&lt;/body&gt;</span>
+
+<span class="nt">&lt;tendon&gt;</span>
+<span class="w">  </span><span class="nt">&lt;spatial&gt;</span>
+<span class="w">    </span><span class="nt">&lt;site</span><span class="w"> </span><span class="na">site=</span><span class="s">"anchor"</span><span class="nt">/&gt;</span>
+<span class="w">    </span><span class="nt">&lt;geom</span><span class="w"> </span><span class="na">geom=</span><span class="s">"drum"</span><span class="w"> </span><span class="na">turns=</span><span class="s">"5"</span><span class="nt">/&gt;</span>
+<span class="w">    </span><span class="nt">&lt;site</span><span class="w"> </span><span class="na">site=</span><span class="s">"fairlead"</span><span class="nt">/&gt;</span>
+<span class="w">    </span><span class="nt">&lt;site</span><span class="w"> </span><span class="na">site=</span><span class="s">"hook"</span><span class="nt">/&gt;</span>
+<span class="w">  </span><span class="nt">&lt;/spatial&gt;</span>
+<span class="nt">&lt;/tendon&gt;</span>
+</pre></div>
+</div>
+<p>The tendon is anchored to the drum at the site before the geom, the <em>anchor</em>, which is in the body of the drum. From
+there it follows the surface around the cylinder and leaves it toward the element after the geom, which is either a
+site, the <em>fairlead</em>, or the first idler of a <a class="reference internal" href="modeling.html#cwrapchain"><span class="std std-ref">wrapping chain</span></a>. The fairlead is any site that the hinge
+does not move, on a fixed or a moving body, and the tendon leaves the drum along the tangent to it. The point that the
+turns are counted around, the <em>reference</em>, is the fairlead, or the center of the first idler listed. The figure below
+shows one drum seen along its hinge axis, with the fairlead fixed, at three angles of the hinge (a-c), and a fairlead
+displaced along the axis (d).</p>
+<a class="only-light reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/tendon_spool_light.svg" id="cspoolfigure"><img alt="_images/tendon_spool_light.svg" class="align-center only-light" id="cspoolfigure" src="https://mujoco.readthedocs.io/en/stable/_images/tendon_spool_light.svg" style="width: 100%;"/>
+</a>
+<a class="only-dark reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/tendon_spool_dark.svg"><img alt="_images/tendon_spool_dark.svg" class="align-center only-dark" src="https://mujoco.readthedocs.io/en/stable/_images/tendon_spool_dark.svg" style="width: 100%;"/>
+</a>
+<p>A spool requires a hinge joint: the last joint of the drum’s body must be a hinge, parallel to the axis of the cylinder.
+The number of turns is not a state variable. The <span class="at">turns</span> attribute gives it for the reference configuration of the
+model, <code class="docutils literal notranslate"><span class="pre">qpos0</span></code>, and in any other configuration it follows from how far the hinge has rotated from its reference angle.
+In <code class="docutils literal notranslate"><span class="pre">qpos0</span></code> the tendon takes the path with the number of turns nearest to <span class="at">turns</span> that the anchor and the
+reference allow. <a class="reference internal" href="APIreference/APIfunctions.html#mj-setconst"><span class="std std-ref">mj_setConst</span></a> computes this path again, with the number of turns nearest to the previous one, so
+after the anchor, the reference or the drum are moved in <a class="reference internal" href="APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a>, calling it keeps the number of turns, provided
+the edit moves the anchor relative to the reference by less than half a turn around the axis; a larger move in one step
+shifts the count by one turn. The turns are stored in the sense of the hinge, so reversing the axis of the cylinder
+keeps them, while reversing the axis of the hinge reverses their sense, as recompiling with the same <span class="at">turns</span> would.</p>
+<p>While the tendon is wound (a), its length changes by the radius of the cylinder times the angle of the hinge, as it
+would with a <a class="reference internal" href="XMLreference.html#tendon-fixed"><span class="std std-ref">fixed tendon</span></a> on the hinge. In (a) the hinge axis points toward the viewer and the
+turns are positive: positive rotation of the hinge winds the tendon on. Tendon tension pulls the drum at the point
+where the tendon leaves it, so the hinge receives the tension times the radius <span class="math">\(r\)</span> as a torque, and the bearing
+of the drum carries the pull. Unlike with a fixed tendon, the tendon can run out. When all of it is paid out, it goes
+straight from the anchor to the fairlead (b), and if the drum keeps turning it winds up the other way (c). The length
+of the tendon and its moment arm are continuous through this transition.</p>
+<p>When the drum is followed by idlers, the idlers end at the next site, the <em>end site</em>, and the drum is the first cylinder
+of the wrapping chain:</p>
+<div class="highlight-xml notranslate"><div class="highlight"><pre><span></span><span class="nt">&lt;spatial&gt;</span>
+<span class="w">  </span><span class="nt">&lt;site</span><span class="w"> </span><span class="na">site=</span><span class="s">"anchor"</span><span class="nt">/&gt;</span>
+<span class="w">  </span><span class="nt">&lt;geom</span><span class="w"> </span><span class="na">geom=</span><span class="s">"drum"</span><span class="w"> </span><span class="na">turns=</span><span class="s">"5"</span><span class="nt">/&gt;</span>
+<span class="w">  </span><span class="nt">&lt;geom</span><span class="w"> </span><span class="na">geom=</span><span class="s">"idler"</span><span class="w"> </span><span class="na">sidesite=</span><span class="s">"side"</span><span class="nt">/&gt;</span>
+<span class="w">  </span><span class="nt">&lt;site</span><span class="w"> </span><span class="na">site=</span><span class="s">"hook"</span><span class="nt">/&gt;</span>
+<span class="nt">&lt;/spatial&gt;</span>
+</pre></div>
+</div>
+<p>While the tendon is wound, it leaves the drum along the common tangent to the first idler it touches, or to the end
+site if it touches none, and the idlers take the path that a wrapping chain would take from there. The turns are
+counted around the center of the first idler listed, touched or not (a in the figure below). An idler lifts off and
+touches down again with continuous length and moment arm (b). When all of the tendon is paid out, the wrapping chain
+starts at the anchor instead, as at the origin of an ordinary one (c), and the length and moment arm are continuous
+through this transition. The side of each idler is decided along the polyline through the side sites from the center
+of the drum, also when the tendon is paid out. The rules of wrapping chains apply to the drum: its axis is parallel to
+the axes of the idlers, and the joints between the drum and the idlers are hinges parallel to the axes or slides. The
+idlers and the end site must be in bodies that the hinge does not move. See the
+<a class="reference external" href="https://github.com/google-deepmind/mujoco/tree/main/model/tendon">winch</a> and
+<a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/test/engine/testdata/core_smooth/tendon_wrap_spool.xml">spool</a>
+examples.</p>
+<a class="only-light reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/tendon_spool_idler_light.svg" id="cspoolidlerfigure"><img alt="_images/tendon_spool_idler_light.svg" class="align-center only-light" id="cspoolidlerfigure" src="https://mujoco.readthedocs.io/en/stable/_images/tendon_spool_idler_light.svg" style="width: 100%;"/>
+</a>
+<a class="only-dark reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/tendon_spool_idler_dark.svg"><img alt="_images/tendon_spool_idler_dark.svg" class="align-center only-dark" src="https://mujoco.readthedocs.io/en/stable/_images/tendon_spool_idler_dark.svg" style="width: 100%;"/>
+</a>
+<p>The following limitations apply:</p>
+<ul class="simple">
+<li><p>The hinge angle is the only memory of the number of turns. The angle around the cylinder axis between the reference
+and its position in <code class="docutils literal notranslate"><span class="pre">qpos0</span></code>, measured in the frame of the hinge’s parent (so any parallel joints upstream of the
+hinge count against it), must stay below half a turn: the reference must not cross the ray opposite to its position
+in <code class="docutils literal notranslate"><span class="pre">qpos0</span></code>, dashed in (b) of the <a class="reference internal" href="modeling.html#cspoolfigure"><span class="std std-ref">first figure</span></a>. If it goes further around the drum, the tendon
+length jumps by one turn. With idlers, the point where the tendon leaves the drum must also stay within half a turn of
+the reference, around the drum axis. For the same reason the hinge angle must not be wrapped: adding <span class="math">\(2\pi\)</span> to
+it adds one turn.</p></li>
+<li><p>The anchor cannot lie on the axis of the cylinder. An anchor inside the cylinder is treated as on its surface: it
+is projected radially onto the surface while the tendon is wound, and the tendon runs from the anchor to that
+projection; when the tendon is paid out, it runs straight from the anchor, so the length jumps at payout.</p></li>
+<li><p>The fairlead must stay outside the infinite cylinder of the drum: if it is closer to the cylinder axis than the
+radius (even beyond the axial ends of the geom), in <code class="docutils literal notranslate"><span class="pre">qpos0</span></code> or later, the wrap is skipped and the tendon runs
+straight from the anchor to the fairlead. With idlers, the drum wrap is skipped the same way once every idler is
+lifted off and the end site is inside the infinite cylinder of the drum.</p></li>
+<li><p>With idlers, an idler that contains the anchor of a paid out tendon is skipped, as for the origin of a wrapping
+chain, so the length jumps when the anchor sweeps into an idler. It also jumps at payout if an anchor outside the
+drum is shadowed by an idler as seen from the center of the drum, that is, if the segment from the center to the
+anchor crosses an idler.</p></li>
+<li><p>If the fairlead is in the plane of the anchor, perpendicular to the axis of the cylinder, all turns lie on one circle.
+If it is displaced along the axis (d), the turns form a helix between the anchor and the point where the tendon leaves
+the cylinder, as with other <a class="reference internal" href="XMLreference.html#spatial-geom"><span class="std std-ref">cylinder wraps</span></a>. The helix is the shortest path, so the axial offset
+is spread evenly over the turns: their pitch changes as the tendon is paid out, and they can run past the end of the
+geom, since the cylinder has no ends for the purpose of wrapping. There is no level winding as on a real drum.</p></li>
+<li><p>All turns are on the surface of the cylinder: the tendon has no thickness and the turns do not stack.</p></li>
+<li><p>Like other geoms in a tendon path, a spool cannot be combined with tendon
+<a class="reference internal" href="XMLreference.html#tendon-spatial-armature"><span class="std std-ref">armature</span></a>.</p></li>
+</ul>
 </section>
 </section>
 <section id="sensors">
@@ -1362,6 +1659,9 @@ and <a class="reference internal" href="APIreference/APIfunctions.html#mj-initse
 multiple of <code class="docutils literal notranslate"><span class="pre">dt</span></code>, since that is when samples could have been computed. If <code class="docutils literal notranslate"><span class="pre">phase</span> <span class="pre">=</span> <span class="pre">0</span></code> (the default), it is
 interpreted as <code class="docutils literal notranslate"><span class="pre">-period</span></code>, meaning the first sample will be computed at <code class="docutils literal notranslate"><span class="pre">t</span> <span class="pre">=</span> <span class="pre">0</span></code>.</p></li>
 </ul>
+<p>History buffers require a positive <a class="reference internal" href="XMLreference.html#option-timestep"><span class="std std-ref">timestep</span></a>; models which violate this are rejected by the
+compiler. If the timestep is subsequently set to a non-positive value, <a class="reference internal" href="APIreference/APIfunctions.html#mj-resetdata"><span class="std std-ref">mj_resetData</span></a> issues a warning and the
+behavior of history buffers is undefined.</p>
 <p><strong>Causality and interpolation</strong></p>
 <p>The most common positive delay value is <code class="docutils literal notranslate"><span class="pre">delay</span> <span class="pre">=</span> <span class="pre">timestep</span> <span class="pre">*</span> <span class="pre">nsample</span></code>, which implements a simple
 history buffer, with no causality issues.</p>
@@ -1371,13 +1671,13 @@ history buffer, with no causality issues.</p>
 extrapolation: using a value from before it was actually recorded. This scenario will not lead to a runtime error,
 so it is up to the user to avoid it.</p>
 </div>
-<p>Setting <code class="docutils literal notranslate"><span class="pre">delay</span> <span class="pre">&lt;</span> <span class="pre">timestep</span> <span class="pre">*</span> <span class="pre">nsample</span></code> is not problematic and can be useful for system identification and stochastic
-delays. In these use cases, one should choose a maximum possible <code class="docutils literal notranslate"><span class="pre">delay_max</span></code> and set <code class="docutils literal notranslate"><span class="pre">nsample</span> <span class="pre">=</span> <span class="pre">ceil(delay_max</span> <span class="pre">/</span>
-<span class="pre">timestep)</span></code>. Then at run-time or sysID-time, the <a class="reference internal" href="APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a> fields <code class="docutils literal notranslate"><span class="pre">actuator_delay</span></code> or <code class="docutils literal notranslate"><span class="pre">sensor_delay</span></code> can be
-safely modified, so long as <code class="docutils literal notranslate"><span class="pre">delay_max</span></code> is not exceeded.</p>
-<a class="only-light reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/delay_buffer_light.svg"><img alt="_images/delay_buffer_light.svg" class="only-light align-right" src="https://mujoco.readthedocs.io/en/stable/_images/delay_buffer_light.svg" style="width: 50%;"/>
+<p>Setting <code class="docutils literal notranslate"><span class="pre">delay</span> <span class="pre">&lt;</span> <span class="pre">timestep</span> <span class="pre">*</span> <span class="pre">nsample</span></code> is not problematic and can be useful for <a class="reference internal" href="python.html#pysysid"><span class="std std-ref">system identification</span></a>
+and stochastic delays. In these use cases, one should choose a maximum possible <code class="docutils literal notranslate"><span class="pre">delay_max</span></code> and set
+<code class="docutils literal notranslate"><span class="pre">nsample</span> <span class="pre">=</span> <span class="pre">ceil(delay_max</span> <span class="pre">/</span> <span class="pre">timestep)</span></code>. Then at run-time or sysID-time, the <a class="reference internal" href="APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a> fields <code class="docutils literal notranslate"><span class="pre">actuator_delay</span></code>
+or <code class="docutils literal notranslate"><span class="pre">sensor_delay</span></code> can be safely modified, so long as <code class="docutils literal notranslate"><span class="pre">delay_max</span></code> is not exceeded.</p>
+<a class="only-light reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/delay_buffer_light.svg"><img alt="_images/delay_buffer_light.svg" class="align-right only-light" src="https://mujoco.readthedocs.io/en/stable/_images/delay_buffer_light.svg" style="width: 50%;"/>
 </a>
-<a class="only-dark reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/delay_buffer_dark.svg"><img alt="_images/delay_buffer_dark.svg" class="only-dark align-right" src="https://mujoco.readthedocs.io/en/stable/_images/delay_buffer_dark.svg" style="width: 50%;"/>
+<a class="only-dark reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/delay_buffer_dark.svg"><img alt="_images/delay_buffer_dark.svg" class="align-right only-dark" src="https://mujoco.readthedocs.io/en/stable/_images/delay_buffer_dark.svg" style="width: 50%;"/>
 </a>
 <p>These two use cases are the reason for including the <span class="at">interp</span> attribute (<a class="reference internal" href="XMLreference.html#actuator-general-interp"><span class="std std-ref">actuators</span></a>,
 <a class="reference internal" href="modeling.html#sensor-interp"><span class="std std-ref">sensors</span></a>). While real-world exogenous delays are generally a zero-order-hold phenomenon, this
@@ -1414,84 +1714,15 @@ specified. In this case, the rendering frustum can be visualized.</p>
 </dd>
 </dl>
 </section>
-<section id="composite-objects">
-<span id="ccomposite"></span><h3>Composite objects<a class="headerlink" href="modeling.html#composite-objects" title="Link to this heading">#</a></h3>
-<p>Composite objects are collections of existing elements originally designed to simulate particle systems, ropes, cloth,
-and soft bodies. Over time, most of these types have been replaced by <a class="reference internal" href="XMLreference.html#replicate"><span class="std std-ref">replicate</span></a> (for repeated objects)
-and <a class="reference internal" href="XMLreference.html#body-flexcomp"><span class="std std-ref">flexcomp</span></a> (for soft objects). Therefore, the only supported composite type is now <code class="docutils literal notranslate"><span class="pre">cable</span></code>,
-which produces an inextensible chain of bodies connected with ball joints.</p>
-<p>Composite objects are made up of regular MuJoCo bodies, which we call “element bodies” in this context. The collection
-of element bodies is generated by the model compiler automatically. The user configures the automatic generator on a
-high level, using the XML element <a class="reference internal" href="XMLreference.html#body-composite"><span class="std std-ref">composite</span></a> and its attributes and sub-elements, as
-described in the XML reference chapter. If the compiled model is then saved, <span class="el">composite</span> is no longer present and is
-replaced with the collection of regular model elements that were automatically generated. So think of it as a macro that
-gets expanded by the model compiler. The element bodies are created as children of the body within which <span class="el">composite</span>
-appears; thus a composite object appears in the same place in the XML where a regular child body may have been defined.
-Each automatically-generated element body has a single geom attached to it. We have designed the composite object
-generator to have intuitive high-level controls as much as possible, but at the same time it exposes a large number of
-options that interact with each other and can profoundly affect the resulting physics. So at some point users should
-read the <a class="reference internal" href="XMLreference.html#body-composite"><span class="std std-ref">reference documentation</span></a> carefully.</p>
-<p>In addition to setting up the physics, the composite object generator creates suitable rendering. Objects can be
-rendered as <a class="reference internal" href="XMLreference.html#asset-skin"><span class="std std-ref">skins</span></a>. The skin is generated automatically, and can be textured as well as subdivided
-using bi-cubic interpolation. The actual physics and in particular the collision detection are based on the element
-bodies and their geoms, while the skin is purely a visualization object. Yet in some situations we prefer to look at the
-skin representation, as in <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/model/plugin/elasticity/belt.xml">this model</a>, whose skin is a continuous
-flexible surface and not a collection of discontinuous thin boxes. However when fine-tuning the model and trying to
-understand the physics behind it, it is useful to be able to render the geoms. To switch the rendering style, disable
-the rendering of skins and enable group 3 for geoms and tendons.</p>
-<p><strong>Cable</strong>.</p>
-<p>As a quick start, MuJoCo comes with an example of composite cables. In all examples we have a static scene which is
-included in the model, followed by a single composite object. The XML snippets below are just the definition of the
-composite object; see the XML model files in the distribution for the complete examples.</p>
-<p><a class="reference internal" href="https://mujoco.readthedocs.io/en/stable/_images/coil.png"><img alt="coil" src="https://mujoco.readthedocs.io/en/stable/_images/coil.png" style="width: 300px;"/></a></p>
-<div class="highlight-xml notranslate"><div class="highlight"><pre><span></span><span class="nt">&lt;extension&gt;</span>
-<span class="w">   </span><span class="nt">&lt;plugin</span><span class="w"> </span><span class="na">plugin=</span><span class="s">"mujoco.elasticity.cable"</span><span class="nt">/&gt;</span>
-<span class="nt">&lt;/extension&gt;</span>
-
-<span class="nt">&lt;worldbody&gt;</span>
-<span class="w">   </span><span class="nt">&lt;composite</span><span class="w"> </span><span class="na">prefix=</span><span class="s">"actuated"</span><span class="w"> </span><span class="na">type=</span><span class="s">"cable"</span><span class="w"> </span><span class="na">curve=</span><span class="s">"cos(s) sin(s) s"</span><span class="w"> </span><span class="na">count=</span><span class="s">"41 1 1"</span>
-<span class="w">              </span><span class="na">size=</span><span class="s">"0.25 .1 4"</span><span class="w"> </span><span class="na">offset=</span><span class="s">"0.25 0 .05"</span><span class="w"> </span><span class="na">initial=</span><span class="s">"none"</span><span class="nt">&gt;</span>
-<span class="w">      </span><span class="nt">&lt;plugin</span><span class="w"> </span><span class="na">plugin=</span><span class="s">"mujoco.elasticity.cable"</span><span class="nt">&gt;</span>
-<span class="w">         </span><span class="cm">&lt;!--Units are in Pa (SI)--&gt;</span>
-<span class="w">         </span><span class="nt">&lt;config</span><span class="w"> </span><span class="na">key=</span><span class="s">"twist"</span><span class="w"> </span><span class="na">value=</span><span class="s">"5e8"</span><span class="nt">/&gt;</span>
-<span class="w">         </span><span class="nt">&lt;config</span><span class="w"> </span><span class="na">key=</span><span class="s">"bend"</span><span class="w"> </span><span class="na">value=</span><span class="s">"15e8"</span><span class="nt">/&gt;</span>
-<span class="w">         </span><span class="nt">&lt;config</span><span class="w"> </span><span class="na">key=</span><span class="s">"vmax"</span><span class="w"> </span><span class="na">value=</span><span class="s">"0"</span><span class="nt">/&gt;</span>
-<span class="w">      </span><span class="nt">&lt;/plugin&gt;</span>
-<span class="w">      </span><span class="nt">&lt;joint</span><span class="w"> </span><span class="na">kind=</span><span class="s">"main"</span><span class="w"> </span><span class="na">damping=</span><span class="s">"0.15"</span><span class="w"> </span><span class="na">armature=</span><span class="s">"0.01"</span><span class="nt">/&gt;</span>
-<span class="w">      </span><span class="nt">&lt;geom</span><span class="w"> </span><span class="na">type=</span><span class="s">"capsule"</span><span class="w"> </span><span class="na">size=</span><span class="s">".005"</span><span class="w"> </span><span class="na">rgba=</span><span class="s">".8 .2 .1 1"</span><span class="nt">/&gt;</span>
-<span class="w">   </span><span class="nt">&lt;/composite&gt;</span>
-<span class="nt">&lt;/worldbody&gt;</span>
-</pre></div>
-</div>
-<p>The cable simulates an inextensible elastic 1D object having twist and bending stiffness. It is discretized using a
-sequence of capsules or boxes. Its stiffness and inertia properties are computed directly from the given parameters and
-the shape of the cross section, which allows for anisotropic behaviors, which can be found in e.g. belts or computer
-cables. It is a single kinematic tree, so it is exactly inextensible without the use of additional constraints, enabling
-the use of large time steps. The elastic model is geometrically exact and based on computing the Bishop or twist-free
-frame of the centerline, i.e., the line passing through the center of the cross section. The orientations of the geoms
-are expressed with respect to this frame and then decomposed into twist and bending components, hence different
-stiffnesses can be set independently. Moreover, it is possible to specify if the stress-free configuration is flat or
-curve, such as in the case of coil springs. The cable requires using a first-party <a class="reference internal" href="programming/extension.html#explugin"><span class="std std-ref">engine plugin</span></a>, which
-may be integrated directly into the engine in the future.</p>
-<p><strong>Deprecated types</strong>.</p>
-<p>All composite types other than <code class="docutils literal notranslate"><span class="pre">cable</span></code> have been deprecated or removed. Use <a class="reference internal" href="XMLreference.html#replicate"><span class="std std-ref">replicate</span></a> for repeated
-objects (e.g., particle systems) and <a class="reference internal" href="modeling.html#cdeformable"><span class="std std-ref">flex</span></a> deformable objects for soft bodies (ropes, cloth,
-volumetric solids).</p>
-</section>
 <section id="deformable-objects">
 <span id="cdeformable"></span><h3>Deformable objects<a class="headerlink" href="modeling.html#deformable-objects" title="Link to this heading">#</a></h3>
-<p>The <a class="reference internal" href="modeling.html#ccomposite"><span class="std std-ref">composite objects</span></a> described earlier were intended to emulate soft bodies in what is effectively
-a rigid-body simulator. This was possible because MuJoCo constraints are soft, but nevertheless it was limited in
-functionality and modeling power. In MuJoCo 3.0 we have introduced true deformable objects involving new model elements.
+<p>In MuJoCo 3.0 we have introduced true deformable objects involving new model elements.
 The <a class="reference internal" href="XMLreference.html#deformable-skin"><span class="std std-ref">skin</span></a> described earlier was actually one such element, but it is merely used for
 visualization. We now have a related element <a class="reference internal" href="XMLreference.html#deformable-flex"><span class="std std-ref">flex</span></a> which generates contact forces, constraint
 forces and passive forces as needed to model a wide range of deformable entities. Both skins and flexes are now defined
 within a new grouping element in the XML called <a class="reference internal" href="XMLreference.html#deformable"><span class="std std-ref">deformable</span></a>. A flex is a low-level element that
 specifies everything needed at runtime, but is difficult to design at modeling time. To aid with modeling, we have
-further introduced the element <a class="reference internal" href="XMLreference.html#body-flexcomp"><span class="std std-ref">flexcomp</span></a> which automates the creation of the low-level flex,
-similar to how <a class="reference internal" href="XMLreference.html#body-composite"><span class="std std-ref">composite</span></a> automates the creation of (collections of) MuJoCo objects needed to
-emulate a soft body. Flexes may eventually supersede composites, but for now both are useful for somewhat different
-purposes.</p>
+further introduced the element <a class="reference internal" href="XMLreference.html#body-flexcomp"><span class="std std-ref">flexcomp</span></a> which automates the creation of the low-level flex.</p>
 <p>A flex is a collection of MuJoCo bodies that are connected with massless stretchable elements. These elements can be
 capsules (1D flex), triangles (2D flex), or tetrahedra (3D flex). In all cases we allow a radius, which makes the
 elements smooth and also volumetric in 1D and 2D. The primitive elements are illustrated below:</p>
@@ -1517,6 +1748,25 @@ where each element is in a constant stress state, which is equivalent to piecewi
 improved realism and accuracy. The edge-based model could be seen as a “lumped” stiffness model, where the correct
 coupling of deformation modes (e.g. shear and volumetric) is averaged in a single quantity. The continuum model enables
 instead to specify shear and volumetric stiffnesses separately using the <a class="reference external" href="https://en.wikipedia.org/wiki/Poisson%27s_ratio">Poisson’s ratio</a> of the material. For more details, see the <a class="reference external" href="https://en.wikipedia.org/wiki/Hyperelastic_material#Saint_Venant%E2%80%93Kirchhoff_model">Saint Venant-Kirchhoff</a> hyperelastic model.</p>
+<p id="crod"><strong>Rods</strong>.</p>
+<p>For 1D flexes, <a class="reference internal" href="XMLreference.html#flex-elasticity"><span class="std std-ref">elasticity</span></a> implements the <a class="reference external" href="https://www.cs.columbia.edu/cg/pdfs/143-rods.pdf">discrete elastic rod</a> (DER) model of bending and torsion. For open chains with at least
+two elements (both <strong>circle</strong> and <strong>box</strong> <a class="reference internal" href="XMLreference.html#flex-elasticity-section"><span class="std std-ref">sections</span></a>), <a class="reference internal" href="XMLreference.html#body-flexcomp"><span class="std std-ref">flexcomp</span></a>
+creates per-edge twist bodies and hinge joints (<code class="docutils literal notranslate"><span class="pre">&lt;name&gt;_twist_0</span></code>, …, <code class="docutils literal notranslate"><span class="pre">&lt;name&gt;_twist</span></code>, omitting <code class="docutils literal notranslate"><span class="pre">&lt;name&gt;_twist_0</span></code>
+when the first edge is clamped to a body via <code class="docutils literal notranslate"><span class="pre">&lt;pin</span> <span class="pre">id="0</span> <span class="pre">1"/&gt;</span></code>, and <code class="docutils literal notranslate"><span class="pre">&lt;name&gt;_twist</span></code> when the last two points of a rod
+with at least three elements are pinned). Each edge carries a material frame rotated by an angle <span class="math">\(\theta_e\)</span> about
+its tangent relative to a per-edge reference frame <code class="docutils literal notranslate"><span class="pre">(t_old,</span> <span class="pre">u_old)</span></code> that is parallel-transported in time and stored
+in <code class="docutils literal notranslate"><span class="pre">mjData.plastic</span></code> (<code class="docutils literal notranslate"><span class="pre">mjSTATE_PLASTIC</span></code>), together with the reference twist of each interior vertex, unwrapped
+across steps. A clamped end fixes that end’s material frame to the pinning body, which receives the reaction torque of
+the rod, while an unclamped <code class="docutils literal notranslate"><span class="pre">&lt;name&gt;_twist</span></code> controls or actuates the terminal material angle. Time-parallel transport
+keeps both torsion and curved reference bending continuous and drift-free as the rod coils, writhes, or tumbles in 3D
+(as in <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/model/flex/cable.xml">cable.xml</a>, <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/model/flex/belt.xml">belt.xml</a>, and <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/model/flex/curved_rods.xml">curved_rods.xml</a>), while frictional contact forces
+couple into the per-edge twist DOFs through their cross-sectional lever arm so circular cables roll on surfaces and
+twist in grippers and rectangular (<strong>box</strong>) ribbons couple anisotropic bending, torsion, and oriented-box contact.</p>
+<p>For closed circular loops (such as the ring in <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/model/flex/curved_rods.xml">curved_rods.xml</a>) or raw <code class="docutils literal notranslate"><span class="pre">&lt;flex</span> <span class="pre">dim="1"&gt;</span></code> elements
+without twist joints whose reference configuration <code class="docutils literal notranslate"><span class="pre">qpos0</span></code> has adjacent curved vertices (bent by more than
+<span class="math">\(10^{-4}\)</span> rad), adjacent curved vertices are paired across their shared edge: each vertex’s bending stiffness is
+split evenly among its pairs and the dihedral twist between their osculating planes around the shared edge is penalized
+relative to its reference value in <code class="docutils literal notranslate"><span class="pre">qpos0</span></code>, preserving 3D rest curvature and torsion.</p>
 <p><strong>Parametrization types</strong>.</p>
 <p>While the default behavior of <span class="el">flexcomp</span> produces a “full” flex where every node corresponds to a MuJoCo body, it
 also supports specialized <a class="reference internal" href="XMLreference.html#body-flexcomp-dof"><span class="std std-ref">parametrizations</span></a> for volumetric objects: <strong>trilinear</strong> and
@@ -1618,6 +1868,10 @@ existing URDF models have non-physical dynamics parameters which MuJoCo’s buil
 unmodified. This extension is also needed to specify mesh directories. Also note that the compiler attributes
 <a class="reference internal" href="XMLreference.html#compiler-strippath"><span class="std std-ref">strippath</span></a>, <a class="reference internal" href="XMLreference.html#compiler-angle"><span class="std std-ref">angle</span></a>, <a class="reference internal" href="XMLreference.html#compiler-fusestatic"><span class="std std-ref">fusestatic</span></a> and
 <a class="reference internal" href="XMLreference.html#compiler-discardvisual"><span class="std std-ref">discardvisual</span></a> have different default values for URDF and MJCF.</p>
+<p>URDF specifies effort limits on joints and has no actuator model, so a joint’s <code class="docutils literal notranslate"><span class="pre">&lt;limit</span> <span class="pre">effort="..."&gt;</span></code> becomes its
+<a class="reference internal" href="XMLreference.html#body-joint-actuatorfrcrange"><span class="std std-ref">actuatorfrcrange</span></a>. When adding actuators to the converted MJCF, either keep this
+joint-level clamp or move the limit to the actuators’ <a class="reference internal" href="XMLreference.html#actuator-general-forcerange"><span class="std std-ref">forcerange</span></a> (see
+<a class="reference internal" href="modeling.html#cforcerange"><span class="std std-ref">Force limits</span></a>).</p>
 <p>Note that the while MJCF models are checked against a custom XML schema by the parser, URDF models are not. Even the
 MuJoCo-specific elements embedded in the URDF file are not checked. As a result, mis-typed attribute names are
 silently ignored, which can result in major confusion if the typo remains unnoticed.</p>
@@ -1696,7 +1950,7 @@ model creation. Memory in <a class="reference internal" href="APIreference/APIty
 <p>By allocating dynamic quantities from both sides of the <code class="docutils literal notranslate"><span class="pre">arena</span></code> space, variable-sized memory allocation is controlled
 by a single number: the <span class="at">memory</span> attribute of the <a class="reference internal" href="XMLreference.html#size"><span class="std std-ref">size</span></a> MJCF element. Unlike the fixed-size arrays in
 the <code class="docutils literal notranslate"><span class="pre">buffer</span></code>, variable-sized arrays in the arena can be <code class="docutils literal notranslate"><span class="pre">NULL</span></code>, for example after a call to <a class="reference internal" href="APIreference/APIfunctions.html#mj-resetdata"><span class="std std-ref">mj_resetData</span></a>.
-When <code class="docutils literal notranslate"><span class="pre">arena</span></code> memory runs out, one of three things will happen, depending on the type of memory requested:</p>
+When <code class="docutils literal notranslate"><span class="pre">arena</span></code> memory runs out, one of four things will happen, depending on the type of memory requested:</p>
 <ul class="simple">
 <li><p>If memory runs out during contact allocation, a warning will be raised and subsequent contacts will not be added in
 this step, but simulation continues as usual.</p></li>
@@ -1704,12 +1958,19 @@ this step, but simulation continues as usual.</p></li>
 disabled in this step, but simulation continues as usual. Note that physics without the constraint solver will
 generally be very different, but allowing the simulation to continue can still be useful, e.g. during
 scene initialization when many bodies are temporarily overlapping.</p></li>
+<li><p>If memory runs out while the Newton solver is constructing or refactoring its Hessian/Cholesky factor (for example,
+under heavy contact fill-in on a deformable <code class="docutils literal notranslate"><span class="pre">flex</span></code>), <code class="docutils literal notranslate"><span class="pre">mjWARN_CNSTRFULL</span></code> will be raised and the solver will fall
+back to CG (or to incremental rank-1 cone updates) for that step. If this warning fires repeatedly, each step still
+incurs symbolic Hessian counting before falling back, so <span class="at">memory</span> should be increased.</p></li>
 <li><p>If memory runs out during stack array allocation, a hard error will occur.</p></li>
 </ul>
 <p>Unlike the size of the <code class="docutils literal notranslate"><span class="pre">buffer</span></code>, the size of the <code class="docutils literal notranslate"><span class="pre">arena</span></code> cannot be pre-computed, since the number of contacts and
-stack usage is not known in advance. So how should one choose it? The following simple heuristic is currently used,
-though it may be improved in the future: enough memory is allocated for 100 contacts and 500 scalar constraints, under
-worst-case conditions. If this heuristic is insufficient, we recommend the following procedure. Increase the <code class="docutils literal notranslate"><span class="pre">arena</span></code>
+stack usage is not known in advance. So how should one choose it? The following heuristic is currently used: for rigid
+degrees of freedom, enough memory is allocated for 100 contacts and 500 scalar constraints under worst-case dense
+conditions; for deformable <code class="docutils literal notranslate"><span class="pre">flex</span></code> degrees of freedom, the sparse Newton Hessian and Cholesky factor are estimated
+from a symbolic reverse-Cholesky count on the static flex mesh topology (with a 1.5x safety margin) plus a bounded
+allowance for colliding flex contacts. If this heuristic is insufficient, we recommend the following procedure. Increase
+the <code class="docutils literal notranslate"><span class="pre">arena</span></code>
 memory significantly using the <span class="at">memory</span> attribute, and inspect the actual memory used at runtime.
 <code class="docutils literal notranslate"><span class="pre">mjData.maxuse_arena</span></code> keeps track of the maximum <code class="docutils literal notranslate"><span class="pre">arena</span></code> memory utilization since the last reset. The <a class="reference internal" href="programming/samples.html#sasimulate"><span class="std std-ref">simulate</span></a> viewer shows this number as a fraction of the total arena space (in the info window in the lower-left
 corner). So one can start with a large number, simulate for a while, and if the fractions are small go back to the XML
@@ -1719,67 +1980,55 @@ memory efficient, followed by the Newton solver, while the PGS solver is the mos
 models, we usually aim for 50% utilization in the worst-case scenario encountered while exploring the model. If you only
 intend to use the CG solver, you can get away with significantly smaller arena allocation.</p>
 </section>
+<section id="assets-by-reference">
+<span id="cassetreference"></span><h3>Assets by reference<a class="headerlink" href="modeling.html#assets-by-reference" title="Link to this heading">#</a></h3>
+<p>An asset in <a class="reference internal" href="APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a> is <em>embedded</em> when its payload is in the model buffer, which is the default, or <em>by
+reference</em> when the model holds a resolved path and the parameters a consumer needs to load it, and no payload. Textures
+are the first asset type which can be by reference; the compiler never reads a texture, so leaving it out of the model
+saves the decoding time and the memory of the pixels, which in texture-heavy scenes is most of the model. The mode is
+the <a class="reference internal" href="XMLreference.html#compiler-passthrough"><span class="std std-ref">passthrough</span></a> attribute of <a class="reference internal" href="XMLreference.html#compiler"><span class="std std-ref">compiler</span></a>, overridden per texture by
+<a class="reference internal" href="XMLreference.html#asset-texture-embed"><span class="std std-ref">embed</span></a> (<code class="docutils literal notranslate"><span class="pre">mjsCompiler.passthrough</span></code> and <code class="docutils literal notranslate"><span class="pre">mjsTexture.embed</span></code> in the <a class="reference internal" href="APIreference/APItypes.html#mjspec"><span class="std std-ref">mjSpec</span></a>).</p>
+<p>A texture <code class="docutils literal notranslate"><span class="pre">i</span></code> of <a class="reference internal" href="APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a> is by reference when <code class="docutils literal notranslate"><span class="pre">tex_adr[i]</span> <span class="pre">==</span> <span class="pre">-1</span></code>. Then:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">tex_width[i]</span></code> and <code class="docutils literal notranslate"><span class="pre">tex_height[i]</span></code> are 0, since the size is not known without reading the file. <code class="docutils literal notranslate"><span class="pre">tex_type</span></code>,
+<code class="docutils literal notranslate"><span class="pre">tex_colorspace</span></code> and <code class="docutils literal notranslate"><span class="pre">tex_nchannel</span></code> are as authored, except that a KTX has 1 channel, as when embedded; in
+particular a <a class="reference internal" href="XMLreference.html#asset-texture-colorspace"><span class="std std-ref">colorspace</span></a> of “auto” stays <code class="docutils literal notranslate"><span class="pre">mjCOLORSPACE_AUTO</span></code>, to be resolved by
+whoever decodes the file. <code class="docutils literal notranslate"><span class="pre">ntexdata</span></code> excludes the texture.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">paths</span> <span class="pre">+</span> <span class="pre">tex_pathadr[i]</span></code> is the resolved path of the file: the directory of the model file, the
+<a class="reference internal" href="XMLreference.html#compiler-texturedir"><span class="std std-ref">texturedir</span></a> and the <a class="reference internal" href="XMLreference.html#asset-texture-file"><span class="std std-ref">file</span></a> attribute, after
+<a class="reference internal" href="XMLreference.html#compiler-strippath"><span class="std std-ref">strippath</span></a>, unless the file is absolute or has a scheme (e.g. <code class="docutils literal notranslate"><span class="pre">https://</span></code>) handled by a
+<a class="reference internal" href="programming/extension.html#exprovider"><span class="std std-ref">resource provider</span></a>. As for every asset, this holds whether or not the texture is by reference.
+<code class="docutils literal notranslate"><span class="pre">paths</span> <span class="pre">+</span> <span class="pre">tex_contenttypeadr[i]</span></code> is the authored <a class="reference internal" href="XMLreference.html#asset-texture-content-type"><span class="std std-ref">content_type</span></a>, or
+<code class="docutils literal notranslate"><span class="pre">tex_contenttypeadr[i]</span> <span class="pre">==</span> <span class="pre">-1</span></code> to infer it from the extension.</p></li>
+<li><p>The bytes of the file are read with <a class="reference internal" href="APIreference/APIfunctions.html#mju-openresource"><span class="std std-ref">mju_openResource</span></a> and <a class="reference internal" href="APIreference/APIfunctions.html#mju-readresource"><span class="std std-ref">mju_readResource</span></a> on that path, with no
+virtual file system. The compiler does not check that the file exists or that it can decode it; a path which does not
+resolve is an error for whoever reads it. <a class="reference internal" href="APIreference/APIfunctions.html#mj-loadtexture"><span class="std std-ref">mj_loadTexture</span></a> decodes a texture into pixels, for both kinds of
+texture: for a by-reference texture it reads and decodes the file, resolving a colorspace of “auto”, and returns
+exactly the bytes compilation would have stored; for an embedded texture it returns a copy. The built-in renderer
+loads by-reference textures through it, in <a class="reference internal" href="APIreference/APIfunctions.html#mjr-makecontext"><span class="std std-ref">mjr_makeContext</span></a> and <a class="reference internal" href="APIreference/APIfunctions.html#mjr-uploadtexture"><span class="std std-ref">mjr_uploadTexture</span></a>, so a file which does
+not resolve or decode is a warning and an untextured material rather than an error. The Filament renderer loads them
+through <a class="reference internal" href="APIreference/APIfunctions.html#mj-loadtexture"><span class="std std-ref">mj_loadTexture</span></a> too, uploading the data as it would that of an embedded texture (a KTX file is its
+bytes, which Filament decodes), and uploads a file once for all textures that share it and its decode parameters.</p></li>
+</ul>
+<p>A by-reference texture is always the file as a consumer would read it. Textures which the compiler would transform stay
+embedded, so that the model needs no fields describing the transformation: flipped textures, composite
+<a class="reference internal" href="XMLreference.html#asset-texture-gridsize"><span class="std std-ref">grids</span></a>, cubes from six <a class="reference internal" href="XMLreference.html#asset-texture-fileright"><span class="std std-ref">separate files</span></a>,
+<a class="reference internal" href="XMLreference.html#asset-texture-builtin"><span class="std std-ref">procedural</span></a> textures and textures given as a buffer. A file served from memory by a
+<a class="reference internal" href="APIreference/APIfunctions.html#virtualfilesystem"><span class="std std-ref">virtual file system</span></a> also stays embedded, since the memory has no lifetime beyond compilation.</p>
+<p>Compilation does not modify the <a class="reference internal" href="APIreference/APItypes.html#mjspec"><span class="std std-ref">mjSpec</span></a>: the resolved path is computed when the model is written, the texture
+element keeps its <span class="at">file</span> and <span class="at">embed</span> attributes, and every spec texture has exactly one model texture, with the
+same id and name, whether or not it is by reference. Recompiling after changing the policy switches the representation.
+<a class="reference internal" href="APIreference/APIfunctions.html#mj-savemodel"><span class="std std-ref">mj_saveModel</span></a> writes the model as it is, so an MJB file keeps its by-reference textures as references, and loads
+wherever the paths resolve. <a class="reference internal" href="APIreference/APIfunctions.html#mj-embedassets"><span class="std std-ref">mj_embedAssets</span></a> makes a new model with every by-reference texture loaded into it,
+equal to the eager compile of the same spec; a hermetic MJB file is <a class="reference internal" href="APIreference/APIfunctions.html#mj-embedassets"><span class="std std-ref">mj_embedAssets</span></a>, <a class="reference internal" href="APIreference/APIfunctions.html#mj-savemodel"><span class="std std-ref">mj_saveModel</span></a>,
+<a class="reference internal" href="APIreference/APIfunctions.html#mj-deletemodel"><span class="std std-ref">mj_deleteModel</span></a>.</p>
+</section>
 </section>
 <section id="tips-and-tricks">
 <span id="tips"></span><h2>Tips and tricks<a class="headerlink" href="modeling.html#tips-and-tricks" title="Link to this heading">#</a></h2>
 <p>Here we provide guidance on how to accomplish some common modeling tasks. There is no new material here, in the sense
 that everything in this section can be inferred from the rest of the documentation. Nevertheless the inference process
 is not always obvious, so it may be useful to have it spelled out.</p>
-<section id="performance-tuning">
-<span id="cperformance"></span><h3>Performance tuning<a class="headerlink" href="modeling.html#performance-tuning" title="Link to this heading">#</a></h3>
-<p>Below is a list of steps one can take in order to maximize simulation throughput. All of the recommendations
-involve parameter tweaking. It is recommended that these be carried out in interactive fashion while looking at the
-<a class="reference internal" href="programming/samples.html#sasimulate"><span class="std std-ref">simulate</span></a> utility’s built-in profiler. A detailed and sometimes more useful profile is also reported
-by the <a class="reference internal" href="programming/samples.html#satestspeed"><span class="std std-ref">testspeed</span></a> utility. When embarking on the more elaborate steps below, target the most
-expensive pipeline component reported by the profiler. Note that some of these are subtly different for MJX, see
-dedicated section <a class="reference internal" href="mjx.html#mjxperformance"><span class="std std-ref">therein</span></a>.</p>
-<ol class="arabic simple">
-<li><p><a class="reference internal" href="XMLreference.html#option-timestep"><span class="std std-ref">Timestep</span></a>: Try to increase the simulation timestep. As explained at the end of the
-<a class="reference internal" href="computation/index.html#geintegration"><span class="std std-ref">Numerical Integration</span></a> section, the timestep is the single most important parameter in any
-model. The default value is chosen for stability rather than efficiency, and can often be increased. At some point,
-increasing it further will cause divergence, so the optimal timestep is the largest timestep at which divergence
-never happens or is very rare. The actual value is model-dependent.</p></li>
-<li><p><a class="reference internal" href="XMLreference.html#option-integrator"><span class="std std-ref">Integrator</span></a>: Choose your integrator according to the recommendations at the end of the
-<a class="reference internal" href="computation/index.html#geintegration"><span class="std std-ref">Numerical Integration</span></a> section. The default recommended choice is the <code class="docutils literal notranslate"><span class="pre">implicitfast</span></code>
-integrator.</p></li>
-<li><p><a class="reference internal" href="XMLreference.html#option-jacobian"><span class="std std-ref">Constraint Jacobians</span></a>: Try switching the Jacobian setting between “dense” and “sparse”. These
-two options use separate code paths using dense or sparse algebra, but are otherwise computationally identical, so
-the faster one is always preferred. The default “auto” heuristic does not always make the right choice.</p></li>
-<li><p><strong>Constraint solver:</strong> If the profiler reports that a large chunk of time is spent in the solver, consider the
-following:</p>
-<ul class="simple">
-<li><p><a class="reference internal" href="XMLreference.html#option-solver"><span class="std std-ref">solver</span></a>: The default Newton is often the fastest solver, as it requires the smallest
-number of iterations to converge. For large models the CG solver might be faster, for models with more degrees of
-freedom than constraints, the PGS solver will be fastest, though this situation is not common.</p></li>
-<li><p><a class="reference internal" href="XMLreference.html#option-iterations"><span class="std std-ref">iterations</span></a> and <a class="reference internal" href="XMLreference.html#option-tolerance"><span class="std std-ref">tolerance</span></a>: Try reducing the number of iterations
-or, equivalently, increasing the solver’s termination tolerance. In particular for the Newton solver, which
-typically achieves numerical convergence in 2-3 (expensive) iterations, the last iteration increases the precision
-to a level that has no noticeable effect, and can be skipped.</p></li>
-</ul>
-</li>
-<li><p><strong>Collisions:</strong> If the profiler reports that collision detection takes up a large chunk of the computation
-time, consider the following steps:</p>
-<ul class="simple">
-<li><p>Reduce the number of checked collisions using the
-<a class="reference internal" href="XMLreference.html#body-geom-contype"><span class="std std-ref">contype</span></a> / <a class="reference internal" href="XMLreference.html#body-geom-conaffinity"><span class="std std-ref">conaffinity</span></a> mechanism described in the
-<a class="reference internal" href="computation/index.html#collision"><span class="std std-ref">Collision detection</span></a> section.</p></li>
-<li><p>Modify collision geometries, replacing expensive collision tests (e.g. mesh-mesh) with cheaper primitive-primitive
-collisions. As a rule of thumb, collisions which have custom pair functions in the collision table at the top of
-<a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/src/engine/engine_collision_driver.c">engine_collision_driver.c</a>
-are significantly cheaper than those that use the generic convex-convex collider <code class="docutils literal notranslate"><span class="pre">mjc_Convex</span></code>. The most expensive
-collisions are those involving SDF geometries.</p></li>
-<li><p>If replacing collision meshes with primitives is not feasible, decimate the meshes as much as possible. Open source
-tools like trimesh, Blender, MeshLab and CoACD are very useful in this regard.</p></li>
-</ul>
-</li>
-<li><p><a class="reference internal" href="XMLreference.html#option-cone"><span class="std std-ref">Friction cones</span></a>: Elliptic cones are more accurate and better at preventing slip with high
-<a class="reference internal" href="XMLreference.html#option-impratio"><span class="std std-ref">impratio</span></a>, but are more expensive. If accurate friction is not important, try switching
-to pyramidal cones.</p></li>
-<li><p>For custom builds, MuJoCo can be compiled with 32-bit floating point precision (rather than the default 64-bit). For
-large models where memory bandwidth is the bottleneck, this can improve performance. See <a class="reference internal" href="APIreference/APItypes.html#mjtnum"><span class="std std-ref">mjtNum</span></a> for more
-information. Note that float32 rarely yields measurable speedups in typical models.</p></li>
-</ol>
-</section>
 <section id="preventing-slip">
 <span id="cslippage"></span><h3>Preventing slip<a class="headerlink" href="modeling.html#preventing-slip" title="Link to this heading">#</a></h3>
 <p>Below is a list of steps one can take in order to diagnose and solve contact slippage, which is especially problematic
@@ -1795,7 +2044,8 @@ better visualize and understand the contact configuration and resulting forces.<
 <li><p><em>The normal force is too small.</em> Ensure that the maximum force that can be applied by the gripper multiplied by
 the sliding friction coefficient is significantly greater than the weight of the object.</p></li>
 <li><p><em>The sliding friction coefficient is too low.</em> Increase the sliding <a class="reference internal" href="XMLreference.html#body-geom-friction"><span class="std std-ref">friction</span></a>
-coefficient.</p></li>
+coefficient. Under <code class="docutils literal notranslate"><span class="pre">option/fricmix="min"</span></code>, the lower of the two coefficients governs, so raise friction on both
+surfaces (or use <a class="reference internal" href="XMLreference.html#body-geom-priority"><span class="std std-ref">priority</span></a>).</p></li>
 <li><p><em>Torsional friction is insufficient to apply the required torques.</em> Increase <a class="reference internal" href="XMLreference.html#body-geom-condim"><span class="std std-ref">condim</span></a> to
 4 or 6 and choose appropriate friction coefficients.
 <strong>condim 4</strong> enables torsional friction, preventing rotation around the normal.
@@ -1847,6 +2097,19 @@ ill-defined and can occasionally cause instabilities in complex multi-contact sy
 </ol>
 </dd>
 </dl>
+</section>
+<section id="preventing-tunneling">
+<span id="ctunneling"></span><h3>Preventing tunneling<a class="headerlink" href="modeling.html#preventing-tunneling" title="Link to this heading">#</a></h3>
+<p>Collision detection only inspects geom poses at discrete timesteps, so thin or fast-moving geoms (plates, walls,
+projectiles, swinging links) can pass through each other within a single step. Rather than shrinking the
+<a class="reference internal" href="XMLreference.html#option-timestep"><span class="std std-ref">timestep</span></a> or thickening geoms, enable the <a class="reference internal" href="XMLreference.html#option-flag-speculative"><span class="std std-ref">speculative</span></a> flag,
+which adds contacts before impact at a collision cost that is often repaid by the larger timestep it allows. Height
+fields, SDFs and flexes are not supported. See <a class="reference internal" href="computation/index.html#cospeculative"><span class="std std-ref">Speculative contacts</span></a> for details and
+<a class="reference external" href="https://github.com/google-deepmind/mujoco/tree/main/model/speculative">model/speculative/</a> for examples.</p>
+<div class="attention admonition">
+<p class="admonition-title">New feature</p>
+<p>Speculative contacts were added in October 2026; their behavior may still change.</p>
+</div>
 </section>
 <section id="backlash">
 <span id="cbacklash"></span><h3>Backlash<a class="headerlink" href="modeling.html#backlash" title="Link to this heading">#</a></h3>
@@ -1911,6 +2174,306 @@ be a contributing factor.</p>
 <a class="reference internal" href="XMLreference.html#option-flag-diagexact"><span class="std std-ref">diagexact</span></a> flag to compute the exact diagonal at runtime. See <a class="reference internal" href="computation/index.html#soexactdiag"><span class="std std-ref">Diagonal approximation</span></a> for details on the underlying mechanics and performance implications.</p>
 </section>
 </section>
+<section id="model-tuning">
+<span id="cperformance"></span><span id="ctuning"></span><h2>Model tuning<a class="headerlink" href="modeling.html#model-tuning" title="Link to this heading">#</a></h2>
+<p>Physical fidelity and simulation speed are two sides of the same coin: almost every change that improves accuracy costs
+compute, while relaxing accuracy buys throughput at the expense of realism. Model tuning is the process of choosing the
+right point on this speed–fidelity trade-off for a given task, while taking advantage of the few changes that improve
+<em>both</em>.</p>
+<p>Before tuning parameters, load the model paused in <a class="reference internal" href="studio/native_viewers.html#studioapp"><span class="std std-ref">MuJoCo Studio</span></a> (or <a class="reference internal" href="programming/samples.html#sasimulate"><span class="std std-ref">simulate</span></a>)
+and rule out modeling bugs that masquerade as bad contacts: intersecting geoms at <code class="docutils literal notranslate"><span class="pre">t</span> <span class="pre">=</span> <span class="pre">0</span></code> (toggle contact
+points/forces), visual/collision geom mismatches (toggle geom groups), concave collision meshes replaced by their
+<a class="reference internal" href="computation/index.html#cochecking"><span class="std std-ref">convex hulls</span></a> (toggle convex hulls; see <a class="reference internal" href="computation/index.html#codecomposition"><span class="std std-ref">convex decomposition</span></a>), implausible
+CAD/URDF inertias (toggle equivalent inertia boxes), millimeter/meter <a class="reference internal" href="overview.html#units"><span class="std std-ref">unit or scale</span></a> mismatches (check
+<a class="reference internal" href="XMLreference.html#asset-mesh-scale"><span class="std std-ref">mesh/scale</span></a> and total mass), degree/radian or joint-axis mismatches (toggle joint axes;
+<a class="reference internal" href="XMLreference.html#compiler-angle"><span class="std std-ref">compiler/angle</span></a> defaults to <code class="docutils literal notranslate"><span class="pre">"degree"</span></code>), and position targets driving past joint limits or
+into surfaces. Stiffening contacts to mask these issues can cause chatter or divergence. Once the model is clean, tune
+interactively using the viewer’s contact-force and profiler overlays, and measure headless throughput with
+<a class="reference internal" href="programming/samples.html#satestspeed"><span class="std std-ref">testspeed</span></a> so changes target the stage dominating step time.</p>
+<section id="tuning-defaults">
+<span id="ctuningdefaults"></span><h3>Tuning defaults<a class="headerlink" href="modeling.html#tuning-defaults" title="Link to this heading">#</a></h3>
+<dl class="simple">
+<dt><strong>Unfortunate defaults</strong>:</dt><dd><p>Several of MuJoCo’s internal defaults (e.g. <code class="docutils literal notranslate"><span class="pre">integrator="Euler"</span></code>, <code class="docutils literal notranslate"><span class="pre">cone="pyramidal"</span></code>, <code class="docutils literal notranslate"><span class="pre">solref="0.02</span> <span class="pre">1"</span></code>,
+<code class="docutils literal notranslate"><span class="pre">fricmix="max"</span></code>, <code class="docutils literal notranslate"><span class="pre">solmix="average"</span></code>) date back to early versions of the engine and are not what we recommend for
+new models
+today. Changing a physics default is difficult because it silently alters simulation trajectories across every
+existing model that omits the attribute. We may revise some of these defaults in a future release, but for now
+backwards compatibility keeps them fixed.</p>
+</dd>
+<dt><strong>Context-dependent defaults</strong>:</dt><dd><p>Other defaults (e.g. <code class="docutils literal notranslate"><span class="pre">damping="0"</span></code>, <code class="docutils literal notranslate"><span class="pre">condim="3"</span></code>, <code class="docutils literal notranslate"><span class="pre">contype=conaffinity="1"</span></code>) are sensible baselines, but
+usually need to be overridden on real robots, so we note them in the table below.</p>
+</dd>
+</dl>
+<p>Overriding these defaults at the start of a project, typically once in <a class="reference internal" href="XMLreference.html#option"><span class="std std-ref">option</span></a> and the top-level
+<a class="reference internal" href="modeling.html#cdefault"><span class="std std-ref">default</span></a> class, avoids the most common modeling pitfalls:</p>
+<div class="table-wrapper colwidths-given docutils container">
+<table class="docutils align-default">
+<colgroup>
+<col style="width: 24.0%"/>
+<col style="width: 18.0%"/>
+<col style="width: 22.0%"/>
+<col style="width: 36.0%"/>
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Setting</p></th>
+<th class="head"><p>Internal default</p></th>
+<th class="head"><p>Recommended initial value</p></th>
+<th class="head"><p>Why?</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><a class="reference internal" href="XMLreference.html#option-integrator"><span class="std std-ref">integrator</span></a></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">"Euler"</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">"implicitfast"</span></code> (<code class="docutils literal notranslate"><span class="pre">"discrete"</span></code> for flex elasticity or stiff springs/servos; see note below)</p></td>
+<td><p>Cheap implicit integration of velocity-dependent forces.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="XMLreference.html#option-cone"><span class="std std-ref">cone</span></a>, <a class="reference internal" href="XMLreference.html#option-impratio"><span class="std std-ref">impratio</span></a></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">"pyramidal"</span></code>, <code class="docutils literal notranslate"><span class="pre">"1"</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">"elliptic"</span></code>, <code class="docutils literal notranslate"><span class="pre">"10"</span></code></p></td>
+<td><p>Isotropic friction cones and stronger tangential resistance to slip.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="modeling.html#csolver"><span class="std std-ref">solref[0]</span></a></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">"0.02"</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">"0.004"</span></code> — <code class="docutils literal notranslate"><span class="pre">"0.01"</span></code></p></td>
+<td><p>Crisper rigid contacts and tighter equality constraints.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="modeling.html#csolver"><span class="std std-ref">solimp[0]</span></a></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">"0.9"</span></code></p></td>
+<td><p>Keep, or <code class="docutils literal notranslate"><span class="pre">"0.95"</span></code> if needed</p></td>
+<td><p>Halves rest penetration and creep, at the cost of more solver iterations.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="XMLreference.html#option-solmix"><span class="std std-ref">solmix</span></a></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">"average"</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">"series"</span></code></p></td>
+<td><p>Soft surfaces dominate physically (steel + foam behaves like foam), standard/direct <code class="docutils literal notranslate"><span class="pre">solref</span></code> mix consistently,
+and <code class="docutils literal notranslate"><span class="pre">solimp[0]="0"</span></code> stays differentiable against default geoms.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="XMLreference.html#body-geom-contype"><span class="std std-ref">contype</span></a>, <a class="reference internal" href="XMLreference.html#body-geom-conaffinity"><span class="std std-ref">conaffinity</span></a></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">"1"</span></code>, <code class="docutils literal notranslate"><span class="pre">"1"</span></code></p></td>
+<td><p>Separate visual / collision classes</p></td>
+<td><p>Keeps detailed visual meshes out of collision detection.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="XMLreference.html#body-geom-condim"><span class="std std-ref">condim</span></a></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">"3"</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">"4"</span></code> or <code class="docutils literal notranslate"><span class="pre">"6"</span></code> on grasp pads and rolling props</p></td>
+<td><p>Adds torsional (and rolling) friction for stable pinch grasps and settling on flat surfaces.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="XMLreference.html#option-fricmix"><span class="std std-ref">fricmix</span></a></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">"max"</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">"geometric"</span></code> (or <code class="docutils literal notranslate"><span class="pre">"min"</span></code>)</p></td>
+<td><p>Equal-priority contacts no longer inherit the higher friction (a slick object on a <code class="docutils literal notranslate"><span class="pre">friction="1"</span></code> floor keeps
+its low friction).</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="XMLreference.html#body-joint-armature"><span class="std std-ref">joint/armature</span></a>, <a class="reference internal" href="XMLreference.html#body-joint-damping"><span class="std std-ref">damping</span></a></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">"0"</span></code>, <code class="docutils literal notranslate"><span class="pre">"0"</span></code></p></td>
+<td><p>Nonzero rotor inertia &amp; light damping</p></td>
+<td><p>Better mass-matrix conditioning and free implicit damping of chatter.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="XMLreference.html#actuator-position"><span class="std std-ref">actuator/position</span></a></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">kv="0"</span></code>, unlimited force</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">dampratio="1"</span></code> (or <code class="docutils literal notranslate"><span class="pre">kv</span></code>) + <span class="at">forcerange</span></p></td>
+<td><p>Critically damped servo response and bounded contact impulses.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The lists below walk through global and model-level knobs in rough order of importance when tuning.</p>
+</section>
+<section id="global-options">
+<span id="ctuningglobal"></span><h3>Global options<a class="headerlink" href="modeling.html#global-options" title="Link to this heading">#</a></h3>
+<dl>
+<dt><strong>Timestep</strong> (<a class="reference internal" href="XMLreference.html#option-timestep"><span class="std std-ref">timestep</span></a>: <code class="docutils literal notranslate"><span class="pre">"0.002"</span></code>):</dt><dd><p>See note under <a class="reference internal" href="computation/index.html#gechoosingtimestepintegrator"><span class="std std-ref">Numerical Integration</span></a>. The primary speed–fidelity knob:
+throughput scales linearly with <span class="at">timestep</span> up to the stability limit where simulation diverges. <code class="docutils literal notranslate"><span class="pre">2</span> <span class="pre">ms</span></code> is
+usually reasonable, or slightly high, for contact-rich manipulation (stiff grippers, high gains, or thin objects
+often prefer <code class="docutils literal notranslate"><span class="pre">0.5–2</span> <span class="pre">ms</span></code>), whereas <code class="docutils literal notranslate"><span class="pre">5–15</span> <span class="pre">ms</span></code> can work well for locomotion. When
+<a class="reference internal" href="XMLreference.html#option-flag-refsafe"><span class="std std-ref">refsafe</span></a> is enabled, standard integrators clamp effective <code class="docutils literal notranslate"><span class="pre">solref[0]</span></code> to at least
+<code class="docutils literal notranslate"><span class="pre">2</span> <span class="pre">*</span> <span class="pre">timestep</span></code> (under <code class="docutils literal notranslate"><span class="pre">discrete</span></code>, equality and friction rows stay unclamped while contact and limit springs that
+the step cannot resolve are clamped to the stiffest zero-restitution spring for <span class="at">timestep</span>), so raising
+<span class="at">timestep</span> past the clamp threshold also softens contacts. If thin or fast-moving geoms start tunneling through
+each other at the larger timestep, enable <a class="reference internal" href="modeling.html#ctunneling"><span class="std std-ref">speculative contacts</span></a> rather than shrinking it.</p>
+</dd>
+<dt><strong>Integrator</strong> (<a class="reference internal" href="XMLreference.html#option-integrator"><span class="std std-ref">integrator</span></a>: <code class="docutils literal notranslate"><span class="pre">"Euler"</span></code>):</dt><dd><p>See note under <a class="reference internal" href="computation/index.html#gechoosingtimestepintegrator"><span class="std std-ref">Numerical Integration</span></a>. Use <code class="docutils literal notranslate"><span class="pre">implicitfast</span></code> for most models: it
+has nearly the same per-step cost as <code class="docutils literal notranslate"><span class="pre">Euler</span></code> (symmetric Cholesky factorization) while integrating actuator velocity
+feedback (<span class="at">kv</span>, <span class="at">dampratio</span>), tendon damping, and fluid viscosity implicitly, and applying exact
+<a class="reference internal" href="computation/index.html#gefreebody"><span class="std std-ref">gyroscopic derivatives</span></a> to standalone free bodies (<code class="docutils literal notranslate"><span class="pre">Euler</span></code> handles only joint <span class="at">damping</span>
+implicitly). Use <code class="docutils literal notranslate"><span class="pre">RK4</span></code> (4x cost per step) for nearly energy-conserving or tumbling systems, and <code class="docutils literal notranslate"><span class="pre">implicit</span></code>
+(unsymmetric LU) for fast-spinning coupled multi-link chains where Coriolis derivatives matter. Models with flex
+<a class="reference internal" href="XMLreference.html#flex-elasticity"><span class="std std-ref">elasticity</span></a> or passive flex contact require <code class="docutils literal notranslate"><span class="pre">discrete</span></code> (they raise an error under
+<code class="docutils literal notranslate"><span class="pre">implicit</span></code> and <code class="docutils literal notranslate"><span class="pre">implicitfast</span></code>); see <a class="reference internal" href="modeling.html#ctuningdeformable"><span class="std std-ref">Deformables</span></a>.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>We are currently trialling <span class="at">discrete</span> as a candidate to replace <code class="docutils literal notranslate"><span class="pre">implicitfast</span></code> as the recommended
+integrator. <code class="docutils literal notranslate"><span class="pre">discrete</span></code> folds position stiffness (joint and tendon springs, flex elasticity, and actuator
+<span class="at">kp</span>) jointly with the constraints into a single effective metric <span class="math">\(\widehat{M} = M + hD + h^2K\)</span>,
+remaining stable at much larger timesteps when stiff servos or springs interact with contacts; see
+<a class="reference internal" href="computation/index.html#geintegrators"><span class="std std-ref">Integrators</span></a> for details and current limitations.</p>
+</div>
+</dd>
+<dt><strong>Solver, iterations, and tolerance</strong> (<a class="reference internal" href="XMLreference.html#option-solver"><span class="std std-ref">solver</span></a>: <code class="docutils literal notranslate"><span class="pre">"Newton"</span></code>, <a class="reference internal" href="XMLreference.html#option-iterations"><span class="std std-ref">iterations</span></a>: <code class="docutils literal notranslate"><span class="pre">"100"</span></code>, <a class="reference internal" href="XMLreference.html#option-tolerance"><span class="std std-ref">tolerance</span></a>: <code class="docutils literal notranslate"><span class="pre">"1e-8"</span></code>):</dt><dd><p>See <a class="reference internal" href="modeling.html#calgorithms"><span class="std std-ref">Solver settings</span></a>. <code class="docutils literal notranslate"><span class="pre">Newton</span></code> is the best choice for most models, converging quadratically in
+~2–3 iterations. With <a class="reference internal" href="XMLreference.html#option-flag-warmstart"><span class="std std-ref">warmstart</span></a> and early termination enabled by default, the
+<code class="docutils literal notranslate"><span class="pre">100</span></code>-iteration cap is rarely reached: tightening <span class="at">tolerance</span> (e.g. <code class="docutils literal notranslate"><span class="pre">1e-10</span></code>) improves constraint accuracy
+cheaply, while capping <span class="at">iterations</span> to <code class="docutils literal notranslate"><span class="pre">2–4</span></code> (or loosening <span class="at">tolerance</span>) skips the final polishing step when
+maximizing speed. Switch to <code class="docutils literal notranslate"><span class="pre">CG</span></code> only when Hessian factorization dominates step time, such as on very large
+particle or high-fill-in scenes, or under heavy active-set churn across many slipping contacts. <code class="docutils literal notranslate"><span class="pre">PGS</span></code> is rarely
+warranted, with the exception of reduced-contact scenes (roughly <code class="docutils literal notranslate"><span class="pre">ncon</span> <span class="pre">&lt;</span> <span class="pre">nv</span></code>) like legged locomotion.</p>
+</dd>
+<dt><strong>Friction cones, impratio, and NoSlip</strong> (<a class="reference internal" href="XMLreference.html#option-cone"><span class="std std-ref">cone</span></a>: <code class="docutils literal notranslate"><span class="pre">"pyramidal"</span></code>, <a class="reference internal" href="XMLreference.html#option-impratio"><span class="std std-ref">impratio</span></a>: <code class="docutils literal notranslate"><span class="pre">"1"</span></code>, <a class="reference internal" href="XMLreference.html#option-noslip-iterations"><span class="std std-ref">noslip_iterations</span></a>: <code class="docutils literal notranslate"><span class="pre">"0"</span></code>):</dt><dd><p><code class="docutils literal notranslate"><span class="pre">elliptic</span></code> cones model isotropic Coulomb friction and decouple tangential from normal impedance at modest extra
+cost over <code class="docutils literal notranslate"><span class="pre">pyramidal</span></code> cones. When grasp stability or foot slip on slopes matters (see
+<a class="reference internal" href="modeling.html#cslippage"><span class="std std-ref">Preventing slip</span></a>), set <code class="docutils literal notranslate"><span class="pre">cone="elliptic"</span></code> and raise <span class="at">impratio</span> (<code class="docutils literal notranslate"><span class="pre">10</span></code> for manipulation,
+<code class="docutils literal notranslate"><span class="pre">10–100</span></code> for legged locomotion) to stiffen tangential resistance without raising the friction coefficient (avoid
+large <span class="at">impratio</span> with <code class="docutils literal notranslate"><span class="pre">pyramidal</span></code> cones). For residual <a class="reference internal" href="modeling.html#cslowslippage"><span class="std std-ref">slow slippage</span></a>,
+<code class="docutils literal notranslate"><span class="pre">noslip_iterations</span></code> of <code class="docutils literal notranslate"><span class="pre">1–3</span></code> suppresses drift strongly, at roughly 2x step time, ill-defined inverse dynamics,
+and occasional chatter in overconstrained grasps.</p>
+</dd>
+<dt><strong>Jacobian sparsity</strong> (<a class="reference internal" href="XMLreference.html#option-jacobian"><span class="std std-ref">jacobian</span></a>: <code class="docutils literal notranslate"><span class="pre">"auto"</span></code>):</dt><dd><p><code class="docutils literal notranslate"><span class="pre">dense</span></code> and <code class="docutils literal notranslate"><span class="pre">sparse</span></code> compute identical physics. The <code class="docutils literal notranslate"><span class="pre">auto</span></code> threshold (<code class="docutils literal notranslate"><span class="pre">nv</span> <span class="pre">=</span> <span class="pre">60</span></code>) is usually fine, though
+medium-sized models are worth timing both ways. With <code class="docutils literal notranslate"><span class="pre">sparse</span></code> <code class="docutils literal notranslate"><span class="pre">Newton</span></code> on rigid scenes, declare moving bodies
+that contact many objects (such as a tray) <em>before</em> those objects in <span class="el">worldbody</span> to avoid Cholesky fill-in
+(models with <span class="el">flex</span> elements reorder DOFs automatically when beneficial); see
+<a class="reference internal" href="modeling.html#cbodyordering"><span class="std std-ref">Body ordering and fill-in</span></a>.</p>
+</dd>
+<dt><strong>Situational flags and overrides</strong>:</dt><dd><ul class="simple">
+<li><p><a class="reference internal" href="XMLreference.html#option-flag-sleep"><span class="std std-ref">sleep</span></a> (<code class="docutils literal notranslate"><span class="pre">"disable"</span></code>): freezes settled kinematic trees below
+<a class="reference internal" href="XMLreference.html#option-sleep-tolerance"><span class="std std-ref">sleep_tolerance</span></a>, giving large speedups in scenes with resting clutter or piles.</p></li>
+<li><p><a class="reference internal" href="XMLreference.html#option-flag-diagexact"><span class="std std-ref">diagexact</span></a> (<code class="docutils literal notranslate"><span class="pre">"disable"</span></code>): computes the exact constraint-space inertia diagonal at
+runtime rather than the compile-time <code class="docutils literal notranslate"><span class="pre">qpos0</span></code> approximation; useful when bodies operate far from <code class="docutils literal notranslate"><span class="pre">qpos0</span></code> or have
+strongly anisotropic inertias (see <a class="reference internal" href="modeling.html#cconstraintimpedance"><span class="std std-ref">Constraint accuracy</span></a>).</p></li>
+<li><p><a class="reference internal" href="modeling.html#coverride"><span class="std std-ref">Contact override</span></a> (<a class="reference internal" href="XMLreference.html#option-flag-override"><span class="std std-ref">override</span></a>: <code class="docutils literal notranslate"><span class="pre">"disable"</span></code>, <span class="at">o_solref</span>,
+<span class="at">o_solimp</span>, <span class="at">o_margin</span>, <span class="at">o_friction</span>): globally replaces contact parameters at runtime, useful in
+<a class="reference internal" href="studio/native_viewers.html#studioapp"><span class="std std-ref">Studio</span></a> for sweeping contact softness interactively before editing defaults.</p></li>
+</ul>
+</dd>
+</dl>
+</section>
+<section id="model-parameters">
+<span id="ctuningmodel"></span><h3>Model parameters<a class="headerlink" href="modeling.html#model-parameters" title="Link to this heading">#</a></h3>
+<dl class="simple">
+<dt><strong>Solver parameters</strong> (<a class="reference internal" href="modeling.html#csolver"><span class="std std-ref">solref</span></a>: <code class="docutils literal notranslate"><span class="pre">"0.02</span> <span class="pre">1"</span></code>, <a class="reference internal" href="modeling.html#csolver"><span class="std std-ref">solimp</span></a>: <code class="docutils literal notranslate"><span class="pre">"0.9</span> <span class="pre">0.95</span> <span class="pre">0.001</span> <span class="pre">0.5</span> <span class="pre">2"</span></code>):</dt><dd><ul class="simple">
+<li><p><span class="at">solref</span>: the <code class="docutils literal notranslate"><span class="pre">20</span> <span class="pre">ms</span></code> default time constant (<code class="docutils literal notranslate"><span class="pre">solref[0]</span> <span class="pre">=</span> <span class="pre">0.02</span></code>) is 10x the default <code class="docutils literal notranslate"><span class="pre">2</span> <span class="pre">ms</span></code> timestep,
+often too soft for rigid contacts and loop-closure <span class="el">equality</span> constraints (roughly speaking, a hard rubber
+surface). Rigid contacts usually prefer lowering it to <code class="docutils literal notranslate"><span class="pre">0.004–0.01</span></code> and loop closures to <code class="docutils literal notranslate"><span class="pre">0.004–0.005</span></code>, keeping
+<code class="docutils literal notranslate"><span class="pre">solref[0]</span> <span class="pre">&gt;=</span> <span class="pre">2</span> <span class="pre">*</span> <span class="pre">timestep</span></code>. Note that in <code class="docutils literal notranslate"><span class="pre">(timeconst,</span> <span class="pre">dampratio)</span></code> format, raising <code class="docutils literal notranslate"><span class="pre">dampratio</span></code> at fixed
+<code class="docutils literal notranslate"><span class="pre">timeconst</span></code> lowers stiffness (<span class="math">\(k \propto 1/(\tau^2 \zeta^2)\)</span>) rather than adding damping; to tune stiffness
+and damping independently (e.g. for <a class="reference internal" href="modeling.html#crestitution"><span class="std std-ref">restitution</span></a> or <a class="reference internal" href="python.html#pysysid"><span class="std std-ref">system identification</span></a>),
+use the direct <code class="docutils literal notranslate"><span class="pre">-stiffness</span> <span class="pre">-damping</span></code> format.</p></li>
+<li><p><span class="at">solimp</span>: rest penetration and static-friction creep both scale with <code class="docutils literal notranslate"><span class="pre">1</span> <span class="pre">-</span> <span class="pre">d_0</span></code> (static friction sees zero
+position residual and therefore uses only <code class="docutils literal notranslate"><span class="pre">solimp[0]</span></code>; see <a class="reference internal" href="modeling.html#csolverfriction"><span class="std std-ref">Friction</span></a>), so raising
+<code class="docutils literal notranslate"><span class="pre">d_0</span></code> from <code class="docutils literal notranslate"><span class="pre">0.9</span></code> to <code class="docutils literal notranslate"><span class="pre">0.95</span></code> halves both, but costs solver iterations, especially with <code class="docutils literal notranslate"><span class="pre">CG</span></code> and <code class="docutils literal notranslate"><span class="pre">PGS</span></code>.
+Lowering <span class="at">solref</span> and switching to <code class="docutils literal notranslate"><span class="pre">elliptic</span></code> cones are much stronger levers, so try those first. <code class="docutils literal notranslate"><span class="pre">d_w</span></code>
+(<code class="docutils literal notranslate"><span class="pre">solimp[1]</span></code>) only applies at penetrations approaching <code class="docutils literal notranslate"><span class="pre">width</span></code> (<code class="docutils literal notranslate"><span class="pre">solimp[2]</span></code>, default <code class="docutils literal notranslate"><span class="pre">1</span> <span class="pre">mm</span></code>); scale
+<code class="docutils literal notranslate"><span class="pre">width</span></code> to the compliant layer or object size, and do not confuse <span class="at">solimp</span> with <span class="at">solref</span>
+(<code class="docutils literal notranslate"><span class="pre">solimp="0.01</span> <span class="pre">1</span> <span class="pre">..."</span></code> sets <code class="docutils literal notranslate"><span class="pre">d_0</span> <span class="pre">=</span> <span class="pre">0.01</span></code>, nearly disabling the constraint).</p></li>
+</ul>
+</dd>
+<dt><strong>Collision detection and filtering</strong> (<a class="reference internal" href="XMLreference.html#body-geom-contype"><span class="std std-ref">contype</span></a>: <code class="docutils literal notranslate"><span class="pre">"1"</span></code>, <a class="reference internal" href="XMLreference.html#body-geom-conaffinity"><span class="std std-ref">conaffinity</span></a>: <code class="docutils literal notranslate"><span class="pre">"1"</span></code>):</dt><dd><p>See <a class="reference internal" href="computation/index.html#collision"><span class="std std-ref">Collision detection</span></a>. Every geom both renders and collides by default; put visual meshes in a
+<a class="reference internal" href="modeling.html#cdefault"><span class="std std-ref">default</span></a> class with <code class="docutils literal notranslate"><span class="pre">contype="0"</span> <span class="pre">conaffinity="0"</span></code> to keep them out of collision detection, and
+when inferring inertia from geoms, use <a class="reference internal" href="XMLreference.html#compiler-inertiagrouprange"><span class="std std-ref">inertiagrouprange</span></a> or <code class="docutils literal notranslate"><span class="pre">density="0"</span></code> to
+compute inertia from either the visual mesh or the collision geoms rather than counting both. Replacing collision
+meshes with primitives (<code class="docutils literal notranslate"><span class="pre">sphere</span></code>, <code class="docutils literal notranslate"><span class="pre">capsule</span></code>, <code class="docutils literal notranslate"><span class="pre">box</span></code>, <code class="docutils literal notranslate"><span class="pre">cylinder</span></code>) improves <em>both</em> speed and contact normals:
+dedicated pair functions (see <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/src/engine/engine_collision_driver.c">engine_collision_driver.c</a>) are much cheaper
+than generic convex <code class="docutils literal notranslate"><span class="pre">mjc_Convex</span></code> CCD and far cheaper than <code class="docutils literal notranslate"><span class="pre">sdf</span></code> collisions. Where meshes are unavoidable,
+decimate or <a class="reference internal" href="computation/index.html#codecomposition"><span class="std std-ref">convex-decompose</span></a> them, cap <a class="reference internal" href="XMLreference.html#asset-mesh-maxhullvert"><span class="std std-ref">maxhullvert</span></a>, prune
+pairs via <span class="at">contype</span>/<span class="at">conaffinity</span> or <a class="reference internal" href="XMLreference.html#contact-exclude"><span class="std std-ref">exclude</span></a>, and attach a thread pool with
+<a class="reference internal" href="APIreference/APIfunctions.html#mju-threadpool"><span class="std std-ref">mju_threadpool</span></a> when narrowphase dominates. For fast-moving or thin convex geoms, the
+<a class="reference internal" href="XMLreference.html#option-flag-speculative"><span class="std std-ref">speculative</span></a> flag (<code class="docutils literal notranslate"><span class="pre">"disable"</span></code>) adds contacts before impact to prevent tunneling,
+at a scene-dependent collision cost (see <a class="reference internal" href="modeling.html#ctunneling"><span class="std std-ref">Preventing tunneling</span></a>).</p>
+</dd>
+<dt><strong>Contact dimension, friction, and mixing</strong> (<a class="reference internal" href="modeling.html#ccontact"><span class="std std-ref">Contact parameters</span></a>):</dt><dd><ul class="simple">
+<li><p><a class="reference internal" href="XMLreference.html#body-geom-condim"><span class="std std-ref">condim</span></a> (<code class="docutils literal notranslate"><span class="pre">"3"</span></code>): <code class="docutils literal notranslate"><span class="pre">"3"</span></code> models sliding friction only. Set <code class="docutils literal notranslate"><span class="pre">"4"</span></code> (torsional) or
+<code class="docutils literal notranslate"><span class="pre">"6"</span></code> (torsional + rolling) on fingertips, grasp pads, and curved objects that should settle on flat surfaces
+rather than roll indefinitely (raising rolling <code class="docutils literal notranslate"><span class="pre">friction[2]</span></code> from its <code class="docutils literal notranslate"><span class="pre">0.0001</span></code> default when needed), keeping
+<code class="docutils literal notranslate"><span class="pre">"3"</span></code> elsewhere; note <code class="docutils literal notranslate"><span class="pre">friction[1]</span></code> and <code class="docutils literal notranslate"><span class="pre">friction[2]</span></code> have units of <em>length</em> (contact-patch radii). For
+frictionless contacts use <code class="docutils literal notranslate"><span class="pre">condim="1"</span></code> rather than near-zero <code class="docutils literal notranslate"><span class="pre">friction</span></code> (under <code class="docutils literal notranslate"><span class="pre">pyramidal</span></code> cones, facet
+regularization scales as <span class="math">\(\mu^2\)</span>, severely ill-conditioning tiny-friction contacts; use <code class="docutils literal notranslate"><span class="pre">cone="elliptic"</span></code>
+if very low friction is needed).</p></li>
+<li><p><a class="reference internal" href="XMLreference.html#body-geom-priority"><span class="std std-ref">priority</span></a> (<code class="docutils literal notranslate"><span class="pre">"0"</span></code>) and mixing: equal-priority geoms combine <span class="at">solref</span>/<span class="at">solimp</span>
+according to <a class="reference internal" href="XMLreference.html#option-solmix"><span class="std std-ref">option/solmix</span></a> (default <code class="docutils literal notranslate"><span class="pre">"average"</span></code>; prefer <code class="docutils literal notranslate"><span class="pre">"series"</span></code> for physical
+multi-material compliance and smooth contact onset) and take the <strong>maximum</strong> <span class="at">condim</span> and, by default, the
+element-wise <strong>maximum</strong> <span class="at">friction</span> (so a low-friction object on a <code class="docutils literal notranslate"><span class="pre">friction="1"</span></code> floor gets <code class="docutils literal notranslate"><span class="pre">"1"</span></code>). Set
+<a class="reference internal" href="XMLreference.html#option-fricmix"><span class="std std-ref">option/fricmix</span></a> (<code class="docutils literal notranslate"><span class="pre">"geometric"</span></code> or <code class="docutils literal notranslate"><span class="pre">"min"</span></code>) to change pairwise friction mixing, or set
+<code class="docutils literal notranslate"><span class="pre">priority="1"</span></code> on the geom whose parameters should govern.</p></li>
+<li><p><a class="reference internal" href="XMLreference.html#body-geom-margin"><span class="std std-ref">margin</span></a> and <a class="reference internal" href="XMLreference.html#body-geom-gap"><span class="std std-ref">gap</span></a> (<code class="docutils literal notranslate"><span class="pre">"0"</span></code>): leave <code class="docutils literal notranslate"><span class="pre">margin="0"</span></code> unless paired with
+matching <code class="docutils literal notranslate"><span class="pre">gap</span></code>, otherwise contact forces activate at a distance and objects hover by <code class="docutils literal notranslate"><span class="pre">margin</span> <span class="pre">-</span> <span class="pre">gap</span></code>.</p></li>
+</ul>
+</dd>
+<dt><strong>Joints: armature, damping, and frictionloss</strong> (<a class="reference internal" href="XMLreference.html#body-joint-armature"><span class="std std-ref">armature</span></a>: <code class="docutils literal notranslate"><span class="pre">"0"</span></code>, <a class="reference internal" href="XMLreference.html#body-joint-damping"><span class="std std-ref">damping</span></a>: <code class="docutils literal notranslate"><span class="pre">"0"</span></code>, <a class="reference internal" href="XMLreference.html#body-joint-frictionloss"><span class="std std-ref">frictionloss</span></a>: <code class="docutils literal notranslate"><span class="pre">"0"</span></code>):</dt><dd><p>Geared actuators add reflected rotor inertia (<span class="math">\(I_{\text{rotor}} N^2\)</span>) that often exceeds the link inertia of
+wrists, fingers, and ankles; adding realistic <span class="at">armature</span> improves realism, mass-matrix conditioning, and
+timestep stability for free. Viscous joint <span class="at">damping</span> likewise enters <span class="math">\(M + hD\)</span> implicitly (even under
+<code class="docutils literal notranslate"><span class="pre">Euler</span></code>) and damps chatter at no solver cost, whereas dry <span class="at">frictionloss</span> adds an active constraint row per
+joint; reserve it for joints where Coulomb stiction matters.</p>
+</dd>
+<dt><strong>Actuator gains and force limits</strong> (<a class="reference internal" href="XMLreference.html#actuator-position"><span class="std std-ref">position</span></a>, <a class="reference internal" href="XMLreference.html#actuator-general-forcerange"><span class="std std-ref">forcerange</span></a>):</dt><dd><p>See <a class="reference internal" href="modeling.html#cactshortcuts"><span class="std std-ref">Shortcuts</span></a>. A <span class="el">position</span> actuator defaults to <code class="docutils literal notranslate"><span class="pre">kv="0"</span></code> and unlimited force. Pair
+<code class="docutils literal notranslate"><span class="pre">dampratio="1"</span></code> (computed at <code class="docutils literal notranslate"><span class="pre">qpos0</span></code> from reflected inertia including <span class="at">armature</span>, or set <span class="at">kv</span> directly)
+with <code class="docutils literal notranslate"><span class="pre">implicitfast</span></code> and bound output via <span class="at">forcerange</span> so large setpoint steps do not inject excessive contact
+impulses; for combined position, velocity or feedforward commands, use a single <a class="reference internal" href="XMLreference.html#actuator-pid"><span class="std std-ref">pid</span></a> rather than
+stacking actuators and clamping their sum at the joint (see <a class="reference internal" href="modeling.html#cforcerange"><span class="std std-ref">Force limits</span></a>). While
+<span class="at">forcerange</span> (or joint <a class="reference internal" href="XMLreference.html#body-joint-actuatorfrcrange"><span class="std std-ref">actuatorfrcrange</span></a>) is saturated the actuator adds no
+implicit damping, so a single step can accelerate a light link by up to <code class="docutils literal notranslate"><span class="pre">h</span> <span class="pre">*</span> <span class="pre">forcerange</span> <span class="pre">/</span> <span class="pre">M</span></code>; give such joints
+some <span class="at">armature</span> and passive joint <span class="at">damping</span> (which stays implicit during saturation), or use a smaller
+timestep. Keep <span class="at">ctrlrange</span> within joint <span class="at">range</span> so servos do not fight joint limits, except on grippers where
+extending slightly past pad contact lets a closed command generate grip force on thin objects.</p>
+</dd>
+<dt><strong>Masses and inertias</strong> (<a class="reference internal" href="XMLreference.html#body-inertial"><span class="std std-ref">inertial</span></a>, <a class="reference internal" href="XMLreference.html#body-geom-mass"><span class="std std-ref">mass</span></a>, <a class="reference internal" href="XMLreference.html#body-geom-density"><span class="std std-ref">density</span></a>: <code class="docutils literal notranslate"><span class="pre">"1000"</span></code>):</dt><dd><p>When <span class="el">inertial</span> and geom <span class="at">mass</span> are omitted, MuJoCo infers mass and inertia from geom volume assuming water
+<span class="at">density</span> (<code class="docutils literal notranslate"><span class="pre">1000</span> <span class="pre">kg/m^3</span></code>), which can badly misestimate hollow shells or dense metal links (for thin 2D or
+non-watertight meshes, set <a class="reference internal" href="XMLreference.html#asset-mesh-inertia"><span class="std std-ref">inertia</span></a> <code class="docutils literal notranslate"><span class="pre">="shell"</span></code> on <span class="el">mesh</span> so compile-time volume
+calculation does not fail). Mass or inertia ratios <code class="docutils literal notranslate"><span class="pre">&gt;</span> <span class="pre">1000:1</span></code> across contacts or joints (a heavy robot grasping a
+gram-scale object, or URDF dummy links with <code class="docutils literal notranslate"><span class="pre">1e-6</span></code> inertia) also degrade solver conditioning and accuracy; fix
+implausible CAD/URDF inertias at the source, or clamp messy imports at compile time with
+<a class="reference internal" href="XMLreference.html#compiler-boundmass"><span class="std std-ref">boundmass</span></a> and <a class="reference internal" href="XMLreference.html#compiler-boundinertia"><span class="std std-ref">boundinertia</span></a>.</p>
+</dd>
+</dl>
+</section>
+<section id="deformables">
+<span id="ctuningdeformable"></span><h3>Deformables<a class="headerlink" href="modeling.html#deformables" title="Link to this heading">#</a></h3>
+<dl class="simple">
+<dt><strong>Parametrization</strong> (<a class="reference internal" href="XMLreference.html#body-flexcomp-dof"><span class="std std-ref">dof</span></a>: <code class="docutils literal notranslate"><span class="pre">"full"</span></code>):</dt><dd><p>A deformable body approximates a continuum with infinitely many degrees of freedom, so its discretization is the
+sharpest form of the speed–fidelity trade-off: the same shape can be represented with a few dozen dofs or with tens
+of thousands, and cost grows quickly with their number. The default <code class="docutils literal notranslate"><span class="pre">full</span></code> gives every vertex three dofs, so cost
+scales with mesh resolution. Interpolated <code class="docutils literal notranslate"><span class="pre">trilinear</span></code> and <code class="docutils literal notranslate"><span class="pre">quadratic</span></code> flexes instead move the mesh with a coarse
+grid of nodes (refined with <a class="reference internal" href="XMLreference.html#body-flexcomp-cellcount"><span class="std std-ref">cellcount</span></a>), decoupling cost from mesh resolution while
+collisions still use the full mesh. Use <code class="docutils literal notranslate"><span class="pre">trilinear</span></code> unless the body is a true thin rod or plate, or undergoes
+extremely large deformations with a lot of bending; <code class="docutils literal notranslate"><span class="pre">quadratic</span></code> captures bending without shear locking at higher
+cost. Model thin rods as <code class="docutils literal notranslate"><span class="pre">dim="1"</span></code> flexes with an elasticity <span class="at">section</span> and thin plates as <code class="docutils literal notranslate"><span class="pre">dim="2"</span></code> shells,
+which are far cheaper than 3D volumes. Flexes whose parent body has joints must <a class="reference internal" href="XMLreference.html#flexcomp-pin"><span class="std std-ref">pin</span></a> at least
+one vertex to it.</p>
+</dd>
+<dt><strong>Integrator and solver</strong> (<a class="reference internal" href="XMLreference.html#option-integrator"><span class="std std-ref">integrator</span></a>: <code class="docutils literal notranslate"><span class="pre">"discrete"</span></code>, <a class="reference internal" href="XMLreference.html#option-solver"><span class="std std-ref">solver</span></a>: <code class="docutils literal notranslate"><span class="pre">"Newton"</span></code>):</dt><dd><p>Flex <a class="reference internal" href="XMLreference.html#flex-elasticity"><span class="std std-ref">elasticity</span></a> is usually the stiffest force in a deformable model, and only <code class="docutils literal notranslate"><span class="pre">discrete</span></code>
+integrates it implicitly in position. Under <code class="docutils literal notranslate"><span class="pre">implicit</span></code> and <code class="docutils literal notranslate"><span class="pre">implicitfast</span></code> it raises a runtime error, while
+<code class="docutils literal notranslate"><span class="pre">Euler</span></code> integrates it explicitly and needs sub-millisecond timesteps; with <code class="docutils literal notranslate"><span class="pre">discrete</span></code>, <code class="docutils literal notranslate"><span class="pre">1–4</span> <span class="pre">ms</span></code> is typical.
+<code class="docutils literal notranslate"><span class="pre">Newton</span></code> (the default) uses direct Cholesky factorization for both the unconstrained smooth solve
+(<code class="docutils literal notranslate"><span class="pre">qacc_smooth</span></code>) and the constraint solve, making it the best choice under <code class="docutils literal notranslate"><span class="pre">discrete</span></code> for stiff rods, shells,
+cloth, articulated or interpolated flexes, and <a class="reference internal" href="XMLreference.html#option-flag-ipc"><span class="std std-ref">ipc</span></a> contact – typically with
+<span class="at">tolerance</span> <code class="docutils literal notranslate"><span class="pre">1e-6</span></code>. Prefer <code class="docutils literal notranslate"><span class="pre">CG</span></code> (which uses iterative matrix-free / block-SGS preconditioned CG for both
+the smooth and constraint solves, typically with <span class="at">tolerance</span> <code class="docutils literal notranslate"><span class="pre">1e-5</span></code>–<code class="docutils literal notranslate"><span class="pre">1e-6</span></code>) in two cases: multi-cell
+<code class="docutils literal notranslate"><span class="pre">equality="strain"</span></code> grids (whose dense per-cell constraint blocks cause heavy Cholesky fill-in) and large but
+relatively soft 3D tetrahedral meshes (where <code class="docutils literal notranslate"><span class="pre">CG</span></code> converges in a few cheap iterative sweeps without paying for 3D
+Cholesky fill-in). <code class="docutils literal notranslate"><span class="pre">PGS</span></code> and <span class="at">noslip_iterations</span> are not supported with flex; see
+<a class="reference internal" href="computation/index.html#geintegrators"><span class="std std-ref">Integrators</span></a> for current limitations.</p>
+</dd>
+<dt><strong>Stiffness and damping</strong> (<a class="reference internal" href="XMLreference.html#flex-elasticity"><span class="std std-ref">elasticity</span></a>, <a class="reference internal" href="XMLreference.html#flexcomp-edge-equality"><span class="std std-ref">edge</span></a>):</dt><dd><p>For quick but approximate simulations, edge equality constraints (<code class="docutils literal notranslate"><span class="pre">true</span></code>, or <code class="docutils literal notranslate"><span class="pre">strain</span></code> for interpolated flexes)
+work under <code class="docutils literal notranslate"><span class="pre">implicitfast</span></code> or <code class="docutils literal notranslate"><span class="pre">Euler</span></code>, but are typically softer than the material they stand for; they do not
+inherit the <span class="el">equality</span> default, so set <span class="at">solref</span> on <span class="el">edge</span> explicitly. For accurate deformations, use
+continuum <span class="at">young</span>/<span class="at">poisson</span> (plus <span class="at">thickness</span> and <span class="at">elastic2d</span> for shells) with Rayleigh
+<a class="reference internal" href="XMLreference.html#flex-elasticity-damping"><span class="std std-ref">damping</span></a> (units of time, <code class="docutils literal notranslate"><span class="pre">0.002</span></code>–<code class="docutils literal notranslate"><span class="pre">0.05</span></code>) under <code class="docutils literal notranslate"><span class="pre">discrete</span></code>; since 1D elasticity
+is bending-only, rods combine it with edge equality for stretching. Avoid edge <span class="at">stiffness</span> and <span class="at">damping</span>,
+which are explicit and rejected by <code class="docutils literal notranslate"><span class="pre">discrete</span></code>.</p>
+</dd>
+<dt><strong>Contact</strong> (<a class="reference internal" href="XMLreference.html#flex-contact-selfcollide"><span class="std std-ref">selfcollide</span></a>: <code class="docutils literal notranslate"><span class="pre">"auto"</span></code>, <a class="reference internal" href="XMLreference.html#flex-contact-passive"><span class="std std-ref">passive</span></a>: <code class="docutils literal notranslate"><span class="pre">"false"</span></code>):</dt><dd><p>Set <code class="docutils literal notranslate"><span class="pre">selfcollide="none"</span></code> unless the flex folds onto itself. <code class="docutils literal notranslate"><span class="pre">passive="true"</span></code> replaces flex-flex, self and
+flex-geom contact rows with an implicit penalty force, cheaper and more stable in piled cloth; for <code class="docutils literal notranslate"><span class="pre">condim</span> <span class="pre">&gt;=</span> <span class="pre">3</span></code>
+it models lagged Coulomb sliding friction (regularized below <code class="docutils literal notranslate"><span class="pre">1e-3</span></code> m/s, so sustained tangential load creeps
+slowly). The experimental <a class="reference internal" href="XMLreference.html#option-flag-ipc"><span class="std std-ref">ipc</span></a> flag gives intersection-free contact with the same lagged
+Coulomb friction for thin 2D flexes, using <code class="docutils literal notranslate"><span class="pre">Newton</span></code> or <code class="docutils literal notranslate"><span class="pre">CG</span></code>.</p>
+</dd>
+</dl>
+</section>
+<section id="system-identification">
+<span id="ctuningsysid"></span><h3>System identification<a class="headerlink" href="modeling.html#system-identification" title="Link to this heading">#</a></h3>
+<p>Interactive tuning establishes numerical stability, throughput, and qualitative behavior, whereas matching a <em>specific
+physical system</em> (sim-to-real) is best cast as optimization against hardware logs. Rather than hand-tuning joint
+<span class="at">armature</span>, <span class="at">damping</span>, <span class="at">frictionloss</span>, actuator gains (<span class="at">kp</span>, <span class="at">kv</span>), link inertias, or
+<a class="reference internal" href="modeling.html#cdelay"><span class="std std-ref">delays</span></a>, the Python <a class="reference internal" href="python.html#pysysid"><span class="std std-ref">mujoco.sysid</span></a> toolbox fits these parameters directly to recorded
+control and sensor trajectories via box-constrained nonlinear least squares over batched parallel rollouts.</p>
+</section>
+</section>
 </section>
 <p class="i18n-notice" style="margin:2.5rem 0 1rem;padding:.5rem .8rem;border-left:3px solid var(--color-brand-primary,#0a4bff);font-size:.85rem;opacity:.8">Unofficial copy of the MuJoCo documentation. See the <a href="https://mujoco.readthedocs.io/en/stable/modeling.html" rel="noopener" target="_blank">official page</a>. Original © DeepMind Technologies Limited, licensed under the <a href="https://www.apache.org/licenses/LICENSE-2.0" rel="noopener" target="_blank">Apache License 2.0</a>.</p></article>
 </div>
@@ -1925,13 +2488,13 @@ be a contributing factor.</p>
 </div>
 <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
 </a>
-<a class="prev-page" href="computation/fluid.html">
+<a class="prev-page" href="computation/speculative.html">
 <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
 <div class="page-info">
 <div class="context">
 <span>Previous</span>
 </div>
-<div class="title">Fluid forces</div>
+<div class="title">Speculative contacts</div>
 </div>
 </a>
 </div>
@@ -1980,7 +2543,10 @@ be a contributing factor.</p>
 <li><a class="reference internal" href="modeling.html#contact-parameters">Contact parameters</a></li>
 <li><a class="reference internal" href="modeling.html#contact-override">Contact override</a></li>
 <li><a class="reference internal" href="modeling.html#user-parameters">User parameters</a></li>
-<li><a class="reference internal" href="modeling.html#solver-settings">Solver settings</a></li>
+<li><a class="reference internal" href="modeling.html#solver-settings">Solver settings</a><ul>
+<li><a class="reference internal" href="modeling.html#body-ordering-and-fill-in">Body ordering and fill-in</a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="modeling.html#actuators">Actuators</a><ul>
 <li><a class="reference internal" href="modeling.html#group-disable">Group disable</a></li>
 <li><a class="reference internal" href="modeling.html#shortcuts">Shortcuts</a></li>
@@ -1993,24 +2559,37 @@ be a contributing factor.</p>
 </li>
 </ul>
 </li>
+<li><a class="reference internal" href="modeling.html#tendon-wrapping">Tendon wrapping</a><ul>
+<li><a class="reference internal" href="modeling.html#wrapping-chains">Wrapping chains</a></li>
+<li><a class="reference internal" href="modeling.html#spools">Spools</a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="modeling.html#sensors">Sensors</a></li>
 <li><a class="reference internal" href="modeling.html#delays">Delays</a></li>
 <li><a class="reference internal" href="modeling.html#cameras">Cameras</a></li>
-<li><a class="reference internal" href="modeling.html#composite-objects">Composite objects</a></li>
 <li><a class="reference internal" href="modeling.html#deformable-objects">Deformable objects</a></li>
 <li><a class="reference internal" href="modeling.html#including-files">Including files</a></li>
 <li><a class="reference internal" href="modeling.html#naming-elements">Naming elements</a></li>
 <li><a class="reference internal" href="modeling.html#urdf-extensions">URDF extensions</a></li>
 <li><a class="reference internal" href="modeling.html#mocap-bodies">MoCap bodies</a></li>
 <li><a class="reference internal" href="modeling.html#memory-allocation">Memory allocation</a></li>
+<li><a class="reference internal" href="modeling.html#assets-by-reference">Assets by reference</a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="modeling.html#tips-and-tricks">Tips and tricks</a><ul>
-<li><a class="reference internal" href="modeling.html#performance-tuning">Performance tuning</a></li>
 <li><a class="reference internal" href="modeling.html#preventing-slip">Preventing slip</a></li>
+<li><a class="reference internal" href="modeling.html#preventing-tunneling">Preventing tunneling</a></li>
 <li><a class="reference internal" href="modeling.html#backlash">Backlash</a></li>
 <li><a class="reference internal" href="modeling.html#restitution">Restitution</a></li>
 <li><a class="reference internal" href="modeling.html#constraint-accuracy">Constraint accuracy</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="modeling.html#model-tuning">Model tuning</a><ul>
+<li><a class="reference internal" href="modeling.html#tuning-defaults">Tuning defaults</a></li>
+<li><a class="reference internal" href="modeling.html#global-options">Global options</a></li>
+<li><a class="reference internal" href="modeling.html#model-parameters">Model parameters</a></li>
+<li><a class="reference internal" href="modeling.html#deformables">Deformables</a></li>
+<li><a class="reference internal" href="modeling.html#system-identification">System identification</a></li>
 </ul>
 </li>
 </ul>
@@ -2022,16 +2601,16 @@ be a contributing factor.</p>
 </aside>
 </div>
 </div><script src="_static/documentation_options.js@v=5929fcd5"></script>
-<script src="_static/doctools.js@v=9a2dae69"></script>
-<script src="_static/sphinx_highlight.js@v=dc90522c"></script>
-<script src="_static/scripts/furo.js@v=5fa4622c"></script>
+<script src="_static/doctools.js@v=fd6eb6e6"></script>
+<script src="_static/sphinx_highlight.js@v=6ffebe34"></script>
+<script src="_static/scripts/furo.js@v=46bd48cc"></script>
 <script src="_static/clipboard.min.js@v=a7894cd8"></script>
 <script src="_static/copybutton.js@v=f281be69"></script>
-<script src="_static/katex.min.js@v=1ff01101"></script>
-<script src="_static/auto-render.min.js@v=8b9f325c"></script>
+<script src="_static/katex.min.js@v=5cc8ed51"></script>
+<script src="_static/auto-render.min.js@v=af98beb9"></script>
 <script src="_static/katex_autorenderer.js@v=ae454eff"></script>
 <script src="_static/design-tabs.js@v=f930bc37"></script>
-<script src="_static/linenumbers.js@v=0c413467"></script>
+<script src="_static/linenumbers.js@v=70458f8d"></script>
 <script src="_static/onthispage_mjwarp.js@v=7109a5a0"></script>
 
 <div id="i18n-fab" style="position:fixed;right:16px;bottom:16px;z-index:9999;font:14px/1.4 sans-serif">

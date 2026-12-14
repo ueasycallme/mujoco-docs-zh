@@ -3,16 +3,17 @@
 <head><meta content="noindex, nofollow" name="robots"/><meta charset="utf-8"/>
 <meta content="width=device-width,initial-scale=1" name="viewport"/>
 <meta content="light dark" name="color-scheme"/><link href="../../../genindex.html" rel="index" title="Index"/><link href="../../../search.html" rel="search" title="Search"/>
-<!-- Generated with Sphinx 7.4.7 and Furo 2024.08.06 -->
+<link as="image" href="../../../_static/banner.svg" rel="prefetch"/>
+<!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
 <title>mujoco_warp._src.history - MuJoCo 文档</title>
 <link href="../../../_static/pygments.css@v=b86133f3.css" rel="stylesheet" type="text/css"/>
-<link href="../../../_static/styles/furo.css@v=354aac6f.css" rel="stylesheet" type="text/css"/>
+<link href="../../../_static/styles/furo.css@v=7bdb33bb.css" rel="stylesheet" type="text/css"/>
 <link href="../../../_static/copybutton.css@v=76b2166b.css" rel="stylesheet" type="text/css"/>
-<link href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css" rel="stylesheet" type="text/css"/>
-<link href="../../../_static/katex-math.css@v=91adb8b6.css" rel="stylesheet" type="text/css"/>
+<link href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" rel="stylesheet" type="text/css"/>
+<link href="../../../_static/katex-math.css@v=05624691.css" rel="stylesheet" type="text/css"/>
 <link href="../../../_static/sphinx-design.min.css@v=95c83b7e.css" rel="stylesheet" type="text/css"/>
-<link href="../../../_static/styles/furo-extensions.css@v=302659d7.css" rel="stylesheet" type="text/css"/>
-<link href="../../../_static/theme_overrides.css@v=9b8f763b.css" rel="stylesheet" type="text/css"/>
+<link href="../../../_static/styles/furo-extensions.css@v=8dab3a3b.css" rel="stylesheet" type="text/css"/>
+<link href="../../../_static/theme_overrides.css@v=8d83ad8c.css" rel="stylesheet" type="text/css"/>
 <link href="../../../_static/theme_overrides_mjwarp.css@v=e08d3b36.css" rel="stylesheet" type="text/css"/>
 <style>
   body {
@@ -177,24 +178,33 @@
 </svg>
 </symbol>
 </svg>
-<input class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
-<input class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
-<label class="overlay sidebar-overlay" for="__navigation"><div class="visually-hidden">隐藏导航侧边栏</div></label>
-<label class="overlay toc-overlay" for="__toc"><div class="visually-hidden">隐藏目录侧边栏</div></label>
+<input aria-label="Toggle site navigation sidebar" class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
+<input aria-label="Toggle table of contents sidebar" class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
 <a class="skip-to-content muted-link" href="history.html#furo-main-content">Skip to content</a>
 <div class="page">
 <header class="mobile-header">
 <div class="header-left">
-<label class="nav-overlay-icon" for="__navigation"><div class="visually-hidden">切换站点导航侧边栏</div> <i class="icon"><svg><use href="#svg-menu"></use></svg></i></label>
+<label class="nav-overlay-icon" for="__navigation">
+<span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+</label>
 </div>
 <div class="header-center">
 <a href="../../../index.html"><div class="brand">MuJoCo Documentation</div></a>
 </div>
 <div class="header-right">
 <div class="theme-toggle-container theme-toggle-header">
-<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
+<svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+<svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+<svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+<svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+</button>
 </div>
-<label class="toc-overlay-icon toc-header-icon no-toc" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+<label class="toc-overlay-icon toc-header-icon no-toc" for="__toc">
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+</label>
 </div>
 </header>
 <aside class="sidebar-drawer">
@@ -212,38 +222,50 @@
 <div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="../../../overview.html">概览</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../../../computation/index.html">计算</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">切换“计算”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../computation/index.html">计算</a><input aria-label="Toggle navigation of Computation" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../../computation/fluid.html">流体力</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../computation/speculative.html">推测接触</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../../../modeling.html">建模</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../../XMLreference.html">XML 参考</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../../../programming/index.html">编程</a><input class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><div class="visually-hidden">切换“编程”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../programming/index.html">编程</a><input aria-label="Toggle navigation of Programming" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../../programming/simulation.html">仿真</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../programming/visualization.html">可视化</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../programming/rendering.html">渲染</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../programming/ui.html">用户界面</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../programming/modeledit.html">模型编辑</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../programming/samples.html">代码示例</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../programming/extension.html">扩展</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../../../APIreference/index.html">API 参考</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">切换“API 参考”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../APIreference/index.html">API 参考</a><input aria-label="Toggle navigation of API Reference" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../../APIreference/APItypes.html">类型</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../APIreference/APIfunctions.html">函数</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../APIreference/APIglobals.html">全局变量</a></li>
 </ul>
 </li>
+</ul>
+<ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../studio/index.html">Studio</a><input aria-label="Toggle navigation of Studio" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../studio/web_viewers.html">Web 查看器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../studio/native_viewers.html">原生查看器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../studio/architecture.html">架构</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../studio/python_plugins.html">Python 插件</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../studio/cpp.html">C++</a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="../../../python.html">Python</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../../../mjx.html">MuJoCo XLA</a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">切换“MuJoCo XLA”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../mjx.html">MuJoCo XLA</a><input aria-label="Toggle navigation of MuJoCo XLA" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../../mjx_api.html">API</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../../../mjwarp/index.html">MuJoCo Warp</a><input class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><div class="visually-hidden">切换“MuJoCo Warp”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../mjwarp/index.html">MuJoCo Warp</a><input aria-label="Toggle navigation of MuJoCo Warp" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../../mjwarp/api.html">API</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../../../unity.html">Unity 插件</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../../../OpenUSD/index.html">OpenUSD</a><input class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><div class="visually-hidden">切换“OpenUSD”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../OpenUSD/index.html">OpenUSD</a><input aria-label="Toggle navigation of OpenUSD" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../../OpenUSD/building.html">构建</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../OpenUSD/mjcPhysics.html">mjcPhysics</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../OpenUSD/mjcf_file_format_plugin.html">文件格式插件</a></li>
@@ -251,12 +273,16 @@
 <li class="toctree-l2"><a class="reference internal" href="../../../OpenUSD/exporting.html">导出</a></li>
 </ul>
 </li>
+</ul>
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="../../../models.html">模型库</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../../changelog.html">更新日志</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">链接</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/google-deepmind/mujoco">GitHub</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://mujoco.org">mujoco.org</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://playground.mujoco.org">MuJoCo Playground</a></li>
 </ul>
 </div>
 </div>
@@ -274,9 +300,16 @@
 </a>
 <div class="content-icon-container">
 <div class="theme-toggle-container theme-toggle-content">
-<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
+<svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+<svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+<svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+<svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+</button>
 </div>
-<label class="toc-overlay-icon toc-content-icon no-toc" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+<label class="toc-overlay-icon toc-content-icon no-toc" for="__toc">
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+</label>
 </div>
 <article id="furo-main-content" role="main">
 <h1>mujoco_warp._src.history 的源代码</h1><div class="highlight"><pre>
@@ -300,7 +333,9 @@
 <span class="kn">import</span><span class="w"> </span><span class="nn">warp</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">wp</span>
 
 <span class="kn">from</span><span class="w"> </span><span class="nn">mujoco_warp._src.types</span><span class="w"> </span><span class="kn">import</span> <span class="n">MJ_MINVAL</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">mujoco_warp._src.types</span><span class="w"> </span><span class="kn">import</span> <span class="n">CtrlChart</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">mujoco_warp._src.types</span><span class="w"> </span><span class="kn">import</span> <span class="n">Data</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">mujoco_warp._src.types</span><span class="w"> </span><span class="kn">import</span> <span class="n">GainType</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">mujoco_warp._src.types</span><span class="w"> </span><span class="kn">import</span> <span class="n">Model</span>
 
 <span class="n">wp</span><span class="o">.</span><span class="n">set_module_options</span><span class="p">({</span><span class="s2">"enable_backward"</span><span class="p">:</span> <span class="kc">False</span><span class="p">,</span> <span class="s2">"default_grid_stride"</span><span class="p">:</span> <span class="kc">False</span><span class="p">})</span>
@@ -675,9 +710,17 @@
     <span class="n">interp</span> <span class="o">=</span> <span class="n">hist</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span>
     <span class="n">buf_offset</span> <span class="o">=</span> <span class="n">actuator_historyadr</span><span class="p">[</span><span class="n">worldid</span> <span class="o">%</span> <span class="n">actuator_historyadr</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">uid</span><span class="p">]</span>
     <span class="n">t</span> <span class="o">=</span> <span class="n">time_in</span><span class="p">[</span><span class="n">worldid</span><span class="p">]</span> <span class="o">-</span> <span class="n">delay</span>
-    <span class="n">ctrl_out</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">uadr</span><span class="p">]</span> <span class="o">=</span> <span class="n">_history_read_scalar</span><span class="p">(</span><span class="n">history_in</span><span class="p">,</span> <span class="n">worldid</span><span class="p">,</span> <span class="n">buf_offset</span><span class="p">,</span> <span class="n">nsample</span><span class="p">,</span> <span class="n">t</span><span class="p">,</span> <span class="n">interp</span><span class="p">)</span>
-    <span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">ctrlnum</span><span class="p">):</span>
-      <span class="n">ctrl_out</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">uadr</span> <span class="o">+</span> <span class="n">j</span><span class="p">]</span> <span class="o">=</span> <span class="n">ctrl_in</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">uadr</span> <span class="o">+</span> <span class="n">j</span><span class="p">]</span>
+    <span class="n">_history_read_vector</span><span class="p">(</span>
+      <span class="n">uadr</span><span class="p">,</span>
+      <span class="n">history_in</span><span class="p">,</span>
+      <span class="n">worldid</span><span class="p">,</span>
+      <span class="n">buf_offset</span><span class="p">,</span>
+      <span class="n">nsample</span><span class="p">,</span>
+      <span class="n">ctrlnum</span><span class="p">,</span>
+      <span class="n">t</span><span class="p">,</span>
+      <span class="n">interp</span><span class="p">,</span>
+      <span class="n">ctrl_out</span><span class="p">,</span>
+    <span class="p">)</span>
 
 
 <span class="nd">@wp</span><span class="o">.</span><span class="n">kernel</span>
@@ -696,7 +739,8 @@
 <span class="w">  </span><span class="sd">"""Insert current ctrl into history buffers."""</span>
   <span class="n">worldid</span><span class="p">,</span> <span class="n">uid</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">tid</span><span class="p">()</span>
 
-  <span class="k">if</span> <span class="n">actuator_ctrlnum</span><span class="p">[</span><span class="n">uid</span><span class="p">]</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+  <span class="n">ctrlnum</span> <span class="o">=</span> <span class="n">actuator_ctrlnum</span><span class="p">[</span><span class="n">uid</span><span class="p">]</span>
+  <span class="k">if</span> <span class="n">ctrlnum</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
     <span class="k">return</span>
 
   <span class="n">hist</span> <span class="o">=</span> <span class="n">actuator_history</span><span class="p">[</span><span class="n">worldid</span> <span class="o">%</span> <span class="n">actuator_history</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">uid</span><span class="p">]</span>
@@ -707,8 +751,7 @@
   <span class="n">uadr</span> <span class="o">=</span> <span class="n">actuator_ctrladr</span><span class="p">[</span><span class="n">uid</span><span class="p">]</span>
   <span class="n">buf_offset</span> <span class="o">=</span> <span class="n">actuator_historyadr</span><span class="p">[</span><span class="n">worldid</span> <span class="o">%</span> <span class="n">actuator_historyadr</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">uid</span><span class="p">]</span>
   <span class="n">t</span> <span class="o">=</span> <span class="n">time_in</span><span class="p">[</span><span class="n">worldid</span><span class="p">]</span>
-  <span class="n">value</span> <span class="o">=</span> <span class="n">ctrl_in</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">uadr</span><span class="p">]</span>
-  <span class="n">_history_insert_scalar</span><span class="p">(</span><span class="n">worldid</span><span class="p">,</span> <span class="n">buf_offset</span><span class="p">,</span> <span class="n">nsample</span><span class="p">,</span> <span class="n">t</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">history_out</span><span class="p">)</span>
+  <span class="n">_history_insert_vector</span><span class="p">(</span><span class="n">worldid</span><span class="p">,</span> <span class="n">buf_offset</span><span class="p">,</span> <span class="n">nsample</span><span class="p">,</span> <span class="n">ctrlnum</span><span class="p">,</span> <span class="n">t</span><span class="p">,</span> <span class="n">ctrl_in</span><span class="p">,</span> <span class="n">uadr</span><span class="p">,</span> <span class="n">history_out</span><span class="p">)</span>
 
 
 <span class="nd">@wp</span><span class="o">.</span><span class="n">kernel</span>
@@ -830,6 +873,9 @@
 <span class="k">def</span><span class="w"> </span><span class="nf">_reset_actuator_history_kernel</span><span class="p">(</span>
   <span class="c1"># Model:</span>
   <span class="n">opt_timestep</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">[</span><span class="nb">float</span><span class="p">],</span>
+  <span class="n">actuator_gaintype</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">[</span><span class="nb">int</span><span class="p">],</span>
+  <span class="n">actuator_ctrlnum</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">[</span><span class="nb">int</span><span class="p">],</span>
+  <span class="n">actuator_ctrlspec</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">[</span><span class="nb">int</span><span class="p">],</span>
   <span class="n">actuator_history</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">array2d</span><span class="p">[</span><span class="n">wp</span><span class="o">.</span><span class="n">vec2i</span><span class="p">],</span>
   <span class="n">actuator_historyadr</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">array2d</span><span class="p">[</span><span class="nb">int</span><span class="p">],</span>
   <span class="c1"># In:</span>
@@ -847,6 +893,7 @@
     <span class="k">return</span>
 
   <span class="n">dt</span> <span class="o">=</span> <span class="n">opt_timestep</span><span class="p">[</span><span class="n">worldid</span> <span class="o">%</span> <span class="n">opt_timestep</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">]]</span>
+  <span class="n">dim</span> <span class="o">=</span> <span class="n">actuator_ctrlnum</span><span class="p">[</span><span class="n">uid</span><span class="p">]</span>
 
   <span class="n">buf_offset</span> <span class="o">=</span> <span class="n">actuator_historyadr</span><span class="p">[</span><span class="n">worldid</span> <span class="o">%</span> <span class="n">actuator_historyadr</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">uid</span><span class="p">]</span>
   <span class="n">times_offset</span> <span class="o">=</span> <span class="n">buf_offset</span> <span class="o">+</span> <span class="mi">2</span>
@@ -859,7 +906,14 @@
 
   <span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">nsample</span><span class="p">):</span>
     <span class="n">history_out</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">times_offset</span> <span class="o">+</span> <span class="n">j</span><span class="p">]</span> <span class="o">=</span> <span class="o">-</span><span class="nb">float</span><span class="p">(</span><span class="n">nsample</span> <span class="o">-</span> <span class="n">j</span><span class="p">)</span> <span class="o">*</span> <span class="n">dt</span>
-    <span class="n">history_out</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">values_offset</span> <span class="o">+</span> <span class="n">j</span><span class="p">]</span> <span class="o">=</span> <span class="mf">0.0</span>
+
+  <span class="n">total_vals</span> <span class="o">=</span> <span class="n">nsample</span> <span class="o">*</span> <span class="n">dim</span>
+  <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">total_vals</span><span class="p">):</span>
+    <span class="n">history_out</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">values_offset</span> <span class="o">+</span> <span class="n">k</span><span class="p">]</span> <span class="o">=</span> <span class="mf">0.0</span>
+
+  <span class="k">if</span> <span class="n">actuator_gaintype</span><span class="p">[</span><span class="n">uid</span><span class="p">]</span> <span class="o">==</span> <span class="n">GainType</span><span class="o">.</span><span class="n">SO3</span> <span class="ow">and</span> <span class="n">actuator_ctrlspec</span><span class="p">[</span><span class="n">uid</span><span class="p">]</span> <span class="o">==</span> <span class="n">CtrlChart</span><span class="o">.</span><span class="n">QUAT</span><span class="p">:</span>
+    <span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">nsample</span><span class="p">):</span>
+      <span class="n">history_out</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">values_offset</span> <span class="o">+</span> <span class="mi">4</span> <span class="o">*</span> <span class="n">j</span><span class="p">]</span> <span class="o">=</span> <span class="mf">1.0</span>
 
 
 <span class="nd">@wp</span><span class="o">.</span><span class="n">kernel</span>
@@ -895,8 +949,8 @@
   <span class="n">values_offset</span> <span class="o">=</span> <span class="n">buf_offset</span> <span class="o">+</span> <span class="mi">2</span> <span class="o">+</span> <span class="n">nsample</span>
 
   <span class="c1"># user slot: last compute time (phase=0 means -period, i.e. first compute at t=0)</span>
+  <span class="n">t0</span> <span class="o">=</span> <span class="n">phase</span> <span class="k">if</span> <span class="n">phase</span> <span class="o">!=</span> <span class="mf">0.0</span> <span class="k">else</span> <span class="o">-</span><span class="n">period</span>
   <span class="k">if</span> <span class="n">period</span> <span class="o">&gt;</span> <span class="mf">0.0</span><span class="p">:</span>
-    <span class="n">t0</span> <span class="o">=</span> <span class="n">phase</span> <span class="k">if</span> <span class="n">phase</span> <span class="o">!=</span> <span class="mf">0.0</span> <span class="k">else</span> <span class="o">-</span><span class="n">period</span>
     <span class="n">history_out</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">buf_offset</span><span class="p">]</span> <span class="o">=</span> <span class="n">t0</span>
   <span class="k">else</span><span class="p">:</span>
     <span class="n">history_out</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">buf_offset</span><span class="p">]</span> <span class="o">=</span> <span class="o">-</span><span class="n">dt</span>
@@ -906,10 +960,27 @@
 
   <span class="c1"># timestamps</span>
   <span class="k">if</span> <span class="n">period</span> <span class="o">&gt;</span> <span class="mf">0.0</span><span class="p">:</span>
-    <span class="n">t0</span> <span class="o">=</span> <span class="n">phase</span> <span class="k">if</span> <span class="n">phase</span> <span class="o">!=</span> <span class="mf">0.0</span> <span class="k">else</span> <span class="o">-</span><span class="n">period</span>
-    <span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">nsample</span><span class="p">):</span>
-      <span class="n">continuous_t</span> <span class="o">=</span> <span class="n">t0</span> <span class="o">-</span> <span class="nb">float</span><span class="p">(</span><span class="n">nsample</span> <span class="o">-</span> <span class="mi">1</span> <span class="o">-</span> <span class="n">j</span><span class="p">)</span> <span class="o">*</span> <span class="n">period</span>
-      <span class="n">history_out</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">times_offset</span> <span class="o">+</span> <span class="n">j</span><span class="p">]</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">ceil</span><span class="p">(</span><span class="n">continuous_t</span> <span class="o">/</span> <span class="n">dt</span><span class="p">)</span> <span class="o">*</span> <span class="n">dt</span>
+    <span class="k">if</span> <span class="n">dt</span> <span class="o">&lt;=</span> <span class="mf">0.0</span><span class="p">:</span>
+      <span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">nsample</span><span class="p">):</span>
+        <span class="n">history_out</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">times_offset</span> <span class="o">+</span> <span class="n">j</span><span class="p">]</span> <span class="o">=</span> <span class="n">t0</span> <span class="o">-</span> <span class="nb">float</span><span class="p">(</span><span class="n">nsample</span> <span class="o">-</span> <span class="mi">1</span> <span class="o">-</span> <span class="n">j</span><span class="p">)</span> <span class="o">*</span> <span class="n">period</span>
+    <span class="k">elif</span> <span class="n">period</span> <span class="o">&lt;=</span> <span class="n">dt</span><span class="p">:</span>
+      <span class="n">offset</span> <span class="o">=</span> <span class="n">nsample</span> <span class="k">if</span> <span class="n">phase</span> <span class="o">==</span> <span class="mf">0.0</span> <span class="k">else</span> <span class="n">nsample</span> <span class="o">-</span> <span class="mi">1</span>
+      <span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">nsample</span><span class="p">):</span>
+        <span class="n">history_out</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">times_offset</span> <span class="o">+</span> <span class="n">j</span><span class="p">]</span> <span class="o">=</span> <span class="o">-</span><span class="nb">float</span><span class="p">(</span><span class="n">offset</span> <span class="o">-</span> <span class="n">j</span><span class="p">)</span> <span class="o">*</span> <span class="n">dt</span>
+    <span class="k">else</span><span class="p">:</span>
+      <span class="c1"># relative near-integer snap and k &gt;= next_k clamp are floating-point safety nets</span>
+      <span class="n">inv_dt</span> <span class="o">=</span> <span class="mf">1.0</span> <span class="o">/</span> <span class="n">dt</span>
+      <span class="n">next_k</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="mf">0.0</span><span class="p">)</span>
+      <span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">nsample</span> <span class="o">-</span> <span class="mi">1</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">):</span>
+        <span class="n">r</span> <span class="o">=</span> <span class="p">(</span><span class="n">t0</span> <span class="o">-</span> <span class="nb">float</span><span class="p">(</span><span class="n">nsample</span> <span class="o">-</span> <span class="mi">1</span> <span class="o">-</span> <span class="n">j</span><span class="p">)</span> <span class="o">*</span> <span class="n">period</span><span class="p">)</span> <span class="o">*</span> <span class="n">inv_dt</span>
+        <span class="n">r_round</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">floor</span><span class="p">(</span><span class="n">r</span> <span class="o">+</span> <span class="mf">0.5</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">wp</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">r</span> <span class="o">-</span> <span class="n">r_round</span><span class="p">)</span> <span class="o">&lt;=</span> <span class="mf">1.0e-6</span> <span class="o">*</span> <span class="n">wp</span><span class="o">.</span><span class="n">max</span><span class="p">(</span><span class="mf">1.0</span><span class="p">,</span> <span class="n">wp</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">r</span><span class="p">)):</span>
+          <span class="n">r</span> <span class="o">=</span> <span class="n">r_round</span>
+        <span class="n">k</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">ceil</span><span class="p">(</span><span class="n">r</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">j</span> <span class="o">&lt;</span> <span class="n">nsample</span> <span class="o">-</span> <span class="mi">1</span> <span class="ow">and</span> <span class="n">k</span> <span class="o">&gt;=</span> <span class="n">next_k</span><span class="p">:</span>
+          <span class="n">k</span> <span class="o">=</span> <span class="n">next_k</span> <span class="o">-</span> <span class="mf">1.0</span>
+        <span class="n">history_out</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">times_offset</span> <span class="o">+</span> <span class="n">j</span><span class="p">]</span> <span class="o">=</span> <span class="n">k</span> <span class="o">*</span> <span class="n">dt</span>
+        <span class="n">next_k</span> <span class="o">=</span> <span class="n">k</span>
   <span class="k">else</span><span class="p">:</span>
     <span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">nsample</span><span class="p">):</span>
       <span class="n">history_out</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">times_offset</span> <span class="o">+</span> <span class="n">j</span><span class="p">]</span> <span class="o">=</span> <span class="o">-</span><span class="nb">float</span><span class="p">(</span><span class="n">nsample</span> <span class="o">-</span> <span class="n">j</span><span class="p">)</span> <span class="o">*</span> <span class="n">dt</span>
@@ -938,6 +1009,9 @@
     <span class="n">dim</span><span class="o">=</span><span class="p">(</span><span class="n">d</span><span class="o">.</span><span class="n">nworld</span><span class="p">,</span> <span class="n">m</span><span class="o">.</span><span class="n">nactuator</span><span class="p">),</span>
     <span class="n">inputs</span><span class="o">=</span><span class="p">[</span>
       <span class="n">m</span><span class="o">.</span><span class="n">opt</span><span class="o">.</span><span class="n">timestep</span><span class="p">,</span>
+      <span class="n">m</span><span class="o">.</span><span class="n">actuator_gaintype</span><span class="p">,</span>
+      <span class="n">m</span><span class="o">.</span><span class="n">actuator_ctrlnum</span><span class="p">,</span>
+      <span class="n">m</span><span class="o">.</span><span class="n">actuator_ctrlspec</span><span class="p">,</span>
       <span class="n">m</span><span class="o">.</span><span class="n">actuator_history</span><span class="p">,</span>
       <span class="n">m</span><span class="o">.</span><span class="n">actuator_historyadr</span><span class="p">,</span>
       <span class="n">reset_in</span><span class="p">,</span>
@@ -1058,6 +1132,8 @@
 <span class="nd">@wp</span><span class="o">.</span><span class="n">kernel</span>
 <span class="k">def</span><span class="w"> </span><span class="nf">_read_ctrl_kernel</span><span class="p">(</span>
   <span class="c1"># Model:</span>
+  <span class="n">actuator_ctrladr</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">[</span><span class="nb">int</span><span class="p">],</span>
+  <span class="n">actuator_ctrlnum</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">[</span><span class="nb">int</span><span class="p">],</span>
   <span class="n">actuator_history</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">array2d</span><span class="p">[</span><span class="n">wp</span><span class="o">.</span><span class="n">vec2i</span><span class="p">],</span>
   <span class="n">actuator_historyadr</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">array2d</span><span class="p">[</span><span class="nb">int</span><span class="p">],</span>
   <span class="n">actuator_delay</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">array2d</span><span class="p">[</span><span class="nb">float</span><span class="p">],</span>
@@ -1069,16 +1145,19 @@
   <span class="n">uid</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span>
   <span class="n">interp</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span>
   <span class="c1"># Out:</span>
-  <span class="n">result_out</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">[</span><span class="nb">float</span><span class="p">],</span>
+  <span class="n">result_out</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">array2d</span><span class="p">[</span><span class="nb">float</span><span class="p">],</span>
 <span class="p">):</span>
 <span class="w">  </span><span class="sd">"""Read delayed ctrl for 1 actuator across all worlds."""</span>
   <span class="n">worldid</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">tid</span><span class="p">()</span>
 
   <span class="n">hist</span> <span class="o">=</span> <span class="n">actuator_history</span><span class="p">[</span><span class="n">worldid</span> <span class="o">%</span> <span class="n">actuator_history</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">uid</span><span class="p">]</span>
   <span class="n">nsample</span> <span class="o">=</span> <span class="n">hist</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+  <span class="n">dim</span> <span class="o">=</span> <span class="n">actuator_ctrlnum</span><span class="p">[</span><span class="n">uid</span><span class="p">]</span>
+  <span class="n">adr</span> <span class="o">=</span> <span class="n">actuator_ctrladr</span><span class="p">[</span><span class="n">uid</span><span class="p">]</span>
 
   <span class="k">if</span> <span class="n">nsample</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
-    <span class="n">result_out</span><span class="p">[</span><span class="n">worldid</span><span class="p">]</span> <span class="o">=</span> <span class="n">ctrl_in</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">uid</span><span class="p">]</span>
+    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">dim</span><span class="p">):</span>
+      <span class="n">result_out</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="n">ctrl_in</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">adr</span> <span class="o">+</span> <span class="n">i</span><span class="p">]</span>
   <span class="k">else</span><span class="p">:</span>
     <span class="n">interp_val</span> <span class="o">=</span> <span class="n">interp</span>
     <span class="k">if</span> <span class="n">interp_val</span> <span class="o">&lt;</span> <span class="mi">0</span><span class="p">:</span>
@@ -1086,7 +1165,17 @@
     <span class="n">delay</span> <span class="o">=</span> <span class="n">actuator_delay</span><span class="p">[</span><span class="n">worldid</span> <span class="o">%</span> <span class="n">actuator_delay</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">uid</span><span class="p">]</span>
     <span class="n">buf_offset</span> <span class="o">=</span> <span class="n">actuator_historyadr</span><span class="p">[</span><span class="n">worldid</span> <span class="o">%</span> <span class="n">actuator_historyadr</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">uid</span><span class="p">]</span>
     <span class="n">t</span> <span class="o">=</span> <span class="n">time_in</span><span class="p">[</span><span class="n">worldid</span><span class="p">]</span> <span class="o">-</span> <span class="n">delay</span>
-    <span class="n">result_out</span><span class="p">[</span><span class="n">worldid</span><span class="p">]</span> <span class="o">=</span> <span class="n">_history_read_scalar</span><span class="p">(</span><span class="n">history_in</span><span class="p">,</span> <span class="n">worldid</span><span class="p">,</span> <span class="n">buf_offset</span><span class="p">,</span> <span class="n">nsample</span><span class="p">,</span> <span class="n">t</span><span class="p">,</span> <span class="n">interp_val</span><span class="p">)</span>
+    <span class="n">_history_read_vector</span><span class="p">(</span>
+      <span class="mi">0</span><span class="p">,</span>  <span class="c1"># write to result_out starting at index 0</span>
+      <span class="n">history_in</span><span class="p">,</span>
+      <span class="n">worldid</span><span class="p">,</span>
+      <span class="n">buf_offset</span><span class="p">,</span>
+      <span class="n">nsample</span><span class="p">,</span>
+      <span class="n">dim</span><span class="p">,</span>
+      <span class="n">t</span><span class="p">,</span>
+      <span class="n">interp_val</span><span class="p">,</span>
+      <span class="n">result_out</span><span class="p">,</span>
+    <span class="p">)</span>
 
 
 <div class="viewcode-block" id="read_ctrl">
@@ -1097,7 +1186,7 @@
   <span class="n">ctrlid</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span>
   <span class="n">time</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">[</span><span class="nb">float</span><span class="p">],</span>
   <span class="n">interp</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span>
-  <span class="n">result</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">[</span><span class="nb">float</span><span class="p">],</span>
+  <span class="n">result</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">,</span>
 <span class="p">):</span>
 <span class="w">  </span><span class="sd">"""Read delayed ctrl for 1 actuator across all worlds.</span>
 
@@ -1107,12 +1196,15 @@
 <span class="sd">    ctrlid: actuator index.</span>
 <span class="sd">    time: query time per world (nworld,).</span>
 <span class="sd">    interp: interpolation mode (-1=model default, 0=ZOH, 1=linear, 2=cubic).</span>
-<span class="sd">    result: output buffer (nworld,).</span>
+<span class="sd">    result: output buffer (nworld, dim) or (nworld,) if dim == 1.</span>
 <span class="sd">  """</span>
+  <span class="n">result_out</span> <span class="o">=</span> <span class="n">result</span><span class="o">.</span><span class="n">reshape</span><span class="p">((</span><span class="n">d</span><span class="o">.</span><span class="n">nworld</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span> <span class="k">if</span> <span class="n">result</span><span class="o">.</span><span class="n">ndim</span> <span class="o">==</span> <span class="mi">1</span> <span class="k">else</span> <span class="n">result</span>
   <span class="n">wp</span><span class="o">.</span><span class="n">launch</span><span class="p">(</span>
     <span class="n">_read_ctrl_kernel</span><span class="p">,</span>
     <span class="n">dim</span><span class="o">=</span><span class="p">(</span><span class="n">d</span><span class="o">.</span><span class="n">nworld</span><span class="p">,),</span>
     <span class="n">inputs</span><span class="o">=</span><span class="p">[</span>
+      <span class="n">m</span><span class="o">.</span><span class="n">actuator_ctrladr</span><span class="p">,</span>
+      <span class="n">m</span><span class="o">.</span><span class="n">actuator_ctrlnum</span><span class="p">,</span>
       <span class="n">m</span><span class="o">.</span><span class="n">actuator_history</span><span class="p">,</span>
       <span class="n">m</span><span class="o">.</span><span class="n">actuator_historyadr</span><span class="p">,</span>
       <span class="n">m</span><span class="o">.</span><span class="n">actuator_delay</span><span class="p">,</span>
@@ -1122,7 +1214,7 @@
       <span class="n">ctrlid</span><span class="p">,</span>
       <span class="n">interp</span><span class="p">,</span>
     <span class="p">],</span>
-    <span class="n">outputs</span><span class="o">=</span><span class="p">[</span><span class="n">result</span><span class="p">],</span>
+    <span class="n">outputs</span><span class="o">=</span><span class="p">[</span><span class="n">result_out</span><span class="p">],</span>
   <span class="p">)</span></div>
 
 
@@ -1219,6 +1311,7 @@
 <span class="nd">@wp</span><span class="o">.</span><span class="n">kernel</span>
 <span class="k">def</span><span class="w"> </span><span class="nf">_init_ctrl_history_kernel</span><span class="p">(</span>
   <span class="c1"># Model:</span>
+  <span class="n">actuator_ctrlnum</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">[</span><span class="nb">int</span><span class="p">],</span>
   <span class="n">actuator_history</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">array2d</span><span class="p">[</span><span class="n">wp</span><span class="o">.</span><span class="n">vec2i</span><span class="p">],</span>
   <span class="n">actuator_historyadr</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">array2d</span><span class="p">[</span><span class="nb">int</span><span class="p">],</span>
   <span class="c1"># In:</span>
@@ -1233,21 +1326,30 @@
   <span class="n">worldid</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">tid</span><span class="p">()</span>
 
   <span class="n">nsample</span> <span class="o">=</span> <span class="n">actuator_history</span><span class="p">[</span><span class="n">worldid</span> <span class="o">%</span> <span class="n">actuator_history</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">ctrlid</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span>
+  <span class="n">dim</span> <span class="o">=</span> <span class="n">actuator_ctrlnum</span><span class="p">[</span><span class="n">ctrlid</span><span class="p">]</span>
   <span class="n">buf_offset</span> <span class="o">=</span> <span class="n">actuator_historyadr</span><span class="p">[</span><span class="n">worldid</span> <span class="o">%</span> <span class="n">actuator_historyadr</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">ctrlid</span><span class="p">]</span>
 
   <span class="c1"># preserve user slot</span>
   <span class="n">user</span> <span class="o">=</span> <span class="n">history_out</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">buf_offset</span><span class="p">]</span>
 
-  <span class="c1"># cursor = nsample - 1 (samples in order, newest at index nsample-1)</span>
-  <span class="n">history_out</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">buf_offset</span> <span class="o">+</span> <span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">nsample</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span>
+  <span class="c1"># new times: cursor = nsample - 1 (samples in order, newest at index nsample-1)</span>
+  <span class="c1"># existing times: preserve circular cursor</span>
+  <span class="n">cursor</span> <span class="o">=</span> <span class="n">nsample</span> <span class="o">-</span> <span class="mi">1</span>
+  <span class="k">if</span> <span class="n">has_times</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+    <span class="n">buf_cursor</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">history_out</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">buf_offset</span> <span class="o">+</span> <span class="mi">1</span><span class="p">])</span>
+    <span class="k">if</span> <span class="n">buf_cursor</span> <span class="o">&gt;=</span> <span class="mi">0</span> <span class="ow">and</span> <span class="n">buf_cursor</span> <span class="o">&lt;</span> <span class="n">nsample</span><span class="p">:</span>
+      <span class="n">cursor</span> <span class="o">=</span> <span class="n">buf_cursor</span>
+  <span class="n">history_out</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">buf_offset</span> <span class="o">+</span> <span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">cursor</span><span class="p">)</span>
 
   <span class="n">times_offset</span> <span class="o">=</span> <span class="n">buf_offset</span> <span class="o">+</span> <span class="mi">2</span>
   <span class="n">values_offset</span> <span class="o">=</span> <span class="n">buf_offset</span> <span class="o">+</span> <span class="mi">2</span> <span class="o">+</span> <span class="n">nsample</span>
 
   <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">nsample</span><span class="p">):</span>
+    <span class="n">phys</span> <span class="o">=</span> <span class="n">_history_physical_index</span><span class="p">(</span><span class="n">cursor</span><span class="p">,</span> <span class="n">nsample</span><span class="p">,</span> <span class="n">i</span><span class="p">)</span>
     <span class="k">if</span> <span class="n">has_times</span> <span class="o">!=</span> <span class="mi">0</span><span class="p">:</span>
-      <span class="n">history_out</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">times_offset</span> <span class="o">+</span> <span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="n">times</span><span class="p">[</span><span class="n">i</span><span class="p">]</span>
-    <span class="n">history_out</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">values_offset</span> <span class="o">+</span> <span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="n">values</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">i</span><span class="p">]</span>
+      <span class="n">history_out</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">times_offset</span> <span class="o">+</span> <span class="n">phys</span><span class="p">]</span> <span class="o">=</span> <span class="n">times</span><span class="p">[</span><span class="n">i</span><span class="p">]</span>
+    <span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">dim</span><span class="p">):</span>
+      <span class="n">history_out</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">values_offset</span> <span class="o">+</span> <span class="n">phys</span> <span class="o">*</span> <span class="n">dim</span> <span class="o">+</span> <span class="n">j</span><span class="p">]</span> <span class="o">=</span> <span class="n">values</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">i</span> <span class="o">*</span> <span class="n">dim</span> <span class="o">+</span> <span class="n">j</span><span class="p">]</span>
 
   <span class="c1"># restore user slot</span>
   <span class="n">history_out</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">buf_offset</span><span class="p">]</span> <span class="o">=</span> <span class="n">user</span>
@@ -1269,7 +1371,7 @@
 <span class="sd">    d: The data object containing the current state and output arrays.</span>
 <span class="sd">    ctrlid: actuator index.</span>
 <span class="sd">    times: timestamps or None (nsample,).</span>
-<span class="sd">    values: ctrl values (nworld, nsample).</span>
+<span class="sd">    values: ctrl values (nworld, nsample * dim) or (nworld, nsample, dim).</span>
 
 <span class="sd">  Raises:</span>
 <span class="sd">    ValueError: If times are not strictly increasing.</span>
@@ -1281,11 +1383,14 @@
   <span class="k">if</span> <span class="n">nsample</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
     <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"actuator </span><span class="si">{</span><span class="n">ctrlid</span><span class="si">}</span><span class="s2"> has no history buffer allocated"</span><span class="p">)</span>
 
+  <span class="n">dim</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">m</span><span class="o">.</span><span class="n">actuator_ctrlnum</span><span class="o">.</span><span class="n">numpy</span><span class="p">()[</span><span class="n">ctrlid</span><span class="p">])</span>
   <span class="k">if</span> <span class="n">times</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="ow">and</span> <span class="n">times</span><span class="o">.</span><span class="n">shape</span> <span class="o">!=</span> <span class="p">(</span><span class="n">nsample</span><span class="p">,):</span>
     <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"times must have shape (</span><span class="si">{</span><span class="n">nsample</span><span class="si">}</span><span class="s2">,), got </span><span class="si">{</span><span class="n">times</span><span class="o">.</span><span class="n">shape</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 
-  <span class="n">expected_val_shape</span> <span class="o">=</span> <span class="p">(</span><span class="n">d</span><span class="o">.</span><span class="n">nworld</span><span class="p">,</span> <span class="n">nsample</span><span class="p">)</span>
-  <span class="k">if</span> <span class="n">values</span><span class="o">.</span><span class="n">shape</span> <span class="o">!=</span> <span class="n">expected_val_shape</span><span class="p">:</span>
+  <span class="n">expected_val_shape</span> <span class="o">=</span> <span class="p">(</span><span class="n">d</span><span class="o">.</span><span class="n">nworld</span><span class="p">,</span> <span class="n">nsample</span> <span class="o">*</span> <span class="n">dim</span><span class="p">)</span>
+  <span class="k">if</span> <span class="n">values</span><span class="o">.</span><span class="n">ndim</span> <span class="o">==</span> <span class="mi">3</span> <span class="ow">and</span> <span class="n">values</span><span class="o">.</span><span class="n">shape</span> <span class="o">==</span> <span class="p">(</span><span class="n">d</span><span class="o">.</span><span class="n">nworld</span><span class="p">,</span> <span class="n">nsample</span><span class="p">,</span> <span class="n">dim</span><span class="p">):</span>
+    <span class="n">values</span> <span class="o">=</span> <span class="n">values</span><span class="o">.</span><span class="n">reshape</span><span class="p">(</span><span class="n">expected_val_shape</span><span class="p">)</span>
+  <span class="k">elif</span> <span class="n">values</span><span class="o">.</span><span class="n">shape</span> <span class="o">!=</span> <span class="n">expected_val_shape</span><span class="p">:</span>
     <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"values must have shape </span><span class="si">{</span><span class="n">expected_val_shape</span><span class="si">}</span><span class="s2">, got </span><span class="si">{</span><span class="n">values</span><span class="o">.</span><span class="n">shape</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 
   <span class="n">has_times</span> <span class="o">=</span> <span class="mi">0</span> <span class="k">if</span> <span class="n">times</span> <span class="ow">is</span> <span class="kc">None</span> <span class="k">else</span> <span class="mi">1</span>
@@ -1301,6 +1406,7 @@
     <span class="n">_init_ctrl_history_kernel</span><span class="p">,</span>
     <span class="n">dim</span><span class="o">=</span><span class="p">(</span><span class="n">d</span><span class="o">.</span><span class="n">nworld</span><span class="p">,),</span>
     <span class="n">inputs</span><span class="o">=</span><span class="p">[</span>
+      <span class="n">m</span><span class="o">.</span><span class="n">actuator_ctrlnum</span><span class="p">,</span>
       <span class="n">m</span><span class="o">.</span><span class="n">actuator_history</span><span class="p">,</span>
       <span class="n">m</span><span class="o">.</span><span class="n">actuator_historyadr</span><span class="p">,</span>
       <span class="n">ctrlid</span><span class="p">,</span>
@@ -1340,17 +1446,24 @@
   <span class="k">if</span> <span class="n">has_phase</span> <span class="o">!=</span> <span class="mi">0</span><span class="p">:</span>
     <span class="n">history_out</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">buf_offset</span><span class="p">]</span> <span class="o">=</span> <span class="n">phase</span><span class="p">[</span><span class="n">worldid</span><span class="p">]</span>
 
-  <span class="c1"># cursor = nsample - 1 (samples in order, newest at index nsample-1)</span>
-  <span class="n">history_out</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">buf_offset</span> <span class="o">+</span> <span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">nsample</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span>
+  <span class="c1"># new times: cursor = nsample - 1 (samples in order, newest at index nsample-1)</span>
+  <span class="c1"># existing times: preserve circular cursor</span>
+  <span class="n">cursor</span> <span class="o">=</span> <span class="n">nsample</span> <span class="o">-</span> <span class="mi">1</span>
+  <span class="k">if</span> <span class="n">has_times</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+    <span class="n">buf_cursor</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">history_out</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">buf_offset</span> <span class="o">+</span> <span class="mi">1</span><span class="p">])</span>
+    <span class="k">if</span> <span class="n">buf_cursor</span> <span class="o">&gt;=</span> <span class="mi">0</span> <span class="ow">and</span> <span class="n">buf_cursor</span> <span class="o">&lt;</span> <span class="n">nsample</span><span class="p">:</span>
+      <span class="n">cursor</span> <span class="o">=</span> <span class="n">buf_cursor</span>
+  <span class="n">history_out</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">buf_offset</span> <span class="o">+</span> <span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">cursor</span><span class="p">)</span>
 
   <span class="n">times_offset</span> <span class="o">=</span> <span class="n">buf_offset</span> <span class="o">+</span> <span class="mi">2</span>
   <span class="n">values_offset</span> <span class="o">=</span> <span class="n">buf_offset</span> <span class="o">+</span> <span class="mi">2</span> <span class="o">+</span> <span class="n">nsample</span>
 
   <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">nsample</span><span class="p">):</span>
+    <span class="n">phys</span> <span class="o">=</span> <span class="n">_history_physical_index</span><span class="p">(</span><span class="n">cursor</span><span class="p">,</span> <span class="n">nsample</span><span class="p">,</span> <span class="n">i</span><span class="p">)</span>
     <span class="k">if</span> <span class="n">has_times</span> <span class="o">!=</span> <span class="mi">0</span><span class="p">:</span>
-      <span class="n">history_out</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">times_offset</span> <span class="o">+</span> <span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="n">times</span><span class="p">[</span><span class="n">i</span><span class="p">]</span>
+      <span class="n">history_out</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">times_offset</span> <span class="o">+</span> <span class="n">phys</span><span class="p">]</span> <span class="o">=</span> <span class="n">times</span><span class="p">[</span><span class="n">i</span><span class="p">]</span>
     <span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">dim</span><span class="p">):</span>
-      <span class="n">history_out</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">values_offset</span> <span class="o">+</span> <span class="n">i</span> <span class="o">*</span> <span class="n">dim</span> <span class="o">+</span> <span class="n">j</span><span class="p">]</span> <span class="o">=</span> <span class="n">values</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">i</span> <span class="o">*</span> <span class="n">dim</span> <span class="o">+</span> <span class="n">j</span><span class="p">]</span>
+      <span class="n">history_out</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">values_offset</span> <span class="o">+</span> <span class="n">phys</span> <span class="o">*</span> <span class="n">dim</span> <span class="o">+</span> <span class="n">j</span><span class="p">]</span> <span class="o">=</span> <span class="n">values</span><span class="p">[</span><span class="n">worldid</span><span class="p">,</span> <span class="n">i</span> <span class="o">*</span> <span class="n">dim</span> <span class="o">+</span> <span class="n">j</span><span class="p">]</span>
 
 
 <div class="viewcode-block" id="init_sensor_history">
@@ -1454,16 +1567,16 @@
 </aside>
 </div>
 </div><script src="../../../_static/documentation_options.js@v=5929fcd5"></script>
-<script src="../../../_static/doctools.js@v=9a2dae69"></script>
-<script src="../../../_static/sphinx_highlight.js@v=dc90522c"></script>
-<script src="../../../_static/scripts/furo.js@v=5fa4622c"></script>
+<script src="../../../_static/doctools.js@v=fd6eb6e6"></script>
+<script src="../../../_static/sphinx_highlight.js@v=6ffebe34"></script>
+<script src="../../../_static/scripts/furo.js@v=46bd48cc"></script>
 <script src="../../../_static/clipboard.min.js@v=a7894cd8"></script>
 <script src="../../../_static/copybutton.js@v=f281be69"></script>
-<script src="../../../_static/katex.min.js@v=1ff01101"></script>
-<script src="../../../_static/auto-render.min.js@v=8b9f325c"></script>
+<script src="../../../_static/katex.min.js@v=5cc8ed51"></script>
+<script src="../../../_static/auto-render.min.js@v=af98beb9"></script>
 <script src="../../../_static/katex_autorenderer.js@v=ae454eff"></script>
 <script src="../../../_static/design-tabs.js@v=f930bc37"></script>
-<script src="../../../_static/linenumbers.js@v=0c413467"></script>
+<script src="../../../_static/linenumbers.js@v=70458f8d"></script>
 <script src="../../../_static/onthispage_mjwarp.js@v=7109a5a0"></script>
 
 <div id="i18n-fab" style="position:fixed;right:16px;bottom:16px;z-index:9999;font:14px/1.4 sans-serif">

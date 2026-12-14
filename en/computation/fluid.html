@@ -7,17 +7,18 @@
 <link href="../_static/favicons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="../_static/favicons/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180" type="image/png"/>
 <link href="../_static/favicons/favicon-180x180.png" rel="icon" sizes="180x180" type="image/png"/>
-<link href="../_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="../genindex.html" rel="index" title="Index"/><link href="../search.html" rel="search" title="Search"/><link href="../modeling.html" rel="next" title="Modeling"/><link href="index.html" rel="prev" title="Computation"/>
-<!-- Generated with Sphinx 7.4.7 and Furo 2024.08.06 -->
+<link href="../_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="../genindex.html" rel="index" title="Index"/><link href="../search.html" rel="search" title="Search"/><link href="speculative.html" rel="next" title="Speculative contacts"/><link href="index.html" rel="prev" title="Computation"/>
+<link as="image" href="../_static/banner.svg" rel="prefetch"/>
+<!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
 <title>Fluid forces - MuJoCo Documentation</title>
 <link href="../_static/pygments.css@v=b86133f3.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/styles/furo.css@v=354aac6f.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo.css@v=7bdb33bb.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/copybutton.css@v=76b2166b.css" rel="stylesheet" type="text/css"/>
-<link href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/katex-math.css@v=91adb8b6.css" rel="stylesheet" type="text/css"/>
+<link href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/katex-math.css@v=05624691.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/sphinx-design.min.css@v=95c83b7e.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/styles/furo-extensions.css@v=302659d7.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/theme_overrides.css@v=9b8f763b.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo-extensions.css@v=8dab3a3b.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/theme_overrides.css@v=8d83ad8c.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/theme_overrides_mjwarp.css@v=e08d3b36.css" rel="stylesheet" type="text/css"/>
 <style>
   body {
@@ -182,21 +183,16 @@
 </svg>
 </symbol>
 </svg>
-<input class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
-<input class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
-<label class="overlay sidebar-overlay" for="__navigation">
-<div class="visually-hidden">Hide navigation sidebar</div>
-</label>
-<label class="overlay toc-overlay" for="__toc">
-<div class="visually-hidden">Hide table of contents sidebar</div>
-</label>
+<input aria-label="Toggle site navigation sidebar" class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
+<input aria-label="Toggle table of contents sidebar" class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
 <a class="skip-to-content muted-link" href="fluid.html#furo-main-content">Skip to content</a>
 <div class="page">
 <header class="mobile-header">
 <div class="header-left">
 <label class="nav-overlay-icon" for="__navigation">
-<div class="visually-hidden">Toggle site navigation sidebar</div>
-<i class="icon"><svg><use href="#svg-menu"></use></svg></i>
+<span class="icon"><svg><use href="#svg-menu"></use></svg></span>
 </label>
 </div>
 <div class="header-center">
@@ -204,8 +200,7 @@
 </div>
 <div class="header-right">
 <div class="theme-toggle-container theme-toggle-header">
-<button class="theme-toggle">
-<div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
 <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
 <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
 <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -213,8 +208,7 @@
 </button>
 </div>
 <label class="toc-overlay-icon toc-header-icon" for="__toc">
-<div class="visually-hidden">Toggle table of contents sidebar</div>
-<i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
 </label>
 </div>
 </header>
@@ -233,38 +227,50 @@
 <div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
 <ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="../overview.html">Overview</a></li>
-<li class="toctree-l1 current has-children"><a class="reference internal" href="index.html">Computation</a><input checked="" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">Toggle navigation of Computation</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul class="current">
+<li class="toctree-l1 current has-children"><a class="reference internal" href="index.html">Computation</a><input aria-label="Toggle navigation of Computation" checked="" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
 <li class="toctree-l2 current current-page"><a class="current reference internal" href="fluid.html#">Fluid forces</a></li>
+<li class="toctree-l2"><a class="reference internal" href="speculative.html">Speculative contacts</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../modeling.html">Modeling</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../XMLreference.html">XML Reference</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../programming/index.html">Programming</a><input class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><div class="visually-hidden">Toggle navigation of Programming</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../programming/index.html">Programming</a><input aria-label="Toggle navigation of Programming" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../programming/simulation.html">Simulation</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../programming/visualization.html">Visualization</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../programming/rendering.html">Rendering</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../programming/ui.html">User Interface</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../programming/modeledit.html">Model Editing</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../programming/samples.html">Code samples</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../programming/extension.html">Extensions</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../APIreference/index.html">API Reference</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">Toggle navigation of API Reference</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../APIreference/index.html">API Reference</a><input aria-label="Toggle navigation of API Reference" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APItypes.html">Types</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APIfunctions.html">Functions</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APIglobals.html">Globals</a></li>
 </ul>
 </li>
+</ul>
+<ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../studio/index.html">Studio</a><input aria-label="Toggle navigation of Studio" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../studio/web_viewers.html">Web Viewers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/native_viewers.html">Native Viewers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/architecture.html">Architecture</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/python_plugins.html">Python Plugins</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/cpp.html">C++</a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="../python.html">Python</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../mjx.html">MuJoCo XLA</a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">Toggle navigation of MuJoCo XLA</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjx.html">MuJoCo XLA</a><input aria-label="Toggle navigation of MuJoCo XLA" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../mjx_api.html">API</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../mjwarp/index.html">MuJoCo Warp</a><input class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><div class="visually-hidden">Toggle navigation of MuJoCo Warp</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjwarp/index.html">MuJoCo Warp</a><input aria-label="Toggle navigation of MuJoCo Warp" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../mjwarp/api.html">API</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../unity.html">Unity Plug-in</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../OpenUSD/index.html">OpenUSD</a><input class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><div class="visually-hidden">Toggle navigation of OpenUSD</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../OpenUSD/index.html">OpenUSD</a><input aria-label="Toggle navigation of OpenUSD" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/building.html">Building</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcPhysics.html">mjcPhysics</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcf_file_format_plugin.html">File Format Plugin</a></li>
@@ -272,12 +278,16 @@
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/exporting.html">Exporting</a></li>
 </ul>
 </li>
+</ul>
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="../models.html">Model Gallery</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../changelog.html">Changelog</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Links</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/google-deepmind/mujoco">GitHub</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://mujoco.org">mujoco.org</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://playground.mujoco.org">MuJoCo Playground</a></li>
 </ul>
 </div>
 </div>
@@ -294,15 +304,8 @@
 <span>Back to top</span>
 </a>
 <div class="content-icon-container">
-<div class="view-this-page">
-<a class="muted-link" href="https://mujoco.readthedocs.io/en/stable/_sources/computation/fluid.rst.txt" title="View this page">
-<svg><use href="#svg-eye"></use></svg>
-<span class="visually-hidden">View this page</span>
-</a>
-</div>
 <div class="theme-toggle-container theme-toggle-content">
-<button class="theme-toggle">
-<div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
 <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
 <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
 <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -310,8 +313,7 @@
 </button>
 </div>
 <label class="toc-overlay-icon toc-content-icon" for="__toc">
-<div class="visually-hidden">Toggle table of contents sidebar</div>
-<i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
 </label>
 </div>
 <article id="furo-main-content" role="main">
@@ -400,7 +402,7 @@ from the body linear velocity in the fluid dynamics computation.</p>
 <figure class="caption-small align-right" id="id21" style="width: 50%">
 <img alt="../_images/fruitfly.png" src="https://mujoco.readthedocs.io/en/stable/_images/fruitfly.png"/>
 <figcaption>
-<p><span class="caption-text">The flight-capable Drosophila Melanogaster model in this figure is described in <span id="id1">Vaxenburg <em>et al.</em> [<a class="reference internal" href="fluid.html#id20" title="Roman Vaxenburg, Igor Siwanowicz, Josh Merel, Alice A Robie, Carmen Morrow, Guido Novati, Zinovia Stefanidi, Gwyneth M Card, Michael B Reiser, Matthew M Botvinick, Kristin M Branson, Yuval Tassa, and Srinivas C Turaga. Whole-body simulation of realistic fruit fly locomotion with deep reinforcement learning. bioRxiv, 2024. doi:10.1101/2024.03.11.584515.">VSM+24</a>]</span>.</span><a class="headerlink" href="fluid.html#id21" title="Link to this image">#</a></p>
+<p><span class="caption-text">The flight-capable Drosophila Melanogaster model in this figure is described in <span class="bibtex-citation" id="id1">Vaxenburg <em>et al.</em> [<a class="reference internal" href="fluid.html#id20" title="Roman Vaxenburg, Igor Siwanowicz, Josh Merel, Alice A Robie, Carmen Morrow, Guido Novati, Zinovia Stefanidi, Gwyneth M Card, Michael B Reiser, Matthew M Botvinick, Kristin M Branson, Yuval Tassa, and Srinivas C Turaga. Whole-body simulation of realistic fruit fly locomotion with deep reinforcement learning. bioRxiv, 2024. doi:10.1101/2024.03.11.584515.">VSM+24</a>]</span>.</span><a class="headerlink" href="fluid.html#id21" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
 <p>In this section we describe and derive a stateless model of the forces exerted onto a moving rigid body by the
@@ -456,7 +458,7 @@ also disables the inertia-based model for the parent body. The
 </tbody>
 </table>
 </div>
-<p>Elements of the model are a generalization of <span id="id2">Andersen <em>et al.</em> [<a class="reference internal" href="fluid.html#id15" title="Anders Andersen, Umberto Pesavento, and Z Jane Wang. Analysis of transitions between fluttering, tumbling and steady descent of falling cards. Journal of Fluid Mechanics, 541:91–104, 2005.">APW05b</a>]</span> to 3 dimensions.
+<p>Elements of the model are a generalization of <span class="bibtex-citation" id="id2">Andersen <em>et al.</em> [<a class="reference internal" href="fluid.html#id15" title="Anders Andersen, Umberto Pesavento, and Z Jane Wang. Analysis of transitions between fluttering, tumbling and steady descent of falling cards. Journal of Fluid Mechanics, 541:91–104, 2005.">APW05b</a>]</span> to 3 dimensions.
 The force <span class="math">\(\mathbf{f}_{\text{ellipsoid}}\)</span> and torque
 <span class="math">\(\mathbf{g}_{\text{ellipsoid}}\)</span> exerted by the fluid onto the solid are
 the sum of the terms</p>
@@ -679,7 +681,7 @@ previous section, leading to the result stated above.</p>
 <h3>Added mass<a class="headerlink" href="fluid.html#added-mass" title="Link to this heading">#</a></h3>
 <p>For a body moving in a fluid, added mass or virtual mass measures the inertia of the fluid that is moved due to the
 body’s motion. It can be derived from potential flow theory (i.e. it is present also for inviscid flows).</p>
-<p>Following Chapter 5 of <span id="id3">Lamb [<a class="reference internal" href="fluid.html#id10" title="Horace Lamb. Hydrodynamics. Sixth edition. Cambridge University Press, 1932.">Lam32</a>]</span>, the forces <span class="math">\(\mathbf{f}_{V}\)</span> and torques <span class="math">\(\mathbf{g}_{V}\)</span> exerted
+<p>Following Chapter 5 of <span class="bibtex-citation" id="id3">Lamb [<a class="reference internal" href="fluid.html#id10" title="Horace Lamb. Hydrodynamics. Sixth edition. Cambridge University Press, 1932.">Lam32</a>]</span>, the forces <span class="math">\(\mathbf{f}_{V}\)</span> and torques <span class="math">\(\mathbf{g}_{V}\)</span> exerted
 onto a moving body due to generation of motion in the fluid from rest can be written as:</p>
 <div class="math-wrapper docutils container">
 <div class="math">
@@ -719,7 +721,7 @@ theory for some simple geometries.</p>
 <span class="math">\(\dot{\boldsymbol{\omega}}\)</span> is the angular acceleration. <span class="math">\(\mathbf{m}_A \circ \mathbf{v}\)</span> and
 <span class="math">\(\mathbf{I}_A \circ \boldsymbol{\omega}\)</span> are the virtual linear and angular momentum respectively.</p>
 <p>For an ellipsoid of semi-axis <span class="math">\(\mathbf{r} = \{r_x, r_y, r_z\}\)</span> and volume <span class="math">\(V = 4 \pi r_x r_y r_z / 3\)</span>, the
-virtual inertia coefficients were derived by <span id="id4">Tuckerman [<a class="reference internal" href="fluid.html#id12" title="LB Tuckerman. Inertia factors of ellipsoids for use in airship design. US Government Printing Office, 1925.">Tuc25</a>]</span>. Let:</p>
+virtual inertia coefficients were derived by <span class="bibtex-citation" id="id4">Tuckerman [<a class="reference internal" href="fluid.html#id12" title="LB Tuckerman. Inertia factors of ellipsoids for use in airship design. US Government Printing Office, 1925.">Tuc25</a>]</span>. Let:</p>
 <div class="math-wrapper docutils container">
 <div class="math">
 \[\kappa_i = \int_0^\infty \frac{r_i r_j r_k}{\sqrt{(r_i^2 + \lambda)^3 (r_j^2 + \lambda) (r_k^2 + \lambda)}} \textrm{d} \lambda
@@ -761,12 +763,12 @@ viscosity and scales with the second power of the velocity. It can be written as
 <p>Where <span class="math">\(C_D\)</span> is a drag coefficient, and <span class="math">\(A_D\)</span> is a reference surface area (e.g. a measure of the projected
 area on the plane normal to the flow), and <span class="math">\(I_D\)</span> a reference moment of inertia.</p>
 <div class="video_wrapper align-right" style="padding-bottom: 28.125000%; padding-top: 30px; position: relative; text-align: right; width: 50%">
-<iframe allowfullscreen="true" src="https://www.youtube.com/embed/nljr0X79vI0" style="border: 0; height: 100%; left: 0; position: absolute; top: 0; width: 100%">
+<iframe allowfullscreen="true" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/nljr0X79vI0" style="border: 0; height: 100%; left: 0; position: absolute; top: 0; width: 100%">
 </iframe></div><p>Even for simple shapes, the terms <span class="math">\(C_D\)</span>, <span class="math">\(A_D\)</span> and <span class="math">\(I_D\)</span> need to be tuned to the problem-specific
-physics and dynamical scales <span id="id5">[<a class="reference internal" href="fluid.html#id19" title="Zhipeng Duan, Boshu He, and Yuanyuan Duan. Sphere drag and heat transfer. Scientific reports, 5(1):1–7, 2015.">DHD15</a>]</span>. For example, the drag coefficient <span class="math">\(C_D\)</span> generally decreases with
+physics and dynamical scales <span class="bibtex-citation" id="id5">[<a class="reference internal" href="fluid.html#id19" title="Zhipeng Duan, Boshu He, and Yuanyuan Duan. Sphere drag and heat transfer. Scientific reports, 5(1):1–7, 2015.">DHD15</a>]</span>. For example, the drag coefficient <span class="math">\(C_D\)</span> generally decreases with
 increasing Reynolds numbers, and a single reference area <span class="math">\(A_D\)</span> may not be sufficient to account for the skin
 drag for highly irregular or slender bodies. For example, experimental fits are derived from problems ranging from
-falling playing cards <span id="id6">[<a class="reference internal" href="fluid.html#id14" title="A Andersen, U Pesavento, and Z Jane Wang. Unsteady aerodynamics of fluttering and tumbling plates. Journal of Fluid Mechanics, 541:65–90, 2005.">APW05a</a>, <a class="reference internal" href="fluid.html#id15" title="Anders Andersen, Umberto Pesavento, and Z Jane Wang. Analysis of transitions between fluttering, tumbling and steady descent of falling cards. Journal of Fluid Mechanics, 541:91–104, 2005.">APW05b</a>, <a class="reference internal" href="fluid.html#id13" title="Z Jane Wang, James M Birch, and Michael H Dickinson. Unsteady forces and flows in low reynolds number hovering flight: two-dimensional computations vs robotic wing experiments. Journal of Experimental Biology, 207(3):449–460, 2004.">WBD04</a>]</span> to particle transport <span id="id7">[<a class="reference internal" href="fluid.html#id18" title="Gholamhossein Bagheri and Costanza Bonadonna. On the drag of freely falling non-spherical particles. Powder Technology, 301:526–544, 2016.">BB16</a>, <a class="reference internal" href="fluid.html#id17" title="E Loth. Drag of non-spherical solid particles of regular and irregular shape. Powder Technology, 182(3):342–353, 2008.">Lot08</a>]</span>. See screen capture of the
+falling playing cards <span class="bibtex-citation" id="id6">[<a class="reference internal" href="fluid.html#id14" title="A Andersen, U Pesavento, and Z Jane Wang. Unsteady aerodynamics of fluttering and tumbling plates. Journal of Fluid Mechanics, 541:65–90, 2005.">APW05a</a>, <a class="reference internal" href="fluid.html#id15" title="Anders Andersen, Umberto Pesavento, and Z Jane Wang. Analysis of transitions between fluttering, tumbling and steady descent of falling cards. Journal of Fluid Mechanics, 541:91–104, 2005.">APW05b</a>, <a class="reference internal" href="fluid.html#id13" title="Z Jane Wang, James M Birch, and Michael H Dickinson. Unsteady forces and flows in low reynolds number hovering flight: two-dimensional computations vs robotic wing experiments. Journal of Experimental Biology, 207(3):449–460, 2004.">WBD04</a>]</span> to particle transport <span class="bibtex-citation" id="id7">[<a class="reference internal" href="fluid.html#id18" title="Gholamhossein Bagheri and Costanza Bonadonna. On the drag of freely falling non-spherical particles. Powder Technology, 301:526–544, 2016.">BB16</a>, <a class="reference internal" href="fluid.html#id17" title="E Loth. Drag of non-spherical solid particles of regular and irregular shape. Powder Technology, 182(3):342–353, 2008.">Lot08</a>]</span>. See screen capture of the
 <a class="reference external" href="https://github.com/deepmind/mujoco/blob/main/model/cards/cards.xml">cards.xml</a> model on the right.</p>
 <p>We derive a formula for <span class="math">\(\mathbf{f}_\text{D}\)</span> based on two surfaces <span class="math">\(A^\text{proj}_\mathbf{v}\)</span> and
 <span class="math">\(A_\text{max}\)</span>. The first, <span class="math">\(A^\text{proj}_\mathbf{v}\)</span>, is the cylindrical projection of the body onto a
@@ -800,7 +802,7 @@ C_{D, \text{slender}} \left(\mathbf{I}_\text{max} - \mathbf{I}_D \right) \big] \
 <p>Here <span class="math">\(\mathbf{I}_\text{max}\)</span> is a vector with each entry equal to the maximal component of <span class="math">\(\mathbf{I}_D\)</span>.</p>
 <p>Finally the viscous resistance terms, also known as linear drag, well approvimate the fluid forces for Reynolds
 numbers around or below <span class="math">\(O(10)\)</span>. These are computed for the equivalent sphere with Stokes’ law
-<span id="id8">[<a class="reference internal" href="fluid.html#id10" title="Horace Lamb. Hydrodynamics. Sixth edition. Cambridge University Press, 1932.">Lam32</a>, <a class="reference internal" href="fluid.html#id16" title="GG Stokes. On the effect of internal friction of fluids on the motion of pendulums. Trans. Camb. phi1. S0c, 9(8):106, 1850.">Sto50</a>]</span>:</p>
+<span class="bibtex-citation" id="id8">[<a class="reference internal" href="fluid.html#id10" title="Horace Lamb. Hydrodynamics. Sixth edition. Cambridge University Press, 1932.">Lam32</a>, <a class="reference internal" href="fluid.html#id16" title="GG Stokes. On the effect of internal friction of fluids on the motion of pendulums. Trans. Camb. phi1. S0c, 9(8):106, 1850.">Sto50</a>]</span>:</p>
 <div class="math-wrapper docutils container">
 <div class="math">
 \[\begin{align*}
@@ -982,12 +984,12 @@ the solid boundary “rotates” the incoming flow velocity towards its projecti
 </div>
 <footer>
 <div class="related-pages">
-<a class="next-page" href="../modeling.html">
+<a class="next-page" href="speculative.html">
 <div class="page-info">
 <div class="context">
 <span>Next</span>
 </div>
-<div class="title">Modeling</div>
+<div class="title">Speculative contacts</div>
 </div>
 <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
 </a>
@@ -1051,16 +1053,16 @@ the solid boundary “rotates” the incoming flow velocity towards its projecti
 </aside>
 </div>
 </div><script src="../_static/documentation_options.js@v=5929fcd5"></script>
-<script src="../_static/doctools.js@v=9a2dae69"></script>
-<script src="../_static/sphinx_highlight.js@v=dc90522c"></script>
-<script src="../_static/scripts/furo.js@v=5fa4622c"></script>
+<script src="../_static/doctools.js@v=fd6eb6e6"></script>
+<script src="../_static/sphinx_highlight.js@v=6ffebe34"></script>
+<script src="../_static/scripts/furo.js@v=46bd48cc"></script>
 <script src="../_static/clipboard.min.js@v=a7894cd8"></script>
 <script src="../_static/copybutton.js@v=f281be69"></script>
-<script src="../_static/katex.min.js@v=1ff01101"></script>
-<script src="../_static/auto-render.min.js@v=8b9f325c"></script>
+<script src="../_static/katex.min.js@v=5cc8ed51"></script>
+<script src="../_static/auto-render.min.js@v=af98beb9"></script>
 <script src="../_static/katex_autorenderer.js@v=ae454eff"></script>
 <script src="../_static/design-tabs.js@v=f930bc37"></script>
-<script src="../_static/linenumbers.js@v=0c413467"></script>
+<script src="../_static/linenumbers.js@v=70458f8d"></script>
 <script src="../_static/onthispage_mjwarp.js@v=7109a5a0"></script>
 
 <div id="i18n-fab" style="position:fixed;right:16px;bottom:16px;z-index:9999;font:14px/1.4 sans-serif">

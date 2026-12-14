@@ -8,16 +8,17 @@
 <link href="../_static/favicons/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180" type="image/png"/>
 <link href="../_static/favicons/favicon-180x180.png" rel="icon" sizes="180x180" type="image/png"/>
 <link href="../_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="../genindex.html" rel="index" title="Index"/><link href="../search.html" rel="search" title="Search"/><link href="../APIreference/index.html" rel="next" title="API Reference"/><link href="samples.html" rel="prev" title="Code samples"/>
-<!-- Generated with Sphinx 7.4.7 and Furo 2024.08.06 -->
+<link as="image" href="../_static/banner.svg" rel="prefetch"/>
+<!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
 <title>扩展 - MuJoCo 文档</title>
 <link href="../_static/pygments.css@v=b86133f3.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/styles/furo.css@v=354aac6f.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo.css@v=7bdb33bb.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/copybutton.css@v=76b2166b.css" rel="stylesheet" type="text/css"/>
-<link href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/katex-math.css@v=91adb8b6.css" rel="stylesheet" type="text/css"/>
+<link href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/katex-math.css@v=05624691.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/sphinx-design.min.css@v=95c83b7e.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/styles/furo-extensions.css@v=302659d7.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/theme_overrides.css@v=9b8f763b.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo-extensions.css@v=8dab3a3b.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/theme_overrides.css@v=8d83ad8c.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/theme_overrides_mjwarp.css@v=e08d3b36.css" rel="stylesheet" type="text/css"/>
 <style>
   body {
@@ -182,24 +183,33 @@
 </svg>
 </symbol>
 </svg>
-<input class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
-<input class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
-<label class="overlay sidebar-overlay" for="__navigation"><div class="visually-hidden">隐藏导航侧边栏</div></label>
-<label class="overlay toc-overlay" for="__toc"><div class="visually-hidden">隐藏目录侧边栏</div></label>
+<input aria-label="Toggle site navigation sidebar" class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
+<input aria-label="Toggle table of contents sidebar" class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
 <a class="skip-to-content muted-link" href="extension.html#furo-main-content">Skip to content</a>
 <div class="page">
 <header class="mobile-header">
 <div class="header-left">
-<label class="nav-overlay-icon" for="__navigation"><div class="visually-hidden">切换站点导航侧边栏</div> <i class="icon"><svg><use href="#svg-menu"></use></svg></i></label>
+<label class="nav-overlay-icon" for="__navigation">
+<span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+</label>
 </div>
 <div class="header-center">
 <a href="../index.html"><div class="brand">MuJoCo Documentation</div></a>
 </div>
 <div class="header-right">
 <div class="theme-toggle-container theme-toggle-header">
-<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
+<svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+<svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+<svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+<svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+</button>
 </div>
-<label class="toc-overlay-icon toc-header-icon" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+<label class="toc-overlay-icon toc-header-icon" for="__toc">
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+</label>
 </div>
 </header>
 <aside class="sidebar-drawer">
@@ -217,38 +227,50 @@
 <div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
 <ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="../overview.html">概览</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../computation/index.html">计算</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">切换“计算”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../computation/index.html">计算</a><input aria-label="Toggle navigation of Computation" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../computation/fluid.html">流体力</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../computation/speculative.html">推测接触</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../modeling.html">建模</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../XMLreference.html">XML 参考</a></li>
-<li class="toctree-l1 current has-children"><a class="reference internal" href="index.html">编程</a><input checked="" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><div class="visually-hidden">切换“编程”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul class="current">
+<li class="toctree-l1 current has-children"><a class="reference internal" href="index.html">编程</a><input aria-label="Toggle navigation of Programming" checked="" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
 <li class="toctree-l2"><a class="reference internal" href="simulation.html">仿真</a></li>
 <li class="toctree-l2"><a class="reference internal" href="visualization.html">可视化</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rendering.html">渲染</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ui.html">用户界面</a></li>
 <li class="toctree-l2"><a class="reference internal" href="modeledit.html">模型编辑</a></li>
 <li class="toctree-l2"><a class="reference internal" href="samples.html">代码示例</a></li>
 <li class="toctree-l2 current current-page"><a class="current reference internal" href="extension.html#">扩展</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../APIreference/index.html">API 参考</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">切换“API 参考”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../APIreference/index.html">API 参考</a><input aria-label="Toggle navigation of API Reference" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APItypes.html">类型</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APIfunctions.html">函数</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APIglobals.html">全局变量</a></li>
 </ul>
 </li>
+</ul>
+<ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../studio/index.html">Studio</a><input aria-label="Toggle navigation of Studio" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../studio/web_viewers.html">Web 查看器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/native_viewers.html">原生查看器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/architecture.html">架构</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/python_plugins.html">Python 插件</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/cpp.html">C++</a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="../python.html">Python</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../mjx.html">MuJoCo XLA</a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">切换“MuJoCo XLA”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjx.html">MuJoCo XLA</a><input aria-label="Toggle navigation of MuJoCo XLA" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../mjx_api.html">API</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../mjwarp/index.html">MuJoCo Warp</a><input class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><div class="visually-hidden">切换“MuJoCo Warp”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjwarp/index.html">MuJoCo Warp</a><input aria-label="Toggle navigation of MuJoCo Warp" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../mjwarp/api.html">API</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../unity.html">Unity 插件</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../OpenUSD/index.html">OpenUSD</a><input class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><div class="visually-hidden">切换“OpenUSD”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../OpenUSD/index.html">OpenUSD</a><input aria-label="Toggle navigation of OpenUSD" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/building.html">构建</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcPhysics.html">mjcPhysics</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcf_file_format_plugin.html">文件格式插件</a></li>
@@ -256,12 +278,16 @@
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/exporting.html">导出</a></li>
 </ul>
 </li>
+</ul>
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="../models.html">模型库</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../changelog.html">更新日志</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">链接</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/google-deepmind/mujoco">GitHub</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://mujoco.org">mujoco.org</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://playground.mujoco.org">MuJoCo Playground</a></li>
 </ul>
 </div>
 </div>
@@ -278,16 +304,17 @@
 <span>Back to top</span>
 </a>
 <div class="content-icon-container">
-<div class="view-this-page">
-<a class="muted-link" href="https://mujoco.readthedocs.io/en/stable/_sources/programming/extension.rst.txt" title="View this page">
-<svg><use href="#svg-eye"></use></svg>
-<span class="visually-hidden">View this page</span>
-</a>
-</div>
 <div class="theme-toggle-container theme-toggle-content">
-<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
+<svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+<svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+<svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+<svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+</button>
 </div>
-<label class="toc-overlay-icon toc-content-icon" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+<label class="toc-overlay-icon toc-content-icon" for="__toc">
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+</label>
 </div>
 <article id="furo-main-content" role="main">
 <section id="extensions">
@@ -393,6 +420,7 @@
 <p>关键在于，插件数据必须仅依据插件配置属性、插件状态以及 <a class="reference internal" href="../computation/index.html#gestate"><span class="std std-ref">MuJoCo 状态变量</span></a>即可重建。这意味着插件数据无需支持序列化，MuJoCo 在复制或存储数据时也不会对其进行序列化。另一方面，插件状态被视为物理仿真不可或缺的一部分，必须与 MuJoCo 的其他状态变量一起序列化，才能忠实地还原物理状态。</p>
 <p>插件必须通过其 <a class="reference internal" href="../APIreference/APItypes.html#mjpplugin"><span class="std std-ref">mjpPlugin</span></a> 结构体的 <code class="docutils literal notranslate"><span class="pre">nstate</span></code> 回调，声明每个实例所需的浮点数个数。注意，这个数量可以取决于实例的具体配置。在 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-makedata"><span class="std std-ref">mj_makeData</span></a> 期间，MuJoCo 会在 <a class="reference internal" href="../APIreference/APItypes.html#mjdata"><span class="std std-ref">mjData</span></a> 的 <code class="docutils literal notranslate"><span class="pre">plugin_state</span></code> 字段中，为每个插件实例分配所需数量的槽位。<a class="reference internal" href="../APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a> 中的 <code class="docutils literal notranslate"><span class="pre">plugin_stateadr</span></code> 字段指明了每个插件实例的状态值在整个 <code class="docutils literal notranslate"><span class="pre">plugin_state</span></code> 数组中的起始位置。</p>
 <p>然而，从 MuJoCo 的角度来看，插件数据是完全不透明的。在 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-makedata"><span class="std std-ref">mj_makeData</span></a> 期间，MuJoCo 会调用相应 <a class="reference internal" href="../APIreference/APItypes.html#mjpplugin"><span class="std std-ref">mjpPlugin</span></a> 中的 <code class="docutils literal notranslate"><span class="pre">init</span></code> 回调。在该回调中，插件可以分配或以其他方式创建其运行所需的任意数据结构，并将其指针存放到正在创建的 <a class="reference internal" href="../APIreference/APItypes.html#mjdata"><span class="std std-ref">mjData</span></a> 的 <code class="docutils literal notranslate"><span class="pre">plugin_data</span></code> 字段中。在 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-deletedata"><span class="std std-ref">mj_deleteData</span></a> 期间，MuJoCo 会调用同一 <a class="reference internal" href="../APIreference/APItypes.html#mjpplugin"><span class="std std-ref">mjpPlugin</span></a> 中的 <code class="docutils literal notranslate"><span class="pre">destroy</span></code> 回调，插件需负责释放与该实例相关的内部资源。</p>
+<p><code class="docutils literal notranslate"><span class="pre">init</span></code> 回调应通过发出 <a class="reference internal" href="../APIreference/APIfunctions.html#mju-warning"><span class="std std-ref">mju_warning</span></a> 并返回 -1 来报告无效配置，此时 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-makedata"><span class="std std-ref">mj_makeData</span></a>（以及模型编译）会失败。插件回调不应调用 <a class="reference internal" href="../APIreference/APIfunctions.html#mju-error"><span class="std std-ref">mju_error</span></a>：不会返回的错误处理程序（如 Python 绑定和模型编译器中的处理程序）会跳过插件和 MuJoCo 自身栈上 C++ 对象的析构函数。</p>
 <p>通过 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-copydata"><span class="std std-ref">mj_copyData</span></a> 复制 <a class="reference internal" href="../APIreference/APItypes.html#mjdata"><span class="std std-ref">mjData</span></a> 时，MuJoCo 会复制插件状态。但是，插件代码需负责为新复制出的 <a class="reference internal" href="../APIreference/APItypes.html#mjdata"><span class="std std-ref">mjData</span></a> 设置插件数据。为此，MuJoCo 会针对每个存在的插件实例，调用 <a class="reference internal" href="../APIreference/APItypes.html#mjpplugin"><span class="std std-ref">mjpPlugin</span></a> 中的 <code class="docutils literal notranslate"><span class="pre">copy</span></code> 回调。</p>
 <section id="actuator-states">
 <span id="exactuatoract"></span><h4>执行器状态<a class="headerlink" href="extension.html#actuator-states" title="Link to this heading">#</a></h4>
@@ -407,7 +435,7 @@
 <p>旨在支持特定应用的一次性插件（或为排查模型问题而实现的临时插件）可以静态链接到应用中。做法可以很简单：在 <code class="docutils literal notranslate"><span class="pre">main</span></code> 函数中准备一个 <a class="reference internal" href="../APIreference/APItypes.html#mjpplugin"><span class="std std-ref">mjpPlugin</span></a> 结构体，然后将其传给 <a class="reference internal" href="../APIreference/APIfunctions.html#mjp-registerplugin"><span class="std std-ref">mjp_registerPlugin</span></a>，即可向 MuJoCo 注册。</p>
 <p>通常，可复用的插件应打包为库，并在库加载时完成注册。在兼容 GCC 的编译器中，可以在用 <code class="docutils literal notranslate"><span class="pre">__attribute__((constructor))</span></code> 声明的函数中调用 <a class="reference internal" href="../APIreference/APIfunctions.html#mjp-registerplugin"><span class="std std-ref">mjp_registerPlugin</span></a> 来实现；在 MSVC 中，则可以通过向 C 运行时初始化过程注入代码来实现。MuJoCo 提供了一个便捷宏 <a class="reference internal" href="../APIreference/APIglobals.html#mjplugin-lib-init"><span class="std std-ref">mjPLUGIN_LIB_INIT</span></a>，它会根据所用编译器展开为上述两种写法之一。</p>
 <p>对于以上述方式作为动态库交付的插件，用户可以使用函数 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-loadpluginlibrary"><span class="std std-ref">mj_loadPluginLibrary</span></a> 加载该库。这是加载包含 MuJoCo 插件的动态库的首选方式（而不是直接调用 <code class="docutils literal notranslate"><span class="pre">dlopen</span></code> 或 <code class="docutils literal notranslate"><span class="pre">LoadLibraryA</span></code>），因为 MuJoCo 期望动态库自动注册插件的具体方式可能会随时间变化，而 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-loadpluginlibrary"><span class="std std-ref">mj_loadPluginLibrary</span></a> 预计也会随之演进，以体现最佳实践。</p>
-<p>对于需要加载任意用户提供的 MJCF 模型的应用程序，可能希望自动扫描并加载某个指定目录下找到的所有动态库。这样，携带了需要插件的 MJCF 的用户，只需按提示将所需的插件库放到相应目录即可。例如，<a class="reference internal" href="samples.html#sasimulate"><span class="std std-ref">simulate</span></a> 交互式查看器应用程序就是这样做的。<a class="reference internal" href="../APIreference/APIfunctions.html#mj-loadallpluginlibraries"><span class="std std-ref">mj_loadAllPluginLibraries</span></a> 函数正是为这种扫描并加载的用例而提供的。</p>
+<p>对于需要加载任意用户提供的 MJCF 模型的应用程序，可能希望自动扫描并加载特定目录下找到的所有动态库。携带需要插件的 MJCF 的用户，随后可以被告知将所需的插件库放置在相应目录中。例如，<a class="reference internal" href="samples.html#sasimulate"><span class="std std-ref">simulate</span></a> 交互式查看器应用程序就是这样做的。<a class="reference internal" href="../APIreference/APIfunctions.html#mj-loadallpluginlibraries"><span class="std std-ref">mj_loadAllPluginLibraries</span></a> 函数就是为这种扫描并加载的用例而提供的。目录中加载失败的库（例如因为缺少某个依赖项）会被跳过并给出警告，而不会中止应用程序。</p>
 </section>
 <section id="writing-plugins">
 <span id="exwriting"></span><h3>编写插件<a class="headerlink" href="extension.html#writing-plugins" title="Link to this heading">#</a></h3>
@@ -424,10 +452,6 @@
 <h4>actuator<a class="headerlink" href="extension.html#actuator" title="Link to this heading">#</a></h4>
 <p><a class="reference external" href="https://github.com/google-deepmind/mujoco/tree/main/plugin/actuator">actuator/</a> 目录中的插件实现了自定义执行器，目前只有一个 PID 控制器。详情请参阅 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/plugin/actuator/README.md">README</a>。</p>
 </section>
-<section id="elasticity">
-<h4>elasticity<a class="headerlink" href="extension.html#elasticity" title="Link to this heading">#</a></h4>
-<p><a class="reference external" href="https://github.com/google-deepmind/mujoco/tree/main/plugin/elasticity">elasticity/</a> 目录中的插件是基于连续介质力学的被动力，适用于一维和二维刚体。一维模型在旋转下保持不变，可以描述弹性缆索的大变形，并将扭转应变与弯曲应变解耦。二维模型适用于计算薄弹性板（即具有平坦无应力构型的壳）的弯曲刚度。在这种情况下，弹性能是二次型，因此刚度矩阵是常数。更多信息请参阅 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/plugin/elasticity/README.md">README</a>。</p>
-</section>
 <section id="sensor">
 <h4>sensor<a class="headerlink" href="extension.html#sensor" title="Link to this heading">#</a></h4>
 <p><a class="reference external" href="https://github.com/google-deepmind/mujoco/tree/main/plugin/sensor">sensor/</a> 目录中的插件实现了自定义传感器。目前唯一的传感器插件是触摸网格传感器，详情请参阅 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/plugin/sensor/README.md">README</a>。</p>
@@ -436,7 +460,7 @@
 <span id="exsdf"></span><h4>sdf<a class="headerlink" href="extension.html#sdf" title="Link to this heading">#</a></h4>
 <p><a class="reference external" href="https://github.com/google-deepmind/mujoco/tree/main/plugin/sdf">sdf/</a> 目录中的插件以无网格的方式指定自定义形状，即定义在查询点处计算有符号距离场及其梯度的方法。该形状随后作为一种新的几何体类型，出现在 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/src/engine/engine_collision_driver.c">engine_collision_driver.c</a> 顶部的碰撞表中。有关可用的 SDF 以及如何编写自己的隐式几何体的更多信息，请参阅 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/plugin/sdf/README.md">README</a>。本节其余部分将更详细地介绍碰撞算法和插件引擎接口。</p>
 <p>碰撞点通过梯度下降法最小化函数 A + B + abs(max(A, B)) 来求得，其中 A 和 B 是两个发生碰撞的 SDF。由于 SDF 是非凸的，需要多个起始点才能收敛到多个局部极小值。起始点的数量由 <a class="reference internal" href="../XMLreference.html#option-sdf-initpoints"><span class="std std-ref">sdf_initpoints</span></a> 设置，并使用 Halton 序列在轴对齐包围盒的交集内初始化。梯度下降的迭代次数由 <a class="reference internal" href="../XMLreference.html#option-sdf-iterations"><span class="std std-ref">sdf_iterations</span></a> 设置。</p>
-<p>虽然优先使用<em>精确</em> SDF（即编码到表面的精确有符号距离），但只要函数值在表面上为零、远离表面时单调增大，且在内部为负，就可以用它进行碰撞检测。对于这类函数，仍然可以找到碰撞，只是可能需要更多的起始点。</p>
+<p>虽然<em>精确</em> SDF（即编码到表面精确有符号距离的 SDF）更为理想，但任何在表面处取值为零、远离表面时单调增长且在内部为负的函数，都可以用于碰撞检测。对于此类函数，仍然可以找到碰撞，只是起始点的数量可能会增加。请注意，如果在零水平集附近 <span class="math">\(\|\nabla f\| \neq 1\)</span>，接触穿透深度会相应缩放，梯度下降投影步骤也会发生畸变，因此建议在表面附近保持 <span class="math">\(\|\nabla f\| \approx 1\)</span>。</p>
 <p>编译器会调用 <code class="docutils literal notranslate"><span class="pre">sdf_distance</span></code> 方法，通过 <a class="reference external" href="https://github.com/aparis69/MarchingCubeCpp">MarchingCubeCpp</a> 实现的 marching cubes 算法生成用于渲染的可视化网格。</p>
 <p>未来对梯度下降算法的改进，例如利用 SDF 性质的线搜索，可能会减少迭代次数和/或起始点数量。</p>
 <p>对于 sdf 插件，需要指定以下方法</p>
@@ -476,7 +500,7 @@
 </dd>
 <dt><code class="docutils literal notranslate"><span class="pre">can_decode</span></code></dt><dd><p><a class="reference internal" href="../APIreference/APItypes.html#mjfcandecode"><span class="std std-ref">mjfCanDecode</span></a> 类型的回调函数，用于判断解码器能否处理给定的资源。通常通过检查文件扩展名来实现，但也可以检查文件内容以区分不同格式。例如，URDF 和 MJCF 文件的扩展名都是 <code class="docutils literal notranslate"><span class="pre">.xml</span></code>。如果解码器能够处理该资源，则返回非零值。</p>
 </dd>
-<dt><code class="docutils literal notranslate"><span class="pre">decode</span></code></dt><dd><p><a class="reference internal" href="../APIreference/APItypes.html#mjfdecode"><span class="std std-ref">mjfDecode</span></a> 类型的回调函数，负责执行实际的解码。它接收一个 <a class="reference internal" href="../APIreference/APItypes.html#mjresource"><span class="std std-ref">mjResource</span></a>，并返回新分配的 <a class="reference internal" href="../APIreference/APItypes.html#mjspec"><span class="std std-ref">mjSpec</span></a>，其中包含解码后的资源数据。调用方获得所返回 spec 的所有权，并负责使用 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-deletespec"><span class="std std-ref">mj_deleteSpec</span></a> 释放它。失败时返回 <code class="docutils literal notranslate"><span class="pre">NULL</span></code>。</p>
+<dt><code class="docutils literal notranslate"><span class="pre">decode</span></code></dt><dd><p><a class="reference internal" href="../APIreference/APItypes.html#mjfdecode"><span class="std std-ref">mjfDecode</span></a> 类型的回调，用于执行实际的解码。它接收一个 <a class="reference internal" href="../APIreference/APItypes.html#mjresource"><span class="std std-ref">mjResource</span></a>，并返回一个新分配的、包含解码后资源数据的 <a class="reference internal" href="../APIreference/APItypes.html#mjspec"><span class="std std-ref">mjSpec</span></a>。调用方获得所返回 spec 的所有权，并负责使用 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-deletespec"><span class="std std-ref">mj_deleteSpec</span></a> 释放它。失败时返回 <code class="docutils literal notranslate"><span class="pre">NULL</span></code>，此时如果 <code class="docutils literal notranslate"><span class="pre">error</span></code> 不是 <code class="docutils literal notranslate"><span class="pre">NULL</span></code>，解码器应向大小为 <code class="docutils literal notranslate"><span class="pre">error_sz</span></code> 的 <code class="docutils literal notranslate"><span class="pre">error</span></code> 缓冲区中写入便于人类阅读的原因。该消息会传递给用户，例如通过 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-parse"><span class="std std-ref">mj_parse</span></a> 的 <code class="docutils literal notranslate"><span class="pre">error</span></code> 参数，或者对于网格资源，作为编译器错误传递。非致命问题可以通过 <a class="reference internal" href="../APIreference/APIfunctions.html#mju-warning"><span class="std std-ref">mju_warning</span></a> 报告。解码器不应调用 <a class="reference internal" href="../APIreference/APIfunctions.html#mju-error"><span class="std std-ref">mju_error</span></a>，参见<a class="reference internal" href="extension.html#expluginstate"><span class="std std-ref">插件状态</span></a>。</p>
 </dd>
 </dl>
 <p>当为网格资源调用解码器时，编译器将引用 <code class="docutils literal notranslate"><span class="pre">decode</span></code> 回调函数所返回 spec 中的第一个网格元素。</p>
@@ -500,13 +524,14 @@
 <section id="example">
 <span id="exdecoderexample"></span><h3>示例<a class="headerlink" href="extension.html#example" title="Link to this heading">#</a></h3>
 <p>下面是一个读取假想二进制网格格式的最小解码器：</p>
-<div class="highlight-C notranslate"><div class="highlight"><pre><span></span><span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;mujoco.h&gt;</span>
+<div class="highlight-C notranslate"><div class="highlight"><pre><span></span><span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;stdio.h&gt;</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;mujoco.h&gt;</span>
 
-<span class="k">static</span><span class="w"> </span><span class="n">mjSpec</span><span class="o">*</span><span class="w"> </span><span class="nf">MyDecode</span><span class="p">(</span><span class="n">mjResource</span><span class="o">*</span><span class="w"> </span><span class="n">resource</span><span class="p">,</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">mjVFS</span><span class="o">*</span><span class="w"> </span><span class="n">vfs</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="k">static</span><span class="w"> </span><span class="n">mjSpec</span><span class="o">*</span><span class="w"> </span><span class="nf">MyDecode</span><span class="p">(</span><span class="n">mjResource</span><span class="o">*</span><span class="w"> </span><span class="n">resource</span><span class="p">,</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">mjVFS</span><span class="o">*</span><span class="w"> </span><span class="n">vfs</span><span class="p">,</span><span class="w"> </span><span class="kt">char</span><span class="o">*</span><span class="w"> </span><span class="n">error</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">error_sz</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="k">const</span><span class="w"> </span><span class="kt">void</span><span class="o">*</span><span class="w"> </span><span class="n">bytes</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">NULL</span><span class="p">;</span>
 <span class="w">  </span><span class="kt">int</span><span class="w"> </span><span class="n">nbytes</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mju_readResource</span><span class="p">(</span><span class="n">resource</span><span class="p">,</span><span class="w"> </span><span class="o">&amp;</span><span class="n">bytes</span><span class="p">);</span>
 <span class="w">  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">nbytes</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="n">mju_warning</span><span class="p">(</span><span class="s">"failed to read resource '%s'"</span><span class="p">,</span><span class="w"> </span><span class="n">resource</span><span class="o">-&gt;</span><span class="n">name</span><span class="p">);</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">error</span><span class="p">)</span><span class="w"> </span><span class="n">snprintf</span><span class="p">(</span><span class="n">error</span><span class="p">,</span><span class="w"> </span><span class="n">error_sz</span><span class="p">,</span><span class="w"> </span><span class="s">"failed to read resource '%s'"</span><span class="p">,</span><span class="w"> </span><span class="n">resource</span><span class="o">-&gt;</span><span class="n">name</span><span class="p">);</span>
 <span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="nb">NULL</span><span class="p">;</span>
 <span class="w">  </span><span class="p">}</span>
 
@@ -582,10 +607,10 @@
 </section>
 <section id="resource-providers">
 <span id="exprovider"></span><h2>资源提供者<a class="headerlink" href="extension.html#resource-providers" title="Link to this heading">#</a></h2>
-<p>资源提供器扩展了 MuJoCo，使其能够加载不一定来自操作系统文件系统或虚拟文件系统（<a class="reference internal" href="../APIreference/APItypes.html#mjvfs"><span class="std std-ref">mjVFS</span></a>）的资源（XML 文件、网格、纹理等）。例如，从互联网下载资源就可以实现为一个资源提供器。这些扩展在 MuJoCo 中通过 <a class="reference internal" href="../APIreference/APItypes.html#mjresource"><span class="std std-ref">mjResource</span></a> 结构体进行抽象处理。</p>
+<p>资源提供者（<a class="reference internal" href="../APIreference/APItypes.html#mjpresourceprovider"><span class="std std-ref">mjpResourceProvider</span></a>）扩展了 MuJoCo，使其能够加载不一定来自操作系统文件系统或虚拟文件系统（<a class="reference internal" href="../APIreference/APItypes.html#mjvfs"><span class="std std-ref">mjVFS</span></a>）的资源（XML 文件、网格、纹理等）。例如，从互联网下载资源就可以实现为资源提供者。MuJoCo 通过 <a class="reference internal" href="../APIreference/APItypes.html#mjresource"><span class="std std-ref">mjResource</span></a> 结构体对这些扩展进行抽象处理。</p>
 <section id="overview">
 <span id="exproviderstructure"></span><h3>概述<a class="headerlink" href="extension.html#overview" title="Link to this heading">#</a></h3>
-<p>创建新的资源提供器的方式是：通过 <a class="reference internal" href="../APIreference/APItypes.html#mjpresourceprovider"><span class="std std-ref">mjpResourceProvider</span></a> 结构体，借助 <a class="reference internal" href="../APIreference/APIfunctions.html#mjp-registerresourceprovider"><span class="std std-ref">mjp_registerResourceProvider</span></a> 将其注册到全局表中。资源提供器一经注册，所有加载函数都可以使用它。<a class="reference internal" href="../APIreference/APItypes.html#mjpresourceprovider"><span class="std std-ref">mjpResourceProvider</span></a> 结构体存储三类字段：</p>
+<p>创建新的资源提供者的方法是：通过 <a class="reference internal" href="../APIreference/APIfunctions.html#mjp-registerprovider"><span class="std std-ref">mjp_registerProvider</span></a> 在全局表中注册一个 <a class="reference internal" href="../APIreference/APItypes.html#mjpresourceprovider"><span class="std std-ref">mjpResourceProvider</span></a> 结构体。资源提供者注册后，所有加载函数都可以使用它。<a class="reference internal" href="../APIreference/APItypes.html#mjpresourceprovider"><span class="std std-ref">mjpResourceProvider</span></a> 结构体存储三类字段：</p>
 <dl class="simple">
 <dt>资源前缀</dt><dd><p>资源通过其名称中的前缀来标识。所选前缀应具有有效的<a class="reference external" href="https://en.wikipedia.org/wiki/Uniform_Resource_Identifier">统一资源标识符</a>（Uniform Resource Identifier，URI）方案语法。资源名称也应具有有效的 URI 语法，但这一点并不强制要求。语法为 <code class="docutils literal notranslate"><span class="pre">{prefix}:{filename}</span></code> 的资源名称将匹配使用 <code class="docutils literal notranslate"><span class="pre">prefix</span></code> 方案的提供者。例如，通过 Internet 访问资产的资源提供者可能使用 <code class="docutils literal notranslate"><span class="pre">http</span></code> 作为其方案。在这种情况下，名称为 <code class="docutils literal notranslate"><span class="pre">http://www.example.com/myasset.obj</span></code> 的资源将与该资源提供者匹配。方案不区分大小写，因此 <code class="docutils literal notranslate"><span class="pre">HTTP://www.example.com/myasset.obj</span></code> 也会匹配。请注意冒号的重要性：URI 语法要求资源名称中的前缀之后必须紧跟冒号，才能与方案匹配。例如，<code class="docutils literal notranslate"><span class="pre">https://www.example.com/myasset.obj</span></code> 将不会匹配，因为其方案被指定为 <code class="docutils literal notranslate"><span class="pre">https</span></code>。</p>
 </dd>
@@ -636,7 +661,7 @@
 </pre></div>
 </div>
 <p>接下来创建资源提供器并将其注册到 MuJoCo：</p>
-<div class="highlight-C notranslate"><div class="highlight"><pre><span></span><span class="n">mjpResourceProvider</span><span class="w"> </span><span class="n">resourceProvider</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<div class="highlight-C notranslate"><div class="highlight"><pre><span></span><span class="n">mjpResourceProvider</span><span class="w"> </span><span class="n">provider</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="p">.</span><span class="n">prefix</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"data"</span><span class="p">,</span>
 <span class="w">  </span><span class="p">.</span><span class="n">open</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">str_open_callback</span><span class="p">,</span>
 <span class="w">  </span><span class="p">.</span><span class="n">read</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">str_read_callback</span><span class="p">,</span>
@@ -644,7 +669,7 @@
 <span class="p">};</span>
 
 <span class="c1">// return positive number on success</span>
-<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">mjp_registerResourceProvider</span><span class="p">(</span><span class="o">&amp;</span><span class="n">resourceProvider</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">mjp_registerProvider</span><span class="p">(</span><span class="o">&amp;</span><span class="n">provider</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="c1">// ...</span>
 <span class="w">  </span><span class="c1">// return failure</span>
 <span class="p">}</span>
@@ -721,7 +746,6 @@
 <li><a class="reference internal" href="extension.html#registration">注册</a></li>
 <li><a class="reference internal" href="extension.html#writing-plugins">编写插件</a><ul>
 <li><a class="reference internal" href="extension.html#actuator">执行器</a></li>
-<li><a class="reference internal" href="extension.html#elasticity">弹性</a></li>
 <li><a class="reference internal" href="extension.html#sensor">传感器</a></li>
 <li><a class="reference internal" href="extension.html#sdf">sdf</a></li>
 </ul>
@@ -756,16 +780,16 @@
 </aside>
 </div>
 </div><script src="../_static/documentation_options.js@v=5929fcd5"></script>
-<script src="../_static/doctools.js@v=9a2dae69"></script>
-<script src="../_static/sphinx_highlight.js@v=dc90522c"></script>
-<script src="../_static/scripts/furo.js@v=5fa4622c"></script>
+<script src="../_static/doctools.js@v=fd6eb6e6"></script>
+<script src="../_static/sphinx_highlight.js@v=6ffebe34"></script>
+<script src="../_static/scripts/furo.js@v=46bd48cc"></script>
 <script src="../_static/clipboard.min.js@v=a7894cd8"></script>
 <script src="../_static/copybutton.js@v=f281be69"></script>
-<script src="../_static/katex.min.js@v=1ff01101"></script>
-<script src="../_static/auto-render.min.js@v=8b9f325c"></script>
+<script src="../_static/katex.min.js@v=5cc8ed51"></script>
+<script src="../_static/auto-render.min.js@v=af98beb9"></script>
 <script src="../_static/katex_autorenderer.js@v=ae454eff"></script>
 <script src="../_static/design-tabs.js@v=f930bc37"></script>
-<script src="../_static/linenumbers.js@v=0c413467"></script>
+<script src="../_static/linenumbers.js@v=70458f8d"></script>
 <script src="../_static/onthispage_mjwarp.js@v=7109a5a0"></script>
 
 <div id="i18n-fab" style="position:fixed;right:16px;bottom:16px;z-index:9999;font:14px/1.4 sans-serif">

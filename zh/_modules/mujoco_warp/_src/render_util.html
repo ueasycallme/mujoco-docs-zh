@@ -3,16 +3,17 @@
 <head><meta content="noindex, nofollow" name="robots"/><meta charset="utf-8"/>
 <meta content="width=device-width,initial-scale=1" name="viewport"/>
 <meta content="light dark" name="color-scheme"/><link href="../../../genindex.html" rel="index" title="Index"/><link href="../../../search.html" rel="search" title="Search"/>
-<!-- Generated with Sphinx 7.4.7 and Furo 2024.08.06 -->
+<link as="image" href="../../../_static/banner.svg" rel="prefetch"/>
+<!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
 <title>mujoco_warp._src.render_util - MuJoCo 文档</title>
 <link href="../../../_static/pygments.css@v=b86133f3.css" rel="stylesheet" type="text/css"/>
-<link href="../../../_static/styles/furo.css@v=354aac6f.css" rel="stylesheet" type="text/css"/>
+<link href="../../../_static/styles/furo.css@v=7bdb33bb.css" rel="stylesheet" type="text/css"/>
 <link href="../../../_static/copybutton.css@v=76b2166b.css" rel="stylesheet" type="text/css"/>
-<link href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css" rel="stylesheet" type="text/css"/>
-<link href="../../../_static/katex-math.css@v=91adb8b6.css" rel="stylesheet" type="text/css"/>
+<link href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" rel="stylesheet" type="text/css"/>
+<link href="../../../_static/katex-math.css@v=05624691.css" rel="stylesheet" type="text/css"/>
 <link href="../../../_static/sphinx-design.min.css@v=95c83b7e.css" rel="stylesheet" type="text/css"/>
-<link href="../../../_static/styles/furo-extensions.css@v=302659d7.css" rel="stylesheet" type="text/css"/>
-<link href="../../../_static/theme_overrides.css@v=9b8f763b.css" rel="stylesheet" type="text/css"/>
+<link href="../../../_static/styles/furo-extensions.css@v=8dab3a3b.css" rel="stylesheet" type="text/css"/>
+<link href="../../../_static/theme_overrides.css@v=8d83ad8c.css" rel="stylesheet" type="text/css"/>
 <link href="../../../_static/theme_overrides_mjwarp.css@v=e08d3b36.css" rel="stylesheet" type="text/css"/>
 <style>
   body {
@@ -177,24 +178,33 @@
 </svg>
 </symbol>
 </svg>
-<input class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
-<input class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
-<label class="overlay sidebar-overlay" for="__navigation"><div class="visually-hidden">隐藏导航侧边栏</div></label>
-<label class="overlay toc-overlay" for="__toc"><div class="visually-hidden">隐藏目录侧边栏</div></label>
+<input aria-label="Toggle site navigation sidebar" class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
+<input aria-label="Toggle table of contents sidebar" class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
 <a class="skip-to-content muted-link" href="render_util.html#furo-main-content">Skip to content</a>
 <div class="page">
 <header class="mobile-header">
 <div class="header-left">
-<label class="nav-overlay-icon" for="__navigation"><div class="visually-hidden">切换站点导航侧边栏</div> <i class="icon"><svg><use href="#svg-menu"></use></svg></i></label>
+<label class="nav-overlay-icon" for="__navigation">
+<span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+</label>
 </div>
 <div class="header-center">
 <a href="../../../index.html"><div class="brand">MuJoCo Documentation</div></a>
 </div>
 <div class="header-right">
 <div class="theme-toggle-container theme-toggle-header">
-<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
+<svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+<svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+<svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+<svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+</button>
 </div>
-<label class="toc-overlay-icon toc-header-icon no-toc" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+<label class="toc-overlay-icon toc-header-icon no-toc" for="__toc">
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+</label>
 </div>
 </header>
 <aside class="sidebar-drawer">
@@ -212,38 +222,50 @@
 <div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="../../../overview.html">概览</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../../../computation/index.html">计算</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">切换“计算”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../computation/index.html">计算</a><input aria-label="Toggle navigation of Computation" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../../computation/fluid.html">流体力</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../computation/speculative.html">推测接触</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../../../modeling.html">建模</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../../XMLreference.html">XML 参考</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../../../programming/index.html">编程</a><input class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><div class="visually-hidden">切换“编程”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../programming/index.html">编程</a><input aria-label="Toggle navigation of Programming" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../../programming/simulation.html">仿真</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../programming/visualization.html">可视化</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../programming/rendering.html">渲染</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../programming/ui.html">用户界面</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../programming/modeledit.html">模型编辑</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../programming/samples.html">代码示例</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../programming/extension.html">扩展</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../../../APIreference/index.html">API 参考</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">切换“API 参考”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../APIreference/index.html">API 参考</a><input aria-label="Toggle navigation of API Reference" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../../APIreference/APItypes.html">类型</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../APIreference/APIfunctions.html">函数</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../APIreference/APIglobals.html">全局变量</a></li>
 </ul>
 </li>
+</ul>
+<ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../studio/index.html">Studio</a><input aria-label="Toggle navigation of Studio" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../studio/web_viewers.html">Web 查看器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../studio/native_viewers.html">原生查看器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../studio/architecture.html">架构</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../studio/python_plugins.html">Python 插件</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../studio/cpp.html">C++</a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="../../../python.html">Python</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../../../mjx.html">MuJoCo XLA</a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">切换“MuJoCo XLA”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../mjx.html">MuJoCo XLA</a><input aria-label="Toggle navigation of MuJoCo XLA" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../../mjx_api.html">API</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../../../mjwarp/index.html">MuJoCo Warp</a><input class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><div class="visually-hidden">切换“MuJoCo Warp”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../mjwarp/index.html">MuJoCo Warp</a><input aria-label="Toggle navigation of MuJoCo Warp" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../../mjwarp/api.html">API</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../../../unity.html">Unity 插件</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../../../OpenUSD/index.html">OpenUSD</a><input class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><div class="visually-hidden">切换“OpenUSD”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../OpenUSD/index.html">OpenUSD</a><input aria-label="Toggle navigation of OpenUSD" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../../OpenUSD/building.html">构建</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../OpenUSD/mjcPhysics.html">mjcPhysics</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../OpenUSD/mjcf_file_format_plugin.html">文件格式插件</a></li>
@@ -251,12 +273,16 @@
 <li class="toctree-l2"><a class="reference internal" href="../../../OpenUSD/exporting.html">导出</a></li>
 </ul>
 </li>
+</ul>
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="../../../models.html">模型库</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../../changelog.html">更新日志</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">链接</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/google-deepmind/mujoco">GitHub</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://mujoco.org">mujoco.org</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://playground.mujoco.org">MuJoCo Playground</a></li>
 </ul>
 </div>
 </div>
@@ -274,9 +300,16 @@
 </a>
 <div class="content-icon-container">
 <div class="theme-toggle-container theme-toggle-content">
-<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
+<svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+<svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+<svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+<svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+</button>
 </div>
-<label class="toc-overlay-icon toc-content-icon no-toc" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+<label class="toc-overlay-icon toc-content-icon no-toc" for="__toc">
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+</label>
 </div>
 <article id="furo-main-content" role="main">
 <h1>mujoco_warp._src.render_util 的源代码</h1><div class="highlight"><pre>
@@ -295,11 +328,14 @@
 <span class="c1"># limitations under the License.</span>
 <span class="c1"># ==============================================================================</span>
 
+<span class="kn">import</span><span class="w"> </span><span class="nn">warnings</span>
+
 <span class="kn">import</span><span class="w"> </span><span class="nn">mujoco</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">warp</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">wp</span>
 
 <span class="kn">from</span><span class="w"> </span><span class="nn">mujoco_warp._src</span><span class="w"> </span><span class="kn">import</span> <span class="n">bvh</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">mujoco_warp._src</span><span class="w"> </span><span class="kn">import</span> <span class="n">render_optix</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">mujoco_warp._src</span><span class="w"> </span><span class="kn">import</span> <span class="n">types</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">mujoco_warp._src</span><span class="w"> </span><span class="kn">import</span> <span class="n">warp_util</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">mujoco_warp._src.types</span><span class="w"> </span><span class="kn">import</span> <span class="n">ProjectionType</span>
@@ -324,7 +360,7 @@
   <span class="n">r</span> <span class="o">=</span> <span class="n">tex_data_in</span><span class="p">[</span><span class="n">offset</span> <span class="o">+</span> <span class="mi">0</span><span class="p">]</span> <span class="k">if</span> <span class="n">nc</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="k">else</span> <span class="n">wp</span><span class="o">.</span><span class="n">uint8</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
   <span class="n">g</span> <span class="o">=</span> <span class="n">tex_data_in</span><span class="p">[</span><span class="n">offset</span> <span class="o">+</span> <span class="mi">1</span><span class="p">]</span> <span class="k">if</span> <span class="n">nc</span> <span class="o">&gt;</span> <span class="mi">1</span> <span class="k">else</span> <span class="n">wp</span><span class="o">.</span><span class="n">uint8</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
   <span class="n">b</span> <span class="o">=</span> <span class="n">tex_data_in</span><span class="p">[</span><span class="n">offset</span> <span class="o">+</span> <span class="mi">2</span><span class="p">]</span> <span class="k">if</span> <span class="n">nc</span> <span class="o">&gt;</span> <span class="mi">2</span> <span class="k">else</span> <span class="n">wp</span><span class="o">.</span><span class="n">uint8</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
-  <span class="n">a</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">uint8</span><span class="p">(</span><span class="mi">255</span><span class="p">)</span>
+  <span class="n">a</span> <span class="o">=</span> <span class="n">tex_data_in</span><span class="p">[</span><span class="n">offset</span> <span class="o">+</span> <span class="mi">3</span><span class="p">]</span> <span class="k">if</span> <span class="n">nc</span> <span class="o">&gt;</span> <span class="mi">3</span> <span class="k">else</span> <span class="n">wp</span><span class="o">.</span><span class="n">uint8</span><span class="p">(</span><span class="mi">255</span><span class="p">)</span>
 
   <span class="n">tex_data_out</span><span class="p">[</span><span class="n">y</span><span class="p">,</span> <span class="n">x</span><span class="p">,</span> <span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">r</span><span class="p">)</span> <span class="o">*</span> <span class="n">wp</span><span class="o">.</span><span class="n">static</span><span class="p">(</span><span class="mf">1.0</span> <span class="o">/</span> <span class="mf">255.0</span><span class="p">)</span>
   <span class="n">tex_data_out</span><span class="p">[</span><span class="n">y</span><span class="p">,</span> <span class="n">x</span><span class="p">,</span> <span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">g</span><span class="p">)</span> <span class="o">*</span> <span class="n">wp</span><span class="o">.</span><span class="n">static</span><span class="p">(</span><span class="mf">1.0</span> <span class="o">/</span> <span class="mf">255.0</span><span class="p">)</span>
@@ -332,18 +368,28 @@
   <span class="n">tex_data_out</span><span class="p">[</span><span class="n">y</span><span class="p">,</span> <span class="n">x</span><span class="p">,</span> <span class="mi">3</span><span class="p">]</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">a</span><span class="p">)</span> <span class="o">*</span> <span class="n">wp</span><span class="o">.</span><span class="n">static</span><span class="p">(</span><span class="mf">1.0</span> <span class="o">/</span> <span class="mf">255.0</span><span class="p">)</span>
 
 
-<span class="k">def</span><span class="w"> </span><span class="nf">create_warp_texture</span><span class="p">(</span><span class="n">mjm</span><span class="p">:</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">MjModel</span><span class="p">,</span> <span class="n">tex_id</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">:</span>
-<span class="w">  </span><span class="sd">"""Create a Warp texture from a MuJoCo model texture data."""</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">texture_pixels</span><span class="p">(</span><span class="n">mjm</span><span class="p">:</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">MjModel</span><span class="p">,</span> <span class="n">tex_id</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">:</span>
+<span class="w">  </span><span class="sd">"""Host pixels of a MuJoCo model texture as a (height, width, nchannel) uint8 array.</span>
+
+<span class="sd">  A by-reference texture (tex_adr == -1) is decoded from its file; a load failure raises.</span>
+<span class="sd">  """</span>
   <span class="n">tex_adr</span> <span class="o">=</span> <span class="n">mjm</span><span class="o">.</span><span class="n">tex_adr</span><span class="p">[</span><span class="n">tex_id</span><span class="p">]</span>
-  <span class="n">tex_width</span> <span class="o">=</span> <span class="n">mjm</span><span class="o">.</span><span class="n">tex_width</span><span class="p">[</span><span class="n">tex_id</span><span class="p">]</span>
-  <span class="n">tex_height</span> <span class="o">=</span> <span class="n">mjm</span><span class="o">.</span><span class="n">tex_height</span><span class="p">[</span><span class="n">tex_id</span><span class="p">]</span>
-  <span class="n">nchannel</span> <span class="o">=</span> <span class="n">mjm</span><span class="o">.</span><span class="n">tex_nchannel</span><span class="p">[</span><span class="n">tex_id</span><span class="p">]</span>
+  <span class="k">if</span> <span class="n">tex_adr</span> <span class="o">==</span> <span class="o">-</span><span class="mi">1</span><span class="p">:</span>
+    <span class="k">return</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">mj_loadTexture</span><span class="p">(</span><span class="n">mjm</span><span class="p">,</span> <span class="n">tex_id</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span>
+  <span class="n">shape</span> <span class="o">=</span> <span class="p">(</span><span class="n">mjm</span><span class="o">.</span><span class="n">tex_height</span><span class="p">[</span><span class="n">tex_id</span><span class="p">],</span> <span class="n">mjm</span><span class="o">.</span><span class="n">tex_width</span><span class="p">[</span><span class="n">tex_id</span><span class="p">],</span> <span class="n">mjm</span><span class="o">.</span><span class="n">tex_nchannel</span><span class="p">[</span><span class="n">tex_id</span><span class="p">])</span>
+  <span class="k">return</span> <span class="n">mjm</span><span class="o">.</span><span class="n">tex_data</span><span class="p">[</span><span class="n">tex_adr</span> <span class="p">:</span> <span class="n">tex_adr</span> <span class="o">+</span> <span class="nb">int</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">prod</span><span class="p">(</span><span class="n">shape</span><span class="p">))]</span><span class="o">.</span><span class="n">reshape</span><span class="p">(</span><span class="n">shape</span><span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">create_warp_texture</span><span class="p">(</span><span class="n">mjm</span><span class="p">:</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">MjModel</span><span class="p">,</span> <span class="n">tex_id</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">wp</span><span class="o">.</span><span class="n">Texture2D</span><span class="p">:</span>
+<span class="w">  </span><span class="sd">"""Create a Warp texture from a MuJoCo model texture data."""</span>
+  <span class="n">pixels</span> <span class="o">=</span> <span class="n">texture_pixels</span><span class="p">(</span><span class="n">mjm</span><span class="p">,</span> <span class="n">tex_id</span><span class="p">)</span>
+  <span class="n">tex_height</span><span class="p">,</span> <span class="n">tex_width</span><span class="p">,</span> <span class="n">nchannel</span> <span class="o">=</span> <span class="n">pixels</span><span class="o">.</span><span class="n">shape</span>
   <span class="n">tex_data</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">zeros</span><span class="p">((</span><span class="n">tex_height</span><span class="p">,</span> <span class="n">tex_width</span><span class="p">,</span> <span class="mi">4</span><span class="p">),</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
 
   <span class="n">wp</span><span class="o">.</span><span class="n">launch</span><span class="p">(</span>
     <span class="n">_convert_texture_data</span><span class="p">,</span>
     <span class="n">dim</span><span class="o">=</span><span class="p">(</span><span class="n">tex_width</span><span class="p">,</span> <span class="n">tex_height</span><span class="p">),</span>
-    <span class="n">inputs</span><span class="o">=</span><span class="p">[</span><span class="n">tex_width</span><span class="p">,</span> <span class="n">tex_adr</span><span class="p">,</span> <span class="n">nchannel</span><span class="p">,</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">mjm</span><span class="o">.</span><span class="n">tex_data</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">uint8</span><span class="p">)],</span>
+    <span class="n">inputs</span><span class="o">=</span><span class="p">[</span><span class="n">tex_width</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">nchannel</span><span class="p">,</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">pixels</span><span class="o">.</span><span class="n">ravel</span><span class="p">(),</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">uint8</span><span class="p">)],</span>
     <span class="n">outputs</span><span class="o">=</span><span class="p">[</span><span class="n">tex_data</span><span class="p">],</span>
   <span class="p">)</span>
   <span class="k">return</span> <span class="n">wp</span><span class="o">.</span><span class="n">Texture2D</span><span class="p">(</span><span class="n">tex_data</span><span class="p">,</span> <span class="n">filter_mode</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">TextureFilterMode</span><span class="o">.</span><span class="n">LINEAR</span><span class="p">)</span>
@@ -571,6 +617,30 @@
 
 
 
+<span class="c1"># Rows per ray tile by backend. OptiX orders its launch indices for coherence itself, so tiling</span>
+<span class="c1"># there only scatters the pixel writes.</span>
+<span class="n">TILE_ROWS</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"warp"</span><span class="p">:</span> <span class="mi">8</span><span class="p">,</span> <span class="s2">"optix"</span><span class="p">:</span> <span class="mi">1</span><span class="p">}</span>
+
+
+<span class="nd">@wp</span><span class="o">.</span><span class="n">func</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">tile_pixel</span><span class="p">(</span>
+  <span class="c1"># In:</span>
+  <span class="n">rayid_local</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span>
+  <span class="n">img_w</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span>
+  <span class="n">img_h</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span>
+  <span class="n">tile_rows</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]:</span>
+<span class="w">  </span><span class="sd">"""Map a camera-local ray index to a 2D-tiled (px, py, pixelid) coordinate."""</span>
+  <span class="n">strip_pixels</span> <span class="o">=</span> <span class="n">img_w</span> <span class="o">*</span> <span class="n">tile_rows</span>
+  <span class="n">strip_id</span> <span class="o">=</span> <span class="n">rayid_local</span> <span class="o">//</span> <span class="n">strip_pixels</span>
+  <span class="n">base_y</span> <span class="o">=</span> <span class="n">strip_id</span> <span class="o">*</span> <span class="n">tile_rows</span>
+  <span class="n">strip_h</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">min</span><span class="p">(</span><span class="n">tile_rows</span><span class="p">,</span> <span class="n">img_h</span> <span class="o">-</span> <span class="n">base_y</span><span class="p">)</span>
+  <span class="n">in_strip</span> <span class="o">=</span> <span class="n">rayid_local</span> <span class="o">-</span> <span class="n">strip_id</span> <span class="o">*</span> <span class="n">strip_pixels</span>
+  <span class="n">px</span> <span class="o">=</span> <span class="n">in_strip</span> <span class="o">//</span> <span class="n">strip_h</span>
+  <span class="n">py</span> <span class="o">=</span> <span class="n">base_y</span> <span class="o">+</span> <span class="p">(</span><span class="n">in_strip</span> <span class="o">%</span> <span class="n">strip_h</span><span class="p">)</span>
+  <span class="k">return</span> <span class="n">px</span><span class="p">,</span> <span class="n">py</span><span class="p">,</span> <span class="n">py</span> <span class="o">*</span> <span class="n">img_w</span> <span class="o">+</span> <span class="n">px</span>
+
+
 <span class="nd">@wp</span><span class="o">.</span><span class="n">kernel</span>
 <span class="k">def</span><span class="w"> </span><span class="nf">_build_rays</span><span class="p">(</span>
   <span class="c1"># In:</span>
@@ -585,15 +655,17 @@
   <span class="n">n</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span>
   <span class="n">sx</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span>
   <span class="n">sy</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span>
+  <span class="n">tile_rows</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span>
   <span class="c1"># Out:</span>
   <span class="n">ray_out</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">[</span><span class="n">wp</span><span class="o">.</span><span class="n">vec3</span><span class="p">],</span>
   <span class="n">ray_offset_out</span><span class="p">:</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">[</span><span class="n">wp</span><span class="o">.</span><span class="n">vec3</span><span class="p">],</span>
 <span class="p">):</span>
-  <span class="n">xid</span><span class="p">,</span> <span class="n">yid</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">tid</span><span class="p">()</span>
+  <span class="n">rayid_local</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">tid</span><span class="p">()</span>
+  <span class="n">px</span><span class="p">,</span> <span class="n">py</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">tile_pixel</span><span class="p">(</span><span class="n">rayid_local</span><span class="p">,</span> <span class="n">img_w</span><span class="p">,</span> <span class="n">img_h</span><span class="p">,</span> <span class="n">tile_rows</span><span class="p">)</span>
   <span class="n">ray_dir</span><span class="p">,</span> <span class="n">ray_offset</span> <span class="o">=</span> <span class="n">compute_ray</span><span class="p">(</span>
-    <span class="n">projection</span><span class="p">,</span> <span class="n">fovy</span><span class="p">,</span> <span class="n">sensorsize</span><span class="p">,</span> <span class="n">intrinsic</span><span class="p">,</span> <span class="n">img_w</span> <span class="o">*</span> <span class="n">n</span><span class="p">,</span> <span class="n">img_h</span> <span class="o">*</span> <span class="n">n</span><span class="p">,</span> <span class="n">xid</span> <span class="o">*</span> <span class="n">n</span> <span class="o">+</span> <span class="n">sx</span><span class="p">,</span> <span class="n">yid</span> <span class="o">*</span> <span class="n">n</span> <span class="o">+</span> <span class="n">sy</span><span class="p">,</span> <span class="n">znear</span>
+    <span class="n">projection</span><span class="p">,</span> <span class="n">fovy</span><span class="p">,</span> <span class="n">sensorsize</span><span class="p">,</span> <span class="n">intrinsic</span><span class="p">,</span> <span class="n">img_w</span> <span class="o">*</span> <span class="n">n</span><span class="p">,</span> <span class="n">img_h</span> <span class="o">*</span> <span class="n">n</span><span class="p">,</span> <span class="n">px</span> <span class="o">*</span> <span class="n">n</span> <span class="o">+</span> <span class="n">sx</span><span class="p">,</span> <span class="n">py</span> <span class="o">*</span> <span class="n">n</span> <span class="o">+</span> <span class="n">sy</span><span class="p">,</span> <span class="n">znear</span>
   <span class="p">)</span>
-  <span class="n">idx</span> <span class="o">=</span> <span class="n">offset</span> <span class="o">+</span> <span class="n">xid</span> <span class="o">+</span> <span class="n">yid</span> <span class="o">*</span> <span class="n">img_w</span>
+  <span class="n">idx</span> <span class="o">=</span> <span class="n">offset</span> <span class="o">+</span> <span class="n">rayid_local</span>
   <span class="n">ray_out</span><span class="p">[</span><span class="n">idx</span><span class="p">]</span> <span class="o">=</span> <span class="n">ray_dir</span>
   <span class="n">ray_offset_out</span><span class="p">[</span><span class="n">idx</span><span class="p">]</span> <span class="o">=</span> <span class="n">ray_offset</span>
 
@@ -613,7 +685,7 @@
   <span class="n">use_ambient_lighting</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span><span class="p">,</span>
   <span class="n">enabled_geom_groups</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">int</span><span class="p">]</span> <span class="o">=</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">],</span>
   <span class="n">cam_active</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">bool</span><span class="p">]</span> <span class="o">|</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="nb">list</span><span class="p">[</span><span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
-  <span class="n">background_color</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="mf">0.1</span><span class="p">,</span> <span class="mf">0.1</span><span class="p">,</span> <span class="mf">0.2</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">),</span>
+  <span class="n">background_color</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">),</span>
   <span class="n">flex_render_smooth</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span><span class="p">,</span>
   <span class="n">use_precomputed_rays</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span><span class="p">,</span>
   <span class="n">render_skybox</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span>
@@ -630,6 +702,8 @@
   <span class="n">splat_rgba</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
   <span class="n">splat_adr</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
   <span class="n">splat_group_id</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+  <span class="n">deterministic</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span>
+  <span class="n">backend</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"warp"</span><span class="p">,</span>
 <span class="p">)</span> <span class="o">-&gt;</span> <span class="n">RenderContext</span><span class="p">:</span>
 <span class="w">  </span><span class="sd">"""Creates a render context on device.</span>
 
@@ -659,7 +733,7 @@
 <span class="sd">                   Requires the model to contain a texture with type `mjTEXTURE_SKYBOX`.</span>
 <span class="sd">    shadow_light_fraction: Fraction of a light's direct contribution reaching an</span>
 <span class="sd">      occluded point. 0 is a true shadow.</span>
-<span class="sd">    samples_per_pixel: Sub-pixel samples per axis, averaged. Costs n*n renders.</span>
+<span class="sd">    samples_per_pixel: Sub-pixel samples per axis, averaged over n*n rays per pixel.</span>
 <span class="sd">    enable_vertex_normals: Shade meshes from their authored vertex normals,</span>
 <span class="sd">      matching mjr_uploadMesh. When False, use the face normal.</span>
 <span class="sd">    enable_backface_culling: Drop primitive-ray hits whose normal faces away from</span>
@@ -687,6 +761,12 @@
 <span class="sd">               if None then all splats are in one group.</span>
 <span class="sd">    splat_group_id: Splat id for each world (nworld,). If None then all worlds</span>
 <span class="sd">                    use the first splat group.</span>
+<span class="sd">    deterministic: Whether to use deterministic execution for flex BVH vertex</span>
+<span class="sd">                   normal accumulation.</span>
+<span class="sd">    backend: Ray-casting backend, "warp" (Warp BVH) or "optix" (requires the optix extra</span>
+<span class="sd">             and an OptiX-capable GPU). If "optix" is unavailable for the device or</span>
+<span class="sd">             model, a warning explains why and "warp" is used. OptiX launches cannot be</span>
+<span class="sd">             recorded into CUDA graphs.</span>
 
 <span class="sd">  Returns:</span>
 <span class="sd">    The render context containing rendering fields and output arrays on device.</span>
@@ -751,15 +831,20 @@
   <span class="n">mesh_registry</span> <span class="o">=</span> <span class="p">{}</span>
   <span class="n">mesh_bvh_id</span> <span class="o">=</span> <span class="p">[</span><span class="n">wp</span><span class="o">.</span><span class="n">uint64</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">nmesh</span><span class="p">)]</span>
   <span class="n">mesh_bounds_size</span> <span class="o">=</span> <span class="p">[</span><span class="n">wp</span><span class="o">.</span><span class="n">vec3</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">)</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">nmesh</span><span class="p">)]</span>
+  <span class="n">mesh_bvh_rot</span> <span class="o">=</span> <span class="p">[</span><span class="n">wp</span><span class="o">.</span><span class="n">mat33</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">eye</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">float32</span><span class="p">))</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">nmesh</span><span class="p">)]</span>
+  <span class="n">has_reframed_meshes</span> <span class="o">=</span> <span class="kc">False</span>
 
   <span class="k">for</span> <span class="n">mid</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">nmesh</span><span class="p">):</span>
-    <span class="n">mesh</span><span class="p">,</span> <span class="n">half</span> <span class="o">=</span> <span class="n">bvh</span><span class="o">.</span><span class="n">build_mesh_bvh</span><span class="p">(</span><span class="n">mjm</span><span class="p">,</span> <span class="n">mid</span><span class="p">,</span> <span class="n">constructor</span><span class="o">=</span><span class="n">constructor</span><span class="p">)</span>
+    <span class="n">mesh</span><span class="p">,</span> <span class="n">half</span><span class="p">,</span> <span class="n">bvh_rot</span><span class="p">,</span> <span class="n">reframed</span> <span class="o">=</span> <span class="n">bvh</span><span class="o">.</span><span class="n">build_mesh_bvh</span><span class="p">(</span><span class="n">mjm</span><span class="p">,</span> <span class="n">mid</span><span class="p">,</span> <span class="n">constructor</span><span class="o">=</span><span class="n">constructor</span><span class="p">)</span>
     <span class="n">mesh_registry</span><span class="p">[</span><span class="n">mesh</span><span class="o">.</span><span class="n">id</span><span class="p">]</span> <span class="o">=</span> <span class="n">mesh</span>
     <span class="n">mesh_bvh_id</span><span class="p">[</span><span class="n">mid</span><span class="p">]</span> <span class="o">=</span> <span class="n">mesh</span><span class="o">.</span><span class="n">id</span>
     <span class="n">mesh_bounds_size</span><span class="p">[</span><span class="n">mid</span><span class="p">]</span> <span class="o">=</span> <span class="n">half</span>
+    <span class="n">mesh_bvh_rot</span><span class="p">[</span><span class="n">mid</span><span class="p">]</span> <span class="o">=</span> <span class="n">bvh_rot</span>
+    <span class="n">has_reframed_meshes</span> <span class="o">=</span> <span class="n">has_reframed_meshes</span> <span class="ow">or</span> <span class="n">reframed</span>
 
   <span class="n">mesh_bvh_id_arr</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">mesh_bvh_id</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">uint64</span><span class="p">)</span>
   <span class="n">mesh_bounds_size_arr</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">mesh_bounds_size</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">vec3</span><span class="p">)</span>
+  <span class="n">mesh_bvh_rot_arr</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">mesh_bvh_rot</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">mat33</span><span class="p">)</span>
 
   <span class="c1"># HField BVHs</span>
   <span class="n">nhfield</span> <span class="o">=</span> <span class="n">mjm</span><span class="o">.</span><span class="n">nhfield</span>
@@ -777,6 +862,30 @@
 
   <span class="n">hfield_bvh_id_arr</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">hfield_bvh_id</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">uint64</span><span class="p">)</span>
   <span class="n">hfield_bounds_size_arr</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">hfield_bounds_size</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">vec3</span><span class="p">)</span>
+
+  <span class="k">if</span> <span class="n">backend</span> <span class="ow">not</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"warp"</span><span class="p">,</span> <span class="s2">"optix"</span><span class="p">):</span>
+    <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"backend must be 'warp' or 'optix', got </span><span class="si">{</span><span class="n">backend</span><span class="si">!r}</span><span class="s2">"</span><span class="p">)</span>
+  <span class="k">if</span> <span class="n">backend</span> <span class="o">==</span> <span class="s2">"optix"</span><span class="p">:</span>
+    <span class="n">reason</span> <span class="o">=</span> <span class="s2">""</span>
+    <span class="n">wo</span> <span class="o">=</span> <span class="n">render_optix</span><span class="o">.</span><span class="n">get_wo</span><span class="p">()</span>
+    <span class="k">if</span> <span class="n">wo</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+      <span class="n">reason</span> <span class="o">=</span> <span class="s2">"warp-optix is not installed (pip install mujoco-warp[optix])"</span>
+    <span class="k">elif</span> <span class="n">splat_count</span> <span class="ow">or</span> <span class="n">np</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">mjm</span><span class="o">.</span><span class="n">flex_dim</span> <span class="o">==</span> <span class="mi">1</span><span class="p">):</span>
+      <span class="n">reason</span> <span class="o">=</span> <span class="s2">"the OptiX backend does not support 1D flexes or splats yet"</span>
+    <span class="k">elif</span> <span class="ow">not</span> <span class="n">flex_render_smooth</span> <span class="ow">and</span> <span class="n">np</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">mjm</span><span class="o">.</span><span class="n">flex_dim</span> <span class="o">==</span> <span class="mi">2</span><span class="p">):</span>
+      <span class="n">reason</span> <span class="o">=</span> <span class="s2">"the OptiX backend renders 2D flexes smooth only"</span>
+    <span class="k">elif</span> <span class="n">nworld</span> <span class="o">*</span> <span class="n">mjm</span><span class="o">.</span><span class="n">ngeom</span> <span class="o">+</span> <span class="n">mjm</span><span class="o">.</span><span class="n">nflex</span> <span class="o">&gt;=</span> <span class="mi">1</span> <span class="o">&lt;&lt;</span> <span class="mi">24</span><span class="p">:</span>
+      <span class="n">reason</span> <span class="o">=</span> <span class="s2">"OptiX instance ids hold 24 bits, so nworld * ngeom + nflex must be below 2**24"</span>
+    <span class="k">else</span><span class="p">:</span>
+      <span class="n">device</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">get_device</span><span class="p">()</span>
+      <span class="k">try</span><span class="p">:</span>
+        <span class="c1"># OptiX raises device-specific errors when it cannot create a context.</span>
+        <span class="n">wo</span><span class="o">.</span><span class="n">get_context</span><span class="p">(</span><span class="n">device</span><span class="p">)</span>
+      <span class="k">except</span> <span class="ne">Exception</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+        <span class="n">reason</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"OptiX is not supported on device </span><span class="si">{</span><span class="n">device</span><span class="o">.</span><span class="n">alias</span><span class="si">}</span><span class="s2"> (</span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">)"</span>
+    <span class="k">if</span> <span class="n">reason</span><span class="p">:</span>
+      <span class="n">warnings</span><span class="o">.</span><span class="n">warn</span><span class="p">(</span><span class="sa">f</span><span class="s2">"backend='optix' is unavailable, using backend='warp': </span><span class="si">{</span><span class="n">reason</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+      <span class="n">backend</span> <span class="o">=</span> <span class="s2">"warp"</span>
 
   <span class="c1"># Flex BVHs</span>
   <span class="n">nflex</span> <span class="o">=</span> <span class="n">mjm</span><span class="o">.</span><span class="n">nflex</span>
@@ -797,27 +906,35 @@
     <span class="k">else</span><span class="p">:</span>
       <span class="n">flex_geom_flexid</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">f</span><span class="p">)</span>
       <span class="n">flex_geom_edgeid</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">)</span>
-      <span class="n">fmesh</span><span class="p">,</span> <span class="n">group_root</span> <span class="o">=</span> <span class="n">bvh</span><span class="o">.</span><span class="n">build_flex_bvh</span><span class="p">(</span><span class="n">mjm</span><span class="p">,</span> <span class="n">mjd</span><span class="p">,</span> <span class="n">nworld</span><span class="p">,</span> <span class="n">f</span><span class="p">)</span>
-      <span class="n">flex_registry</span><span class="p">[</span><span class="n">f</span><span class="p">]</span> <span class="o">=</span> <span class="n">fmesh</span>
-      <span class="n">flex_bvh_id</span><span class="p">[</span><span class="n">f</span><span class="p">]</span> <span class="o">=</span> <span class="n">fmesh</span><span class="o">.</span><span class="n">id</span>
-      <span class="n">flex_group_root</span><span class="p">[:,</span> <span class="n">f</span><span class="p">]</span> <span class="o">=</span> <span class="n">group_root</span><span class="o">.</span><span class="n">numpy</span><span class="p">()</span>
-
-  <span class="n">textures_registry</span> <span class="o">=</span> <span class="p">[]</span>
-  <span class="c1"># Only materialize GPU textures when the caller actually needs them.</span>
-  <span class="k">if</span> <span class="n">use_textures</span><span class="p">:</span>
-    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">mjm</span><span class="o">.</span><span class="n">ntex</span><span class="p">):</span>
-      <span class="n">textures_registry</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">create_warp_texture</span><span class="p">(</span><span class="n">mjm</span><span class="p">,</span> <span class="n">i</span><span class="p">))</span>
-  <span class="n">textures</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">textures_registry</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">Texture2D</span><span class="p">)</span>
+      <span class="c1"># The OptiX backend builds its own flex surfaces.</span>
+      <span class="k">if</span> <span class="n">backend</span> <span class="o">==</span> <span class="s2">"warp"</span><span class="p">:</span>
+        <span class="n">fmesh</span><span class="p">,</span> <span class="n">group_root</span> <span class="o">=</span> <span class="n">bvh</span><span class="o">.</span><span class="n">build_flex_bvh</span><span class="p">(</span><span class="n">mjm</span><span class="p">,</span> <span class="n">mjd</span><span class="p">,</span> <span class="n">nworld</span><span class="p">,</span> <span class="n">f</span><span class="p">,</span> <span class="n">deterministic</span><span class="o">=</span><span class="nb">bool</span><span class="p">(</span><span class="n">deterministic</span><span class="p">))</span>
+        <span class="n">flex_registry</span><span class="p">[</span><span class="n">f</span><span class="p">]</span> <span class="o">=</span> <span class="n">fmesh</span>
+        <span class="n">flex_bvh_id</span><span class="p">[</span><span class="n">f</span><span class="p">]</span> <span class="o">=</span> <span class="n">fmesh</span><span class="o">.</span><span class="n">id</span>
+        <span class="n">flex_group_root</span><span class="p">[:,</span> <span class="n">f</span><span class="p">]</span> <span class="o">=</span> <span class="n">group_root</span><span class="o">.</span><span class="n">numpy</span><span class="p">()</span>
 
   <span class="c1"># Locate skybox texture</span>
   <span class="n">skybox_tex_ids</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">nonzero</span><span class="p">(</span><span class="n">mjm</span><span class="o">.</span><span class="n">tex_type</span> <span class="o">==</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">mjtTexture</span><span class="o">.</span><span class="n">mjTEXTURE_SKYBOX</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span> <span class="k">if</span> <span class="n">mjm</span><span class="o">.</span><span class="n">ntex</span> <span class="k">else</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([],</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">int</span><span class="p">)</span>
-  <span class="k">if</span> <span class="n">render_skybox</span> <span class="ow">and</span> <span class="n">skybox_tex_ids</span><span class="o">.</span><span class="n">size</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+  <span class="n">has_skybox</span> <span class="o">=</span> <span class="n">render_skybox</span> <span class="ow">and</span> <span class="n">skybox_tex_ids</span><span class="o">.</span><span class="n">size</span> <span class="o">&gt;</span> <span class="mi">0</span>
+  <span class="k">if</span> <span class="n">has_skybox</span><span class="p">:</span>
     <span class="n">skybox_tex_id_np</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">skybox_tex_ids</span><span class="p">[</span><span class="mi">0</span><span class="p">]],</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">int</span><span class="p">)</span>
-    <span class="n">skybox_face_width_np</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">mjm</span><span class="o">.</span><span class="n">tex_width</span><span class="p">[</span><span class="n">skybox_tex_ids</span><span class="p">[</span><span class="mi">0</span><span class="p">]]],</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">int</span><span class="p">)</span>
   <span class="k">else</span><span class="p">:</span>
     <span class="n">render_skybox</span> <span class="o">=</span> <span class="kc">False</span>
     <span class="n">skybox_tex_id_np</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="o">-</span><span class="mi">1</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">int</span><span class="p">)</span>
-    <span class="n">skybox_face_width_np</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">1</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">int</span><span class="p">)</span>
+
+  <span class="n">textures_registry</span> <span class="o">=</span> <span class="p">[]</span>
+  <span class="c1"># Only materialize GPU textures when the caller actually needs them.</span>
+  <span class="k">if</span> <span class="n">use_textures</span> <span class="ow">or</span> <span class="n">has_skybox</span><span class="p">:</span>
+    <span class="n">empty_tex</span> <span class="o">=</span> <span class="kc">None</span> <span class="k">if</span> <span class="n">use_textures</span> <span class="k">else</span> <span class="n">wp</span><span class="o">.</span><span class="n">Texture2D</span><span class="p">(</span><span class="n">width</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">num_channels</span><span class="o">=</span><span class="mi">4</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">float32</span><span class="p">)</span>
+    <span class="n">skybox_id</span> <span class="o">=</span> <span class="n">skybox_tex_ids</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="k">if</span> <span class="n">has_skybox</span> <span class="k">else</span> <span class="o">-</span><span class="mi">1</span>
+    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">mjm</span><span class="o">.</span><span class="n">ntex</span><span class="p">):</span>
+      <span class="k">if</span> <span class="n">use_textures</span> <span class="ow">or</span> <span class="n">i</span> <span class="o">==</span> <span class="n">skybox_id</span><span class="p">:</span>
+        <span class="n">textures_registry</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">create_warp_texture</span><span class="p">(</span><span class="n">mjm</span><span class="p">,</span> <span class="n">i</span><span class="p">))</span>
+      <span class="k">else</span><span class="p">:</span>
+        <span class="n">textures_registry</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">empty_tex</span><span class="p">)</span>
+  <span class="n">textures</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">textures_registry</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">Texture2D</span><span class="p">)</span>
+  <span class="c1"># face width from the uploaded texture: tex_width is 0 for a by-reference skybox</span>
+  <span class="n">skybox_face_width_np</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">textures_registry</span><span class="p">[</span><span class="n">skybox_id</span><span class="p">]</span><span class="o">.</span><span class="n">width</span> <span class="k">if</span> <span class="n">has_skybox</span> <span class="k">else</span> <span class="mi">1</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">int</span><span class="p">)</span>
 
   <span class="c1"># Filter active cameras</span>
   <span class="k">if</span> <span class="n">cam_active</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
@@ -922,51 +1039,51 @@
     <span class="n">total</span> <span class="o">+=</span> <span class="n">cam_res_np</span><span class="p">[</span><span class="n">idx</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">*</span> <span class="n">cam_res_np</span><span class="p">[</span><span class="n">idx</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span>
 
   <span class="n">znear</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">mjm</span><span class="o">.</span><span class="n">vis</span><span class="o">.</span><span class="n">map</span><span class="o">.</span><span class="n">znear</span> <span class="o">*</span> <span class="n">mjm</span><span class="o">.</span><span class="n">stat</span><span class="o">.</span><span class="n">extent</span><span class="p">)</span>
+  <span class="n">zfar</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">mjm</span><span class="o">.</span><span class="n">vis</span><span class="o">.</span><span class="n">map</span><span class="o">.</span><span class="n">zfar</span> <span class="o">*</span> <span class="n">mjm</span><span class="o">.</span><span class="n">stat</span><span class="o">.</span><span class="n">extent</span><span class="p">)</span>
 
   <span class="k">if</span> <span class="n">samples_per_pixel</span> <span class="o">&lt;</span> <span class="mi">1</span><span class="p">:</span>
     <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"samples_per_pixel must be at least 1."</span><span class="p">)</span>
-  <span class="k">if</span> <span class="n">samples_per_pixel</span> <span class="o">&gt;</span> <span class="mi">1</span> <span class="ow">and</span> <span class="ow">not</span> <span class="n">use_precomputed_rays</span><span class="p">:</span>
-    <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"samples_per_pixel &gt; 1 requires use_precomputed_rays=True: dynamic rays carry no sub-pixel jitter."</span><span class="p">)</span>
   <span class="k">if</span> <span class="n">samples_per_pixel</span> <span class="o">&gt;</span> <span class="mi">1</span> <span class="ow">and</span> <span class="n">ri</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
     <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"samples_per_pixel &gt; 1 requires at least one camera with render_rgb=True."</span><span class="p">)</span>
   <span class="n">nsamples</span> <span class="o">=</span> <span class="n">samples_per_pixel</span> <span class="o">*</span> <span class="n">samples_per_pixel</span>
-  <span class="n">ray</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="nb">int</span><span class="p">(</span><span class="n">total</span><span class="p">)</span> <span class="o">*</span> <span class="n">nsamples</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">vec3</span><span class="p">)</span>
-  <span class="n">ray_offset</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="nb">int</span><span class="p">(</span><span class="n">total</span><span class="p">)</span> <span class="o">*</span> <span class="n">nsamples</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">vec3</span><span class="p">)</span>
+  <span class="k">if</span> <span class="n">use_precomputed_rays</span><span class="p">:</span>
+    <span class="n">ray</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="nb">int</span><span class="p">(</span><span class="n">total</span><span class="p">)</span> <span class="o">*</span> <span class="n">nsamples</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">vec3</span><span class="p">)</span>
+    <span class="n">ray_offset</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="nb">int</span><span class="p">(</span><span class="n">total</span><span class="p">)</span> <span class="o">*</span> <span class="n">nsamples</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">vec3</span><span class="p">)</span>
 
-  <span class="n">cam_projection</span> <span class="o">=</span> <span class="n">mjm</span><span class="o">.</span><span class="n">cam_projection</span>
-
-  <span class="k">for</span> <span class="n">sample</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">nsamples</span><span class="p">):</span>
-    <span class="n">offset</span> <span class="o">=</span> <span class="n">sample</span> <span class="o">*</span> <span class="nb">int</span><span class="p">(</span><span class="n">total</span><span class="p">)</span>
-    <span class="k">for</span> <span class="n">idx</span><span class="p">,</span> <span class="n">cam_id_val</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">active_cam_indices</span><span class="p">):</span>
-      <span class="n">cam_id</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">cam_id_val</span><span class="p">)</span>
-      <span class="n">img_w</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">cam_res_np</span><span class="p">[</span><span class="n">idx</span><span class="p">][</span><span class="mi">0</span><span class="p">])</span>
-      <span class="n">img_h</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">cam_res_np</span><span class="p">[</span><span class="n">idx</span><span class="p">][</span><span class="mi">1</span><span class="p">])</span>
-      <span class="n">wp</span><span class="o">.</span><span class="n">launch</span><span class="p">(</span>
-        <span class="n">kernel</span><span class="o">=</span><span class="n">_build_rays</span><span class="p">,</span>
-        <span class="n">dim</span><span class="o">=</span><span class="p">(</span><span class="n">img_w</span><span class="p">,</span> <span class="n">img_h</span><span class="p">),</span>
-        <span class="n">inputs</span><span class="o">=</span><span class="p">[</span>
-          <span class="n">offset</span><span class="p">,</span>
-          <span class="n">img_w</span><span class="p">,</span>
-          <span class="n">img_h</span><span class="p">,</span>
-          <span class="nb">int</span><span class="p">(</span><span class="n">mjm</span><span class="o">.</span><span class="n">cam_projection</span><span class="p">[</span><span class="n">cam_id</span><span class="p">]),</span>
-          <span class="nb">float</span><span class="p">(</span><span class="n">mjm</span><span class="o">.</span><span class="n">cam_fovy</span><span class="p">[</span><span class="n">cam_id</span><span class="p">]),</span>
-          <span class="n">wp</span><span class="o">.</span><span class="n">vec2</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">mjm</span><span class="o">.</span><span class="n">cam_sensorsize</span><span class="p">[</span><span class="n">cam_id</span><span class="p">,</span> <span class="mi">0</span><span class="p">]),</span> <span class="nb">float</span><span class="p">(</span><span class="n">mjm</span><span class="o">.</span><span class="n">cam_sensorsize</span><span class="p">[</span><span class="n">cam_id</span><span class="p">,</span> <span class="mi">1</span><span class="p">])),</span>
-          <span class="n">wp</span><span class="o">.</span><span class="n">vec4</span><span class="p">(</span>
-            <span class="nb">float</span><span class="p">(</span><span class="n">mjm</span><span class="o">.</span><span class="n">cam_intrinsic</span><span class="p">[</span><span class="n">cam_id</span><span class="p">,</span> <span class="mi">0</span><span class="p">]),</span>
-            <span class="nb">float</span><span class="p">(</span><span class="n">mjm</span><span class="o">.</span><span class="n">cam_intrinsic</span><span class="p">[</span><span class="n">cam_id</span><span class="p">,</span> <span class="mi">1</span><span class="p">]),</span>
-            <span class="nb">float</span><span class="p">(</span><span class="n">mjm</span><span class="o">.</span><span class="n">cam_intrinsic</span><span class="p">[</span><span class="n">cam_id</span><span class="p">,</span> <span class="mi">2</span><span class="p">]),</span>
-            <span class="nb">float</span><span class="p">(</span><span class="n">mjm</span><span class="o">.</span><span class="n">cam_intrinsic</span><span class="p">[</span><span class="n">cam_id</span><span class="p">,</span> <span class="mi">3</span><span class="p">]),</span>
-          <span class="p">),</span>
-          <span class="n">znear</span><span class="p">,</span>
-          <span class="n">samples_per_pixel</span><span class="p">,</span>
-          <span class="n">sample</span> <span class="o">%</span> <span class="n">samples_per_pixel</span><span class="p">,</span>
-          <span class="n">sample</span> <span class="o">//</span> <span class="n">samples_per_pixel</span><span class="p">,</span>
-        <span class="p">],</span>
-        <span class="n">outputs</span><span class="o">=</span><span class="p">[</span><span class="n">ray</span><span class="p">,</span> <span class="n">ray_offset</span><span class="p">],</span>
-      <span class="p">)</span>
-      <span class="n">offset</span> <span class="o">+=</span> <span class="n">img_w</span> <span class="o">*</span> <span class="n">img_h</span>
-
-  <span class="n">aa_accum</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">zeros</span><span class="p">((</span><span class="n">nworld</span><span class="p">,</span> <span class="n">ri</span> <span class="k">if</span> <span class="n">nsamples</span> <span class="o">&gt;</span> <span class="mi">1</span> <span class="k">else</span> <span class="mi">1</span><span class="p">),</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">vec3</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">sample</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">nsamples</span><span class="p">):</span>
+      <span class="n">offset</span> <span class="o">=</span> <span class="n">sample</span> <span class="o">*</span> <span class="nb">int</span><span class="p">(</span><span class="n">total</span><span class="p">)</span>
+      <span class="k">for</span> <span class="n">idx</span><span class="p">,</span> <span class="n">cam_id_val</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">active_cam_indices</span><span class="p">):</span>
+        <span class="n">cam_id</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">cam_id_val</span><span class="p">)</span>
+        <span class="n">img_w</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">cam_res_np</span><span class="p">[</span><span class="n">idx</span><span class="p">][</span><span class="mi">0</span><span class="p">])</span>
+        <span class="n">img_h</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">cam_res_np</span><span class="p">[</span><span class="n">idx</span><span class="p">][</span><span class="mi">1</span><span class="p">])</span>
+        <span class="n">wp</span><span class="o">.</span><span class="n">launch</span><span class="p">(</span>
+          <span class="n">kernel</span><span class="o">=</span><span class="n">_build_rays</span><span class="p">,</span>
+          <span class="n">dim</span><span class="o">=</span><span class="n">img_w</span> <span class="o">*</span> <span class="n">img_h</span><span class="p">,</span>
+          <span class="n">inputs</span><span class="o">=</span><span class="p">[</span>
+            <span class="n">offset</span><span class="p">,</span>
+            <span class="n">img_w</span><span class="p">,</span>
+            <span class="n">img_h</span><span class="p">,</span>
+            <span class="nb">int</span><span class="p">(</span><span class="n">mjm</span><span class="o">.</span><span class="n">cam_projection</span><span class="p">[</span><span class="n">cam_id</span><span class="p">]),</span>
+            <span class="nb">float</span><span class="p">(</span><span class="n">mjm</span><span class="o">.</span><span class="n">cam_fovy</span><span class="p">[</span><span class="n">cam_id</span><span class="p">]),</span>
+            <span class="n">wp</span><span class="o">.</span><span class="n">vec2</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">mjm</span><span class="o">.</span><span class="n">cam_sensorsize</span><span class="p">[</span><span class="n">cam_id</span><span class="p">,</span> <span class="mi">0</span><span class="p">]),</span> <span class="nb">float</span><span class="p">(</span><span class="n">mjm</span><span class="o">.</span><span class="n">cam_sensorsize</span><span class="p">[</span><span class="n">cam_id</span><span class="p">,</span> <span class="mi">1</span><span class="p">])),</span>
+            <span class="n">wp</span><span class="o">.</span><span class="n">vec4</span><span class="p">(</span>
+              <span class="nb">float</span><span class="p">(</span><span class="n">mjm</span><span class="o">.</span><span class="n">cam_intrinsic</span><span class="p">[</span><span class="n">cam_id</span><span class="p">,</span> <span class="mi">0</span><span class="p">]),</span>
+              <span class="nb">float</span><span class="p">(</span><span class="n">mjm</span><span class="o">.</span><span class="n">cam_intrinsic</span><span class="p">[</span><span class="n">cam_id</span><span class="p">,</span> <span class="mi">1</span><span class="p">]),</span>
+              <span class="nb">float</span><span class="p">(</span><span class="n">mjm</span><span class="o">.</span><span class="n">cam_intrinsic</span><span class="p">[</span><span class="n">cam_id</span><span class="p">,</span> <span class="mi">2</span><span class="p">]),</span>
+              <span class="nb">float</span><span class="p">(</span><span class="n">mjm</span><span class="o">.</span><span class="n">cam_intrinsic</span><span class="p">[</span><span class="n">cam_id</span><span class="p">,</span> <span class="mi">3</span><span class="p">]),</span>
+            <span class="p">),</span>
+            <span class="n">znear</span><span class="p">,</span>
+            <span class="n">samples_per_pixel</span><span class="p">,</span>
+            <span class="n">sample</span> <span class="o">%</span> <span class="n">samples_per_pixel</span><span class="p">,</span>
+            <span class="n">sample</span> <span class="o">//</span> <span class="n">samples_per_pixel</span><span class="p">,</span>
+            <span class="n">TILE_ROWS</span><span class="p">[</span><span class="n">backend</span><span class="p">],</span>
+          <span class="p">],</span>
+          <span class="n">outputs</span><span class="o">=</span><span class="p">[</span><span class="n">ray</span><span class="p">,</span> <span class="n">ray_offset</span><span class="p">],</span>
+        <span class="p">)</span>
+        <span class="n">offset</span> <span class="o">+=</span> <span class="n">img_w</span> <span class="o">*</span> <span class="n">img_h</span>
+  <span class="k">else</span><span class="p">:</span>
+    <span class="n">ray</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">empty</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">vec3</span><span class="p">)</span>
+    <span class="n">ray_offset</span> <span class="o">=</span> <span class="n">wp</span><span class="o">.</span><span class="n">empty</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">vec3</span><span class="p">)</span>
 
   <span class="n">bvh_ngeom</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">geom_enabled_idx</span><span class="p">)</span>
 
@@ -1012,6 +1129,8 @@
     <span class="n">mesh_registry</span><span class="o">=</span><span class="n">mesh_registry</span><span class="p">,</span>
     <span class="n">mesh_bvh_id</span><span class="o">=</span><span class="n">mesh_bvh_id_arr</span><span class="p">,</span>
     <span class="n">mesh_bounds_size</span><span class="o">=</span><span class="n">mesh_bounds_size_arr</span><span class="p">,</span>
+    <span class="n">mesh_bvh_rot</span><span class="o">=</span><span class="n">mesh_bvh_rot_arr</span><span class="p">,</span>
+    <span class="n">has_reframed_meshes</span><span class="o">=</span><span class="n">has_reframed_meshes</span><span class="p">,</span>
     <span class="n">mesh_texcoord</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">mjm</span><span class="o">.</span><span class="n">mesh_texcoord</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">vec2</span><span class="p">),</span>
     <span class="n">mesh_texcoord_offsets</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">mjm</span><span class="o">.</span><span class="n">mesh_texcoordadr</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">int</span><span class="p">),</span>
     <span class="n">mesh_facetexcoord</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">mjm</span><span class="o">.</span><span class="n">mesh_facetexcoord</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">vec3i</span><span class="p">),</span>
@@ -1048,11 +1167,11 @@
     <span class="n">seg_adr</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">seg_adr</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">int</span><span class="p">),</span>
     <span class="n">render_seg</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">render_seg</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">bool</span><span class="p">),</span>
     <span class="n">znear</span><span class="o">=</span><span class="n">znear</span><span class="p">,</span>
+    <span class="n">zfar</span><span class="o">=</span><span class="n">zfar</span><span class="p">,</span>
     <span class="n">total_rays</span><span class="o">=</span><span class="nb">int</span><span class="p">(</span><span class="n">total</span><span class="p">),</span>
     <span class="n">enable_backface_culling</span><span class="o">=</span><span class="n">enable_backface_culling</span><span class="p">,</span>
     <span class="n">shadow_light_fraction</span><span class="o">=</span><span class="n">shadow_light_fraction</span><span class="p">,</span>
     <span class="n">samples_per_pixel</span><span class="o">=</span><span class="n">samples_per_pixel</span><span class="p">,</span>
-    <span class="n">aa_accum</span><span class="o">=</span><span class="n">aa_accum</span><span class="p">,</span>
     <span class="n">geom_ray_types</span><span class="o">=</span><span class="n">geom_ray_types</span><span class="p">,</span>
     <span class="n">enable_vertex_normals</span><span class="o">=</span><span class="n">enable_vertex_normals</span><span class="p">,</span>
     <span class="n">enable_specular</span><span class="o">=</span><span class="n">enable_specular</span><span class="p">,</span>
@@ -1061,6 +1180,8 @@
     <span class="n">light_attenuation_is_default</span><span class="o">=</span><span class="n">light_attenuation_is_default</span><span class="p">,</span>
     <span class="n">has_spot_lights</span><span class="o">=</span><span class="n">has_spot_lights</span><span class="p">,</span>
     <span class="n">has_orthographic_camera</span><span class="o">=</span><span class="n">has_orthographic_camera</span><span class="p">,</span>
+    <span class="n">any_rgb</span><span class="o">=</span><span class="nb">any</span><span class="p">(</span><span class="n">render_rgb</span><span class="p">),</span>
+    <span class="n">any_seg</span><span class="o">=</span><span class="nb">any</span><span class="p">(</span><span class="n">render_seg</span><span class="p">),</span>
     <span class="n">splat_position</span><span class="o">=</span><span class="n">splat_position</span><span class="p">,</span>
     <span class="n">splat_rotation</span><span class="o">=</span><span class="n">splat_rotation</span><span class="p">,</span>
     <span class="n">splat_scale</span><span class="o">=</span><span class="n">splat_scale</span><span class="p">,</span>
@@ -1071,9 +1192,18 @@
     <span class="n">splat_upper</span><span class="o">=</span><span class="n">splat_upper</span><span class="p">,</span>
     <span class="n">splat_group_root</span><span class="o">=</span><span class="n">splat_group_root</span><span class="p">,</span>
     <span class="n">splat_count</span><span class="o">=</span><span class="n">splat_count</span><span class="p">,</span>
+    <span class="n">backend</span><span class="o">=</span><span class="n">backend</span><span class="p">,</span>
   <span class="p">)</span>
 
-  <span class="n">bvh</span><span class="o">.</span><span class="n">build_scene_bvh</span><span class="p">(</span><span class="n">mjm</span><span class="p">,</span> <span class="n">mjd</span><span class="p">,</span> <span class="n">rc</span><span class="p">,</span> <span class="n">nworld</span><span class="p">)</span>
+  <span class="k">if</span> <span class="n">backend</span> <span class="o">==</span> <span class="s2">"optix"</span><span class="p">:</span>
+    <span class="c1"># render imports this module, so import it here.</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">mujoco_warp._src</span><span class="w"> </span><span class="kn">import</span> <span class="n">render</span>  <span class="c1"># noqa: PLC0415</span>
+
+    <span class="n">render_optix</span><span class="o">.</span><span class="n">build_scene_bvh</span><span class="p">(</span><span class="n">mjm</span><span class="p">,</span> <span class="n">mjd</span><span class="p">,</span> <span class="n">rc</span><span class="p">,</span> <span class="n">nworld</span><span class="p">)</span>
+    <span class="n">rc</span><span class="o">.</span><span class="n">_megakernel</span> <span class="o">=</span> <span class="n">render</span><span class="o">.</span><span class="n">_build_megakernel</span><span class="p">(</span><span class="n">mjm</span><span class="o">.</span><span class="n">nlight</span><span class="p">,</span> <span class="n">rc</span><span class="p">)</span>
+    <span class="n">rc</span><span class="o">.</span><span class="n">optix</span><span class="o">.</span><span class="n">pipeline</span> <span class="o">=</span> <span class="n">render_optix</span><span class="o">.</span><span class="n">create_pipeline</span><span class="p">(</span><span class="n">rc</span><span class="o">.</span><span class="n">optix</span><span class="p">,</span> <span class="n">rc</span><span class="o">.</span><span class="n">_megakernel</span><span class="p">,</span> <span class="n">rc</span><span class="o">.</span><span class="n">geom_ray_types</span><span class="p">,</span> <span class="n">rc</span><span class="o">.</span><span class="n">enable_backface_culling</span><span class="p">)</span>
+  <span class="k">else</span><span class="p">:</span>
+    <span class="n">bvh</span><span class="o">.</span><span class="n">build_scene_bvh</span><span class="p">(</span><span class="n">mjm</span><span class="p">,</span> <span class="n">mjd</span><span class="p">,</span> <span class="n">rc</span><span class="p">,</span> <span class="n">nworld</span><span class="p">)</span>
 
   <span class="n">warp_util</span><span class="o">.</span><span class="n">mark_batched</span><span class="p">(</span><span class="n">rc</span><span class="p">)</span>
   <span class="k">return</span> <span class="n">rc</span></div>
@@ -1102,16 +1232,16 @@
 </aside>
 </div>
 </div><script src="../../../_static/documentation_options.js@v=5929fcd5"></script>
-<script src="../../../_static/doctools.js@v=9a2dae69"></script>
-<script src="../../../_static/sphinx_highlight.js@v=dc90522c"></script>
-<script src="../../../_static/scripts/furo.js@v=5fa4622c"></script>
+<script src="../../../_static/doctools.js@v=fd6eb6e6"></script>
+<script src="../../../_static/sphinx_highlight.js@v=6ffebe34"></script>
+<script src="../../../_static/scripts/furo.js@v=46bd48cc"></script>
 <script src="../../../_static/clipboard.min.js@v=a7894cd8"></script>
 <script src="../../../_static/copybutton.js@v=f281be69"></script>
-<script src="../../../_static/katex.min.js@v=1ff01101"></script>
-<script src="../../../_static/auto-render.min.js@v=8b9f325c"></script>
+<script src="../../../_static/katex.min.js@v=5cc8ed51"></script>
+<script src="../../../_static/auto-render.min.js@v=af98beb9"></script>
 <script src="../../../_static/katex_autorenderer.js@v=ae454eff"></script>
 <script src="../../../_static/design-tabs.js@v=f930bc37"></script>
-<script src="../../../_static/linenumbers.js@v=0c413467"></script>
+<script src="../../../_static/linenumbers.js@v=70458f8d"></script>
 <script src="../../../_static/onthispage_mjwarp.js@v=7109a5a0"></script>
 
 <div id="i18n-fab" style="position:fixed;right:16px;bottom:16px;z-index:9999;font:14px/1.4 sans-serif">

@@ -7,17 +7,18 @@
 <link href="_static/favicons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="_static/favicons/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180" type="image/png"/>
 <link href="_static/favicons/favicon-180x180.png" rel="icon" sizes="180x180" type="image/png"/>
-<link href="_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="genindex.html" rel="index" title="Index"/><link href="search.html" rel="search" title="Search"/><link href="mjx.html" rel="next" title="MuJoCo XLA (MJX)"/><link href="APIreference/APIglobals.html" rel="prev" title="Globals"/>
-<!-- Generated with Sphinx 7.4.7 and Furo 2024.08.06 -->
+<link href="_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="genindex.html" rel="index" title="Index"/><link href="search.html" rel="search" title="Search"/><link href="mjx.html" rel="next" title="MuJoCo XLA (MJX)"/><link href="studio/cpp.html" rel="prev" title="C++"/>
+<link as="image" href="_static/banner.svg" rel="prefetch"/>
+<!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
 <title>Python - MuJoCo Documentation</title>
 <link href="_static/pygments.css@v=b86133f3.css" rel="stylesheet" type="text/css"/>
-<link href="_static/styles/furo.css@v=354aac6f.css" rel="stylesheet" type="text/css"/>
+<link href="_static/styles/furo.css@v=7bdb33bb.css" rel="stylesheet" type="text/css"/>
 <link href="_static/copybutton.css@v=76b2166b.css" rel="stylesheet" type="text/css"/>
-<link href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css" rel="stylesheet" type="text/css"/>
-<link href="_static/katex-math.css@v=91adb8b6.css" rel="stylesheet" type="text/css"/>
+<link href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" rel="stylesheet" type="text/css"/>
+<link href="_static/katex-math.css@v=05624691.css" rel="stylesheet" type="text/css"/>
 <link href="_static/sphinx-design.min.css@v=95c83b7e.css" rel="stylesheet" type="text/css"/>
-<link href="_static/styles/furo-extensions.css@v=302659d7.css" rel="stylesheet" type="text/css"/>
-<link href="_static/theme_overrides.css@v=9b8f763b.css" rel="stylesheet" type="text/css"/>
+<link href="_static/styles/furo-extensions.css@v=8dab3a3b.css" rel="stylesheet" type="text/css"/>
+<link href="_static/theme_overrides.css@v=8d83ad8c.css" rel="stylesheet" type="text/css"/>
 <link href="_static/theme_overrides_mjwarp.css@v=e08d3b36.css" rel="stylesheet" type="text/css"/>
 <style>
   body {
@@ -182,21 +183,16 @@
 </svg>
 </symbol>
 </svg>
-<input class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
-<input class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
-<label class="overlay sidebar-overlay" for="__navigation">
-<div class="visually-hidden">Hide navigation sidebar</div>
-</label>
-<label class="overlay toc-overlay" for="__toc">
-<div class="visually-hidden">Hide table of contents sidebar</div>
-</label>
+<input aria-label="Toggle site navigation sidebar" class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
+<input aria-label="Toggle table of contents sidebar" class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
 <a class="skip-to-content muted-link" href="python.html#furo-main-content">Skip to content</a>
 <div class="page">
 <header class="mobile-header">
 <div class="header-left">
 <label class="nav-overlay-icon" for="__navigation">
-<div class="visually-hidden">Toggle site navigation sidebar</div>
-<i class="icon"><svg><use href="#svg-menu"></use></svg></i>
+<span class="icon"><svg><use href="#svg-menu"></use></svg></span>
 </label>
 </div>
 <div class="header-center">
@@ -204,8 +200,7 @@
 </div>
 <div class="header-right">
 <div class="theme-toggle-container theme-toggle-header">
-<button class="theme-toggle">
-<div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
 <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
 <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
 <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -213,8 +208,7 @@
 </button>
 </div>
 <label class="toc-overlay-icon toc-header-icon" for="__toc">
-<div class="visually-hidden">Toggle table of contents sidebar</div>
-<i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
 </label>
 </div>
 </header>
@@ -231,40 +225,52 @@
 <input name="area" type="hidden" value="default"/>
 </form>
 <div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
-<ul class="current">
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="overview.html">Overview</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="computation/index.html">Computation</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">Toggle navigation of Computation</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="computation/index.html">Computation</a><input aria-label="Toggle navigation of Computation" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="computation/fluid.html">Fluid forces</a></li>
+<li class="toctree-l2"><a class="reference internal" href="computation/speculative.html">Speculative contacts</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="modeling.html">Modeling</a></li>
 <li class="toctree-l1"><a class="reference internal" href="XMLreference.html">XML Reference</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="programming/index.html">Programming</a><input class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><div class="visually-hidden">Toggle navigation of Programming</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="programming/index.html">Programming</a><input aria-label="Toggle navigation of Programming" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="programming/simulation.html">Simulation</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/visualization.html">Visualization</a></li>
+<li class="toctree-l2"><a class="reference internal" href="programming/rendering.html">Rendering</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/ui.html">User Interface</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/modeledit.html">Model Editing</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/samples.html">Code samples</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/extension.html">Extensions</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="APIreference/index.html">API Reference</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">Toggle navigation of API Reference</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="APIreference/index.html">API Reference</a><input aria-label="Toggle navigation of API Reference" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="APIreference/APItypes.html">Types</a></li>
 <li class="toctree-l2"><a class="reference internal" href="APIreference/APIfunctions.html">Functions</a></li>
 <li class="toctree-l2"><a class="reference internal" href="APIreference/APIglobals.html">Globals</a></li>
 </ul>
 </li>
+</ul>
+<ul class="current">
+<li class="toctree-l1 has-children"><a class="reference internal" href="studio/index.html">Studio</a><input aria-label="Toggle navigation of Studio" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="studio/web_viewers.html">Web Viewers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="studio/native_viewers.html">Native Viewers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="studio/architecture.html">Architecture</a></li>
+<li class="toctree-l2"><a class="reference internal" href="studio/python_plugins.html">Python Plugins</a></li>
+<li class="toctree-l2"><a class="reference internal" href="studio/cpp.html">C++</a></li>
+</ul>
+</li>
 <li class="toctree-l1 current current-page"><a class="current reference internal" href="python.html#">Python</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="mjx.html">MuJoCo XLA</a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">Toggle navigation of MuJoCo XLA</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="mjx.html">MuJoCo XLA</a><input aria-label="Toggle navigation of MuJoCo XLA" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="mjx_api.html">API</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="mjwarp/index.html">MuJoCo Warp</a><input class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><div class="visually-hidden">Toggle navigation of MuJoCo Warp</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="mjwarp/index.html">MuJoCo Warp</a><input aria-label="Toggle navigation of MuJoCo Warp" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="mjwarp/api.html">API</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="unity.html">Unity Plug-in</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="OpenUSD/index.html">OpenUSD</a><input class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><div class="visually-hidden">Toggle navigation of OpenUSD</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="OpenUSD/index.html">OpenUSD</a><input aria-label="Toggle navigation of OpenUSD" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="OpenUSD/building.html">Building</a></li>
 <li class="toctree-l2"><a class="reference internal" href="OpenUSD/mjcPhysics.html">mjcPhysics</a></li>
 <li class="toctree-l2"><a class="reference internal" href="OpenUSD/mjcf_file_format_plugin.html">File Format Plugin</a></li>
@@ -272,12 +278,16 @@
 <li class="toctree-l2"><a class="reference internal" href="OpenUSD/exporting.html">Exporting</a></li>
 </ul>
 </li>
+</ul>
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="models.html">Model Gallery</a></li>
 <li class="toctree-l1"><a class="reference internal" href="changelog.html">Changelog</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Links</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/google-deepmind/mujoco">GitHub</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://mujoco.org">mujoco.org</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://playground.mujoco.org">MuJoCo Playground</a></li>
 </ul>
 </div>
 </div>
@@ -294,15 +304,8 @@
 <span>Back to top</span>
 </a>
 <div class="content-icon-container">
-<div class="view-this-page">
-<a class="muted-link" href="https://mujoco.readthedocs.io/en/stable/_sources/python.rst.txt" title="View this page">
-<svg><use href="#svg-eye"></use></svg>
-<span class="visually-hidden">View this page</span>
-</a>
-</div>
 <div class="theme-toggle-container theme-toggle-content">
-<button class="theme-toggle">
-<div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
 <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
 <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
 <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -310,8 +313,7 @@
 </button>
 </div>
 <label class="toc-overlay-icon toc-content-icon" for="__toc">
-<div class="visually-hidden">Toggle table of contents sidebar</div>
-<i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
 </label>
 </div>
 <article id="furo-main-content" role="main">
@@ -325,6 +327,9 @@ some non-Pythonic code structure (e.g. order of function arguments), but it has 
 low-level bindings that are meant to give as close to a direct access to the MuJoCo library as possible. However, in
 order to provide an API and semantics that developers would expect in a typical Python library, the bindings
 deliberately diverge from the raw MuJoCo API in a number of places, which are documented throughout this page.</p>
+<p>For reinforcement learning and sim-to-real robotics workflows in PyTorch, see
+<a class="reference external" href="https://playground.mujoco.org">MuJoCo Playground</a> and <a class="reference external" href="https://reaf-sim.readthedocs.io">reaf-sim</a>, which build on
+<code class="docutils literal notranslate"><span class="pre">mujoco</span></code> and <a class="reference internal" href="mjwarp/index.html#mjw"><span class="std std-ref">MuJoCo Warp</span></a>.</p>
 <p>Google DeepMind’s <a class="reference external" href="https://github.com/google-deepmind/dm_control">dm_control</a> reinforcement learning library depends
 on the <code class="docutils literal notranslate"><span class="pre">mujoco</span></code> package and continues to be supported by Google DeepMind. For code that depends on dm_control versions
 prior to 1.0.0, consult the
@@ -342,6 +347,18 @@ prior to 1.0.0, consult the
 </div>
 <p>A copy of the MuJoCo library is provided as part of the package and does <strong>not</strong> need to be downloaded or installed
 separately.</p>
+<p>Starting in MuJoCo 4.0.0, the top-level <code class="docutils literal notranslate"><span class="pre">mujoco</span></code> distribution is a metapackage that installs the core bindings
+(<code class="docutils literal notranslate"><span class="pre">mujoco-core</span></code>), MuJoCo Studio and Filament rendering (<code class="docutils literal notranslate"><span class="pre">mujoco-studio</span></code>), and the classic OpenGL rendering
+dependencies (<code class="docutils literal notranslate"><span class="pre">glfw</span></code> and <code class="docutils literal notranslate"><span class="pre">pyopengl</span></code>). Depending on your environment, you can also install individual sub-packages:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">pip</span> <span class="pre">install</span> <span class="pre">mujoco-core</span></code>: Minimal core simulation bindings depending only on <code class="docutils literal notranslate"><span class="pre">numpy</span></code> (ideal for headless servers
+and RL training). Install <code class="docutils literal notranslate"><span class="pre">mujoco-core[rendering]</span></code> to include <code class="docutils literal notranslate"><span class="pre">glfw</span></code> and <code class="docutils literal notranslate"><span class="pre">pyopengl</span></code> for classic OpenGL rendering
+and <code class="docutils literal notranslate"><span class="pre">mujoco.viewer</span></code> without MuJoCo Studio.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">pip</span> <span class="pre">install</span> <span class="pre">mujoco-studio</span></code>: <a class="reference external" href="https://pypi.org/project/mujoco-studio/">MuJoCo Studio</a> interactive viewer and
+Filament renderer bindings (automatically installs <code class="docutils literal notranslate"><span class="pre">mujoco-core</span></code> and <code class="docutils literal notranslate"><span class="pre">mujoco-studio-wasm</span></code>).</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">pip</span> <span class="pre">install</span> <span class="pre">mujoco[usd]</span></code> or <code class="docutils literal notranslate"><span class="pre">pip</span> <span class="pre">install</span> <span class="pre">mujoco-usd</span></code>: OpenUSD importer, exporter, and physics schemas; see
+<a class="reference internal" href="python.html#pyusdexport"><span class="std std-ref">USD exporter</span></a> and <a class="reference internal" href="OpenUSD/index.html"><span class="doc">OpenUSD</span></a>.</p></li>
+</ul>
 </section>
 <section id="interactive-viewer">
 <span id="pyviewer"></span><h2>Interactive viewer<a class="headerlink" href="python.html#interactive-viewer" title="Link to this heading">#</a></h2>
@@ -492,7 +509,7 @@ user scripts to react to various key presses, e.g., pause or resume the run loop
 
 <span class="k">def</span><span class="w"> </span><span class="nf">key_callback</span><span class="p">(</span><span class="n">keycode</span><span class="p">):</span>
   <span class="k">if</span> <span class="nb">chr</span><span class="p">(</span><span class="n">keycode</span><span class="p">)</span> <span class="o">==</span> <span class="s1">' '</span><span class="p">:</span>
-    <span class="k">nonlocal</span> <span class="n">paused</span>
+    <span class="k">global</span> <span class="n">paused</span>
     <span class="n">paused</span> <span class="o">=</span> <span class="ow">not</span> <span class="n">paused</span>
 
 <span class="o">...</span>
@@ -502,7 +519,7 @@ user scripts to react to various key presses, e.g., pause or resume the run loop
     <span class="o">...</span>
     <span class="k">if</span> <span class="ow">not</span> <span class="n">paused</span><span class="p">:</span>
       <span class="n">mujoco</span><span class="o">.</span><span class="n">mj_step</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="n">d</span><span class="p">)</span>
-      <span class="n">viewer</span><span class="o">.</span><span class="n">sync</span><span class="p">()</span>
+    <span class="n">viewer</span><span class="o">.</span><span class="n">sync</span><span class="p">()</span>
     <span class="o">...</span>
 </pre></div>
 </div>
@@ -543,6 +560,12 @@ that create a new <a class="reference internal" href="APIreference/APItypes.html
 <code class="docutils literal notranslate"><span class="pre">mujoco.MjModel.from_binary_path</span></code>. The first function accepts a model XML as a string, while the latter two
 functions accept the path to either an XML or MJB model file. All three functions optionally accept a Python
 dictionary which is converted into a MuJoCo <a class="reference internal" href="APIreference/APIfunctions.html#virtualfilesystem"><span class="std std-ref">Virtual file system</span></a> for use during model compilation.</p>
+<p>Assigning to a struct attribute writes into the underlying C memory rather than rebinding the attribute. For array
+fields, <code class="docutils literal notranslate"><span class="pre">model.opt.gravity</span> <span class="pre">=</span> <span class="pre">value</span></code> is equivalent to <code class="docutils literal notranslate"><span class="pre">model.opt.gravity[:]</span> <span class="pre">=</span> <span class="pre">value</span></code>. Likewise, the sub-struct
+attributes of <code class="docutils literal notranslate"><span class="pre">MjModel</span></code> (<code class="docutils literal notranslate"><span class="pre">opt</span></code>, <code class="docutils literal notranslate"><span class="pre">vis</span></code>, <code class="docutils literal notranslate"><span class="pre">stat</span></code>) and <code class="docutils literal notranslate"><span class="pre">MjVisual</span></code> (<code class="docutils literal notranslate"><span class="pre">global_</span></code>, <code class="docutils literal notranslate"><span class="pre">quality</span></code>, <code class="docutils literal notranslate"><span class="pre">headlight</span></code>,
+<code class="docutils literal notranslate"><span class="pre">map</span></code>, <code class="docutils literal notranslate"><span class="pre">scale</span></code>, <code class="docutils literal notranslate"><span class="pre">rgba</span></code>) can be assigned to, for example <code class="docutils literal notranslate"><span class="pre">model.opt</span> <span class="pre">=</span> <span class="pre">new_opt</span></code>, which copies the fields of
+<code class="docutils literal notranslate"><span class="pre">new_opt</span></code> into the model’s own <code class="docutils literal notranslate"><span class="pre">mjOption</span></code> struct in place. Any existing references and NumPy array views into the
+destination struct remain valid and reflect the new values; later modifications to <code class="docutils literal notranslate"><span class="pre">new_opt</span></code> do not propagate.</p>
 </section>
 <section id="functions">
 <span id="pyfunctions"></span><h3>Functions<a class="headerlink" href="python.html#functions" title="Link to this heading">#</a></h3>
@@ -670,12 +693,90 @@ aliases defined in the Python API.</p>
 </section>
 <section id="rendering">
 <span id="pyrender"></span><h3>Rendering<a class="headerlink" href="python.html#rendering" title="Link to this heading">#</a></h3>
-<p>MuJoCo itself expects users to set up a working OpenGL context before calling any of its <code class="docutils literal notranslate"><span class="pre">mjr_</span></code> rendering routine.
-The Python bindings provide a basic class <code class="docutils literal notranslate"><span class="pre">mujoco.GLContext</span></code> that helps users set up such a context for offscreen
-rendering. To create a context, call <code class="docutils literal notranslate"><span class="pre">ctx</span> <span class="pre">=</span> <span class="pre">mujoco.GLContext(max_width,</span> <span class="pre">max_height)</span></code>. Once the context is created,
-it must be made current before MuJoCo rendering functions can be called, which you can do so via <code class="docutils literal notranslate"><span class="pre">ctx.make_current()</span></code>.
-Note that a context can only be made current on one thread at any given time, and all subsequent rendering calls must be
-made on the same thread.</p>
+<p>MuJoCo provides two rendering APIs: the <a class="reference internal" href="APIreference/APIfunctions.html#openglrendering"><span class="std std-ref">classic rendering</span></a> API (which uses OpenGL 1.5) and the
+<a class="reference internal" href="programming/rendering.html#filamentrendering"><span class="std std-ref">filament rendering</span></a> API (which provides more modern physically-based rendering capabilities).</p>
+</section>
+<section id="filament-rendering">
+<span id="pyfilamentrender"></span><h3>Filament Rendering<a class="headerlink" href="python.html#filament-rendering" title="Link to this heading">#</a></h3>
+<p>The Python <code class="docutils literal notranslate"><span class="pre">mjrf</span></code> module exposes the <code class="docutils literal notranslate"><span class="pre">mjrf_</span></code> <a class="reference internal" href="APIreference/APIfunctions.html#filamentrenderingapi"><span class="std std-ref">C API</span></a> to python. It can be imported using
+<code class="docutils literal notranslate"><span class="pre">from</span> <span class="pre">mujoco</span> <span class="pre">import</span> <span class="pre">mjrf</span></code>. This module also provides the following conveniences around the C library:</p>
+<ul class="simple">
+<li><p>Enums are exposed directly but without the <code class="docutils literal notranslate"><span class="pre">mjr</span></code> prefix. So, for example, <a class="reference internal" href="APIreference/APItypes.html#mjrgraphicsapi"><span class="std std-ref">mjrGraphicsApi</span></a> becomes
+<code class="docutils literal notranslate"><span class="pre">mjrf.GraphicsApi</span></code> and <code class="docutils literal notranslate"><span class="pre">mjGRAPHICS_API_DEFAULT</span></code> becomes <code class="docutils literal notranslate"><span class="pre">mjrf.GraphicsApi.GRAPHICS_API_DEFAULT</span></code>.</p></li>
+<li><p>Tuple/list/numpy array types are automatically converted into the corresponding native C types (e.g. <code class="docutils literal notranslate"><span class="pre">float*</span></code>).</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">mjrf</span></code> C structs are treated in two different ways. Basic structs (e.g. <a class="reference internal" href="APIreference/APItypes.html#mjrrect"><span class="std std-ref">mjrRect</span></a>, <code class="docutils literal notranslate"><span class="pre">mjrCamera</span></code>, etc.) are
+considered to be simple POD data types and are bound directly as python types allowing copies to be made as needed.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">mjrf</span></code> types that have explicit create/destroy functions in the C API (e.g. <a class="reference internal" href="APIreference/APItypes.html#mjrfcontext"><span class="std std-ref">mjrfContext</span></a>, <a class="reference internal" href="APIreference/APItypes.html#mjrftexture"><span class="std std-ref">mjrfTexture</span></a>,
+etc.) are treated as “Objects”. When created in python, their lifetimes are managed by python; calling <code class="docutils literal notranslate"><span class="pre">del</span></code> on the
+objects will destroy the underlying C object. However, when they are returned from an API call, they are returned as
+references such that python will not manage their lifetimes.</p></li>
+<li><p>In cases where the <code class="docutils literal notranslate"><span class="pre">mjrf_</span></code> C function takes a pointer to an object as its first argument, we bind the function as a
+method of the object itself. So, for example, <a class="reference internal" href="APIreference/APIfunctions.html#mjrf-setlightactive"><span class="std std-ref">mjrf_setLightActive(mjrfLight*, bool)</span></a>
+becomes <code class="docutils literal notranslate"><span class="pre">Light.set_active(bool)</span></code>.</p></li>
+<li><p>Some functions (e.g. <code class="docutils literal notranslate"><span class="pre">mjrf.ReadRequest.set_buffer</span></code>) require users to provide a buffer. Users are responsible
+for ensuring the lifetime of the buffer outlives the request to which it is associated.</p></li>
+</ul>
+<p>We also provide a <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/python/mujoco/rendering/filament/model_scene.py">ModelScene</a> helper class
+under <code class="docutils literal notranslate"><span class="pre">mujoco.rendering.filament</span></code>. This class can be used to add and update <a class="reference internal" href="APIreference/APItypes.html#mjrfrenderable"><span class="std std-ref">mjrfRenderable</span></a> and <a class="reference internal" href="APIreference/APItypes.html#mjrflight"><span class="std std-ref">mjrfLight</span></a>
+objects in an <a class="reference internal" href="APIreference/APItypes.html#mjrfscene"><span class="std std-ref">mjrfScene</span></a> based on the contents of an <a class="reference internal" href="APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a> and <a class="reference internal" href="APIreference/APItypes.html#mjdata"><span class="std std-ref">mjData</span></a>.</p>
+<p>Similarly, we also provide a <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/python/mujoco/rendering/filament/renderer.py">Renderer</a> class under
+<code class="docutils literal notranslate"><span class="pre">mujoco.rendering.filament</span></code>. This class can be used to manage the lifetimes of key objects (such as the
+<a class="reference internal" href="APIreference/APItypes.html#mjrfcontext"><span class="std std-ref">mjrfContext</span></a> and <a class="reference internal" href="APIreference/APItypes.html#mjrfscene"><span class="std std-ref">mjrfScene</span></a>) and provides useful functions for controlling the camera and reading pixels.</p>
+<p>Here is a minimal example for rendering an mjModel with the filament renderer:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">mujoco</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">mujoco</span><span class="w"> </span><span class="kn">import</span> <span class="n">mjrf</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">mujoco.rendering.filament</span><span class="w"> </span><span class="kn">import</span> <span class="n">model_scene</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">mujoco.rendering.filament</span><span class="w"> </span><span class="kn">import</span> <span class="n">renderer</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="n">model</span><span class="p">:</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">MjModel</span><span class="p">,</span> <span class="n">data</span><span class="p">:</span> <span class="n">MjData</span><span class="p">,</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">height</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">:</span>
+  <span class="c1"># create the rendering context</span>
+  <span class="n">ctx</span> <span class="o">=</span> <span class="n">mjrf</span><span class="o">.</span><span class="n">Context</span><span class="p">(</span><span class="n">mjrf</span><span class="o">.</span><span class="n">ContextConfig</span><span class="p">())</span>
+
+  <span class="c1"># create a renderer</span>
+  <span class="n">r</span> <span class="o">=</span> <span class="n">renderer</span><span class="o">.</span><span class="n">Renderer</span><span class="p">(</span><span class="n">ctx</span><span class="p">)</span>
+
+  <span class="c1"># add lights and renderables defined in the model to a scene in the renderer</span>
+  <span class="n">ms</span> <span class="o">=</span> <span class="n">model_scene</span><span class="o">.</span><span class="n">ModelScene</span><span class="p">(</span><span class="n">ctx</span><span class="p">,</span> <span class="n">model</span><span class="p">,</span> <span class="n">r</span><span class="o">.</span><span class="n">scene</span><span class="p">(</span><span class="s2">"scn"</span><span class="p">))</span>
+
+  <span class="c1"># create the pixel buffer into which we'll render the image</span>
+  <span class="n">pixels</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">empty</span><span class="p">((</span><span class="n">height</span><span class="p">,</span> <span class="n">width</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">uint8</span><span class="p">)</span>
+
+  <span class="c1"># associate the pixel buffer with a render target</span>
+  <span class="n">r</span><span class="o">.</span><span class="n">target</span><span class="p">(</span><span class="s2">"out"</span><span class="p">,</span> <span class="n">pixels</span><span class="p">)</span>
+
+  <span class="c1"># update the lights and renderables with the current `data` state</span>
+  <span class="n">ms</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="n">data</span><span class="p">)</span>
+
+  <span class="c1"># define the camera for the view we want to render</span>
+  <span class="n">vcam</span> <span class="o">=</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">MjvCamera</span><span class="p">()</span>
+  <span class="n">mujoco</span><span class="o">.</span><span class="n">mjv_defaultFreeCamera</span><span class="p">(</span><span class="n">model</span><span class="p">,</span> <span class="n">vcam</span><span class="p">)</span>
+  <span class="n">vcam</span><span class="o">.</span><span class="n">type</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">mujoco</span><span class="o">.</span><span class="n">mjtCamera</span><span class="o">.</span><span class="n">mjCAMERA_FIXED</span><span class="p">)</span>
+  <span class="n">vcam</span><span class="o">.</span><span class="n">fixedcamid</span> <span class="o">=</span> <span class="mi">0</span>
+  <span class="c1"># define a view that connects the scene we want to render to an output target</span>
+  <span class="n">view</span> <span class="o">=</span> <span class="n">renderer</span><span class="o">.</span><span class="n">View</span><span class="p">(</span>
+      <span class="n">scene</span><span class="o">=</span><span class="s2">"scn"</span><span class="p">,</span>
+      <span class="n">target</span><span class="o">=</span><span class="s2">"out"</span><span class="p">,</span>
+      <span class="n">camera</span><span class="o">=</span><span class="n">mujoco</span><span class="o">.</span><span class="n">mjv_camera2GLCamera</span><span class="p">(</span><span class="n">model</span><span class="p">,</span> <span class="n">data</span><span class="p">,</span> <span class="n">vcam</span><span class="p">),</span>
+  <span class="p">)</span>
+
+  <span class="c1"># render the scene; blocks until the render has completed writing to the render target</span>
+  <span class="n">r</span><span class="o">.</span><span class="n">render</span><span class="p">([</span><span class="n">view</span><span class="p">])</span>
+
+  <span class="c1"># return the pixels</span>
+  <span class="k">return</span> <span class="n">pixels</span>
+</pre></div>
+</div>
+</section>
+<section id="classic-rendering">
+<span id="pyclassicrender"></span><h3>Classic Rendering<a class="headerlink" href="python.html#classic-rendering" title="Link to this heading">#</a></h3>
+<p>The MuJoCo classic renderer expects users to set up a working OpenGL context before calling any of its <code class="docutils literal notranslate"><span class="pre">mjr_</span></code>
+<a class="reference internal" href="APIreference/APIfunctions.html#openglrendering"><span class="std std-ref">rendering routines</span></a>. The Python bindings provide a basic class <code class="docutils literal notranslate"><span class="pre">mujoco.GLContext</span></code> that helps
+users set up such a context for offscreen rendering. To create a context, call <code class="docutils literal notranslate"><span class="pre">ctx</span> <span class="pre">=</span> <span class="pre">mujoco.GLContext(max_width,</span>
+<span class="pre">max_height)</span></code>. Once the context is
+created, it must be made current before MuJoCo rendering functions can be called, which you can do so via
+<code class="docutils literal notranslate"><span class="pre">ctx.make_current()</span></code>. Note that a context can only be made current on one thread at any given time, and all subsequent
+rendering calls must be made on the same thread.</p>
 <p>The context is freed automatically when the <code class="docutils literal notranslate"><span class="pre">ctx</span></code> object is deleted, but in some multi-threaded scenario it may be
 necessary to explicitly free the underlying OpenGL context. To do so, call <code class="docutils literal notranslate"><span class="pre">ctx.free()</span></code>, after which point it is the
 user’s responsibility to ensure that no further rendering calls are made on the context.</p>
@@ -753,7 +854,7 @@ from memory.</p>
 <p><code class="docutils literal notranslate"><span class="pre">MjVfs</span></code> supports the context manager protocol, which ensures that resources are properly freed when leaving the block:</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">MjVfs</span><span class="p">()</span> <span class="k">as</span> <span class="n">vfs</span><span class="p">:</span>
     <span class="n">vfs</span><span class="p">[</span><span class="s2">"model.xml"</span><span class="p">]</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">"&lt;mujoco/&gt;"</span>
-    <span class="n">spec</span> <span class="o">=</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">MjSpec</span><span class="o">.</span><span class="n">from_string</span><span class="p">(</span><span class="s2">"model.xml"</span><span class="p">,</span> <span class="n">vfs</span><span class="o">=</span><span class="n">vfs</span><span class="p">)</span>
+    <span class="n">spec</span> <span class="o">=</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">MjSpec</span><span class="o">.</span><span class="n">from_file</span><span class="p">(</span><span class="s2">"model.xml"</span><span class="p">,</span> <span class="n">vfs</span><span class="o">=</span><span class="n">vfs</span><span class="p">)</span>
     <span class="n">spec</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="n">vfs</span><span class="o">=</span><span class="n">vfs</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -796,7 +897,11 @@ time. <code class="docutils literal notranslate"><span class="pre">MjVfs</span><
 </section>
 <section id="save-to-xml">
 <h3>Save to XML<a class="headerlink" href="python.html#save-to-xml" title="Link to this heading">#</a></h3>
-<p>Compiled <code class="docutils literal notranslate"><span class="pre">MjSpec</span></code> objects can be saved to XML string with the <code class="docutils literal notranslate"><span class="pre">to_xml()</span></code> method:</p>
+<p><code class="docutils literal notranslate"><span class="pre">MjSpec</span></code> objects can be saved to an XML string with the <code class="docutils literal notranslate"><span class="pre">to_xml()</span></code> method. By default the values which
+compilation made of the model are saved; set <code class="docutils literal notranslate"><span class="pre">spec.compiler.savecompiled</span> <span class="pre">=</span> <span class="pre">False</span></code> to save the model as it is written
+in the spec instead, see <a class="reference internal" href="programming/modeledit.html#mesaving"><span class="std std-ref">Model Encoding &amp; Saving</span></a>. Unlike <a class="reference internal" href="APIreference/APIfunctions.html#mj-savexmlstring"><span class="std std-ref">mj_saveXMLString</span></a>, <code class="docutils literal notranslate"><span class="pre">to_xml()</span></code>
+compiles the spec before it saves it: the spec must compile, with its assets, and the compilation changes it as
+<a class="reference internal" href="APIreference/APIfunctions.html#mj-compile"><span class="std std-ref">mj_compile</span></a> says, for example by applying <a class="reference internal" href="XMLreference.html#compiler-fusestatic"><span class="std std-ref">fusestatic</span></a>.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="n">spec</span><span class="o">.</span><span class="n">to_xml</span><span class="p">())</span>
 </pre></div>
 </div>
@@ -828,6 +933,15 @@ time. <code class="docutils literal notranslate"><span class="pre">MjVfs</span><
 <p>The <code class="docutils literal notranslate"><span class="pre">encode()</span></code> method accepts the target filename, an optional compiled <code class="docutils literal notranslate"><span class="pre">model</span></code> (<a class="reference internal" href="APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a>), an optional
 <code class="docutils literal notranslate"><span class="pre">vfs</span></code> (<a class="reference internal" href="APIreference/APItypes.html#mjvfs"><span class="std std-ref">mjVFS</span></a>), and an optional <code class="docutils literal notranslate"><span class="pre">content_type</span></code>. The target format is automatically determined by the file
 extension (<code class="docutils literal notranslate"><span class="pre">.xml</span></code>, <code class="docutils literal notranslate"><span class="pre">.mjb</span></code>, <code class="docutils literal notranslate"><span class="pre">.txt</span></code>, <code class="docutils literal notranslate"><span class="pre">.mjz</span></code>) or content type.</p>
+<p>Values which were changed in a compiled model can be written to the spec itself with <code class="docutils literal notranslate"><span class="pre">copy_back()</span></code>. They are then in
+the models which are compiled from the spec afterwards and in what it saves; see <a class="reference internal" href="APIreference/APIfunctions.html#mj-copyback"><span class="std std-ref">mj_copyBack</span></a> for what is copied
+and how:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">model</span> <span class="o">=</span> <span class="n">spec</span><span class="o">.</span><span class="n">compile</span><span class="p">()</span>
+<span class="n">model</span><span class="o">.</span><span class="n">geom</span><span class="p">(</span><span class="s1">'my_geom'</span><span class="p">)</span><span class="o">.</span><span class="n">size</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="mi">2</span>
+<span class="n">spec</span><span class="o">.</span><span class="n">copy_back</span><span class="p">(</span><span class="n">model</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">spec</span><span class="o">.</span><span class="n">geom</span><span class="p">(</span><span class="s1">'my_geom'</span><span class="p">)</span><span class="o">.</span><span class="n">size</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>  <span class="c1"># 2.0</span>
+</pre></div>
+</div>
 </section>
 <section id="attachment">
 <h3>Attachment<a class="headerlink" href="python.html#attachment" title="Link to this heading">#</a></h3>
@@ -848,7 +962,10 @@ belong to the child spec. Prefix and suffix can also be specified as keyword arg
 in the parent and therefore modifying the child will modify the parent. This is not true for the attach
 <a class="reference internal" href="XMLreference.html#body-attach"><span class="std std-ref">attach</span></a> and <a class="reference internal" href="XMLreference.html#replicate"><span class="std std-ref">replicate</span></a> meta-elements in MJCF, which create deep copies while
 attaching. However, it is possible to override the default behavior by setting <code class="docutils literal notranslate"><span class="pre">spec.copy_during_attach</span></code> to
-<code class="docutils literal notranslate"><span class="pre">True</span></code>. In this case, the child spec is copied and the references to the child will not point to the parent.</p>
+<code class="docutils literal notranslate"><span class="pre">True</span></code>. In this case, the child spec is copied and the references to the child will not point to the parent.
+Without copying, a child spec can be attached as a whole only once, since its elements move to the parent; its bodies
+and frames which are not attached yet can still be attached, if they contain nothing which is attached already. An
+element of the parent, including one attached to it, can be attached to the parent only as a copy.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">mujoco</span>
 
 <span class="c1"># Create the parent spec.</span>
@@ -857,16 +974,18 @@ attaching. However, it is possible to override the default behavior by setting <
 <span class="n">frame</span> <span class="o">=</span> <span class="n">parent</span><span class="o">.</span><span class="n">worldbody</span><span class="o">.</span><span class="n">add_frame</span><span class="p">()</span>
 <span class="n">site</span> <span class="o">=</span> <span class="n">parent</span><span class="o">.</span><span class="n">worldbody</span><span class="o">.</span><span class="n">add_site</span><span class="p">()</span>
 
-<span class="c1"># Create the child spec.</span>
+<span class="c1"># Create the child specs.</span>
 <span class="n">child</span> <span class="o">=</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">MjSpec</span><span class="p">()</span>
 <span class="n">child_body</span> <span class="o">=</span> <span class="n">child</span><span class="o">.</span><span class="n">worldbody</span><span class="o">.</span><span class="n">add_body</span><span class="p">()</span>
 <span class="n">child_frame</span> <span class="o">=</span> <span class="n">child</span><span class="o">.</span><span class="n">worldbody</span><span class="o">.</span><span class="n">add_frame</span><span class="p">()</span>
+<span class="n">child2</span> <span class="o">=</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">MjSpec</span><span class="p">()</span>
+<span class="n">child3</span> <span class="o">=</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">MjSpec</span><span class="p">()</span>
 
-<span class="c1"># Attach the child to the parent in different ways.</span>
+<span class="c1"># Attach the children to the parent in different ways.</span>
 <span class="n">body_in_frame</span> <span class="o">=</span> <span class="n">frame</span><span class="o">.</span><span class="n">attach_body</span><span class="p">(</span><span class="n">child_body</span><span class="p">,</span> <span class="s1">'child-'</span><span class="p">,</span> <span class="s1">''</span><span class="p">)</span>
 <span class="n">frame_in_body</span> <span class="o">=</span> <span class="n">body</span><span class="o">.</span><span class="n">attach_frame</span><span class="p">(</span><span class="n">child_frame</span><span class="p">,</span> <span class="s1">'child-'</span><span class="p">,</span> <span class="s1">''</span><span class="p">)</span>
-<span class="n">worldframe_in_site</span> <span class="o">=</span> <span class="n">parent</span><span class="o">.</span><span class="n">attach</span><span class="p">(</span><span class="n">child</span><span class="p">,</span> <span class="n">site</span><span class="o">=</span><span class="n">site</span><span class="p">,</span> <span class="n">prefix</span><span class="o">=</span><span class="s1">'child-'</span><span class="p">)</span>
-<span class="n">worldframe_in_frame</span> <span class="o">=</span> <span class="n">parent</span><span class="o">.</span><span class="n">attach</span><span class="p">(</span><span class="n">child</span><span class="p">,</span> <span class="n">frame</span><span class="o">=</span><span class="n">frame</span><span class="p">,</span> <span class="n">prefix</span><span class="o">=</span><span class="s1">'child-'</span><span class="p">)</span>
+<span class="n">worldframe_in_site</span> <span class="o">=</span> <span class="n">parent</span><span class="o">.</span><span class="n">attach</span><span class="p">(</span><span class="n">child2</span><span class="p">,</span> <span class="n">site</span><span class="o">=</span><span class="n">site</span><span class="p">,</span> <span class="n">prefix</span><span class="o">=</span><span class="s1">'child2-'</span><span class="p">)</span>
+<span class="n">worldframe_in_frame</span> <span class="o">=</span> <span class="n">parent</span><span class="o">.</span><span class="n">attach</span><span class="p">(</span><span class="n">child3</span><span class="p">,</span> <span class="n">frame</span><span class="o">=</span><span class="n">frame</span><span class="p">,</span> <span class="n">prefix</span><span class="o">=</span><span class="s1">'child3-'</span><span class="p">)</span>
 </pre></div>
 </div>
 </section>
@@ -890,9 +1009,9 @@ to make model editing easier:</p>
 <section id="element-removal">
 <h4>Element removal<a class="headerlink" href="python.html#element-removal" title="Link to this heading">#</a></h4>
 <p>The method <code class="docutils literal notranslate"><span class="pre">delete()</span></code> removes the corresponding element from the spec, e.g. <code class="docutils literal notranslate"><span class="pre">spec.delete(spec.geom('my_geom'))</span></code> will
-remove the geom named “my_geom” and all of the elements that reference it. For elements that can have children (bodies
-and defaults), <code class="docutils literal notranslate"><span class="pre">delete</span></code> also removes all of their children. When deleting body subtrees, all elements which reference
-elements in the subtree, will also be removed.</p>
+remove the geom named “my_geom” and all of the elements that reference it. For elements that can have children (bodies,
+frames and defaults), <code class="docutils literal notranslate"><span class="pre">delete</span></code> also removes all of their children. When deleting bodies or frames, all elements which
+reference the deleted children will also be removed.</p>
 </section>
 <section id="tree-traversal">
 <h4>Tree traversal<a class="headerlink" href="python.html#tree-traversal" title="Link to this heading">#</a></h4>
@@ -933,7 +1052,9 @@ can be either a path to a file or a file object. In order to load the spec from 
 modified, for example:</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">texture</span> <span class="o">=</span> <span class="n">spec</span><span class="o">.</span><span class="n">add_texture</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s1">'texture'</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">nchannel</span><span class="o">=</span><span class="mi">3</span><span class="p">)</span>
 <span class="n">texture</span><span class="o">.</span><span class="n">data</span> <span class="o">=</span> <span class="nb">bytes</span><span class="p">([</span><span class="mi">255</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">255</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">255</span><span class="p">])</span>  <span class="c1"># Assign red, green and blue pixels.</span>
-<span class="n">texture</span><span class="o">.</span><span class="n">data</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="mi">255</span>  <span class="c1"># Change the first pixel to yellow.</span>
+<span class="n">pixels</span> <span class="o">=</span> <span class="nb">bytearray</span><span class="p">(</span><span class="n">texture</span><span class="o">.</span><span class="n">data</span><span class="p">)</span>  <span class="c1"># texture.data is bytes, so edit a copy.</span>
+<span class="n">pixels</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="mi">255</span>  <span class="c1"># Change the first pixel to yellow.</span>
+<span class="n">texture</span><span class="o">.</span><span class="n">data</span> <span class="o">=</span> <span class="nb">bytes</span><span class="p">(</span><span class="n">pixels</span><span class="p">)</span>
 </pre></div>
 </div>
 </section>
@@ -1009,10 +1130,20 @@ tarball with the <code class="docutils literal notranslate"><span class="pre">ma
 </pre></div>
 </div>
 <p>The <code class="docutils literal notranslate"><span class="pre">make_sdist.sh</span></code> script generates additional C++ header files that are
-needed to build the bindings, and also pulls in required files from elsewhere
-in the repository outside the <code class="docutils literal notranslate"><span class="pre">python</span></code> directory into the sdist. Upon
-completion, the script will create a <code class="docutils literal notranslate"><span class="pre">dist</span></code> directory with a
-<code class="docutils literal notranslate"><span class="pre">mujoco-x.y.z.tar.gz</span></code> file (where <code class="docutils literal notranslate"><span class="pre">x.y.z</span></code> is the version number).</p>
+needed to build the core bindings, and also pulls in required files from
+elsewhere in the repository outside the <code class="docutils literal notranslate"><span class="pre">python</span></code> directory into the sdist.
+Upon completion, the script will create a <code class="docutils literal notranslate"><span class="pre">dist</span></code> directory with a
+<code class="docutils literal notranslate"><span class="pre">mujoco_core-x.y.z.tar.gz</span></code> file (where <code class="docutils literal notranslate"><span class="pre">x.y.z</span></code> is the version number).</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>To build source distributions for the optional sub-packages or top-level
+metapackage as well, run <code class="docutils literal notranslate"><span class="pre">(cd</span> <span class="pre">studio</span> <span class="pre">&amp;&amp;</span> <span class="pre">bash</span> <span class="pre">make_sdist.sh)</span></code>
+(<code class="docutils literal notranslate"><span class="pre">studio/dist/mujoco_studio-x.y.z.tar.gz</span></code>), <code class="docutils literal notranslate"><span class="pre">(cd</span> <span class="pre">studio_wasm</span> <span class="pre">&amp;&amp;</span> <span class="pre">bash</span> <span class="pre">make_sdist.sh)</span></code>
+(<code class="docutils literal notranslate"><span class="pre">studio_wasm/dist/mujoco_studio_wasm-x.y.z.tar.gz</span></code>, after building the
+Emscripten web client), <code class="docutils literal notranslate"><span class="pre">(cd</span> <span class="pre">usd</span> <span class="pre">&amp;&amp;</span> <span class="pre">bash</span> <span class="pre">make_sdist.sh)</span></code>
+(<code class="docutils literal notranslate"><span class="pre">usd/dist/mujoco_usd-x.y.z.tar.gz</span></code>), or <code class="docutils literal notranslate"><span class="pre">(cd</span> <span class="pre">mujoco_full</span> <span class="pre">&amp;&amp;</span> <span class="pre">bash</span> <span class="pre">make_sdist.sh)</span></code>
+(<code class="docutils literal notranslate"><span class="pre">mujoco_full/dist/mujoco-x.y.z.tar.gz</span></code>).</p>
+</div>
 </li>
 <li><p>Use the generated source distribution to build and install the bindings.
 You’ll need to specify the path to the MuJoCo library you downloaded
@@ -1032,7 +1163,7 @@ Those two directories can be copied out somewhere convenient, or you can use
 <div class="highlight-shell notranslate"><div class="highlight"><pre><span></span><span class="nb">cd</span><span class="w"> </span>dist
 <span class="nv">MUJOCO_PATH</span><span class="o">=</span>/PATH/TO/MUJOCO<span class="w"> </span><span class="se">\</span>
 <span class="nv">MUJOCO_PLUGIN_PATH</span><span class="o">=</span>/PATH/TO/MUJOCO/PLUGIN<span class="w"> </span><span class="se">\</span>
-pip<span class="w"> </span>install<span class="w"> </span>mujoco-x.y.z.tar.gz
+pip<span class="w"> </span>install<span class="w"> </span>mujoco_core-x.y.z.tar.gz
 </pre></div>
 </div>
 </li>
@@ -1046,10 +1177,34 @@ successfully installed, <code class="docutils literal notranslate"><span class="
 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/.github/workflows/build.yml">continuous integration setup</a> on
 GitHub.</p>
 </div>
+<section id="building-with-bazel">
+<span id="pybuildbazel"></span><h3>Building with Bazel<a class="headerlink" href="python.html#building-with-bazel" title="Link to this heading">#</a></h3>
+<p>The Python bindings can also be built with Bazel (see <a class="reference internal" href="programming/index.html#inbuildbazel"><span class="std std-ref">Building with Bazel</span></a>). The <code class="docutils literal notranslate"><span class="pre">@mujoco//python/mujoco</span></code> target
+provides the <code class="docutils literal notranslate"><span class="pre">mujoco</span></code> package, so Python targets in your own Bazel module can depend on it directly. With a
+<code class="docutils literal notranslate"><span class="pre">bazel_dep</span></code> on <code class="docutils literal notranslate"><span class="pre">rules_python</span></code> in your <code class="docutils literal notranslate"><span class="pre">MODULE.bazel</span></code>:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">load</span><span class="p">(</span><span class="s2">"@rules_python//python:py_binary.bzl"</span><span class="p">,</span> <span class="s2">"py_binary"</span><span class="p">)</span>
+
+<span class="n">py_binary</span><span class="p">(</span>
+    <span class="n">name</span> <span class="o">=</span> <span class="s2">"simulate_model"</span><span class="p">,</span>
+    <span class="n">srcs</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"simulate_model.py"</span><span class="p">],</span>
+    <span class="n">deps</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"@mujoco//python/mujoco"</span><span class="p">],</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<p>As in the wheel, the bindings link MuJoCo dynamically (<code class="docutils literal notranslate"><span class="pre">@mujoco//:mujoco_shared</span></code>), and the bundled plugins are
+separate shared libraries that <code class="docutils literal notranslate"><span class="pre">mujoco</span></code> loads when it is imported. C++ code in the same process that links MuJoCo the
+same way shares the engine with the bindings.</p>
+<p>To run the bindings’ tests from the root of the cloned repository, use <code class="docutils literal notranslate"><span class="pre">bazel</span> <span class="pre">test</span> <span class="pre">//python/...</span></code>.</p>
+<p>The Bazel build supports the Python versions listed in <code class="docutils literal notranslate"><span class="pre">MODULE.bazel</span></code>, and installs the bindings’ PyPI dependencies
+from <code class="docutils literal notranslate"><span class="pre">pypi.org</span></code>. It covers the core bindings and offscreen rendering (<code class="docutils literal notranslate"><span class="pre">mujoco.Renderer</span></code> and the GL contexts, see
+<a class="reference internal" href="python.html#pyrender"><span class="std std-ref">Rendering</span></a>); the interactive viewer, MJX, and the USD exporter are not yet supported.</p>
+</section>
 </section>
 <section id="modules">
 <span id="pymodule"></span><h2>Modules<a class="headerlink" href="python.html#modules" title="Link to this heading">#</a></h2>
-<p>The <code class="docutils literal notranslate"><span class="pre">mujoco</span></code> package contains two sub-modules: <code class="docutils literal notranslate"><span class="pre">mujoco.rollout</span></code> and <code class="docutils literal notranslate"><span class="pre">mujoco.minimize</span></code></p>
+<p>The <code class="docutils literal notranslate"><span class="pre">mujoco</span></code> package includes several sub-modules: <a class="reference internal" href="python.html#pyrollout"><span class="std std-ref">mujoco.rollout</span></a>, <a class="reference internal" href="python.html#pybatch"><span class="std std-ref">mujoco.batch</span></a>,
+<a class="reference internal" href="python.html#pyminimize"><span class="std std-ref">mujoco.minimize</span></a>, <a class="reference internal" href="python.html#pysysid"><span class="std std-ref">mujoco.sysid</span></a>, <a class="reference internal" href="studio/index.html#studio"><span class="std std-ref">mujoco.studio</span></a>, and
+<a class="reference internal" href="python.html#pyusdexport"><span class="std std-ref">mujoco.usd</span></a>.</p>
 <section id="rollout">
 <span id="pyrollout"></span><h3>rollout<a class="headerlink" href="python.html#rollout" title="Link to this heading">#</a></h3>
 <p><code class="docutils literal notranslate"><span class="pre">mujoco.rollout</span></code> and <code class="docutils literal notranslate"><span class="pre">mujoco.rollout.Rollout</span></code> show how to add additional C/C++ functionality, exposed as a Python
@@ -1080,6 +1235,8 @@ actuators, but any combination of <a class="reference internal" href="programmin
 Therefore, non-increasing time values can be used to detect diverged rollouts.</p>
 <p>The <code class="docutils literal notranslate"><span class="pre">rollout</span></code> function is designed to be computationally stateless, so all inputs of the stepping pipeline are set and
 any values already present in the given <code class="docutils literal notranslate"><span class="pre">MjData</span></code> instance will have no effect on the output.</p>
+<p><code class="docutils literal notranslate"><span class="pre">rollout</span></code> threads across rollouts, so an <code class="docutils literal notranslate"><span class="pre">MjData</span></code> with a <a class="reference internal" href="APIreference/APIfunctions.html#mju-threadpool"><span class="std std-ref">mju_threadpool</span></a> installed is rejected. For
+simulations that persist between calls, see <a class="reference internal" href="python.html#pybatch"><span class="std std-ref">batch</span></a>.</p>
 <p>By default <code class="docutils literal notranslate"><span class="pre">rollout.rollout</span></code> creates a new thread pool every call if <code class="docutils literal notranslate"><span class="pre">len(data)</span> <span class="pre">&gt;</span> <span class="pre">1</span></code>. To reuse the thread pool
 over multiple calls use the <code class="docutils literal notranslate"><span class="pre">persistent_pool</span></code> argument. <code class="docutils literal notranslate"><span class="pre">rollout.rollout</span></code> is not thread safe when using
 a persistent pool. The basic usage form is</p>
@@ -1106,11 +1263,103 @@ is less efficient than using native threads. See the <code class="docutils liter
 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/python/mujoco/rollout_test.py">rollout_test.py</a> for an example
 of threaded operation (and for more general usage examples).</p>
 </section>
+<section id="batch">
+<span id="pybatch"></span><h3>batch<a class="headerlink" href="python.html#batch" title="Link to this heading">#</a></h3>
+<p><code class="docutils literal notranslate"><span class="pre">mujoco.batch.Batch</span></code> runs many simulations of one model on a thread pool and exposes their fields as rows of NumPy
+arrays. It wraps the <a class="reference internal" href="APIreference/APIfunctions.html#batchedsimulation"><span class="std std-ref">batch API</span></a>.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">mujoco</span><span class="w"> </span><span class="kn">import</span> <span class="n">batch</span>
+
+<span class="n">b</span> <span class="o">=</span> <span class="n">batch</span><span class="o">.</span><span class="n">Batch</span><span class="p">(</span><span class="n">model</span><span class="p">,</span> <span class="n">nsim</span><span class="o">=</span><span class="mi">1024</span><span class="p">,</span> <span class="n">nthread</span><span class="o">=</span><span class="mi">8</span><span class="p">)</span>
+<span class="n">qpos</span><span class="p">,</span> <span class="n">ctrl</span><span class="p">,</span> <span class="n">xpos</span> <span class="o">=</span> <span class="n">b</span><span class="o">.</span><span class="n">bind</span><span class="p">(</span><span class="s1">'qpos'</span><span class="p">),</span> <span class="n">b</span><span class="o">.</span><span class="n">bind</span><span class="p">(</span><span class="s1">'ctrl'</span><span class="p">),</span> <span class="n">b</span><span class="o">.</span><span class="n">bind</span><span class="p">(</span><span class="s1">'xpos'</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1000</span><span class="p">):</span>
+  <span class="n">ctrl</span><span class="p">[:]</span> <span class="o">=</span> <span class="n">policy</span><span class="p">(</span><span class="n">qpos</span><span class="p">,</span> <span class="n">xpos</span><span class="p">)</span>
+  <span class="n">b</span><span class="o">.</span><span class="n">step</span><span class="p">()</span>
+</pre></div>
+</div>
+<p>Each simulation is its <a class="reference internal" href="programming/simulation.html#siintegrationstate"><span class="std std-ref">integration state</span></a>, one row of <code class="docutils literal notranslate"><span class="pre">b.state</span></code>. A call loads each
+simulation’s row into an <code class="docutils literal notranslate"><span class="pre">MjData</span></code>, runs, and saves the row back, on <code class="docutils literal notranslate"><span class="pre">nthread</span></code> threads including the caller’s (by
+default, one per CPU), with the Global Interpreter Lock released. Results are bit-identical to a loop over one
+<code class="docutils literal notranslate"><span class="pre">MjData</span></code> per simulation, at any thread count.</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">bind(name)</span></code> returns a live <code class="docutils literal notranslate"><span class="pre">nsim</span> <span class="pre">x</span> <span class="pre">...</span></code> array over an <code class="docutils literal notranslate"><span class="pre">MjData</span></code> field. State fields such as <code class="docutils literal notranslate"><span class="pre">qpos</span></code>, <code class="docutils literal notranslate"><span class="pre">ctrl</span></code>
+and <code class="docutils literal notranslate"><span class="pre">mocap_pos</span></code> are views of the rows, and a write is the simulation’s state at its next call. Other fields are
+copied out after every call on a simulation, and are read-only; after <code class="docutils literal notranslate"><span class="pre">step</span></code> they lag the state by one substep, as
+with <a class="reference internal" href="APIreference/APIfunctions.html#mj-step"><span class="std std-ref">mj_step</span></a>. Of the scalars, the counts <code class="docutils literal notranslate"><span class="pre">ncon</span></code>, <code class="docutils literal notranslate"><span class="pre">ne</span></code>, <code class="docutils literal notranslate"><span class="pre">nf</span></code>, <code class="docutils literal notranslate"><span class="pre">nl</span></code>, <code class="docutils literal notranslate"><span class="pre">nefc</span></code>, <code class="docutils literal notranslate"><span class="pre">nJ</span></code>, <code class="docutils literal notranslate"><span class="pre">nA</span></code>,
+<code class="docutils literal notranslate"><span class="pre">nisland</span></code> and <code class="docutils literal notranslate"><span class="pre">nidof</span></code> bind as <code class="docutils literal notranslate"><span class="pre">nsim</span></code> int arrays. In a batch that is not persistent, a field bound between calls
+reads zero until the next call.
+The rows hold <a class="reference internal" href="APIreference/APItypes.html#mjtnum"><span class="std std-ref">mjtNum</span></a> values, so <code class="docutils literal notranslate"><span class="pre">eq_active</span></code> binds as <code class="docutils literal notranslate"><span class="pre">mjtNum</span></code> rather than as <code class="docutils literal notranslate"><span class="pre">MjData</span></code>’s bytes. Fields
+are also attributes, as on <code class="docutils literal notranslate"><span class="pre">MjData</span></code>: <code class="docutils literal notranslate"><span class="pre">b.xpos</span></code> binds <code class="docutils literal notranslate"><span class="pre">xpos</span></code>, and <code class="docutils literal notranslate"><span class="pre">b.ctrl</span> <span class="pre">=</span> <span class="pre">u</span></code> writes every simulation’s
+controls. <code class="docutils literal notranslate"><span class="pre">mujoco.batch.DATA_FIELDS</span></code> and <code class="docutils literal notranslate"><span class="pre">mujoco.batch.MODEL_FIELDS</span></code> name the fields <code class="docutils literal notranslate"><span class="pre">bind</span></code> and <code class="docutils literal notranslate"><span class="pre">expand</span></code>
+accept.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">joint(name)</span></code>, <code class="docutils literal notranslate"><span class="pre">body(name)</span></code>, <code class="docutils literal notranslate"><span class="pre">site(name)</span></code>, <code class="docutils literal notranslate"><span class="pre">sensor(name)</span></code>, <code class="docutils literal notranslate"><span class="pre">actuator(name)</span></code>, <code class="docutils literal notranslate"><span class="pre">geom(name)</span></code>,
+<code class="docutils literal notranslate"><span class="pre">tendon(name)</span></code>, <code class="docutils literal notranslate"><span class="pre">camera(name)</span></code> and <code class="docutils literal notranslate"><span class="pre">light(name)</span></code> give one object’s columns of the bound and expanded fields,
+with the attributes of <a class="reference internal" href="python.html#pynamed"><span class="std std-ref">named access</span></a> of both <code class="docutils literal notranslate"><span class="pre">MjData</span></code> and <code class="docutils literal notranslate"><span class="pre">MjModel</span></code>: <code class="docutils literal notranslate"><span class="pre">b.joint('hinge').qpos</span></code> is
+<code class="docutils literal notranslate"><span class="pre">nsim</span> <span class="pre">x</span> <span class="pre">1</span></code>, and <code class="docutils literal notranslate"><span class="pre">b.body('pole').mass</span> <span class="pre">=</span> <span class="pre">masses</span></code> writes per-simulation masses, as <code class="docutils literal notranslate"><span class="pre">expand</span></code> does.
+<code class="docutils literal notranslate"><span class="pre">equality(name)</span></code>, <code class="docutils literal notranslate"><span class="pre">pair(name)</span></code>, <code class="docutils literal notranslate"><span class="pre">material(name)</span></code>, <code class="docutils literal notranslate"><span class="pre">numeric(name)</span></code> and <code class="docutils literal notranslate"><span class="pre">keyframe(name)</span></code> do the same with
+the attributes of <code class="docutils literal notranslate"><span class="pre">MjModel</span></code> only.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">get_model(sim)</span></code> and <code class="docutils literal notranslate"><span class="pre">get_data(sim)</span></code> materialize one simulation as an <code class="docutils literal notranslate"><span class="pre">MjModel</span></code> and <code class="docutils literal notranslate"><span class="pre">MjData</span></code>, for rendering
+or for any function; see <a class="reference internal" href="APIreference/APIfunctions.html#mjb-getmodel"><span class="std std-ref">mjb_getModel</span></a> and <a class="reference internal" href="APIreference/APIfunctions.html#mjb-getdata"><span class="std std-ref">mjb_getData</span></a>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">set_models(models)</span></code> runs each simulation on a model of the caller’s, an <code class="docutils literal notranslate"><span class="pre">MjModel</span></code> per simulation or one for all,
+instead of the batch’s model, in place of expanded fields; named views then read model attributes from each
+simulation’s model, and <code class="docutils literal notranslate"><span class="pre">models</span></code> returns the models set. See <a class="reference internal" href="APIreference/APIfunctions.html#mjb-setmodels"><span class="std std-ref">mjb_setModels</span></a>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">expand(name)</span></code> gives an <code class="docutils literal notranslate"><span class="pre">MjModel</span></code> field, or an <code class="docutils literal notranslate"><span class="pre">MjOption</span></code> field named <code class="docutils literal notranslate"><span class="pre">opt.&lt;name&gt;</span></code>, per-simulation values,
+applied before each call; <code class="docutils literal notranslate"><span class="pre">expanded(name)</span></code> returns a field’s read-only per-simulation values without expanding it,
+or <code class="docutils literal notranslate"><span class="pre">None</span></code> if it is still shared. <code class="docutils literal notranslate"><span class="pre">set_const</span></code> runs <a class="reference internal" href="APIreference/APIfunctions.html#mj-setconst"><span class="std std-ref">mj_setConst</span></a> per simulation, and the fields it derives
+become per-simulation as well. After writing a field that <a class="reference internal" href="APIreference/APIfunctions.html#mj-setconst"><span class="std std-ref">mj_setConst</span></a> reads, one of
+<code class="docutils literal notranslate"><span class="pre">mujoco.MjModel._setconst_inputs</span></code> or an <code class="docutils literal notranslate"><span class="pre">MjOption</span></code> field, call <code class="docutils literal notranslate"><span class="pre">set_const</span></code> so that the constants derived from it
+follow.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">step(ids,</span> <span class="pre">nstep)</span></code>, <code class="docutils literal notranslate"><span class="pre">forward(ids)</span></code>, <code class="docutils literal notranslate"><span class="pre">reset(ids,</span> <span class="pre">keyframe)</span></code> and <code class="docutils literal notranslate"><span class="pre">set_const(ids)</span></code> run on the simulations
+<code class="docutils literal notranslate"><span class="pre">ids</span></code>, sorted, unique and non-negative integers or a boolean mask, or on all of them. <code class="docutils literal notranslate"><span class="pre">reset</span></code> discards writes
+made before it, and takes a keyframe for every simulation of the call or one each.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">step(nstep,</span> <span class="pre">stage=mujoco.mjtStage.mjSTAGE_VEL)</span></code> makes position- and velocity-dependent fields and sensors describe
+the new state, as <a class="reference internal" href="APIreference/APIfunctions.html#mj-step1"><span class="std std-ref">mj_step1</span></a> does, rather than the state before the last substep. In a persistent batch this
+costs nothing extra; see <a class="reference internal" href="APIreference/APIfunctions.html#mjb-step"><span class="std std-ref">mjb_step</span></a>. <code class="docutils literal notranslate"><span class="pre">reset</span></code> and <code class="docutils literal notranslate"><span class="pre">forward</span></code> take a <code class="docutils literal notranslate"><span class="pre">stage</span></code> too, by default
+<code class="docutils literal notranslate"><span class="pre">mjSTAGE_ACC</span></code>: <code class="docutils literal notranslate"><span class="pre">reset(ids,</span> <span class="pre">stage=mujoco.mjtStage.mjSTAGE_NONE)</span></code> skips the forward pass of a reset that is
+followed by randomization and <code class="docutils literal notranslate"><span class="pre">forward(ids)</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">rollout(nstep,</span> <span class="pre">control,</span> <span class="pre">control_spec,</span> <span class="pre">record,</span> <span class="pre">ids)</span></code> steps as <a class="reference internal" href="python.html#pyrollout"><span class="std std-ref">rollout</span></a> does, records any <code class="docutils literal notranslate"><span class="pre">MjData</span></code>
+fields or state vectors after every substep, and returns them as <code class="docutils literal notranslate"><span class="pre">n</span> <span class="pre">x</span> <span class="pre">nstep</span> <span class="pre">x</span> <span class="pre">...</span></code> arrays. A simulation whose
+warning counters rise stops stepping, and its remaining records repeat its last ones.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">jac(body,</span> <span class="pre">point,</span> <span class="pre">ids)</span></code> and <code class="docutils literal notranslate"><span class="pre">ray(pnt,</span> <span class="pre">vec,</span> <span class="pre">...,</span> <span class="pre">normal=False)</span></code> evaluate <a class="reference internal" href="APIreference/APIfunctions.html#mj-jac"><span class="std std-ref">mj_jac</span></a> and <a class="reference internal" href="APIreference/APIfunctions.html#mj-ray"><span class="std std-ref">mj_ray</span></a> per
+simulation, with a body per simulation and a body to exclude per ray if given, and the surface normals of the hits on
+request. They first compute the kinematics from the state, with <a class="reference internal" href="APIreference/APIfunctions.html#mj-kinematics"><span class="std std-ref">mj_kinematics</span></a> and <a class="reference internal" href="APIreference/APIfunctions.html#mj-compos"><span class="std std-ref">mj_comPos</span></a> for
+<code class="docutils literal notranslate"><span class="pre">jac</span></code>, and <a class="reference internal" href="APIreference/APIfunctions.html#mj-kinematics"><span class="std std-ref">mj_kinematics</span></a> and, if the model has flexes, <a class="reference internal" href="APIreference/APIfunctions.html#mj-flex"><span class="std std-ref">mj_flex</span></a> for <code class="docutils literal notranslate"><span class="pre">ray</span></code>. The state and bound
+fields are unchanged; in a persistent batch, the simulation’s <code class="docutils literal notranslate"><span class="pre">MjData</span></code> keeps these kinematics.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">b.warning</span></code> holds each simulation’s warning counters, <code class="docutils literal notranslate"><span class="pre">nsim</span> <span class="pre">x</span> <span class="pre">mjNWARNING</span> <span class="pre">x</span> <span class="pre">2</span></code> (<code class="docutils literal notranslate"><span class="pre">lastinfo</span></code> and <code class="docutils literal notranslate"><span class="pre">number</span></code> of
+<a class="reference internal" href="APIreference/APItypes.html#mjwarningstat"><span class="std std-ref">mjWarningStat</span></a>), saved and restored with its state.</p></li>
+</ul>
+<p>If MuJoCo raises an error in some simulations, the call raises <code class="docutils literal notranslate"><span class="pre">mujoco.batch.SimulationError</span></code> listing them. They keep
+the state they had before the call, and the others run to completion. <code class="docutils literal notranslate"><span class="pre">b.status</span></code> and <code class="docutils literal notranslate"><span class="pre">b.error(i)</span></code> hold the outcome
+of each simulation’s last call. <code class="docutils literal notranslate"><span class="pre">SimulationError</span></code> is a <code class="docutils literal notranslate"><span class="pre">RuntimeError</span></code> whose <code class="docutils literal notranslate"><span class="pre">ids</span></code> attribute lists the failed
+simulations. Invalid arguments raise <code class="docutils literal notranslate"><span class="pre">ValueError</span></code>, or <code class="docutils literal notranslate"><span class="pre">mujoco.FatalError</span></code> where the batch API rejects them. A
+<code class="docutils literal notranslate"><span class="pre">Batch</span></code> must not be used from several Python threads at once: its calls are serialized, but each reports its failures
+from this per-simulation outcome, which the next call overwrites.</p>
+<p>By default an <code class="docutils literal notranslate"><span class="pre">MjData</span></code> serves many simulations, so memory grows with threads rather than simulations, and a field a
+call does not compute, such as <code class="docutils literal notranslate"><span class="pre">qfrc_inverse</span></code> after <code class="docutils literal notranslate"><span class="pre">step</span></code>, holds another simulation’s value. <code class="docutils literal notranslate"><span class="pre">Batch(model,</span> <span class="pre">nsim,</span>
+<span class="pre">persistent=True)</span></code> keeps one <code class="docutils literal notranslate"><span class="pre">MjData</span></code> per simulation instead, and is required for models with
+<a class="reference internal" href="XMLreference.html#option-flag-sleep"><span class="std std-ref">sleep</span></a> or <a class="reference internal" href="XMLreference.html#option-flag-ipc"><span class="std std-ref">IPC</span></a> enabled. Likewise, <a class="reference internal" href="programming/extension.html#explugin"><span class="std std-ref">engine plugins</span></a> that
+keep state outside <code class="docutils literal notranslate"><span class="pre">plugin_state</span></code> share it among the simulations a thread runs, unless the batch is persistent.</p>
+<p>The batch’s threads run across simulations, while <a class="reference internal" href="APIreference/APIfunctions.html#mju-threadpool"><span class="std std-ref">mju_threadpool</span></a> threads one simulation from within; the two are
+not combined. <a class="reference internal" href="APIreference/APIglobals.html#glphysics"><span class="std std-ref">Physics callbacks</span></a> must be C functions, installed through <code class="docutils literal notranslate"><span class="pre">ctypes</span></code>: with a Python
+function installed as one, the batch’s calls raise <code class="docutils literal notranslate"><span class="pre">ValueError</span></code>. A <code class="docutils literal notranslate"><span class="pre">ctypes</span></code> function that wraps a Python function
+is accepted, but it holds the Global Interpreter Lock while it runs, which serializes the batch’s threads, and its
+exceptions are printed rather than raised. Warnings raised on the batch’s threads go to the global log handler, and
+only those raised on the caller’s thread also reach a thread-local one; the counters of <code class="docutils literal notranslate"><span class="pre">b.warning</span></code> count them all.</p>
+</section>
 <section id="minimize">
 <span id="pyminimize"></span><h3>minimize<a class="headerlink" href="python.html#minimize" title="Link to this heading">#</a></h3>
 <p>This module contains optimization-related utilities.</p>
 <p>The <code class="docutils literal notranslate"><span class="pre">minimize.least_squares()</span></code> function implements a nonlinear Least Squares optimizer solving sequential
 Quadratic Programs with <a class="reference internal" href="APIreference/APIfunctions.html#mju-boxqp"><span class="std std-ref">mju_boxQP</span></a>. It is documented in the associated notebook: <a class="reference external" href="https://colab.research.google.com/github/google-deepmind/mujoco/blob/main/python/least_squares.ipynb"><img alt="lscolab" src="https://colab.research.google.com/assets/colab-badge.png"/></a></p>
+</section>
+<section id="sysid">
+<span id="pysysid"></span><h3>sysid<a class="headerlink" href="python.html#sysid" title="Link to this heading">#</a></h3>
+<p>The <a class="reference external" href="https://github.com/google-deepmind/mujoco/tree/main/python/mujoco/sysid">mujoco.sysid</a> toolbox (installed via
+<code class="docutils literal notranslate"><span class="pre">pip</span> <span class="pre">install</span> <span class="pre">mujoco[sysid]</span></code>) fits model parameters to recorded hardware trajectories using box-constrained nonlinear
+least squares over batched parallel <a class="reference internal" href="python.html#pyrollout"><span class="std std-ref">rollout</span></a> evaluations. It supports arbitrary <a class="reference internal" href="APIreference/APItypes.html#mjspec"><span class="std std-ref">MjSpec</span></a>
+parameters—with built-in helpers for body mass, center of mass, physically consistent 10-D pseudo-inertias, and
+actuator P/D gains—as well as sensor/actuator delays and biases, and generates interactive HTML diagnostic reports.
+See the <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/python/mujoco/sysid/README.md">sysid README</a> for API
+details and the associated notebook: <a class="reference external" href="https://colab.research.google.com/github/google-deepmind/mujoco/blob/main/python/mujoco/sysid/sysid.ipynb"><img alt="sysid_colab" src="https://colab.research.google.com/assets/colab-badge.png"/></a></p>
 </section>
 <section id="usd-exporter">
 <span id="pyusdexport"></span><h3>USD exporter<a class="headerlink" href="python.html#usd-exporter" title="Link to this heading">#</a></h3>
@@ -1121,14 +1370,19 @@ provided by the default renderer. Additionally, exporting to USD allows users to
 to make objects in the scene look more realistic.</p>
 <section id="pyusdinstallation">
 <span id="id2"></span><h4>Installation<a class="headerlink" href="python.html#pyusdinstallation" title="Link to this heading">#</a></h4>
-<p>The recommended way to install the necessary requirements for the USD exporter is via
-<a class="reference external" href="https://pypi.org/project/mujoco/">PyPI</a>:</p>
+<p>The recommended way to install OpenUSD support is via <a class="reference external" href="https://pypi.org/project/mujoco/">PyPI</a>:</p>
 <div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span>mujoco<span class="o">[</span>usd<span class="o">]</span>
 </pre></div>
 </div>
-<p>This installs the optional dependencies <code class="docutils literal notranslate"><span class="pre">usd-core</span></code> and <code class="docutils literal notranslate"><span class="pre">pillow</span></code> required by the USD exporter.</p>
+<p>This installs <code class="docutils literal notranslate"><span class="pre">usd-core</span></code> and <code class="docutils literal notranslate"><span class="pre">pillow</span></code> (required by the pure-Python <code class="docutils literal notranslate"><span class="pre">USDExporter</span></code> below) and, on Python 3.11–3.13
+for Linux <code class="docutils literal notranslate"><span class="pre">x86_64</span></code>, Windows <code class="docutils literal notranslate"><span class="pre">x86_64</span></code>, and macOS <code class="docutils literal notranslate"><span class="pre">arm64</span></code>, also installs
+<a class="reference external" href="https://pypi.org/project/mujoco-usd/">mujoco-usd</a>, which provides the prebuilt C++ OpenUSD importer
+(<code class="docutils literal notranslate"><span class="pre">usd_decoder</span></code>), native exporter (<code class="docutils literal notranslate"><span class="pre">mujoco.usd.writer</span></code> and <code class="docutils literal notranslate"><span class="pre">mujoco.usd.layer_sink</span></code>), and physics schemas
+(<code class="docutils literal notranslate"><span class="pre">mujoco.usd.MjcPhysics</span></code>). Headless users using <code class="docutils literal notranslate"><span class="pre">mujoco-core</span></code> can also install <code class="docutils literal notranslate"><span class="pre">pip</span> <span class="pre">install</span> <span class="pre">mujoco-usd</span></code> (or
+<code class="docutils literal notranslate"><span class="pre">pip</span> <span class="pre">install</span> <span class="pre">mujoco-core[usd]</span></code>) directly; note that <code class="docutils literal notranslate"><span class="pre">mujoco-usd</span></code> pins the exact <code class="docutils literal notranslate"><span class="pre">usd-core</span></code> release it was compiled
+against (<code class="docutils literal notranslate"><span class="pre">usd-core==25.11</span></code>). See <a class="reference internal" href="OpenUSD/index.html"><span class="doc">OpenUSD</span></a> for details on native OpenUSD workflows.</p>
 <p>If you are building from source, please ensure to <a class="reference external" href="python.html#building-from-source">build the Python bindings</a>. Then, using pip, install the required
-<code class="docutils literal notranslate"><span class="pre">usd-core</span></code> and <code class="docutils literal notranslate"><span class="pre">pillow</span></code> packages.</p>
+<code class="docutils literal notranslate"><span class="pre">usd-core</span></code> and <code class="docutils literal notranslate"><span class="pre">pillow</span></code> packages (or see <a class="reference internal" href="OpenUSD/building.html"><span class="doc">Building</span></a> to build the C++ OpenUSD bindings from source).</p>
 </section>
 <section id="usdexporter">
 <span id="pyusdexporter"></span><h4>USDExporter<a class="headerlink" href="python.html#usdexporter" title="Link to this heading">#</a></h4>
@@ -1241,8 +1495,8 @@ in a future release. Please convert all legacy files to OBJ.</p>
 <section id="mujoco-py-migration">
 <span id="pymjpy-migration"></span><h2>mujoco-py migration<a class="headerlink" href="python.html#mujoco-py-migration" title="Link to this heading">#</a></h2>
 <p>In mujoco-py, the main entry point is the <a class="reference external" href="https://github.com/openai/mujoco-py/blob/master/mujoco_py/mjsim.pyx">MjSim</a>
-class.  Users construct a stateful <code class="docutils literal notranslate"><span class="pre">MjSim</span></code> instance from an MJCF model (similar to <code class="docutils literal notranslate"><span class="pre">dm_control.Physics</span></code>), and this
-instance holds references to an <code class="docutils literal notranslate"><span class="pre">mjModel</span></code> instance and its associated <code class="docutils literal notranslate"><span class="pre">mjData</span></code>.  In contrast, the MuJoCo Python
+class. Users construct a stateful <code class="docutils literal notranslate"><span class="pre">MjSim</span></code> instance from an MJCF model (similar to <code class="docutils literal notranslate"><span class="pre">dm_control.Physics</span></code>), and this
+instance holds references to an <code class="docutils literal notranslate"><span class="pre">mjModel</span></code> instance and its associated <code class="docutils literal notranslate"><span class="pre">mjData</span></code>. In contrast, the MuJoCo Python
 bindings (<code class="docutils literal notranslate"><span class="pre">mujoco</span></code>) take a more low-level approach, as explained above: following the design principle of the C
 library, the <code class="docutils literal notranslate"><span class="pre">mujoco</span></code> module itself is stateless, and merely wraps the underlying native structs and functions.</p>
 <p>While a complete survey of mujoco-py is beyond the scope of this document, we offer below implementation notes for a
@@ -1292,13 +1546,13 @@ available in <code class="docutils literal notranslate"><span class="pre">mujoco
 </div>
 <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
 </a>
-<a class="prev-page" href="APIreference/APIglobals.html">
+<a class="prev-page" href="studio/cpp.html">
 <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
 <div class="page-info">
 <div class="context">
 <span>Previous</span>
 </div>
-<div class="title">Globals</div>
+<div class="title">C++</div>
 </div>
 </a>
 </div>
@@ -1342,6 +1596,8 @@ available in <code class="docutils literal notranslate"><span class="pre">mujoco
 <li><a class="reference internal" href="python.html#minimal-example">Minimal example</a></li>
 <li><a class="reference internal" href="python.html#named-access">Named access</a></li>
 <li><a class="reference internal" href="python.html#rendering">Rendering</a></li>
+<li><a class="reference internal" href="python.html#filament-rendering">Filament Rendering</a></li>
+<li><a class="reference internal" href="python.html#classic-rendering">Classic Rendering</a></li>
 <li><a class="reference internal" href="python.html#error-handling">Error handling</a></li>
 <li><a class="reference internal" href="python.html#callbacks">Callbacks</a></li>
 </ul>
@@ -1367,10 +1623,15 @@ available in <code class="docutils literal notranslate"><span class="pre">mujoco
 <li><a class="reference internal" href="python.html#notes">Notes</a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="python.html#building-from-source">Building from source</a></li>
+<li><a class="reference internal" href="python.html#building-from-source">Building from source</a><ul>
+<li><a class="reference internal" href="python.html#building-with-bazel">Building with Bazel</a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="python.html#modules">Modules</a><ul>
 <li><a class="reference internal" href="python.html#rollout">rollout</a></li>
+<li><a class="reference internal" href="python.html#batch">batch</a></li>
 <li><a class="reference internal" href="python.html#minimize">minimize</a></li>
+<li><a class="reference internal" href="python.html#sysid">sysid</a></li>
 <li><a class="reference internal" href="python.html#usd-exporter">USD exporter</a><ul>
 <li><a class="reference internal" href="python.html#pyusdinstallation">Installation</a></li>
 <li><a class="reference internal" href="python.html#usdexporter">USDExporter</a></li>
@@ -1395,16 +1656,16 @@ available in <code class="docutils literal notranslate"><span class="pre">mujoco
 </aside>
 </div>
 </div><script src="_static/documentation_options.js@v=5929fcd5"></script>
-<script src="_static/doctools.js@v=9a2dae69"></script>
-<script src="_static/sphinx_highlight.js@v=dc90522c"></script>
-<script src="_static/scripts/furo.js@v=5fa4622c"></script>
+<script src="_static/doctools.js@v=fd6eb6e6"></script>
+<script src="_static/sphinx_highlight.js@v=6ffebe34"></script>
+<script src="_static/scripts/furo.js@v=46bd48cc"></script>
 <script src="_static/clipboard.min.js@v=a7894cd8"></script>
 <script src="_static/copybutton.js@v=f281be69"></script>
-<script src="_static/katex.min.js@v=1ff01101"></script>
-<script src="_static/auto-render.min.js@v=8b9f325c"></script>
+<script src="_static/katex.min.js@v=5cc8ed51"></script>
+<script src="_static/auto-render.min.js@v=af98beb9"></script>
 <script src="_static/katex_autorenderer.js@v=ae454eff"></script>
 <script src="_static/design-tabs.js@v=f930bc37"></script>
-<script src="_static/linenumbers.js@v=0c413467"></script>
+<script src="_static/linenumbers.js@v=70458f8d"></script>
 <script src="_static/onthispage_mjwarp.js@v=7109a5a0"></script>
 
 <div id="i18n-fab" style="position:fixed;right:16px;bottom:16px;z-index:9999;font:14px/1.4 sans-serif">

@@ -8,16 +8,17 @@
 <link href="_static/favicons/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180" type="image/png"/>
 <link href="_static/favicons/favicon-180x180.png" rel="icon" sizes="180x180" type="image/png"/>
 <link href="_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="genindex.html" rel="index" title="Index"/><link href="search.html" rel="search" title="Search"/><link href="computation/index.html" rel="next" title="Computation"/><link href="index.html" rel="prev" title="&lt;no title&gt;"/>
-<!-- Generated with Sphinx 7.4.7 and Furo 2024.08.06 -->
+<link as="image" href="_static/banner.svg" rel="prefetch"/>
+<!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
 <title>Overview - MuJoCo Documentation</title>
 <link href="_static/pygments.css@v=b86133f3.css" rel="stylesheet" type="text/css"/>
-<link href="_static/styles/furo.css@v=354aac6f.css" rel="stylesheet" type="text/css"/>
+<link href="_static/styles/furo.css@v=7bdb33bb.css" rel="stylesheet" type="text/css"/>
 <link href="_static/copybutton.css@v=76b2166b.css" rel="stylesheet" type="text/css"/>
-<link href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css" rel="stylesheet" type="text/css"/>
-<link href="_static/katex-math.css@v=91adb8b6.css" rel="stylesheet" type="text/css"/>
+<link href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" rel="stylesheet" type="text/css"/>
+<link href="_static/katex-math.css@v=05624691.css" rel="stylesheet" type="text/css"/>
 <link href="_static/sphinx-design.min.css@v=95c83b7e.css" rel="stylesheet" type="text/css"/>
-<link href="_static/styles/furo-extensions.css@v=302659d7.css" rel="stylesheet" type="text/css"/>
-<link href="_static/theme_overrides.css@v=9b8f763b.css" rel="stylesheet" type="text/css"/>
+<link href="_static/styles/furo-extensions.css@v=8dab3a3b.css" rel="stylesheet" type="text/css"/>
+<link href="_static/theme_overrides.css@v=8d83ad8c.css" rel="stylesheet" type="text/css"/>
 <link href="_static/theme_overrides_mjwarp.css@v=e08d3b36.css" rel="stylesheet" type="text/css"/>
 <style>
   body {
@@ -182,21 +183,16 @@
 </svg>
 </symbol>
 </svg>
-<input class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
-<input class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
-<label class="overlay sidebar-overlay" for="__navigation">
-<div class="visually-hidden">Hide navigation sidebar</div>
-</label>
-<label class="overlay toc-overlay" for="__toc">
-<div class="visually-hidden">Hide table of contents sidebar</div>
-</label>
+<input aria-label="Toggle site navigation sidebar" class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
+<input aria-label="Toggle table of contents sidebar" class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
 <a class="skip-to-content muted-link" href="overview.html#furo-main-content">Skip to content</a>
 <div class="page">
 <header class="mobile-header">
 <div class="header-left">
 <label class="nav-overlay-icon" for="__navigation">
-<div class="visually-hidden">Toggle site navigation sidebar</div>
-<i class="icon"><svg><use href="#svg-menu"></use></svg></i>
+<span class="icon"><svg><use href="#svg-menu"></use></svg></span>
 </label>
 </div>
 <div class="header-center">
@@ -204,8 +200,7 @@
 </div>
 <div class="header-right">
 <div class="theme-toggle-container theme-toggle-header">
-<button class="theme-toggle">
-<div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
 <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
 <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
 <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -213,8 +208,7 @@
 </button>
 </div>
 <label class="toc-overlay-icon toc-header-icon" for="__toc">
-<div class="visually-hidden">Toggle table of contents sidebar</div>
-<i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
 </label>
 </div>
 </header>
@@ -233,38 +227,50 @@
 <div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
 <ul class="current">
 <li class="toctree-l1 current current-page"><a class="current reference internal" href="overview.html#">Overview</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="computation/index.html">Computation</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">Toggle navigation of Computation</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="computation/index.html">Computation</a><input aria-label="Toggle navigation of Computation" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="computation/fluid.html">Fluid forces</a></li>
+<li class="toctree-l2"><a class="reference internal" href="computation/speculative.html">Speculative contacts</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="modeling.html">Modeling</a></li>
 <li class="toctree-l1"><a class="reference internal" href="XMLreference.html">XML Reference</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="programming/index.html">Programming</a><input class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><div class="visually-hidden">Toggle navigation of Programming</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="programming/index.html">Programming</a><input aria-label="Toggle navigation of Programming" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="programming/simulation.html">Simulation</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/visualization.html">Visualization</a></li>
+<li class="toctree-l2"><a class="reference internal" href="programming/rendering.html">Rendering</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/ui.html">User Interface</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/modeledit.html">Model Editing</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/samples.html">Code samples</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/extension.html">Extensions</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="APIreference/index.html">API Reference</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">Toggle navigation of API Reference</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="APIreference/index.html">API Reference</a><input aria-label="Toggle navigation of API Reference" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="APIreference/APItypes.html">Types</a></li>
 <li class="toctree-l2"><a class="reference internal" href="APIreference/APIfunctions.html">Functions</a></li>
 <li class="toctree-l2"><a class="reference internal" href="APIreference/APIglobals.html">Globals</a></li>
 </ul>
 </li>
+</ul>
+<ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="studio/index.html">Studio</a><input aria-label="Toggle navigation of Studio" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="studio/web_viewers.html">Web Viewers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="studio/native_viewers.html">Native Viewers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="studio/architecture.html">Architecture</a></li>
+<li class="toctree-l2"><a class="reference internal" href="studio/python_plugins.html">Python Plugins</a></li>
+<li class="toctree-l2"><a class="reference internal" href="studio/cpp.html">C++</a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="python.html">Python</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="mjx.html">MuJoCo XLA</a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">Toggle navigation of MuJoCo XLA</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="mjx.html">MuJoCo XLA</a><input aria-label="Toggle navigation of MuJoCo XLA" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="mjx_api.html">API</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="mjwarp/index.html">MuJoCo Warp</a><input class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><div class="visually-hidden">Toggle navigation of MuJoCo Warp</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="mjwarp/index.html">MuJoCo Warp</a><input aria-label="Toggle navigation of MuJoCo Warp" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="mjwarp/api.html">API</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="unity.html">Unity Plug-in</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="OpenUSD/index.html">OpenUSD</a><input class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><div class="visually-hidden">Toggle navigation of OpenUSD</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="OpenUSD/index.html">OpenUSD</a><input aria-label="Toggle navigation of OpenUSD" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="OpenUSD/building.html">Building</a></li>
 <li class="toctree-l2"><a class="reference internal" href="OpenUSD/mjcPhysics.html">mjcPhysics</a></li>
 <li class="toctree-l2"><a class="reference internal" href="OpenUSD/mjcf_file_format_plugin.html">File Format Plugin</a></li>
@@ -272,12 +278,16 @@
 <li class="toctree-l2"><a class="reference internal" href="OpenUSD/exporting.html">Exporting</a></li>
 </ul>
 </li>
+</ul>
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="models.html">Model Gallery</a></li>
 <li class="toctree-l1"><a class="reference internal" href="changelog.html">Changelog</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Links</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/google-deepmind/mujoco">GitHub</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://mujoco.org">mujoco.org</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://playground.mujoco.org">MuJoCo Playground</a></li>
 </ul>
 </div>
 </div>
@@ -294,15 +304,8 @@
 <span>Back to top</span>
 </a>
 <div class="content-icon-container">
-<div class="view-this-page">
-<a class="muted-link" href="https://mujoco.readthedocs.io/en/stable/_sources/overview.rst.txt" title="View this page">
-<svg><use href="#svg-eye"></use></svg>
-<span class="visually-hidden">View this page</span>
-</a>
-</div>
 <div class="theme-toggle-container theme-toggle-content">
-<button class="theme-toggle">
-<div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
 <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
 <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
 <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -310,8 +313,7 @@
 </button>
 </div>
 <label class="toc-overlay-icon toc-content-icon" for="__toc">
-<div class="visually-hidden">Toggle table of contents sidebar</div>
-<i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
 </label>
 </div>
 <article id="furo-main-content" role="main">
@@ -324,12 +326,16 @@ aims to facilitate research and development in robotics, biomechanics, graphics 
 other areas that demand fast and accurate simulation of articulated structures interacting with their environment.
 Initially developed by Roboti LLC, it was acquired and made <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/LICENSE">freely available</a> by Google DeepMind in October 2021, and open sourced in
 May 2022. The MuJoCo codebase is available at the <a class="reference external" href="https://github.com/google-deepmind/mujoco">google-deepmind/mujoco</a> repository on GitHub.</p>
+<p>To explore MuJoCo in your browser with nothing to install, visit <a class="reference external" href="https://mujoco.org">mujoco.org</a>. To inspect or
+drag and drop your own models in the browser, open <a class="reference external" href="https://live.mujoco.org">live.mujoco.org</a>, which runs the
+WebAssembly version of the <a class="reference internal" href="studio/index.html#studio"><span class="std std-ref">MuJoCo Studio</span></a> app (convenient for zero-install inspection, though slower
+than native C).</p>
 <p>MuJoCo is a C/C++ library with a C API, intended for researchers and developers. The runtime simulation module is tuned
 to maximize performance and operates on low-level data structures which are preallocated by the built-in XML parser and
 compiler. The user defines models in the native MJCF scene description language – an XML file format designed to be as
-human readable and editable as possible. URDF model files can also be loaded. The library includes interactive
-visualization with a native GUI, rendered in OpenGL. MuJoCo further exposes a large number of utility functions for
-computing physics-related quantities.</p>
+human readable and editable as possible. URDF model files can also be loaded. The library includes <a class="reference internal" href="studio/index.html#studio"><span class="std std-ref">interactive
+visualization</span></a> in native desktop windows and web browsers. MuJoCo further exposes a large number of utility
+functions for computing physics-related quantities.</p>
 <p>MuJoCo can be used to implement model-based computations such as control synthesis, state estimation, system
 identification, mechanism design, data analysis through inverse dynamics, and parallel sampling for machine learning
 applications. It can also be used as a more traditional simulator, including for gaming and interactive virtual
@@ -407,18 +413,22 @@ the format:</p>
 per-island parallelism within a step. Large-scale data-parallel sampling is achieved by creating multiple <code class="docutils literal notranslate"><span class="pre">mjData</span></code>
 instances that share the same <code class="docutils literal notranslate"><span class="pre">mjModel</span></code> and running them on separate threads; see <a class="reference internal" href="programming/simulation.html#simultithread"><span class="std std-ref">multi-threading</span></a>.</p>
 </dd>
-<dt>Interactive simulation and visualization</dt><dd><p>The native <a class="reference internal" href="programming/visualization.html#visualization"><span class="std std-ref">3D visualizer</span></a> provides rendering of meshes and geometric primitives, textures,
-reflections, shadows, fog, transparency, wireframes, skyboxes, stereoscopic visualization (on video cards supporting
-quad-buffered OpenGL). This functionality is used to generate 3D rendering that helps the user gain insight into the
-physics simulation, including visual aids such as automatically generated model skeletons, equivalent inertia boxes,
-contact positions and normals, contact forces that can be separated into normal and tangential components, external
-perturbation forces, local frames, joint and actuator axes, and text labels. The visualizer expects a generic window
-with an OpenGL rendering context, thereby allowing users to adopt a GUI library of their choice. The code sample
-<a class="reference internal" href="programming/samples.html#sasimulate"><span class="std std-ref">simulate.cc</span></a> distributed with MuJoCo shows how to do that with the GLFW library. A related
-usability feature is the ability to “reach into” the simulation, push objects around and see how the physics respond.
-The user selects the body to which the external forces and torques will be applied, and sees a real-time rendering of
-the perturbations together with their dynamic consequences. This can be used to debug the model visually, to test the
-response of a feedback controller, or to configure the model into a desired pose.</p>
+<dt>Interactive simulation and visualization</dt><dd><p><a class="reference internal" href="studio/index.html#studio"><span class="std std-ref">MuJoCo Studio</span></a> is MuJoCo’s modern visualization SDK for C++ and Python, combining physically based
+<a class="reference internal" href="programming/rendering.html#filamentrendering"><span class="std std-ref">Filament rendering</span></a>, <a class="reference external" href="https://github.com/ocornut/imgui">Dear ImGui</a> panels, and
+modular plugins. The Studio app runs natively on desktop (<a class="reference internal" href="studio/native_viewers.html#studioapp"><span class="std std-ref">standalone app</span></a>) and in the browser via
+WebAssembly at <a class="reference external" href="https://live.mujoco.org">live.mujoco.org</a> (<a class="reference internal" href="studio/web_viewers.html#studiolive"><span class="std std-ref">browser build</span></a>), and Python
+simulations can attach either a <a class="reference internal" href="studio/native_viewers.html#studiopythonnative"><span class="std std-ref">native window</span></a> or a headless <a class="reference internal" href="studio/web_viewers.html#studiowebviewer"><span class="std std-ref">web viewer</span></a>.</p>
+<p>MuJoCo also includes a classic <a class="reference internal" href="programming/rendering.html#classicrendering"><span class="std std-ref">OpenGL renderer</span></a> (used by the <a class="reference internal" href="programming/samples.html#sasimulate"><span class="std std-ref">simulate.cc</span></a>
+sample) that renders meshes and geometric primitives, textures, reflections, shadows, fog, transparency, wireframes,
+skyboxes, and stereoscopic visualization (on video cards supporting quad-buffered OpenGL). Both Studio and
+<code class="docutils literal notranslate"><span class="pre">simulate</span></code> build on the <a class="reference internal" href="programming/visualization.html#visualization"><span class="std std-ref">abstract 3D visualizer</span></a> to help users gain insight into the physics
+simulation through visual aids such as automatically generated model skeletons, equivalent inertia boxes, contact
+positions and normals, contact forces separated into normal and tangential components, external perturbation forces,
+local frames, joint and actuator axes, and text labels. A related usability feature is the ability to “reach into”
+the simulation, push objects around, and see how the physics respond: the user selects the body to which external
+forces and torques will be applied, and sees a real-time rendering of the perturbations together with their dynamic
+consequences. This can be used to debug the model visually, test the response of a feedback controller, or configure
+the model into a desired pose.</p>
 </dd>
 <dt>Powerful yet intuitive modeling language</dt><dd><p>MuJoCo has its own modeling language called MJCF. The goal of MJCF is to provide access to all of MuJoCo’s compute
 capabilities, and at the same time enable users to develop new models quickly and experiment with them. This goal is
@@ -426,10 +436,11 @@ achieved in large part due to an extensive <a class="reference internal" href="m
 Sheets (CSS) inlined in HTML. While MJCF has many elements and attributes, the user needs to set surprisingly few of
 them in any given model. This makes MJCF files shorter and more readable than many other formats.</p>
 </dd>
-<dt>Automated generation of composite flexible objects</dt><dd><p>MuJoCo’s soft constraints can be used to model ropes, cloth, and deformable 3D objects. This requires a large
-collection of regular bodies, joint, tendons and constraints to work together. The modeling language has high-level
-macros which are automatically expanded by the model compiler into the necessary collections of standard model
-elements. Importantly, these resulting flexible objects are able to fully interact with the rest of the simulation.</p>
+<dt>Deformable objects and automated generation</dt><dd><p>MuJoCo natively models deformable 1D rods and cables, 2D cloths and shells, and 3D soft bodies via the
+<a class="reference internal" href="XMLreference.html#deformable-flex"><span class="std std-ref">flex</span></a> element, which combines moving vertices with stretchable geometric elements,
+continuum and discrete-rod elasticity, and deformable collision detection. The high-level
+<a class="reference internal" href="XMLreference.html#body-flexcomp"><span class="std std-ref">flexcomp</span></a> macro automatically expands meshes, grids, and parametric shapes into the
+underlying bodies, joints, constraints, and flex elements, which fully interact with the rest of the simulation.</p>
 </dd>
 <dt>Constraint islands and sleeping</dt><dd><p>The constraint solver automatically discovers independent <a class="reference internal" href="computation/index.html#soisland"><span class="std std-ref">constraint islands</span></a> – groups of bodies
 coupled by constraints that can be solved independently. This enables per-island parallelism and avoids over-solving:
@@ -672,8 +683,7 @@ custom binary file format for normals and texture coordinates. Meshes can also b
 (called bones in this context) and each vertex can belong to multiple bones, resulting in smooth deformations of the
 skin. Skins are purely visualization objects and do not affect the physics, but nevertheless they can enhance visual
 realism significantly. Skins can be loaded from custom binary files, or embedded directly in the XML, similar to
-meshes. When generating composite flexible objects automatically, the model compiler also generates skins for these
-objects.</p>
+meshes.</p>
 </section>
 <section id="height-field">
 <h4>Height field<a class="headerlink" href="overview.html#height-field" title="Link to this heading">#</a></h4>
@@ -825,8 +835,10 @@ positional and directional lighting, fog. Lights, or rather the objects illumina
 However, similar to material reflections, each shadow-casting light adds one rendering pass so this feature should be
 used with caution. Documenting the lighting model in detail is beyond the scope of this chapter; see <a class="reference external" href="http://www.glprogramming.com/red/chapter05.html">OpenGL
 documentation</a> instead. Note that in addition to lights defined
-by the user in the kinematic tree, there is a default headlight that moves with the camera. Its properties are
-adjusted through the mjVisual options.
+by the user in the kinematic tree, there is a built-in headlight that moves with the camera which can be useful for
+inspecting the model in poorly lit conditions. Its properties are adjusted through the mjVisual options, and it is
+“auto” by default to allow the runtime to decide whether or not it should be enabled. (For backwards compatibility,
+legacy renderers assume an “auto” headlight is on.)
 The number of lights is given by <code class="docutils literal notranslate"><span class="pre">mjModel.nlight</span></code>.</p>
 </section>
 </section>
@@ -1296,16 +1308,16 @@ attribute.</p>
 </aside>
 </div>
 </div><script src="_static/documentation_options.js@v=5929fcd5"></script>
-<script src="_static/doctools.js@v=9a2dae69"></script>
-<script src="_static/sphinx_highlight.js@v=dc90522c"></script>
-<script src="_static/scripts/furo.js@v=5fa4622c"></script>
+<script src="_static/doctools.js@v=fd6eb6e6"></script>
+<script src="_static/sphinx_highlight.js@v=6ffebe34"></script>
+<script src="_static/scripts/furo.js@v=46bd48cc"></script>
 <script src="_static/clipboard.min.js@v=a7894cd8"></script>
 <script src="_static/copybutton.js@v=f281be69"></script>
-<script src="_static/katex.min.js@v=1ff01101"></script>
-<script src="_static/auto-render.min.js@v=8b9f325c"></script>
+<script src="_static/katex.min.js@v=5cc8ed51"></script>
+<script src="_static/auto-render.min.js@v=af98beb9"></script>
 <script src="_static/katex_autorenderer.js@v=ae454eff"></script>
 <script src="_static/design-tabs.js@v=f930bc37"></script>
-<script src="_static/linenumbers.js@v=0c413467"></script>
+<script src="_static/linenumbers.js@v=70458f8d"></script>
 <script src="_static/onthispage_mjwarp.js@v=7109a5a0"></script>
 
 <div id="i18n-fab" style="position:fixed;right:16px;bottom:16px;z-index:9999;font:14px/1.4 sans-serif">

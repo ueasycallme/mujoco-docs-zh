@@ -7,17 +7,18 @@
 <link href="../_static/favicons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="../_static/favicons/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180" type="image/png"/>
 <link href="../_static/favicons/favicon-180x180.png" rel="icon" sizes="180x180" type="image/png"/>
-<link href="../_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="../genindex.html" rel="index" title="Index"/><link href="../search.html" rel="search" title="Search"/><link href="../modeling.html" rel="next" title="Modeling"/><link href="index.html" rel="prev" title="Computation"/>
-<!-- Generated with Sphinx 7.4.7 and Furo 2024.08.06 -->
+<link href="../_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="../genindex.html" rel="index" title="Index"/><link href="../search.html" rel="search" title="Search"/><link href="speculative.html" rel="next" title="Speculative contacts"/><link href="index.html" rel="prev" title="Computation"/>
+<link as="image" href="../_static/banner.svg" rel="prefetch"/>
+<!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
 <title>流体力 - MuJoCo 文档</title>
 <link href="../_static/pygments.css@v=b86133f3.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/styles/furo.css@v=354aac6f.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo.css@v=7bdb33bb.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/copybutton.css@v=76b2166b.css" rel="stylesheet" type="text/css"/>
-<link href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/katex-math.css@v=91adb8b6.css" rel="stylesheet" type="text/css"/>
+<link href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/katex-math.css@v=05624691.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/sphinx-design.min.css@v=95c83b7e.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/styles/furo-extensions.css@v=302659d7.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/theme_overrides.css@v=9b8f763b.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo-extensions.css@v=8dab3a3b.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/theme_overrides.css@v=8d83ad8c.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/theme_overrides_mjwarp.css@v=e08d3b36.css" rel="stylesheet" type="text/css"/>
 <style>
   body {
@@ -182,24 +183,33 @@
 </svg>
 </symbol>
 </svg>
-<input class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
-<input class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
-<label class="overlay sidebar-overlay" for="__navigation"><div class="visually-hidden">隐藏导航侧边栏</div></label>
-<label class="overlay toc-overlay" for="__toc"><div class="visually-hidden">隐藏目录侧边栏</div></label>
+<input aria-label="Toggle site navigation sidebar" class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
+<input aria-label="Toggle table of contents sidebar" class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
 <a class="skip-to-content muted-link" href="fluid.html#furo-main-content">Skip to content</a>
 <div class="page">
 <header class="mobile-header">
 <div class="header-left">
-<label class="nav-overlay-icon" for="__navigation"><div class="visually-hidden">切换站点导航侧边栏</div> <i class="icon"><svg><use href="#svg-menu"></use></svg></i></label>
+<label class="nav-overlay-icon" for="__navigation">
+<span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+</label>
 </div>
 <div class="header-center">
 <a href="../index.html"><div class="brand">MuJoCo Documentation</div></a>
 </div>
 <div class="header-right">
 <div class="theme-toggle-container theme-toggle-header">
-<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
+<svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+<svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+<svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+<svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+</button>
 </div>
-<label class="toc-overlay-icon toc-header-icon" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+<label class="toc-overlay-icon toc-header-icon" for="__toc">
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+</label>
 </div>
 </header>
 <aside class="sidebar-drawer">
@@ -217,38 +227,50 @@
 <div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
 <ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="../overview.html">概览</a></li>
-<li class="toctree-l1 current has-children"><a class="reference internal" href="index.html">计算</a><input checked="" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">切换“计算”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul class="current">
+<li class="toctree-l1 current has-children"><a class="reference internal" href="index.html">计算</a><input aria-label="Toggle navigation of Computation" checked="" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
 <li class="toctree-l2 current current-page"><a class="current reference internal" href="fluid.html#">流体力</a></li>
+<li class="toctree-l2"><a class="reference internal" href="speculative.html">推测接触</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../modeling.html">建模</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../XMLreference.html">XML 参考</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../programming/index.html">编程</a><input class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><div class="visually-hidden">切换“编程”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../programming/index.html">编程</a><input aria-label="Toggle navigation of Programming" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../programming/simulation.html">仿真</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../programming/visualization.html">可视化</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../programming/rendering.html">渲染</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../programming/ui.html">用户界面</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../programming/modeledit.html">模型编辑</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../programming/samples.html">代码示例</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../programming/extension.html">扩展</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../APIreference/index.html">API 参考</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">切换“API 参考”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../APIreference/index.html">API 参考</a><input aria-label="Toggle navigation of API Reference" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APItypes.html">类型</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APIfunctions.html">函数</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APIglobals.html">全局变量</a></li>
 </ul>
 </li>
+</ul>
+<ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../studio/index.html">Studio</a><input aria-label="Toggle navigation of Studio" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../studio/web_viewers.html">Web 查看器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/native_viewers.html">原生查看器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/architecture.html">架构</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/python_plugins.html">Python 插件</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/cpp.html">C++</a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="../python.html">Python</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../mjx.html">MuJoCo XLA</a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">切换“MuJoCo XLA”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjx.html">MuJoCo XLA</a><input aria-label="Toggle navigation of MuJoCo XLA" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../mjx_api.html">API</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../mjwarp/index.html">MuJoCo Warp</a><input class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><div class="visually-hidden">切换“MuJoCo Warp”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjwarp/index.html">MuJoCo Warp</a><input aria-label="Toggle navigation of MuJoCo Warp" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../mjwarp/api.html">API</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../unity.html">Unity 插件</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../OpenUSD/index.html">OpenUSD</a><input class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><div class="visually-hidden">切换“OpenUSD”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../OpenUSD/index.html">OpenUSD</a><input aria-label="Toggle navigation of OpenUSD" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/building.html">构建</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcPhysics.html">mjcPhysics</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcf_file_format_plugin.html">文件格式插件</a></li>
@@ -256,12 +278,16 @@
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/exporting.html">导出</a></li>
 </ul>
 </li>
+</ul>
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="../models.html">模型库</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../changelog.html">更新日志</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">链接</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/google-deepmind/mujoco">GitHub</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://mujoco.org">mujoco.org</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://playground.mujoco.org">MuJoCo Playground</a></li>
 </ul>
 </div>
 </div>
@@ -278,16 +304,17 @@
 <span>Back to top</span>
 </a>
 <div class="content-icon-container">
-<div class="view-this-page">
-<a class="muted-link" href="https://mujoco.readthedocs.io/en/stable/_sources/computation/fluid.rst.txt" title="View this page">
-<svg><use href="#svg-eye"></use></svg>
-<span class="visually-hidden">View this page</span>
-</a>
-</div>
 <div class="theme-toggle-container theme-toggle-content">
-<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
+<svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+<svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+<svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+<svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+</button>
 </div>
-<label class="toc-overlay-icon toc-content-icon" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+<label class="toc-overlay-icon toc-content-icon" for="__toc">
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+</label>
 </div>
 <article id="furo-main-content" role="main">
 <section id="fluid-forces">
@@ -353,7 +380,7 @@ g_{V, i} = \quad &amp;- 8 \beta \pi r_{eq}^3 \omega_i \\
 <figure class="caption-small align-right" id="id21" style="width: 50%">
 <img alt="../_images/fruitfly.png" src="https://mujoco.readthedocs.io/en/stable/_images/fruitfly.png"/>
 <figcaption>
-<p><span class="caption-text">本图中具备飞行能力的黑腹果蝇（Drosophila Melanogaster）模型见 <span id="id1">Vaxenburg <em>et al.</em> [<a class="reference internal" href="fluid.html#id20" title="Roman Vaxenburg, Igor Siwanowicz, Josh Merel, Alice A Robie, Carmen Morrow, Guido Novati, Zinovia Stefanidi, Gwyneth M Card, Michael B Reiser, Matthew M Botvinick, Kristin M Branson, Yuval Tassa, and Srinivas C Turaga. Whole-body simulation of realistic fruit fly locomotion with deep reinforcement learning. bioRxiv, 2024. doi:10.1101/2024.03.11.584515.">VSM+24</a>]</span>。</span><a class="headerlink" href="fluid.html#id21" title="Link to this image">#</a></p>
+<p><span class="caption-text">本图中具备飞行能力的黑腹果蝇（Drosophila Melanogaster）模型见 <span class="bibtex-citation" id="id1">Vaxenburg <em>et al.</em> [<a class="reference internal" href="fluid.html#id20" title="Roman Vaxenburg, Igor Siwanowicz, Josh Merel, Alice A Robie, Carmen Morrow, Guido Novati, Zinovia Stefanidi, Gwyneth M Card, Michael B Reiser, Matthew M Botvinick, Kristin M Branson, Yuval Tassa, and Srinivas C Turaga. Whole-body simulation of realistic fruit fly locomotion with deep reinforcement learning. bioRxiv, 2024. doi:10.1101/2024.03.11.584515.">VSM+24</a>]</span>。</span><a class="headerlink" href="fluid.html#id21" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
 <p>本节基于对几何体形状的椭球近似，描述并推导一个无状态模型，用于计算周围流体对运动刚体施加的力。与上一节基于惯性的模型相比，该模型可以对不同类型的流体力进行更细粒度的控制。该模型的主要应用场景是昆虫飞行，见右图。</p>
@@ -404,7 +431,7 @@ g_{V, i} = \quad &amp;- 8 \beta \pi r_{eq}^3 \omega_i \\
 </tbody>
 </table>
 </div>
-<p>该模型的各要素是将 <span id="id2">Andersen <em>et al.</em> [<a class="reference internal" href="fluid.html#id15" title="Anders Andersen, Umberto Pesavento, and Z Jane Wang. Analysis of transitions between fluttering, tumbling and steady descent of falling cards. Journal of Fluid Mechanics, 541:91–104, 2005.">APW05b</a>]</span> 的工作推广到三维。流体施加在固体上的力 <span class="math">\(\mathbf{f}_{\text{ellipsoid}}\)</span> 和力矩 <span class="math">\(\mathbf{g}_{\text{ellipsoid}}\)</span> 是以下各项之和</p>
+<p>该模型的各要素是将 <span class="bibtex-citation" id="id2">Andersen <em>et al.</em> [<a class="reference internal" href="fluid.html#id15" title="Anders Andersen, Umberto Pesavento, and Z Jane Wang. Analysis of transitions between fluttering, tumbling and steady descent of falling cards. Journal of Fluid Mechanics, 541:91–104, 2005.">APW05b</a>]</span> 的工作推广到三维。流体施加在固体上的力 <span class="math">\(\mathbf{f}_{\text{ellipsoid}}\)</span> 和力矩 <span class="math">\(\mathbf{g}_{\text{ellipsoid}}\)</span> 是以下各项之和</p>
 <div class="math-wrapper docutils container">
 <div class="math">
 \[\begin{align*}
@@ -572,7 +599,7 @@ Q'_{xy} &amp;= \frac{1}{r_x^2} R_{xx} R_{xy} + \frac{1}{r_y^2} R_{yx} R_{yy} + \
 <section id="added-mass">
 <h3>附加质量<a class="headerlink" href="fluid.html#added-mass" title="Link to this heading">#</a></h3>
 <p>对于在流体中运动的刚体，附加质量（added mass）或虚拟质量（virtual mass）衡量的是因刚体运动而被带动的流体的惯性。它可以由势流理论推导得出（即在无粘流动中同样存在）。</p>
-<p>参照 <span id="id3">Lamb [<a class="reference internal" href="fluid.html#id10" title="Horace Lamb. Hydrodynamics. Sixth edition. Cambridge University Press, 1932.">Lam32</a>]</span> 第 5 章，流体从静止开始产生运动时，作用在运动刚体上的力 <span class="math">\(\mathbf{f}_{V}\)</span> 和力矩 <span class="math">\(\mathbf{g}_{V}\)</span> 可以写为：</p>
+<p>参照 <span class="bibtex-citation" id="id3">Lamb [<a class="reference internal" href="fluid.html#id10" title="Horace Lamb. Hydrodynamics. Sixth edition. Cambridge University Press, 1932.">Lam32</a>]</span> 第 5 章，流体从静止开始产生运动时，作用在运动刚体上的力 <span class="math">\(\mathbf{f}_{V}\)</span> 和力矩 <span class="math">\(\mathbf{g}_{V}\)</span> 可以写为：</p>
 <div class="math-wrapper docutils container">
 <div class="math">
 \[\begin{align*}
@@ -602,7 +629,7 @@ Q'_{xy} &amp;= \frac{1}{r_x^2} R_{xx} R_{xy} + \frac{1}{r_y^2} R_{yx} R_{yy} + \
 \]</div>
 </div>
 <p>这里 <span class="math">\(\circ\)</span> 表示逐元素乘积，<span class="math">\(\dot{\mathbf{v}}\)</span> 为线加速度，<span class="math">\(\dot{\boldsymbol{\omega}}\)</span> 为角加速度。<span class="math">\(\mathbf{m}_A \circ \mathbf{v}\)</span> 和 <span class="math">\(\mathbf{I}_A \circ \boldsymbol{\omega}\)</span> 分别为虚拟线动量和虚拟角动量。</p>
-<p>对于半轴为 <span class="math">\(\mathbf{r} = \{r_x, r_y, r_z\}\)</span>、体积为 <span class="math">\(V = 4 \pi r_x r_y r_z / 3\)</span> 的椭球体，虚拟惯性系数由 <span id="id4">Tuckerman [<a class="reference internal" href="fluid.html#id12" title="LB Tuckerman. Inertia factors of ellipsoids for use in airship design. US Government Printing Office, 1925.">Tuc25</a>]</span> 推导得出。设：</p>
+<p>对于半轴为 <span class="math">\(\mathbf{r} = \{r_x, r_y, r_z\}\)</span>、体积为 <span class="math">\(V = 4 \pi r_x r_y r_z / 3\)</span> 的椭球体，虚拟惯性系数由 <span class="bibtex-citation" id="id4">Tuckerman [<a class="reference internal" href="fluid.html#id12" title="LB Tuckerman. Inertia factors of ellipsoids for use in airship design. US Government Printing Office, 1925.">Tuc25</a>]</span> 推导得出。设：</p>
 <div class="math-wrapper docutils container">
 <div class="math">
 \[\kappa_i = \int_0^\infty \frac{r_i r_j r_k}{\sqrt{(r_i^2 + \lambda)^3 (r_j^2 + \lambda) (r_k^2 + \lambda)}} \textrm{d} \lambda
@@ -639,8 +666,8 @@ Q'_{xy} &amp;= \frac{1}{r_x^2} R_{xx} R_{xy} + \frac{1}{r_y^2} R_{yx} R_{yy} + \
 </div>
 <p>其中 <span class="math">\(C_D\)</span> 为阻力系数，<span class="math">\(A_D\)</span> 为参考表面积（例如刚体在垂直于来流的平面上的投影面积的度量），<span class="math">\(I_D\)</span> 为参考转动惯量。</p>
 <div class="video_wrapper align-right" style="padding-bottom: 28.125000%; padding-top: 30px; position: relative; text-align: right; width: 50%">
-<iframe allowfullscreen="true" src="https://www.youtube.com/embed/nljr0X79vI0" style="border: 0; height: 100%; left: 0; position: absolute; top: 0; width: 100%">
-</iframe></div><p>即使对于简单形状，<span class="math">\(C_D\)</span>、<span class="math">\(A_D\)</span> 和 <span class="math">\(I_D\)</span> 这几项也需要根据具体问题的物理特性和动力学尺度进行调整 <span id="id5">[<a class="reference internal" href="fluid.html#id19" title="Zhipeng Duan, Boshu He, and Yuanyuan Duan. Sphere drag and heat transfer. Scientific reports, 5(1):1–7, 2015.">DHD15</a>]</span>。例如，阻力系数 <span class="math">\(C_D\)</span> 通常随雷诺数增大而减小，而对于高度不规则或细长的刚体，单一的参考面积 <span class="math">\(A_D\)</span> 可能不足以描述表面摩擦阻力。实验拟合所涉及的问题范围很广，从下落的扑克牌 <span id="id6">[<a class="reference internal" href="fluid.html#id14" title="A Andersen, U Pesavento, and Z Jane Wang. Unsteady aerodynamics of fluttering and tumbling plates. Journal of Fluid Mechanics, 541:65–90, 2005.">APW05a</a>, <a class="reference internal" href="fluid.html#id15" title="Anders Andersen, Umberto Pesavento, and Z Jane Wang. Analysis of transitions between fluttering, tumbling and steady descent of falling cards. Journal of Fluid Mechanics, 541:91–104, 2005.">APW05b</a>, <a class="reference internal" href="fluid.html#id13" title="Z Jane Wang, James M Birch, and Michael H Dickinson. Unsteady forces and flows in low reynolds number hovering flight: two-dimensional computations vs robotic wing experiments. Journal of Experimental Biology, 207(3):449–460, 2004.">WBD04</a>]</span> 到颗粒输运 <span id="id7">[<a class="reference internal" href="fluid.html#id18" title="Gholamhossein Bagheri and Costanza Bonadonna. On the drag of freely falling non-spherical particles. Powder Technology, 301:526–544, 2016.">BB16</a>, <a class="reference internal" href="fluid.html#id17" title="E Loth. Drag of non-spherical solid particles of regular and irregular shape. Powder Technology, 182(3):342–353, 2008.">Lot08</a>]</span> 皆有。右侧为 <a class="reference external" href="https://github.com/deepmind/mujoco/blob/main/model/cards/cards.xml">cards.xml</a> 模型的屏幕截图。</p>
+<iframe allowfullscreen="true" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/nljr0X79vI0" style="border: 0; height: 100%; left: 0; position: absolute; top: 0; width: 100%">
+</iframe></div><p>即使对于简单形状，<span class="math">\(C_D\)</span>、<span class="math">\(A_D\)</span> 和 <span class="math">\(I_D\)</span> 这几项也需要根据具体问题的物理特性和动力学尺度进行调整 <span class="bibtex-citation" id="id5">[<a class="reference internal" href="fluid.html#id19" title="Zhipeng Duan, Boshu He, and Yuanyuan Duan. Sphere drag and heat transfer. Scientific reports, 5(1):1–7, 2015.">DHD15</a>]</span>。例如，阻力系数 <span class="math">\(C_D\)</span> 通常随雷诺数增大而减小，而对于高度不规则或细长的刚体，单一的参考面积 <span class="math">\(A_D\)</span> 可能不足以描述表面摩擦阻力。实验拟合所涉及的问题范围很广，从下落的扑克牌 <span class="bibtex-citation" id="id6">[<a class="reference internal" href="fluid.html#id14" title="A Andersen, U Pesavento, and Z Jane Wang. Unsteady aerodynamics of fluttering and tumbling plates. Journal of Fluid Mechanics, 541:65–90, 2005.">APW05a</a>, <a class="reference internal" href="fluid.html#id15" title="Anders Andersen, Umberto Pesavento, and Z Jane Wang. Analysis of transitions between fluttering, tumbling and steady descent of falling cards. Journal of Fluid Mechanics, 541:91–104, 2005.">APW05b</a>, <a class="reference internal" href="fluid.html#id13" title="Z Jane Wang, James M Birch, and Michael H Dickinson. Unsteady forces and flows in low reynolds number hovering flight: two-dimensional computations vs robotic wing experiments. Journal of Experimental Biology, 207(3):449–460, 2004.">WBD04</a>]</span> 到颗粒输运 <span class="bibtex-citation" id="id7">[<a class="reference internal" href="fluid.html#id18" title="Gholamhossein Bagheri and Costanza Bonadonna. On the drag of freely falling non-spherical particles. Powder Technology, 301:526–544, 2016.">BB16</a>, <a class="reference internal" href="fluid.html#id17" title="E Loth. Drag of non-spherical solid particles of regular and irregular shape. Powder Technology, 182(3):342–353, 2008.">Lot08</a>]</span> 皆有。右侧为 <a class="reference external" href="https://github.com/deepmind/mujoco/blob/main/model/cards/cards.xml">cards.xml</a> 模型的屏幕截图。</p>
 <p>我们基于两个表面积 <span class="math">\(A^\text{proj}_\mathbf{v}\)</span> 和 <span class="math">\(A_\text{max}\)</span> 推导 <span class="math">\(\mathbf{f}_\text{D}\)</span> 的公式。第一个 <span class="math">\(A^\text{proj}_\mathbf{v}\)</span> 是刚体沿速度 <span class="math">\(\mathbf{v}\)</span> 方向向垂直于该速度的平面所作的柱面投影面积。第二个是最大投影面积 <span class="math">\(A_\text{max} = \pi r_{max} r_{mid}\)</span>。</p>
 <div class="math-wrapper docutils container">
 <div class="math">
@@ -666,7 +693,7 @@ C_{D, \text{slender}} \left(\mathbf{I}_\text{max} - \mathbf{I}_D \right) \big] \
 \]</div>
 </div>
 <p>这里 <span class="math">\(\mathbf{I}_\text{max}\)</span> 是一个向量，其每个元素都等于 <span class="math">\(\mathbf{I}_D\)</span> 的最大分量。</p>
-<p>最后，粘性阻力项（也称线性阻力）能够很好地近似雷诺数约为 <span class="math">\(O(10)\)</span> 或更低时的流体力。这些项按等效球体利用斯托克斯定律计算 <span id="id8">[<a class="reference internal" href="fluid.html#id10" title="Horace Lamb. Hydrodynamics. Sixth edition. Cambridge University Press, 1932.">Lam32</a>, <a class="reference internal" href="fluid.html#id16" title="GG Stokes. On the effect of internal friction of fluids on the motion of pendulums. Trans. Camb. phi1. S0c, 9(8):106, 1850.">Sto50</a>]</span>：</p>
+<p>最后，粘性阻力项（也称线性阻力）能够很好地近似雷诺数约为 <span class="math">\(O(10)\)</span> 或更低时的流体力。这些项按等效球体利用斯托克斯定律计算 <span class="bibtex-citation" id="id8">[<a class="reference internal" href="fluid.html#id10" title="Horace Lamb. Hydrodynamics. Sixth edition. Cambridge University Press, 1932.">Lam32</a>, <a class="reference internal" href="fluid.html#id16" title="GG Stokes. On the effect of internal friction of fluids on the motion of pendulums. Trans. Camb. phi1. S0c, 9(8):106, 1850.">Sto50</a>]</span>：</p>
 <div class="math-wrapper docutils container">
 <div class="math">
 \[\begin{align*}
@@ -796,12 +823,12 @@ C_{D, \text{slender}} \left(\mathbf{I}_\text{max} - \mathbf{I}_D \right) \big] \
 </div>
 <footer>
 <div class="related-pages">
-<a class="next-page" href="../modeling.html">
+<a class="next-page" href="speculative.html">
 <div class="page-info">
 <div class="context">
 <span>Next</span>
 </div>
-<div class="title">Modeling</div>
+<div class="title">Speculative contacts</div>
 </div>
 <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
 </a>
@@ -865,16 +892,16 @@ C_{D, \text{slender}} \left(\mathbf{I}_\text{max} - \mathbf{I}_D \right) \big] \
 </aside>
 </div>
 </div><script src="../_static/documentation_options.js@v=5929fcd5"></script>
-<script src="../_static/doctools.js@v=9a2dae69"></script>
-<script src="../_static/sphinx_highlight.js@v=dc90522c"></script>
-<script src="../_static/scripts/furo.js@v=5fa4622c"></script>
+<script src="../_static/doctools.js@v=fd6eb6e6"></script>
+<script src="../_static/sphinx_highlight.js@v=6ffebe34"></script>
+<script src="../_static/scripts/furo.js@v=46bd48cc"></script>
 <script src="../_static/clipboard.min.js@v=a7894cd8"></script>
 <script src="../_static/copybutton.js@v=f281be69"></script>
-<script src="../_static/katex.min.js@v=1ff01101"></script>
-<script src="../_static/auto-render.min.js@v=8b9f325c"></script>
+<script src="../_static/katex.min.js@v=5cc8ed51"></script>
+<script src="../_static/auto-render.min.js@v=af98beb9"></script>
 <script src="../_static/katex_autorenderer.js@v=ae454eff"></script>
 <script src="../_static/design-tabs.js@v=f930bc37"></script>
-<script src="../_static/linenumbers.js@v=0c413467"></script>
+<script src="../_static/linenumbers.js@v=70458f8d"></script>
 <script src="../_static/onthispage_mjwarp.js@v=7109a5a0"></script>
 
 <div id="i18n-fab" style="position:fixed;right:16px;bottom:16px;z-index:9999;font:14px/1.4 sans-serif">

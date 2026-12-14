@@ -8,16 +8,17 @@
 <link href="../_static/favicons/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180" type="image/png"/>
 <link href="../_static/favicons/favicon-180x180.png" rel="icon" sizes="180x180" type="image/png"/>
 <link href="../_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="../genindex.html" rel="index" title="Index"/><link href="../search.html" rel="search" title="Search"/><link href="simulation.html" rel="next" title="Simulation"/><link href="../XMLreference.html" rel="prev" title="XML Reference"/>
-<!-- Generated with Sphinx 7.4.7 and Furo 2024.08.06 -->
+<link as="image" href="../_static/banner.svg" rel="prefetch"/>
+<!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
 <title>编程 - MuJoCo 文档</title>
 <link href="../_static/pygments.css@v=b86133f3.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/styles/furo.css@v=354aac6f.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo.css@v=7bdb33bb.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/copybutton.css@v=76b2166b.css" rel="stylesheet" type="text/css"/>
-<link href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/katex-math.css@v=91adb8b6.css" rel="stylesheet" type="text/css"/>
+<link href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/katex-math.css@v=05624691.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/sphinx-design.min.css@v=95c83b7e.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/styles/furo-extensions.css@v=302659d7.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/theme_overrides.css@v=9b8f763b.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo-extensions.css@v=8dab3a3b.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/theme_overrides.css@v=8d83ad8c.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/theme_overrides_mjwarp.css@v=e08d3b36.css" rel="stylesheet" type="text/css"/>
 <style>
   body {
@@ -182,24 +183,33 @@
 </svg>
 </symbol>
 </svg>
-<input class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
-<input class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
-<label class="overlay sidebar-overlay" for="__navigation"><div class="visually-hidden">隐藏导航侧边栏</div></label>
-<label class="overlay toc-overlay" for="__toc"><div class="visually-hidden">隐藏目录侧边栏</div></label>
+<input aria-label="Toggle site navigation sidebar" class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
+<input aria-label="Toggle table of contents sidebar" class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
 <a class="skip-to-content muted-link" href="index.html#furo-main-content">Skip to content</a>
 <div class="page">
 <header class="mobile-header">
 <div class="header-left">
-<label class="nav-overlay-icon" for="__navigation"><div class="visually-hidden">切换站点导航侧边栏</div> <i class="icon"><svg><use href="#svg-menu"></use></svg></i></label>
+<label class="nav-overlay-icon" for="__navigation">
+<span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+</label>
 </div>
 <div class="header-center">
 <a href="../index.html"><div class="brand">MuJoCo Documentation</div></a>
 </div>
 <div class="header-right">
 <div class="theme-toggle-container theme-toggle-header">
-<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
+<svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+<svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+<svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+<svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+</button>
 </div>
-<label class="toc-overlay-icon toc-header-icon" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+<label class="toc-overlay-icon toc-header-icon" for="__toc">
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+</label>
 </div>
 </header>
 <aside class="sidebar-drawer">
@@ -217,38 +227,50 @@
 <div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
 <ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="../overview.html">概览</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../computation/index.html">计算</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">切换“计算”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../computation/index.html">计算</a><input aria-label="Toggle navigation of Computation" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../computation/fluid.html">流体力</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../computation/speculative.html">推测接触</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../modeling.html">建模</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../XMLreference.html">XML 参考</a></li>
-<li class="toctree-l1 current has-children current-page"><a class="current reference internal" href="index.html#">编程</a><input checked="" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><div class="visually-hidden">切换“编程”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 current has-children current-page"><a class="current reference internal" href="index.html#">编程</a><input aria-label="Toggle navigation of Programming" checked="" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="simulation.html">仿真</a></li>
 <li class="toctree-l2"><a class="reference internal" href="visualization.html">可视化</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rendering.html">渲染</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ui.html">用户界面</a></li>
 <li class="toctree-l2"><a class="reference internal" href="modeledit.html">模型编辑</a></li>
 <li class="toctree-l2"><a class="reference internal" href="samples.html">代码示例</a></li>
 <li class="toctree-l2"><a class="reference internal" href="extension.html">扩展</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../APIreference/index.html">API 参考</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">切换“API 参考”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../APIreference/index.html">API 参考</a><input aria-label="Toggle navigation of API Reference" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APItypes.html">类型</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APIfunctions.html">函数</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APIglobals.html">全局变量</a></li>
 </ul>
 </li>
+</ul>
+<ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../studio/index.html">Studio</a><input aria-label="Toggle navigation of Studio" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../studio/web_viewers.html">Web 查看器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/native_viewers.html">原生查看器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/architecture.html">架构</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/python_plugins.html">Python 插件</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/cpp.html">C++</a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="../python.html">Python</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../mjx.html">MuJoCo XLA</a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">切换“MuJoCo XLA”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjx.html">MuJoCo XLA</a><input aria-label="Toggle navigation of MuJoCo XLA" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../mjx_api.html">API</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../mjwarp/index.html">MuJoCo Warp</a><input class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><div class="visually-hidden">切换“MuJoCo Warp”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjwarp/index.html">MuJoCo Warp</a><input aria-label="Toggle navigation of MuJoCo Warp" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../mjwarp/api.html">API</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../unity.html">Unity 插件</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../OpenUSD/index.html">OpenUSD</a><input class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><div class="visually-hidden">切换“OpenUSD”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../OpenUSD/index.html">OpenUSD</a><input aria-label="Toggle navigation of OpenUSD" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/building.html">构建</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcPhysics.html">mjcPhysics</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcf_file_format_plugin.html">文件格式插件</a></li>
@@ -256,12 +278,16 @@
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/exporting.html">导出</a></li>
 </ul>
 </li>
+</ul>
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="../models.html">模型库</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../changelog.html">更新日志</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">链接</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/google-deepmind/mujoco">GitHub</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://mujoco.org">mujoco.org</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://playground.mujoco.org">MuJoCo Playground</a></li>
 </ul>
 </div>
 </div>
@@ -278,16 +304,17 @@
 <span>Back to top</span>
 </a>
 <div class="content-icon-container">
-<div class="view-this-page">
-<a class="muted-link" href="https://mujoco.readthedocs.io/en/stable/_sources/programming/index.rst.txt" title="View this page">
-<svg><use href="#svg-eye"></use></svg>
-<span class="visually-hidden">View this page</span>
-</a>
-</div>
 <div class="theme-toggle-container theme-toggle-content">
-<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
+<svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+<svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+<svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+<svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+</button>
 </div>
-<label class="toc-overlay-icon toc-content-icon" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+<label class="toc-overlay-icon toc-content-icon" for="__toc">
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+</label>
 </div>
 <article id="furo-main-content" role="main">
 <section id="programming">
@@ -305,9 +332,9 @@
 </dd>
 <dt>线程</dt><dd><p>线程框架使用 C++ 编写，并以 C 接口对外暴露。它提供了线程池接口，用于异步处理任务。要在 MuJoCo 中启用，请调用 <code class="docutils literal notranslate"><span class="pre">mju_threadpool</span></code>。</p>
 </dd>
-<dt>渲染</dt><dd><p>MuJoCo 提供了两个渲染库。<a class="reference internal" href="../APIreference/APIfunctions.html#openglrendering"><span class="std std-ref">经典渲染</span></a>库使用 C 编写，基于 OpenGL 1.5，为 MuJoCo 模型的可视化提供了简单高效的方式。<a class="reference internal" href="visualization.html#filamentrendering"><span class="std std-ref">Filament 渲染</span></a>库使用 C++ 编写，基于外部开发的 Filament 渲染引擎，提供更现代、功能更丰富的实时渲染能力。</p>
+<dt>抽象可视化器</dt><dd><p>抽象可视化器使用 C 编写，不依赖任何图形库。它提供用于相机和扰动控制、对象选择、可视化选项的抽象鼠标钩子，并生成一个抽象几何实体列表，用于表示仿真状态及其装饰元素。两个渲染器共用它。</p>
 </dd>
-<dt>抽象可视化器</dt><dd><p>抽象可视化器使用 C 编写。它会生成一个抽象几何实体列表来表示仿真状态，其中包含使用 Classic 渲染器进行渲染所需的全部信息。它还提供用于相机和扰动控制的抽象鼠标钩子。</p>
+<dt>渲染</dt><dd><p>MuJoCo 提供两个渲染库。<a class="reference internal" href="rendering.html#classicrendering"><span class="std std-ref">经典渲染</span></a>库使用 C 编写，基于 OpenGL 1.5，为可视化 MuJoCo 模型提供了简单高效的方式。<a class="reference internal" href="rendering.html#filamentrendering"><span class="std std-ref">Filament 渲染</span></a>库使用 C++ 编写，基于外部开发的 Filament 渲染引擎，提供更现代、功能更丰富的实时渲染能力。</p>
 </dd>
 <dt>UI 框架</dt><dd><p>UI 框架使用 C 编写，设计上与<a class="reference internal" href="../APIreference/APIfunctions.html#openglrendering"><span class="std std-ref">经典 OpenGL 渲染器</span></a>配合使用。UI 元素通过 OpenGL 渲染。它有自己的事件机制，以及用于键盘和鼠标输入的抽象钩子。代码示例中将其与 GLFW 搭配使用，但它也可以与其他窗口库一起使用。</p>
 </dd>
@@ -315,13 +342,15 @@
 </section>
 <section id="getting-started">
 <span id="instart"></span><h2>入门<a class="headerlink" href="index.html#getting-started" title="Link to this heading">#</a></h2>
+<p>如需在浏览器中免安装体验 MuJoCo，请访问 <a class="reference external" href="https://mujoco.org">mujoco.org</a>，或在 <a class="reference external" href="https://live.mujoco.org">live.mujoco.org</a> 打开并拖放您自己的模型，该网站运行的是 <a class="reference internal" href="../studio/index.html#studio"><span class="std std-ref">MuJoCo Studio</span></a> 应用的 WebAssembly 版本。</p>
 <p>MuJoCo 是一个开源项目。我们为运行 Windows、Linux 和 macOS 的 x86_64 和 arm64 机器提供了预构建的动态库，可从 <a class="reference external" href="https://github.com/google-deepmind/mujoco/releases">GitHub Releases 页面</a>下载。如果用户不打算开发或修改 MuJoCo 核心代码，建议使用我们的预构建库：它们捆绑了我们定期测试的相同版本的依赖项，并受益于针对性能调优过的构建选项。我们的预构建库几乎完全自包含，除标准 C 运行时之外不需要任何其他库。我们还隐藏了构成 MuJoCo 公共 API 之外的所有符号，从而确保它可以与进程中可能加载的任何其他库（包括 MuJoCo 所依赖库的其他版本）共存。</p>
-<p>预构建发行版在 Windows 上是单个 .zip 文件，在 macOS 上是 .dmg 文件，在 Linux 上是 .tar.gz 文件。没有安装程序。在 Windows 和 Linux 上，只需将压缩包解压到你选择的目录即可。现在可以从 <code class="docutils literal notranslate"><span class="pre">bin</span></code> 子目录运行预编译的代码示例，例如：</p>
-<div class="highlight-Text notranslate"><div class="highlight"><pre><span></span>Windows:           simulate ..\model\humanoid\humanoid.xml
-Linux and macOS:   ./simulate ../model/humanoid/humanoid.xml
+<p>预构建发行版在 macOS 上是单个 <code class="docutils literal notranslate"><span class="pre">.dmg</span></code> 文件，在 Windows 上是 <code class="docutils literal notranslate"><span class="pre">.zip</span></code> 文件，在 Linux 上是 <code class="docutils literal notranslate"><span class="pre">.tar.gz</span></code> 文件；没有安装程序。在 macOS 和 Windows 上，<a class="reference internal" href="../studio/native_viewers.html#studioapp"><span class="std std-ref">MuJoCo Studio</span></a> 和 <a class="reference internal" href="samples.html#sasimulate"><span class="std std-ref">simulate</span></a> 都被打包为独立的桌面应用（macOS 的 <code class="docutils literal notranslate"><span class="pre">.dmg</span></code> 中为 <code class="docutils literal notranslate"><span class="pre">MuJoCoStudio.app</span></code> 和 <code class="docutils literal notranslate"><span class="pre">MuJoCo.app</span></code>；Windows 的 <code class="docutils literal notranslate"><span class="pre">.zip</span></code> 中为 <code class="docutils literal notranslate"><span class="pre">bin\mujoco_studio.exe</span></code> 和 <code class="docutils literal notranslate"><span class="pre">bin\simulate.exe</span></code>），可双击启动，并将模型文件拖放到其上。</p>
+<p>在 Windows 和 Linux 上，将压缩包解压到任意目录。在终端中进入 <code class="docutils literal notranslate"><span class="pre">bin</span></code> 子目录后，还可以运行 <a class="reference internal" href="../studio/native_viewers.html#studioapp"><span class="std std-ref">MuJoCo Studio</span></a> 或 <a class="reference internal" href="samples.html#sasimulate"><span class="std std-ref">simulate</span></a> 等预编译的代码示例：</p>
+<div class="highlight-Text notranslate"><div class="highlight"><pre><span></span>Windows:   mujoco_studio ..\model\humanoid\humanoid.xml
+Linux:     ./mujoco_studio ../model/humanoid/humanoid.xml
 </pre></div>
 </div>
-<p>目录结构如下所示。用户可以根据需要重新组织它，也可以将动态库安装到其他目录并相应地设置路径。唯一自动创建的文件是可执行文件目录中的 MUJOCO_LOG.TXT，其中包含错误和警告信息，可随时删除。</p>
+<p>Windows 和 Linux 压缩包的目录结构如下所示。用户可以根据需要重新组织，也可以将动态库安装到其他目录并相应设置路径。唯一自动创建的文件是可执行文件目录中的 MUJOCO_LOG.TXT；它包含错误和警告消息，可随时删除。</p>
 <div class="highlight-Text notranslate"><div class="highlight"><pre><span></span>bin     - dynamic libraries, executables, MUJOCO_LOG.TXT
 doc     - README.txt and REFERENCE.txt
 include - header files needed to develop with MuJoCo
@@ -330,7 +359,7 @@ sample  - code samples and CMakeLists.txt needed to build them
 </pre></div>
 </div>
 <p>确认模拟器可以正常工作后，你还可以重新编译代码示例，以确保拥有可用的开发环境。我们提供了跨平台的 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/sample/CMakeLists.txt">CMake</a> 配置，可用于独立于 MuJoCo 库本身来构建示例应用。</p>
-<p>在 macOS 上，DMG 磁盘映像包含 <code class="docutils literal notranslate"><span class="pre">MuJoCo.app</span></code>，双击即可启动 <code class="docutils literal notranslate"><span class="pre">simulate</span></code> 图形界面。你也可以像安装其他应用一样，将 <code class="docutils literal notranslate"><span class="pre">MuJoCo.app</span></code> 拖入系统的 <code class="docutils literal notranslate"><span class="pre">/Applications</span></code>。除了 <code class="docutils literal notranslate"><span class="pre">MuJoCo.app</span></code> <a class="reference external" href="https://developer.apple.com/go/?id=bundle-structure">应用程序包（Application Bundle）</a>之外，DMG 还包含 <code class="docutils literal notranslate"><span class="pre">mujoco.framework</span></code> 子目录，其中有 MuJoCo 动态库及其所有公共头文件。如果使用 Xcode，可以将其作为框架依赖导入到项目中（这同样适用于 Swift 项目，无需任何修改）。如果手动构建，可以分别使用 <code class="docutils literal notranslate"><span class="pre">-F</span></code> 和 <code class="docutils literal notranslate"><span class="pre">-framework</span> <span class="pre">mujoco</span></code> 来指定头文件搜索路径和库搜索路径。</p>
+<p>在 macOS 上，您可以将 <code class="docutils literal notranslate"><span class="pre">MuJoCoStudio.app</span></code> 和 <code class="docutils literal notranslate"><span class="pre">MuJoCo.app</span></code> 从 <code class="docutils literal notranslate"><span class="pre">.dmg</span></code> 拖入 <code class="docutils literal notranslate"><span class="pre">/Applications</span></code>，像安装其他<a class="reference external" href="https://developer.apple.com/go/?id=bundle-structure">应用程序包</a>一样安装它们（其位于 <code class="docutils literal notranslate"><span class="pre">Contents/MacOS/</span></code> 内的可执行文件也可以从终端运行）。除应用程序包外，DMG 还包含 <code class="docutils literal notranslate"><span class="pre">mujoco.framework</span></code> 子目录，其中有 MuJoCo 动态库及其所有公共头文件。如果您使用 Xcode，可以将其作为 framework 依赖导入到项目中（这同样适用于 Swift 项目，无需任何修改）。如果您是手动构建，可以分别使用 <code class="docutils literal notranslate"><span class="pre">-F</span></code> 和 <code class="docutils literal notranslate"><span class="pre">-framework</span> <span class="pre">mujoco</span></code> 来指定头文件搜索路径和库搜索路径。</p>
 </section>
 <section id="building-from-source">
 <span id="inbuild"></span><h2>从源码构建<a class="headerlink" href="index.html#building-from-source" title="Link to this heading">#</a></h2>
@@ -358,6 +387,53 @@ sample  - code samples and CMakeLists.txt needed to build them
 <div class="admonition tip">
 <p class="admonition-title">提示</p>
 <p>作为参考，可以在 GitHub 上 MuJoCo 的<a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/.github/workflows/build.yml">持续集成配置</a>中找到一份可用的构建配置。</p>
+</div>
+</section>
+<section id="building-with-bazel">
+<span id="inbuildbazel"></span><h2>使用 Bazel 构建<a class="headerlink" href="index.html#building-with-bazel" title="Link to this heading">#</a></h2>
+<p>MuJoCo 也可以使用 <a class="reference external" href="https://bazel.build/">Bazel</a> 8.0 或更高版本构建。测试所用的 Bazel 版本固定在 <code class="docutils literal notranslate"><span class="pre">.bazelversion</span></code> 中，<a class="reference external" href="https://github.com/bazelbuild/bazelisk">Bazelisk</a> 会自动使用该版本。要在克隆仓库的根目录下构建并测试 MuJoCo：</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>bazel<span class="w"> </span>build<span class="w"> </span>//...
+bazel<span class="w"> </span><span class="nb">test</span><span class="w"> </span>//...
+</pre></div>
+</div>
+<p>要在您自己的 Bazel 模块中使用 MuJoCo，请将其添加到 <code class="docutils literal notranslate"><span class="pre">MODULE.bazel</span></code> 中。MuJoCo 尚未收录于 <a class="reference external" href="https://registry.bazel.build/">Bazel Central Registry</a>，因此请使用覆盖（override），例如：</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">bazel_dep</span><span class="p">(</span><span class="n">name</span> <span class="o">=</span> <span class="s2">"mujoco"</span><span class="p">)</span>
+<span class="n">git_override</span><span class="p">(</span>
+    <span class="n">module_name</span> <span class="o">=</span> <span class="s2">"mujoco"</span><span class="p">,</span>
+    <span class="n">remote</span> <span class="o">=</span> <span class="s2">"https://github.com/google-deepmind/mujoco.git"</span><span class="p">,</span>
+    <span class="n">commit</span> <span class="o">=</span> <span class="s2">"&lt;commit&gt;"</span><span class="p">,</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<p>主要目标如下：</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">@mujoco</span></code>：MuJoCo 库。其头文件以 <code class="docutils literal notranslate"><span class="pre">#include</span> <span class="pre">&lt;mujoco/mujoco.h&gt;</span></code> 的方式包含。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">@mujoco//:mujoco_shared</span></code>：作为共享库的 MuJoCo（<code class="docutils literal notranslate"><span class="pre">libmujoco.so</span></code>，在 macOS 上为 <code class="docutils literal notranslate"><span class="pre">libmujoco.dylib</span></code>），与用 CMake 构建的共享库一样，只导出 MuJoCo API。要动态链接 MuJoCo，请将其添加到依赖 <code class="docutils literal notranslate"><span class="pre">@mujoco</span></code> 的 <code class="docutils literal notranslate"><span class="pre">cc_binary</span></code> 或 <code class="docutils literal notranslate"><span class="pre">cc_shared_library</span></code> 的 <code class="docutils literal notranslate"><span class="pre">dynamic_deps</span></code> 中，例如与 Python 绑定共享同一份 MuJoCo 副本。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">@mujoco//plugin/&lt;name&gt;:register</span></code>，其中 <code class="docutils literal notranslate"><span class="pre">&lt;name&gt;</span></code> 为 <code class="docutils literal notranslate"><span class="pre">actuator</span></code>、<code class="docutils literal notranslate"><span class="pre">elasticity</span></code>、<code class="docutils literal notranslate"><span class="pre">sdf</span></code> 或 <code class="docutils literal notranslate"><span class="pre">sensor</span></code>：内置插件，链接后会自动注册。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">@mujoco//python/mujoco</span></code>：Python 绑定，参见<a class="reference internal" href="../python.html#pybuildbazel"><span class="std std-ref">使用 Bazel 构建</span></a>。</p></li>
+</ul>
+<p>要像内置插件一样将您自己的<a class="reference internal" href="extension.html#explugin"><span class="std std-ref">插件</span></a>构建为共享库，请使用 <code class="docutils literal notranslate"><span class="pre">mujoco_plugin</span></code> 宏。该库链接到 <code class="docutils literal notranslate"><span class="pre">@mujoco//:mujoco_shared</span></code>，且不导出任何符号；请在运行时通过 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-loadpluginlibrary"><span class="std std-ref">mj_loadPluginLibrary</span></a> 加载它，该函数会运行其<a class="reference internal" href="extension.html#exregistration"><span class="std std-ref">注册</span></a>代码：</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">load</span><span class="p">(</span><span class="s2">"@mujoco//plugin:mujoco_plugin.bzl"</span><span class="p">,</span> <span class="s2">"mujoco_plugin"</span><span class="p">)</span>
+
+<span class="n">cc_library</span><span class="p">(</span>
+    <span class="n">name</span> <span class="o">=</span> <span class="s2">"my_plugin_lib"</span><span class="p">,</span>
+    <span class="n">srcs</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"my_plugin.cc"</span><span class="p">],</span>
+    <span class="n">deps</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"@mujoco"</span><span class="p">],</span>
+    <span class="n">alwayslink</span> <span class="o">=</span> <span class="kc">True</span><span class="p">,</span>
+<span class="p">)</span>
+
+<span class="c1"># Builds libmy_plugin.so (libmy_plugin.dylib on macOS).</span>
+<span class="n">mujoco_plugin</span><span class="p">(</span>
+    <span class="n">name</span> <span class="o">=</span> <span class="s2">"my_plugin"</span><span class="p">,</span>
+    <span class="n">deps</span> <span class="o">=</span> <span class="p">[</span><span class="s2">":my_plugin_lib"</span><span class="p">],</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<p>要使用单精度浮点数（<code class="docutils literal notranslate"><span class="pre">mjUSESINGLE</span></code>），请使用 <code class="docutils literal notranslate"><span class="pre">--@mujoco//:single_precision</span></code> 进行构建。</p>
+<p>Bazel 构建已在 Linux 和 macOS 上测试，涵盖 MuJoCo 库、<code class="docutils literal notranslate"><span class="pre">simulate</span></code>、插件、示例以及核心 Python 绑定。</p>
+<div class="admonition tip">
+<p class="admonition-title">提示</p>
+<p><code class="docutils literal notranslate"><span class="pre">sample</span></code> 目录是一个以这种方式依赖 MuJoCo 的独立 Bazel 模块。</p>
 </div>
 </section>
 <section id="building-the-docs">
@@ -461,6 +537,8 @@ sample  - code samples and CMakeLists.txt needed to build them
 </dd>
 <dt><code class="docutils literal notranslate"><span class="pre">mjs_</span></code></dt><dd><p>用于<a class="reference internal" href="modeledit.html"><span class="doc">程序化模型编辑</span></a>的函数，例如 <a class="reference internal" href="../APIreference/APIfunctions.html#mjs-addjoint"><span class="std std-ref">mjs_addJoint</span></a>。</p>
 </dd>
+<dt><code class="docutils literal notranslate"><span class="pre">mjb_</span></code></dt><dd><p>用于<a class="reference internal" href="simulation.html#sibatch"><span class="std std-ref">批量仿真</span></a>的函数，声明于 <code class="docutils literal notranslate"><span class="pre">mujoco/mjbatch.h</span></code> 中，例如 <a class="reference internal" href="../APIreference/APIfunctions.html#mjb-step"><span class="std std-ref">mjb_step</span></a>。</p>
+</dd>
 </dl>
 <div class="toctree-wrapper compound">
 </div>
@@ -517,6 +595,7 @@ sample  - code samples and CMakeLists.txt needed to build them
 <li><a class="reference internal" href="index.html#introduction">简介</a></li>
 <li><a class="reference internal" href="index.html#getting-started">入门</a></li>
 <li><a class="reference internal" href="index.html#building-from-source">从源码构建</a></li>
+<li><a class="reference internal" href="index.html#building-with-bazel">使用 Bazel 构建</a></li>
 <li><a class="reference internal" href="index.html#building-the-docs">构建文档</a></li>
 <li><a class="reference internal" href="index.html#header-files">头文件</a></li>
 <li><a class="reference internal" href="index.html#versions-and-compatibility">版本与兼容性</a></li>
@@ -530,16 +609,16 @@ sample  - code samples and CMakeLists.txt needed to build them
 </aside>
 </div>
 </div><script src="../_static/documentation_options.js@v=5929fcd5"></script>
-<script src="../_static/doctools.js@v=9a2dae69"></script>
-<script src="../_static/sphinx_highlight.js@v=dc90522c"></script>
-<script src="../_static/scripts/furo.js@v=5fa4622c"></script>
+<script src="../_static/doctools.js@v=fd6eb6e6"></script>
+<script src="../_static/sphinx_highlight.js@v=6ffebe34"></script>
+<script src="../_static/scripts/furo.js@v=46bd48cc"></script>
 <script src="../_static/clipboard.min.js@v=a7894cd8"></script>
 <script src="../_static/copybutton.js@v=f281be69"></script>
-<script src="../_static/katex.min.js@v=1ff01101"></script>
-<script src="../_static/auto-render.min.js@v=8b9f325c"></script>
+<script src="../_static/katex.min.js@v=5cc8ed51"></script>
+<script src="../_static/auto-render.min.js@v=af98beb9"></script>
 <script src="../_static/katex_autorenderer.js@v=ae454eff"></script>
 <script src="../_static/design-tabs.js@v=f930bc37"></script>
-<script src="../_static/linenumbers.js@v=0c413467"></script>
+<script src="../_static/linenumbers.js@v=70458f8d"></script>
 <script src="../_static/onthispage_mjwarp.js@v=7109a5a0"></script>
 
 <div id="i18n-fab" style="position:fixed;right:16px;bottom:16px;z-index:9999;font:14px/1.4 sans-serif">

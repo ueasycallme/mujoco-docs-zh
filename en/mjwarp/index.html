@@ -8,16 +8,17 @@
 <link href="../_static/favicons/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180" type="image/png"/>
 <link href="../_static/favicons/favicon-180x180.png" rel="icon" sizes="180x180" type="image/png"/>
 <link href="../_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="../genindex.html" rel="index" title="Index"/><link href="../search.html" rel="search" title="Search"/><link href="api.html" rel="next" title="MuJoCo Warp API"/><link href="../mjx_api.html" rel="prev" title="MJX API"/>
-<!-- Generated with Sphinx 7.4.7 and Furo 2024.08.06 -->
+<link as="image" href="../_static/banner.svg" rel="prefetch"/>
+<!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
 <title>MuJoCo Warp (MJWarp) - MuJoCo Documentation</title>
 <link href="../_static/pygments.css@v=b86133f3.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/styles/furo.css@v=354aac6f.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo.css@v=7bdb33bb.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/copybutton.css@v=76b2166b.css" rel="stylesheet" type="text/css"/>
-<link href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/katex-math.css@v=91adb8b6.css" rel="stylesheet" type="text/css"/>
+<link href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/katex-math.css@v=05624691.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/sphinx-design.min.css@v=95c83b7e.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/styles/furo-extensions.css@v=302659d7.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/theme_overrides.css@v=9b8f763b.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo-extensions.css@v=8dab3a3b.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/theme_overrides.css@v=8d83ad8c.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/theme_overrides_mjwarp.css@v=e08d3b36.css" rel="stylesheet" type="text/css"/>
 <style>
   body {
@@ -182,21 +183,16 @@
 </svg>
 </symbol>
 </svg>
-<input class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
-<input class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
-<label class="overlay sidebar-overlay" for="__navigation">
-<div class="visually-hidden">Hide navigation sidebar</div>
-</label>
-<label class="overlay toc-overlay" for="__toc">
-<div class="visually-hidden">Hide table of contents sidebar</div>
-</label>
+<input aria-label="Toggle site navigation sidebar" class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
+<input aria-label="Toggle table of contents sidebar" class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
 <a class="skip-to-content muted-link" href="index.html#furo-main-content">Skip to content</a>
 <div class="page">
 <header class="mobile-header">
 <div class="header-left">
 <label class="nav-overlay-icon" for="__navigation">
-<div class="visually-hidden">Toggle site navigation sidebar</div>
-<i class="icon"><svg><use href="#svg-menu"></use></svg></i>
+<span class="icon"><svg><use href="#svg-menu"></use></svg></span>
 </label>
 </div>
 <div class="header-center">
@@ -204,8 +200,7 @@
 </div>
 <div class="header-right">
 <div class="theme-toggle-container theme-toggle-header">
-<button class="theme-toggle">
-<div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
 <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
 <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
 <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -213,8 +208,7 @@
 </button>
 </div>
 <label class="toc-overlay-icon toc-header-icon" for="__toc">
-<div class="visually-hidden">Toggle table of contents sidebar</div>
-<i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
 </label>
 </div>
 </header>
@@ -231,40 +225,52 @@
 <input name="area" type="hidden" value="default"/>
 </form>
 <div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
-<ul class="current">
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="../overview.html">Overview</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../computation/index.html">Computation</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">Toggle navigation of Computation</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../computation/index.html">Computation</a><input aria-label="Toggle navigation of Computation" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../computation/fluid.html">Fluid forces</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../computation/speculative.html">Speculative contacts</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../modeling.html">Modeling</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../XMLreference.html">XML Reference</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../programming/index.html">Programming</a><input class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><div class="visually-hidden">Toggle navigation of Programming</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../programming/index.html">Programming</a><input aria-label="Toggle navigation of Programming" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../programming/simulation.html">Simulation</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../programming/visualization.html">Visualization</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../programming/rendering.html">Rendering</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../programming/ui.html">User Interface</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../programming/modeledit.html">Model Editing</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../programming/samples.html">Code samples</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../programming/extension.html">Extensions</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../APIreference/index.html">API Reference</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">Toggle navigation of API Reference</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../APIreference/index.html">API Reference</a><input aria-label="Toggle navigation of API Reference" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APItypes.html">Types</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APIfunctions.html">Functions</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APIglobals.html">Globals</a></li>
 </ul>
 </li>
+</ul>
+<ul class="current">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../studio/index.html">Studio</a><input aria-label="Toggle navigation of Studio" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../studio/web_viewers.html">Web Viewers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/native_viewers.html">Native Viewers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/architecture.html">Architecture</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/python_plugins.html">Python Plugins</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/cpp.html">C++</a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="../python.html">Python</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../mjx.html">MuJoCo XLA</a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">Toggle navigation of MuJoCo XLA</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjx.html">MuJoCo XLA</a><input aria-label="Toggle navigation of MuJoCo XLA" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../mjx_api.html">API</a></li>
 </ul>
 </li>
-<li class="toctree-l1 current has-children current-page"><a class="current reference internal" href="index.html#">MuJoCo Warp</a><input checked="" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><div class="visually-hidden">Toggle navigation of MuJoCo Warp</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 current has-children current-page"><a class="current reference internal" href="index.html#">MuJoCo Warp</a><input aria-label="Toggle navigation of MuJoCo Warp" checked="" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="api.html">API</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../unity.html">Unity Plug-in</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../OpenUSD/index.html">OpenUSD</a><input class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><div class="visually-hidden">Toggle navigation of OpenUSD</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../OpenUSD/index.html">OpenUSD</a><input aria-label="Toggle navigation of OpenUSD" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/building.html">Building</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcPhysics.html">mjcPhysics</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcf_file_format_plugin.html">File Format Plugin</a></li>
@@ -272,12 +278,16 @@
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/exporting.html">Exporting</a></li>
 </ul>
 </li>
+</ul>
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="../models.html">Model Gallery</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../changelog.html">Changelog</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Links</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/google-deepmind/mujoco">GitHub</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://mujoco.org">mujoco.org</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://playground.mujoco.org">MuJoCo Playground</a></li>
 </ul>
 </div>
 </div>
@@ -294,15 +304,8 @@
 <span>Back to top</span>
 </a>
 <div class="content-icon-container">
-<div class="view-this-page">
-<a class="muted-link" href="https://mujoco.readthedocs.io/en/stable/_sources/mjwarp/index.rst.txt" title="View this page">
-<svg><use href="#svg-eye"></use></svg>
-<span class="visually-hidden">View this page</span>
-</a>
-</div>
 <div class="theme-toggle-container theme-toggle-content">
-<button class="theme-toggle">
-<div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
 <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
 <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
 <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -310,8 +313,7 @@
 </button>
 </div>
 <label class="toc-overlay-icon toc-content-icon" for="__toc">
-<div class="visually-hidden">Toggle table of contents sidebar</div>
-<i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
 </label>
 </div>
 <article id="furo-main-content" role="main">
@@ -374,6 +376,11 @@ via Warp - if this feature is important to you, please chime in on this issue
 <div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span>mujoco-warp
 </pre></div>
 </div>
+<p>MJWarp depends only on the core MuJoCo bindings (<a class="reference internal" href="../python.html#pyinstallation"><span class="std std-ref">mujoco-core</span></a>). The <code class="docutils literal notranslate"><span class="pre">mjwarp-viewer</span></code> and
+<code class="docutils literal notranslate"><span class="pre">mjwarp-record</span></code> tools require the <code class="docutils literal notranslate"><span class="pre">viewer</span></code> extra:</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span><span class="s2">"mujoco-warp[viewer]"</span>
+</pre></div>
+</div>
 <p><strong>From source:</strong></p>
 <div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/google-deepmind/mujoco_warp.git
 <span class="nb">cd</span><span class="w"> </span>mujoco_warp
@@ -407,7 +414,7 @@ available directly from the top-level <a class="reference internal" href="api.ht
 <li><p><a class="reference internal" href="api.html#mujoco_warp.Model" title="mujoco_warp.Model"><code class="xref py py-class docutils literal notranslate"><span class="pre">mjw.Model</span></code></a> and <a class="reference internal" href="api.html#mujoco_warp.Data" title="mujoco_warp.Data"><code class="xref py py-class docutils literal notranslate"><span class="pre">mjw.Data</span></code></a> contain Warp arrays that are copied
 onto device.</p></li>
 <li><p>Some fields are missing from <a class="reference internal" href="api.html#mujoco_warp.Model" title="mujoco_warp.Model"><code class="xref py py-class docutils literal notranslate"><span class="pre">mjw.Model</span></code></a> and <a class="reference internal" href="api.html#mujoco_warp.Data" title="mujoco_warp.Data"><code class="xref py py-class docutils literal notranslate"><span class="pre">mjw.Data</span></code></a> for
-features that are unsupported.</p></li>
+features that are unsupported or omitted for GPU performance (see <a class="reference internal" href="index.html#differences-from-mujoco">Differences from MuJoCo</a>).</p></li>
 </ol>
 </section>
 <section id="batch-sizes">
@@ -480,7 +487,7 @@ some of the <a class="reference internal" href="../APIreference/APIfunctions.htm
 <div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>mjwarp-testspeed<span class="w"> </span>benchmark/humanoid/humanoid.xml
 </pre></div>
 </div>
-<p id="mjwviewer">Interactive environment simulation with MJWarp</p>
+<p id="mjwviewer">Interactive environment simulation with MJWarp (requires <code class="docutils literal notranslate"><span class="pre">mujoco-warp[viewer]</span></code>)</p>
 <div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>mjwarp-viewer<span class="w"> </span>benchmark/humanoid/humanoid.xml
 </pre></div>
 </div>
@@ -511,7 +518,7 @@ graph</p>
 </pre></div>
 </div>
 <p>and will typically be significantly faster compared to calling the function directly. Please see the
-<a class="reference external" href="https://nvidia.github.io/warp/modules/runtime.html#graph-api-reference">Warp Graph API reference</a> for details.</p>
+<a class="reference external" href="https://nvidia.github.io/warp/stable/user_guide/execution_and_performance/concurrency.html#graph-launches">Warp Graph API reference</a> for details.</p>
 </section>
 <section id="id1">
 <h3>Batch sizes<a class="headerlink" href="index.html#id1" title="Link to this heading">#</a></h3>
@@ -698,12 +705,16 @@ sleep objects.</p>
 <span id="mjwoverflow"></span><h3>Overflow detection<a class="headerlink" href="index.html#overflow-detection" title="Link to this heading">#</a></h3>
 <p>MJWarp relies on fixed-size buffer allocations (<a class="reference internal" href="index.html#nconmax">nconmax</a> / <a class="reference internal" href="index.html#naconmax">naconmax</a>, <a class="reference internal" href="index.html#njmax">njmax</a>, <code class="docutils literal notranslate"><span class="pre">nccdmax</span></code> / <code class="docutils literal notranslate"><span class="pre">naccdmax</span></code>,
 <code class="docutils literal notranslate"><span class="pre">nvmax</span></code>, <a class="reference internal" href="api.html#mujoco_warp.Option.contact_sensor_maxmatch" title="mujoco_warp.Option.contact_sensor_maxmatch"><code class="xref py py-attr docutils literal notranslate"><span class="pre">Option.contact_sensor_maxmatch</span></code></a>) for high-throughput GPU
-execution. When simulation demands exceed these pre-allocated limits, an overflow occurs, leading to undefined behavior.</p>
+execution. When simulation demands exceed these pre-allocated limits, an overflow occurs, leading to undefined behavior.
+MJWarp also detects numerical acceleration instability (<a class="reference internal" href="api.html#mujoco_warp.OverflowType.BADQACC" title="mujoco_warp.OverflowType.BADQACC"><code class="xref py py-attr docutils literal notranslate"><span class="pre">OverflowType.BADQACC</span></code></a>,
+when <code class="docutils literal notranslate"><span class="pre">qacc</span></code> is <code class="docutils literal notranslate"><span class="pre">NaN</span></code>, <code class="docutils literal notranslate"><span class="pre">Inf</span></code>, or exceeds <code class="docutils literal notranslate"><span class="pre">mjMAXVAL</span></code>).</p>
+<p>Unlike MuJoCo (CPU), MJWarp does not automatically reset unstable worlds: worlds continue integrating and will
+propagate <code class="docutils literal notranslate"><span class="pre">NaN</span></code>/<code class="docutils literal notranslate"><span class="pre">Inf</span></code> unless explicitly reset.</p>
 <p>MJWarp tracks overflows per world in <a class="reference internal" href="api.html#mujoco_warp.Data.overflow" title="mujoco_warp.Data.overflow"><code class="xref py py-attr docutils literal notranslate"><span class="pre">Data.overflow</span></code></a>, a 1D Warp array of shape
 <code class="docutils literal notranslate"><span class="pre">(nworld,)</span></code> storing bitmasks of <a class="reference internal" href="api.html#mujoco_warp.OverflowType" title="mujoco_warp.OverflowType"><code class="xref py py-class docutils literal notranslate"><span class="pre">mjw.OverflowType</span></code></a>.</p>
 <p><a class="reference internal" href="api.html#mujoco_warp.Data.overflow" title="mujoco_warp.Data.overflow"><code class="xref py py-attr docutils literal notranslate"><span class="pre">Data.overflow</span></code></a> is initialized to zero upon creation and cleared on
 <a class="reference internal" href="api.html#mujoco_warp.reset_data" title="mujoco_warp.reset_data"><code class="xref py py-func docutils literal notranslate"><span class="pre">mjw.reset_data</span></code></a>.</p>
-<p class="rubric">Checking for overflows programmatically</p>
+<p class="rubric">Checking for overflows and resetting unstable worlds</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">mjw</span><span class="o">.</span><span class="n">step</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="n">d</span><span class="p">)</span>
 
 <span class="c1"># device-to-host transfer</span>
@@ -712,8 +723,13 @@ execution. When simulation demands exceed these pre-allocated limits, an overflo
 <span class="c1"># check worlds for any overflow</span>
 <span class="n">any_overflow</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">overflow</span> <span class="o">!=</span> <span class="mi">0</span><span class="p">)</span>
 
-<span class="c1"># check for each world for (narrowphase) contact overflow</span>
+<span class="c1"># check each world for (narrowphase) contact overflow</span>
 <span class="n">has_contact_overflow</span> <span class="o">=</span> <span class="p">(</span><span class="n">overflow</span> <span class="o">&amp;</span> <span class="n">mjw</span><span class="o">.</span><span class="n">OverflowType</span><span class="o">.</span><span class="n">NARROWPHASE</span><span class="p">)</span> <span class="o">!=</span> <span class="mi">0</span>
+
+<span class="c1"># auto-reset worlds that became numerically unstable</span>
+<span class="n">badqacc</span> <span class="o">=</span> <span class="p">(</span><span class="n">overflow</span> <span class="o">&amp;</span> <span class="nb">int</span><span class="p">(</span><span class="n">mjw</span><span class="o">.</span><span class="n">OverflowType</span><span class="o">.</span><span class="n">BADQACC</span><span class="p">))</span> <span class="o">!=</span> <span class="mi">0</span>
+<span class="k">if</span> <span class="n">np</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">badqacc</span><span class="p">):</span>
+  <span class="n">mjw</span><span class="o">.</span><span class="n">reset_data</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="n">d</span><span class="p">,</span> <span class="n">reset</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">badqacc</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">bool</span><span class="p">))</span>
 </pre></div>
 </div>
 <p class="rubric">Controlling warnings</p>
@@ -1062,7 +1078,7 @@ field variants. Construction is left to the user or environment authoring framew
 <section id="batch-rendering">
 <h2>Batch Rendering<a class="headerlink" href="index.html#batch-rendering" title="Link to this heading">#</a></h2>
 <p>MJWarp provides a batch renderer for high-throughput ray tracing built on
-<a class="reference external" href="https://nvidia.github.io/warp/api_reference/_generated/warp.Bvh.html#warp.Bvh">Warp’s accelerated BVHs</a> for
+<a class="reference external" href="https://nvidia.github.io/warp/stable/api_reference/_generated/warp.Bvh.html">Warp’s accelerated BVHs</a> for
 rendering worlds with multiple cameras in parallel.</p>
 <p>Key features:</p>
 <ul class="simple">
@@ -1079,7 +1095,7 @@ rendering worlds with multiple cameras in parallel.</p>
 <code class="docutils literal notranslate"><span class="pre">mat_rgba</span></code>.</p></li>
 <li><p><strong>BVH-accelerated ray/rays API</strong>: Ray casting: Accelerated <a class="reference internal" href="api.html#mujoco_warp.ray" title="mujoco_warp.ray"><code class="xref py py-func docutils literal notranslate"><span class="pre">mjw.ray</span></code></a>,
 <a class="reference internal" href="api.html#mujoco_warp.rays" title="mujoco_warp.rays"><code class="xref py py-func docutils literal notranslate"><span class="pre">mjw.rays</span></code></a>, and <a class="reference internal" href="../XMLreference.html#sensor-rangefinder"><span class="std std-ref">rangefinder sensors</span></a> via
-<a class="reference external" href="https://nvidia.github.io/warp/api_reference/_generated/warp.Bvh.html#warp.Bvh">Warp’s BVHs</a>.</p></li>
+<a class="reference external" href="https://nvidia.github.io/warp/stable/api_reference/_generated/warp.Bvh.html">Warp’s BVHs</a>.</p></li>
 </ul>
 <section id="id2">
 <h3>Basic Usage<a class="headerlink" href="index.html#id2" title="Link to this heading">#</a></h3>
@@ -1102,6 +1118,7 @@ rendering specific fields, and output buffers.</p>
     <span class="n">splat_rgba</span><span class="o">=</span><span class="n">rgba</span><span class="p">,</span>              <span class="c1"># Optional (nsplat, 4) 3DGS RGB color and opacity</span>
     <span class="n">splat_adr</span><span class="o">=</span><span class="n">adr</span><span class="p">,</span>                <span class="c1"># Optional (ngroup+1,) group offsets for per-world splats</span>
     <span class="n">splat_group_id</span><span class="o">=</span><span class="n">group_id</span><span class="p">,</span>      <span class="c1"># Optional (nworld,) splat group index per world</span>
+    <span class="n">backend</span><span class="o">=</span><span class="s2">"warp"</span><span class="p">,</span>               <span class="c1"># Ray-casting backend ("warp" or "optix")</span>
 <span class="p">)</span>
 </pre></div>
 </div>
@@ -1129,6 +1146,19 @@ return processed and reshaped RGB and depth data for a given camera batched for 
 </pre></div>
 </div>
 <p>A complete example can be found in the MJWarp tutorial <a class="reference external" href="https://github.com/google-deepmind/mujoco_warp/blob/main/notebooks/tutorial.ipynb">[notebook]</a> <a class="reference external" href="https://colab.research.google.com/github/google-deepmind/mujoco_warp/blob/main/notebooks/tutorial.ipynb">[open in colab]</a>.</p>
+</section>
+<section id="optix-backend">
+<h3>OptiX Backend<a class="headerlink" href="index.html#optix-backend" title="Link to this heading">#</a></h3>
+<p>An optional hardware-accelerated ray-casting backend built on <a class="reference external" href="https://github.com/NVIDIA/warp-optix">warp-optix</a> is
+available on NVIDIA RTX GPUs. Install with:</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span><span class="s2">"mujoco-warp[optix]"</span>
+</pre></div>
+</div>
+<p>Pass <code class="docutils literal notranslate"><span class="pre">backend="optix"</span></code> to <a class="reference internal" href="api.html#mujoco_warp.create_render_context" title="mujoco_warp.create_render_context"><code class="xref py py-func docutils literal notranslate"><span class="pre">mjw.create_render_context</span></code></a> (or
+<code class="docutils literal notranslate"><span class="pre">--render_backend=optix</span></code> to <a class="reference internal" href="index.html#testspeed">testspeed</a>). If OptiX is unavailable or the scene uses unsupported features (such as
+flexes or 3D Gaussian splats), MJWarp warns and falls back to <code class="docutils literal notranslate"><span class="pre">backend="warp"</span></code>. OptiX rendering cannot be recorded
+into CUDA graphs (<code class="docutils literal notranslate"><span class="pre">wp.ScopedCapture</span></code>), and <a class="reference internal" href="api.html#mujoco_warp.ray" title="mujoco_warp.ray"><code class="xref py py-func docutils literal notranslate"><span class="pre">mjw.ray</span></code></a> / <a class="reference internal" href="api.html#mujoco_warp.rays" title="mujoco_warp.rays"><code class="xref py py-func docutils literal notranslate"><span class="pre">mjw.rays</span></code></a>
+require <code class="docutils literal notranslate"><span class="pre">backend="warp"</span></code>.</p>
 </section>
 <section id="benchmarks">
 <h3>Benchmarks<a class="headerlink" href="index.html#benchmarks" title="Link to this heading">#</a></h3>
@@ -1226,33 +1256,85 @@ primitive is expected to have better performance (i.e., higher throughput) compa
 </ul>
 </section>
 </section>
+<section id="determinism">
+<span id="mjwdeterminism"></span><h2>Determinism<a class="headerlink" href="index.html#determinism" title="Link to this heading">#</a></h2>
+<p>By default, GPU execution in MJWarp is non-deterministic (<a class="reference internal" href="api.html#mujoco_warp.DeterminismType.NONE" title="mujoco_warp.DeterminismType.NONE"><code class="xref py py-attr docutils literal notranslate"><span class="pre">DeterminismType.NONE</span></code></a>)
+for maximum throughput, as parallel threads allocate contacts, constraints, and atomic reductions in non-deterministic
+order. Bitwise run-to-run reproducibility on GPU can be configured via
+<a class="reference internal" href="api.html#mujoco_warp.Option.deterministic" title="mujoco_warp.Option.deterministic"><code class="xref py py-attr docutils literal notranslate"><span class="pre">Option.deterministic</span></code></a> using
+<a class="reference internal" href="api.html#mujoco_warp.DeterminismType" title="mujoco_warp.DeterminismType"><code class="xref py py-class docutils literal notranslate"><span class="pre">mjw.DeterminismType</span></code></a>:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">NONE</span></code>: Default non-deterministic execution for maximum throughput.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">CONTACTS</span></code>: Canonical GPU sorting of detected contacts (<code class="docutils literal notranslate"><span class="pre">Data.contact</span></code>).</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">CONSTRAINT</span></code>: Canonical GPU sorting of constraint rows (<code class="docutils literal notranslate"><span class="pre">Data.efc</span></code>) and dependent constraint indices.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">ATOMICS</span></code>: Deterministic floating-point atomic reductions and ordered counter reservations across kernels.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">ALL</span></code>: <code class="docutils literal notranslate"><span class="pre">CONTACTS</span> <span class="pre">|</span> <span class="pre">CONSTRAINT</span> <span class="pre">|</span> <span class="pre">ATOMICS</span></code> for bitwise run-to-run reproducible GPU simulation.</p></li>
+</ul>
+<p>Setting <code class="docutils literal notranslate"><span class="pre">m.opt.deterministic</span> <span class="pre">=</span> <span class="pre">True</span></code> enables <a class="reference internal" href="api.html#mujoco_warp.DeterminismType.ALL" title="mujoco_warp.DeterminismType.ALL"><code class="xref py py-attr docutils literal notranslate"><span class="pre">DeterminismType.ALL</span></code></a> (<code class="docutils literal notranslate"><span class="pre">False</span></code>
+sets <a class="reference internal" href="api.html#mujoco_warp.DeterminismType.NONE" title="mujoco_warp.DeterminismType.NONE"><code class="xref py py-attr docutils literal notranslate"><span class="pre">DeterminismType.NONE</span></code></a>), or individual flags can be combined as a bitmask:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">m</span> <span class="o">=</span> <span class="n">mjw</span><span class="o">.</span><span class="n">put_model</span><span class="p">(</span><span class="n">mjm</span><span class="p">)</span>
+<span class="n">m</span><span class="o">.</span><span class="n">opt</span><span class="o">.</span><span class="n">deterministic</span> <span class="o">=</span> <span class="kc">True</span>  <span class="c1"># shorthand for mjw.DeterminismType.ALL</span>
+
+<span class="c1"># or enable specific stages</span>
+<span class="n">m</span><span class="o">.</span><span class="n">opt</span><span class="o">.</span><span class="n">deterministic</span> <span class="o">=</span> <span class="n">mjw</span><span class="o">.</span><span class="n">DeterminismType</span><span class="o">.</span><span class="n">CONTACTS</span> <span class="o">|</span> <span class="n">mjw</span><span class="o">.</span><span class="n">DeterminismType</span><span class="o">.</span><span class="n">CONSTRAINT</span>
+
+<span class="k">with</span> <span class="n">wp</span><span class="o">.</span><span class="n">ScopedCapture</span><span class="p">()</span> <span class="k">as</span> <span class="n">capture</span><span class="p">:</span>
+  <span class="n">mjw</span><span class="o">.</span><span class="n">step</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="n">d</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Command-line tools (<a class="reference internal" href="index.html#testspeed">testspeed</a>, <code class="docutils literal notranslate"><span class="pre">mjwarp-viewer</span></code>) accept <code class="docutils literal notranslate"><span class="pre">--override="opt.deterministic=True"</span></code> or a bitmask such as
+<code class="docutils literal notranslate"><span class="pre">--override="opt.deterministic=CONTACTS|CONSTRAINT"</span></code>. For batch rendering of deformable <a class="reference internal" href="../XMLreference.html#deformable-flex"><span class="std std-ref">flex</span></a>
+meshes, pass <code class="docutils literal notranslate"><span class="pre">deterministic=True</span></code> to <a class="reference internal" href="api.html#mujoco_warp.create_render_context" title="mujoco_warp.create_render_context"><code class="xref py py-func docutils literal notranslate"><span class="pre">mjw.create_render_context</span></code></a> to enable
+deterministic flex BVH vertex-normal accumulation during context creation (<a class="reference internal" href="api.html#mujoco_warp.refit_bvh" title="mujoco_warp.refit_bvh"><code class="xref py py-func docutils literal notranslate"><span class="pre">mjw.refit_bvh</span></code></a>
+uses <code class="docutils literal notranslate"><span class="pre">m.opt.deterministic</span></code>).</p>
+<p class="rubric">Scope and performance</p>
+<ul class="simple">
+<li><p><strong>Overhead</strong>: Contact and constraint sorting and deterministic atomics add GPU memory and kernel overhead, so
+<code class="docutils literal notranslate"><span class="pre">DeterminismType.NONE</span></code> remains the default.</p></li>
+<li><p><strong>Reproducibility guarantees</strong>: <code class="docutils literal notranslate"><span class="pre">DeterminismType.ALL</span></code> provides bitwise run-to-run reproducibility on the same GPU
+with the same <code class="docutils literal notranslate"><span class="pre">nworld</span></code> (including <a class="reference internal" href="index.html#mjwgc"><span class="std std-ref">CUDA graph capture</span></a> and replay), provided contact and constraint
+buffers do not <a class="reference internal" href="index.html#mjwoverflow"><span class="std std-ref">overflow</span></a>. Changing <code class="docutils literal notranslate"><span class="pre">nworld</span></code> or the GPU architecture can change thread scheduling
+and reduction grouping. CPU execution (<code class="docutils literal notranslate"><span class="pre">wp.set_device("cpu")</span></code>) is deterministic by default.</p></li>
+</ul>
+<div class="note admonition">
+<p class="admonition-title">Warmstart state</p>
+<p>Solver warmstarting stores primal accelerations in <a class="reference internal" href="api.html#mujoco_warp.Data.qacc_warmstart" title="mujoco_warp.Data.qacc_warmstart"><code class="xref py py-attr docutils literal notranslate"><span class="pre">Data.qacc_warmstart</span></code></a>. When
+resetting worlds or replaying states for bitwise reproducibility, reset or restore <code class="docutils literal notranslate"><span class="pre">qacc_warmstart</span></code> alongside
+<code class="docutils literal notranslate"><span class="pre">qpos</span></code> and <code class="docutils literal notranslate"><span class="pre">qvel</span></code> (e.g., via <a class="reference internal" href="api.html#mujoco_warp.reset_data" title="mujoco_warp.reset_data"><code class="xref py py-func docutils literal notranslate"><span class="pre">mjw.reset_data</span></code></a> or
+<a class="reference internal" href="api.html#mujoco_warp.set_state" title="mujoco_warp.set_state"><code class="xref py py-func docutils literal notranslate"><span class="pre">mjw.set_state</span></code></a> with <a class="reference internal" href="../APIreference/APItypes.html#mjtstate"><span class="std std-ref">mjSTATE_INTEGRATION</span></a>), unless warmstarts are
+<a class="reference internal" href="../XMLreference.html#option-flag-warmstart"><span class="std std-ref">disabled</span></a>.</p>
+</div>
+</section>
 <section id="frequently-asked-questions">
 <span id="mjwfaq"></span><h2>Frequently Asked Questions<a class="headerlink" href="index.html#frequently-asked-questions" title="Link to this heading">#</a></h2>
 <section id="learning-frameworks">
 <h3>Learning frameworks<a class="headerlink" href="index.html#learning-frameworks" title="Link to this heading">#</a></h3>
 <p><strong>Does MJWarp work with JAX?</strong></p>
 <p>Yes. MJWarp is interoperable with <a class="reference external" href="https://jax.readthedocs.io/">JAX</a>. Please see the
-<a class="reference external" href="https://nvidia.github.io/warp/modules/interoperability.html#jax">Warp Interoperability</a> documentation for details.</p>
+<a class="reference external" href="https://nvidia.github.io/warp/stable/user_guide/interoperability/jax.html">Warp Interoperability</a> documentation for details.</p>
 <p>Additionally, <a class="reference internal" href="../mjx.html#mjx"><span class="std std-ref">MJX</span></a> provides a JAX API for a subset of MJWarp’s <a class="reference internal" href="api.html"><span class="doc">API</span></a>. The implementation is
 specified with <code class="docutils literal notranslate"><span class="pre">impl='warp'</span></code>.</p>
 <p><strong>Does MJWarp work with PyTorch?</strong></p>
 <p>Yes. MJWarp is interoperable with <a class="reference external" href="https://pytorch.org">PyTorch</a>. Please see the
-<a class="reference external" href="https://nvidia.github.io/warp/modules/interoperability.html#pytorch">Warp Interoperability</a> documentation for
+<a class="reference external" href="https://nvidia.github.io/warp/stable/user_guide/interoperability/pytorch.html">Warp Interoperability</a> documentation for
 details.</p>
 <p><strong>How to train policies with MJWarp physics?</strong></p>
 <p>For examples that train policies with MJWarp physics, please see:</p>
 <ul class="simple">
-<li><p><a class="reference external" href="https://github.com/isaac-sim/IsaacLab/tree/feature/newton">Isaac Lab</a>: Train via
+<li><p><a class="reference external" href="https://playground.mujoco.org">MuJoCo Playground</a>: Train directly with
+MJWarp using PyTorch and <a class="reference external" href="https://reaf-sim.readthedocs.io">reaf-sim</a> (or
+via <a class="reference internal" href="../mjx.html#mjx"><span class="std std-ref">MJX</span></a> in
+<a class="reference external" href="https://github.com/google-deepmind/mujoco_playground/tree/main/rss2025">rss2025</a>).</p></li>
+<li><p><a class="reference external" href="https://github.com/isaac-sim/IsaacLab">Isaac Lab</a>: Train via
 <a class="reference external" href="https://github.com/newton-physics/newton">Newton API</a>.</p></li>
 <li><p><a class="reference external" href="https://github.com/mujocolab/mjlab">mjlab</a>: Train directly with MJWarp using PyTorch.</p></li>
-<li><p><a class="reference external" href="https://github.com/google-deepmind/mujoco_playground">MuJoCo Playground</a>: Train via <a class="reference internal" href="../mjx.html#mjx"><span class="std std-ref">MJX API</span></a>.</p></li>
 </ul>
 </section>
 <section id="features">
 <h3>Features<a class="headerlink" href="index.html#features" title="Link to this heading">#</a></h3>
 <p id="mjwdiff"><strong>Is MJWarp differentiable?</strong></p>
 <p>No. MJWarp is not currently differentiable via
-Warp’s <a class="reference external" href="https://nvidia.github.io/warp/modules/differentiability.html#differentiability">automatic differentiation</a>
+Warp’s <a class="reference external" href="https://nvidia.github.io/warp/stable/user_guide/differentiability.html">automatic differentiation</a>
 functionality. Updates from the team related to enabling automatic differentiation for MJWarp are tracked in this
 <a class="reference external" href="https://github.com/google-deepmind/mujoco_warp/issues/500">GitHub issue</a>.</p>
 <p><strong>Does MJWarp work with multiple GPUs?</strong></p>
@@ -1273,23 +1355,23 @@ functionality. Updates from the team related to enabling automatic differentiati
 </pre></div>
 </div>
 <p>Please see the
-<a class="reference external" href="https://nvidia.github.io/modules/devices.html#example-using-wp-scopeddevice-with-multiple-gpus">Warp documentation</a>
+<a class="reference external" href="https://nvidia.github.io/warp/stable/user_guide/execution_and_performance/concurrency.html">Warp documentation</a>
 for details and
 <a class="reference external" href="https://mujocolab.github.io/mjlab/main/source/training/distributed_training.html">mjlab distributed training</a> for a
 reinforcement learning example.</p>
 <p><strong>Is MJWarp on GPU deterministic?</strong></p>
-<p>No. There may be ordering or <em>small</em> numerical differences between results computed by different executions of the same
-code. This is characteristic of non-deterministic atomic operations on GPU. Set device to CPU with
-<code class="docutils literal notranslate"><span class="pre">wp.set_device("cpu")</span></code> for deterministic results.</p>
-<p>Developments for deterministic results on GPU are tracked in this
-<a class="reference external" href="https://github.com/google-deepmind/mujoco_warp/issues/562">GitHub issue</a>.</p>
+<p>Not by default, to maximize GPU throughput, though bitwise run-to-run reproducibility on GPU can be enabled by setting
+<code class="docutils literal notranslate"><span class="pre">m.opt.deterministic</span> <span class="pre">=</span> <span class="pre">True</span></code> (<a class="reference internal" href="api.html#mujoco_warp.DeterminismType.ALL" title="mujoco_warp.DeterminismType.ALL"><code class="xref py py-attr docutils literal notranslate"><span class="pre">DeterminismType.ALL</span></code></a>). See
+<a class="reference internal" href="index.html#mjwdeterminism"><span class="std std-ref">Determinism</span></a> for configuration options and trade-offs.</p>
 <p><strong>How are orientations represented?</strong></p>
 <p>Orientations are represented as unit quaternions and follow <a class="reference internal" href="../programming/simulation.html#silayout"><span class="std std-ref">MuJoCo’s conventions</span></a>:
-<code class="docutils literal notranslate"><span class="pre">w,</span> <span class="pre">x,</span> <span class="pre">y,</span> <span class="pre">z</span></code> or <code class="docutils literal notranslate"><span class="pre">scalar,</span> <span class="pre">vector</span></code>.</p>
+<code class="docutils literal notranslate"><span class="pre">w,</span> <span class="pre">x,</span> <span class="pre">y,</span> <span class="pre">z</span></code> or <code class="docutils literal notranslate"><span class="pre">scalar,</span> <span class="pre">vector</span></code>. <a class="reference internal" href="api.html#mujoco_warp.Data" title="mujoco_warp.Data"><code class="xref py py-class docutils literal notranslate"><span class="pre">mjw.Data</span></code></a> stores Cartesian orientations of bodies,
+body inertias, geoms, and sites as quaternions (<code class="docutils literal notranslate"><span class="pre">xquat</span></code>, <code class="docutils literal notranslate"><span class="pre">xiquat</span></code>, <code class="docutils literal notranslate"><span class="pre">geom_xquat</span></code>, <code class="docutils literal notranslate"><span class="pre">site_xquat</span></code>) and omits the
+corresponding rotation matrix fields (<code class="docutils literal notranslate"><span class="pre">xmat</span></code>, <code class="docutils literal notranslate"><span class="pre">ximat</span></code>, <code class="docutils literal notranslate"><span class="pre">geom_xmat</span></code>, <code class="docutils literal notranslate"><span class="pre">site_xmat</span></code>).</p>
 <div class="note admonition">
-<p class="admonition-title"><code class="docutils literal notranslate"><span class="pre">wp.quaternion</span></code></p>
-<p>MJWarp utilizes Warp’s <a class="reference external" href="https://nvidia.github.io/warp/modules/functions.html#warp.quaternion">built-in type</a>
-<code class="docutils literal notranslate"><span class="pre">wp.quaternion</span></code>. Importantly however, MJWarp does not utilize Warp’s <code class="docutils literal notranslate"><span class="pre">x,</span> <span class="pre">y,</span> <span class="pre">z,</span> <span class="pre">w</span></code> quaternion convention or
+<p class="admonition-title"><code class="docutils literal notranslate"><span class="pre">wp.quat</span></code></p>
+<p>MJWarp utilizes Warp’s <a class="reference external" href="https://nvidia.github.io/warp/stable/api_reference/_generated/warp.quat.html">built-in type</a>
+<code class="docutils literal notranslate"><span class="pre">wp.quat</span></code>. Importantly however, MJWarp does not utilize Warp’s <code class="docutils literal notranslate"><span class="pre">x,</span> <span class="pre">y,</span> <span class="pre">z,</span> <span class="pre">w</span></code> quaternion convention or
 operations and instead implements quaternion routines that follow MuJoCo’s conventions. Please see
 <a class="reference external" href="https://github.com/google-deepmind/mujoco_warp/blob/main/mujoco_warp/_src/math.py">math.py</a> for the
 implementations.</p>
@@ -1311,10 +1393,14 @@ size <code class="docutils literal notranslate"><span class="pre">Data.nworld</s
 <p>Additionally, certain fields including <code class="docutils literal notranslate"><span class="pre">Model.M</span></code>, <code class="docutils literal notranslate"><span class="pre">Data.efc.J</span></code>, and <code class="docutils literal notranslate"><span class="pre">Data.efc.D</span></code> are padded to enable fast
 loading on GPU.</p>
 <p><strong>Why are numerical results from MJWarp and MuJoCo different?</strong></p>
-<p>MJWarp utilizes <code class="docutils literal notranslate"><span class="pre">float</span> <span class="pre">&lt;https://nvidia.github.io/warp/modules/functions.html#warp.float32&gt;`__s</span> <span class="pre">in</span> <span class="pre">contrast</span> <span class="pre">to</span> <span class="pre">MuJoCo's</span>
-<span class="pre">default</span> <span class="pre">double</span> <span class="pre">representation</span> <span class="pre">for</span> <span class="pre">:ref:`mjtNum</span></code>. Solver settings, including iterations, collision detection, and small
-friction values may be sensitive to differences in floating point representation.</p>
-<p>If you encounter unexpected results, including NaNs, please open a GitHub issue.</p>
+<p>MJWarp utilizes single precision <a class="reference external" href="https://nvidia.github.io/warp/stable/api_reference/_generated/warp.float32.html">float32</a> in contrast to MuJoCo’s default
+double precision (float64) representation for <a class="reference internal" href="../APIreference/APItypes.html#mjtnum"><span class="std std-ref">mjtNum</span></a>. Solver settings, including iterations, collision detection,
+and small friction values may be sensitive to differences in floating point representation.</p>
+<p>If you encounter unexpected results, including NaNs, note that MuJoCo (CPU) automatically resets <code class="docutils literal notranslate"><span class="pre">mjData</span></code> on
+<code class="docutils literal notranslate"><span class="pre">mjWARN_BADQACC</span></code> unless <a class="reference internal" href="../APIreference/APItypes.html#mjtdisablebit"><span class="std std-ref">mjDSBL_AUTORESET</span></a> is set, whereas MJWarp does not auto-reset
+unstable worlds (it sets <a class="reference internal" href="api.html#mujoco_warp.OverflowType.BADQACC" title="mujoco_warp.OverflowType.BADQACC"><code class="xref py py-attr docutils literal notranslate"><span class="pre">OverflowType.BADQACC</span></code></a> in
+<a class="reference internal" href="api.html#mujoco_warp.Data.overflow" title="mujoco_warp.Data.overflow"><code class="xref py py-attr docutils literal notranslate"><span class="pre">Data.overflow</span></code></a> and continues stepping). If you encounter unexpected physics bugs,
+please open a GitHub issue.</p>
 <p><strong>How to fix simulation runtime warnings?</strong></p>
 <p>Warnings are provided when memory requirements exceed existing allocations during simulation:</p>
 <ul class="simple">
@@ -1354,13 +1440,21 @@ can be accomplished by deleting the directory <code class="docutils literal notr
 </div>
 <p><strong>Is it possible to compile MJWarp ahead of time instead of at runtime?</strong></p>
 <p>Yes. Please see Warp’s
-<a class="reference external" href="https://nvidia.github.io/warp/codegen.html#ahead-of-time-compilation-workflows">Ahead-of-Time Compilation Workflows</a>
+<a class="reference external" href="https://nvidia.github.io/warp/stable/user_guide/programming_model/code_generation.html#ahead-of-time-compilation-workflows">Ahead-of-Time Compilation Workflows</a>
 documentation for details.</p>
 </section>
 </section>
 <section id="differences-from-mujoco">
 <h2>Differences from MuJoCo<a class="headerlink" href="index.html#differences-from-mujoco" title="Link to this heading">#</a></h2>
 <p>This section notes differences between MJWarp and MuJoCo.</p>
+<section id="orientations">
+<h3>Orientations<a class="headerlink" href="index.html#orientations" title="Link to this heading">#</a></h3>
+<p>To reduce GPU memory bandwidth, <a class="reference internal" href="api.html#mujoco_warp.Data" title="mujoco_warp.Data"><code class="xref py py-class docutils literal notranslate"><span class="pre">mjw.Data</span></code></a> stores Cartesian orientations of bodies, body
+inertias, geoms, and sites as unit quaternions (<code class="docutils literal notranslate"><span class="pre">xquat</span></code>, <code class="docutils literal notranslate"><span class="pre">xiquat</span></code>, <code class="docutils literal notranslate"><span class="pre">geom_xquat</span></code>, and <code class="docutils literal notranslate"><span class="pre">site_xquat</span></code>) and omits
+the <a class="reference internal" href="../APIreference/APItypes.html#mjdata"><span class="std std-ref">mjData</span></a> rotation matrix fields (<code class="docutils literal notranslate"><span class="pre">xmat</span></code>, <code class="docutils literal notranslate"><span class="pre">ximat</span></code>, <code class="docutils literal notranslate"><span class="pre">geom_xmat</span></code>, and <code class="docutils literal notranslate"><span class="pre">site_xmat</span></code>).
+<a class="reference internal" href="api.html#mujoco_warp.get_data_into" title="mujoco_warp.get_data_into"><code class="xref py py-func docutils literal notranslate"><span class="pre">mjw.get_data_into</span></code></a> populates these rotation matrices when copying data to
+<a class="reference internal" href="../APIreference/APItypes.html#mjdata"><span class="std std-ref">mjData</span></a>.</p>
+</section>
 <section id="warmstart">
 <h3>Warmstart<a class="headerlink" href="index.html#warmstart" title="Link to this heading">#</a></h3>
 <p>If warmstarts are not <a class="reference internal" href="../XMLreference.html#option-flag-warmstart"><span class="std std-ref">disabled</span></a>, the MJWarp solver warmstart always initializes the
@@ -1371,8 +1465,16 @@ acceleration with <code class="docutils literal notranslate"><span class="pre">q
 <h3>Inertia matrix factorization<a class="headerlink" href="index.html#inertia-matrix-factorization" title="Link to this heading">#</a></h3>
 <p>MJWarp performs a per-tree factorization of the inertia matrix that is stored in <code class="docutils literal notranslate"><span class="pre">qLD</span></code> where the size of the tree
 determines if Warp’s <code class="docutils literal notranslate"><span class="pre">U'U</span></code> Cholesky factorization
-<a class="reference external" href="https://nvidia.github.io/warp/language_reference/_generated/warp._src.lang.tile_cholesky.html">wp.tile_cholesky</a>,
-MuJoCo’s sparse reverse-mode <code class="docutils literal notranslate"><span class="pre">L'DL</span></code> routine, or a simple diagonal inverse rountine is employed.</p>
+<a class="reference external" href="https://nvidia.github.io/warp/stable/language_reference/_generated/warp.tile_cholesky.html">wp.tile_cholesky</a>,
+MuJoCo’s sparse reverse-mode <code class="docutils literal notranslate"><span class="pre">L'DL</span></code> routine, or a simple diagonal inverse routine is employed.</p>
+</section>
+<section id="discrete-smooth-solve">
+<h3>Discrete smooth solve<a class="headerlink" href="index.html#discrete-smooth-solve" title="Link to this heading">#</a></h3>
+<p>Under <code class="docutils literal notranslate"><span class="pre">integrator="discrete"</span></code> with <code class="docutils literal notranslate"><span class="pre">solver="Newton"</span></code>, MuJoCo solves the unconstrained smooth acceleration
+<code class="docutils literal notranslate"><span class="pre">qacc_smooth</span></code> directly by Cholesky when the 3x3-block sparse factor does not cover the metric. MJWarp keeps
+parallel Jacobi-preconditioned CG in <code class="docutils literal notranslate"><span class="pre">eff_solve</span></code> for non-covered 3D and articulated flexes, since serial
+per-world factorizations or sweeps over large <code class="docutils literal notranslate"><span class="pre">nv</span></code> underperform parallel GPU matvecs; both converge to the
+same <code class="docutils literal notranslate"><span class="pre">qacc_smooth</span></code> within <code class="docutils literal notranslate"><span class="pre">opt.tolerance</span></code>.</p>
 </section>
 <section id="options">
 <h3>Options<a class="headerlink" href="index.html#options" title="Link to this heading">#</a></h3>
@@ -1388,13 +1490,15 @@ not available.</p></li>
 <p><a class="reference internal" href="../XMLreference.html#option-flag"><span class="std std-ref">disableflags</span></a> has the following differences:</p>
 <ul class="simple">
 <li><p><a class="reference internal" href="../APIreference/APItypes.html#mjtdisablebit"><span class="std std-ref">mjDSBL_MIDPHASE</span></a> is not available.</p></li>
-<li><p><a class="reference internal" href="../APIreference/APItypes.html#mjtdisablebit"><span class="std std-ref">mjDSBL_AUTORESET</span></a> is not available.</p></li>
+<li><p><a class="reference internal" href="../APIreference/APItypes.html#mjtdisablebit"><span class="std std-ref">mjDSBL_AUTORESET</span></a> has no effect: auto-reset on instability is not implemented, so worlds are never
+reset automatically.</p></li>
 <li><p><a class="reference internal" href="../APIreference/APItypes.html#mjtdisablebit"><span class="std std-ref">mjDSBL_NATIVECCD</span></a> changes the default box-box collider from CCD to a primitive collider.</p></li>
 </ul>
 <p><a class="reference internal" href="../XMLreference.html#option-flag"><span class="std std-ref">enableflags</span></a> has the following differences:</p>
 <ul class="simple">
 <li><p><a class="reference internal" href="../APIreference/APItypes.html#mjtenablebit"><span class="std std-ref">mjENBL_OVERRIDE</span></a> is not available.</p></li>
 <li><p><a class="reference internal" href="../APIreference/APItypes.html#mjtenablebit"><span class="std std-ref">mjENBL_FWDINV</span></a> is not available.</p></li>
+<li><p><a class="reference internal" href="../APIreference/APItypes.html#mjtenablebit"><span class="std std-ref">mjENBL_SPECULATIVE</span></a> is not available.</p></li>
 </ul>
 <p>Additional MJWarp-only options are available:</p>
 <ul class="simple">
@@ -1405,6 +1509,8 @@ not available.</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">run_collision_detection</span></code>: use collision detection routine</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">contact_sensor_maxmatch</span></code>: maximum number of contacts for contact sensor matching criteria</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">warn_overflow</span></code>: warn if simulation overflow is encountered</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">deterministic</span></code>: bitmask for <a class="reference internal" href="index.html#mjwdeterminism"><span class="std std-ref">deterministic execution</span></a>
+(<a class="reference internal" href="api.html#mujoco_warp.DeterminismType" title="mujoco_warp.DeterminismType"><code class="xref py py-class docutils literal notranslate"><span class="pre">mjw.DeterminismType</span></code></a>)</p></li>
 </ul>
 <div class="note admonition">
 <p class="admonition-title">Fluid model</p>
@@ -1575,8 +1681,7 @@ function pointers.</p>
 <span id="mjwpairwise"></span><h3>Pair-wise colliders<a class="headerlink" href="index.html#pair-wise-colliders" title="Link to this heading">#</a></h3>
 <p>The table below provides information about the colliders and maximum number of contacts generated for different geom
 pairs in MJWarp. Use the toggles to see the maximum number of contacts with the options
-<a class="reference internal" href="../XMLreference.html#option-flag-nativeccd"><span class="std std-ref">nativeccd</span></a>, <a class="reference internal" href="../XMLreference.html#option-flag-multiccd"><span class="std std-ref">multiccd</span></a>, and
-<a class="reference internal" href="../XMLreference.html#body-geom-margin"><span class="std std-ref">margin</span></a>.</p>
+<a class="reference internal" href="../XMLreference.html#option-flag-nativeccd"><span class="std std-ref">nativeccd</span></a> and <a class="reference internal" href="../XMLreference.html#option-flag-multiccd"><span class="std std-ref">multiccd</span></a>.</p>
 <div class="pairwise-toggles">
 <div class="pairwise-toggle-item">
 <label class="pairwise-switch">
@@ -1591,13 +1696,6 @@ pairs in MJWarp. Use the toggles to see the maximum number of contacts with the 
 <span class="pairwise-slider"></span>
 </label>
 <span>multiccd</span>
-</div>
-<div class="pairwise-toggle-item">
-<label class="pairwise-switch">
-<input id="margin-checkbox" type="checkbox"/>
-<span class="pairwise-slider"></span>
-</label>
-<span>with margin</span>
 </div>
 </div><div class="table-wrapper colwidths-auto table-pairwise docutils container">
 <table class="table-pairwise docutils align-default">
@@ -1736,21 +1834,15 @@ pairs in MJWarp. Use the toggles to see the maximum number of contacts with the 
 <div class="line"><strong>1</strong></div>
 </div>
 </td>
-<td><div class="line-block">
-<div class="line">CCD</div>
-<div class="line"><strong>1</strong></div>
-</div>
-</td>
+<td><div class="line">CCD</div>
+<div class="line"><strong class="mjw-cap-ccd">2</strong></div></td>
 <td><div class="line-block">
 <div class="line">primitive</div>
 <div class="line"><strong>2</strong></div>
 </div>
 </td>
-<td><div class="line-block">
-<div class="line">CCD</div>
-<div class="line"><strong>1</strong></div>
-</div>
-</td>
+<td><div class="line">CCD</div>
+<div class="line"><strong class="mjw-cap-ccd">2</strong></div></td>
 <td><div class="line-block">
 <div class="line">SDF</div>
 <div class="line"><a class="reference internal" href="../XMLreference.html#option-sdf-initpoints"><span class="std std-ref">sdf_initpoints</span></a></div>
@@ -1812,7 +1904,7 @@ pairs in MJWarp. Use the toggles to see the maximum number of contacts with the 
 <div class="line"><strong>4</strong></div>
 </div></td>
 <td><div class="line">CCD</div>
-<div class="line"><span class="mjw-mesh-ccd"><strong>4</strong></span></div></td>
+<div class="line"><strong class="mjw-ccd">4</strong></div></td>
 <td><div class="line-block">
 <div class="line">SDF</div>
 <div class="line"><a class="reference internal" href="../XMLreference.html#option-sdf-initpoints"><span class="std std-ref">sdf_initpoints</span></a></div>
@@ -1826,7 +1918,7 @@ pairs in MJWarp. Use the toggles to see the maximum number of contacts with the 
 <td></td>
 <td></td>
 <td><div class="line">CCD</div>
-<div class="line"><span class="mjw-mesh-ccd"><strong>4</strong></span></div></td>
+<div class="line"><strong class="mjw-ccd">4</strong></div></td>
 <td><div class="line-block">
 <div class="line">MeshSDF</div>
 <div class="line"><a class="reference internal" href="../XMLreference.html#option-sdf-initpoints"><span class="std std-ref">sdf_initpoints</span></a></div>
@@ -1853,34 +1945,28 @@ pairs in MJWarp. Use the toggles to see the maximum number of contacts with the 
   (() => {
     const nativeccd = document.getElementById('nativeccd-checkbox');
     const multiccd = document.getElementById('multiccd-checkbox');
-    const margin = document.getElementById('margin-checkbox');
 
     const update = () => {
       const isNative = nativeccd && nativeccd.checked;
       const isMulti = multiccd && multiccd.checked;
-      const isMargin = margin && margin.checked;
 
-      const ccdVal = (isMulti && !isMargin) ? '4' : '1';
+      const ccdVal = isMulti ? '4' : '1';
       document.querySelectorAll('.mjw-ccd').forEach(el => el.textContent = ccdVal);
 
-      const meshVal = (isMulti && isMargin)
-        ? '<a href="index.html#mjwccdmargin">not implemented</a>'
-        : `<strong>${ccdVal}</strong>`;
-      document.querySelectorAll('.mjw-mesh-ccd').forEach(el => el.innerHTML = meshVal);
+      const capVal = isMulti ? '2' : '1';
+      document.querySelectorAll('.mjw-cap-ccd').forEach(el => el.textContent = capVal);
 
       const boxbox = document.querySelector('.mjw-boxbox');
       if (boxbox) {
         if (!isNative) {
           boxbox.innerHTML = '<div class="line">primitive</div><div class="line"><strong>8</strong></div>';
-        } else if (isMargin) {
-          boxbox.innerHTML = '<div class="line">CCD</div><div class="line"><a href="index.html#mjwccdmargin">not implemented</a></div>';
         } else {
-          boxbox.innerHTML = `<div class="line">CCD</div><div class="line"><strong>${isMulti ? '4' : '1'}</strong></div>`;
+          boxbox.innerHTML = `<div class="line">CCD</div><div class="line"><strong>${ccdVal}</strong></div>`;
         }
       }
     };
 
-    [nativeccd, multiccd, margin].forEach(cb => cb && cb.addEventListener('change', update));
+    [nativeccd, multiccd].forEach(cb => cb && cb.addEventListener('change', update));
   })();
 </script></section>
 <section id="box-box-collisions">
@@ -1894,36 +1980,6 @@ is available by setting the <code class="docutils literal notranslate"><span cla
 </div>
 <p>The specialized collider generates up to 8 contact points, compared to up to 4 for the convex pipeline, and may improve
 contact stability for tasks involving box stacking or manipulation.</p>
-</section>
-<section id="ccd-margin">
-<span id="mjwccdmargin"></span><h3>CCD margin<a class="headerlink" href="index.html#ccd-margin" title="Link to this heading">#</a></h3>
-<p>Non-zero <a class="reference internal" href="../XMLreference.html#body-geom-margin"><span class="std std-ref">geom margin</span></a> or <a class="reference internal" href="../XMLreference.html#contact-pair-margin"><span class="std std-ref">pair margin</span></a> is not supported with certain
-CCD colliders and will raise a <code class="docutils literal notranslate"><span class="pre">NotImplementedError</span></code> when calling <a class="reference internal" href="api.html#mujoco_warp.put_model" title="mujoco_warp.put_model"><code class="xref py py-func docutils literal notranslate"><span class="pre">mjw.put_model</span></code></a>:</p>
-<div class="table-wrapper colwidths-given docutils container">
-<table class="docutils align-left" style="width: 90%">
-<colgroup>
-<col style="width: 30.0%"/>
-<col style="width: 30.0%"/>
-<col style="width: 40.0%"/>
-</colgroup>
-<thead>
-<tr class="row-odd"><th class="head"><p>Geom pair</p></th>
-<th class="head"><p>Scenario</p></th>
-<th class="head"><p>Workaround</p></th>
-</tr>
-</thead>
-<tbody>
-<tr class="row-even"><td><p>box-box, box-mesh, mesh-mesh</p></td>
-<td><p><a class="reference internal" href="../XMLreference.html#option-flag-multiccd"><span class="std std-ref">MULTICCD</span></a> enabled (on by default)</p></td>
-<td><p>Set margin to <code class="docutils literal notranslate"><span class="pre">0</span></code> or disable <code class="docutils literal notranslate"><span class="pre">MULTICCD</span></code></p></td>
-</tr>
-<tr class="row-odd"><td><p>box-box</p></td>
-<td><p><a class="reference internal" href="../XMLreference.html#option-flag-nativeccd"><span class="std std-ref">NATIVECCD</span></a> enabled (on by default)</p></td>
-<td><p>Set margin to <code class="docutils literal notranslate"><span class="pre">0</span></code> or disable <code class="docutils literal notranslate"><span class="pre">NATIVECCD</span></code></p></td>
-</tr>
-</tbody>
-</table>
-</div>
 </section>
 <section id="rendering">
 <h3>Rendering<a class="headerlink" href="index.html#rendering" title="Link to this heading">#</a></h3>
@@ -2034,6 +2090,7 @@ renderer is a single hit raycaster optimized for high throughput and low fidelit
 </li>
 <li><a class="reference internal" href="index.html#batch-rendering">Batch Rendering</a><ul>
 <li><a class="reference internal" href="index.html#id2">Basic Usage</a></li>
+<li><a class="reference internal" href="index.html#optix-backend">OptiX Backend</a></li>
 <li><a class="reference internal" href="index.html#benchmarks">Benchmarks</a></li>
 <li><a class="reference internal" href="index.html#d-gaussian-splatting-3dgs">3D Gaussian Splatting (3DGS)</a><ul>
 <li><a class="reference internal" href="index.html#physical-occlusion">Physical Occlusion</a></li>
@@ -2047,6 +2104,7 @@ renderer is a single hit raycaster optimized for high throughput and low fidelit
 <li><a class="reference internal" href="index.html#notes">Notes</a></li>
 </ul>
 </li>
+<li><a class="reference internal" href="index.html#determinism">Determinism</a></li>
 <li><a class="reference internal" href="index.html#frequently-asked-questions">Frequently Asked Questions</a><ul>
 <li><a class="reference internal" href="index.html#learning-frameworks">Learning frameworks</a></li>
 <li><a class="reference internal" href="index.html#features">Features</a></li>
@@ -2054,14 +2112,15 @@ renderer is a single hit raycaster optimized for high throughput and low fidelit
 </ul>
 </li>
 <li><a class="reference internal" href="index.html#differences-from-mujoco">Differences from MuJoCo</a><ul>
+<li><a class="reference internal" href="index.html#orientations">Orientations</a></li>
 <li><a class="reference internal" href="index.html#warmstart">Warmstart</a></li>
 <li><a class="reference internal" href="index.html#inertia-matrix-factorization">Inertia matrix factorization</a></li>
+<li><a class="reference internal" href="index.html#discrete-smooth-solve">Discrete smooth solve</a></li>
 <li><a class="reference internal" href="index.html#options">Options</a></li>
 <li><a class="reference internal" href="index.html#sdf-plugins">SDF plugins</a></li>
 <li><a class="reference internal" href="index.html#physics-callbacks">Physics callbacks</a></li>
 <li><a class="reference internal" href="index.html#pair-wise-colliders">Pair-wise colliders</a></li>
 <li><a class="reference internal" href="index.html#box-box-collisions">Box-box collisions</a></li>
-<li><a class="reference internal" href="index.html#ccd-margin">CCD margin</a></li>
 <li><a class="reference internal" href="index.html#rendering">Rendering</a></li>
 </ul>
 </li>
@@ -2074,16 +2133,16 @@ renderer is a single hit raycaster optimized for high throughput and low fidelit
 </aside>
 </div>
 </div><script src="../_static/documentation_options.js@v=5929fcd5"></script>
-<script src="../_static/doctools.js@v=9a2dae69"></script>
-<script src="../_static/sphinx_highlight.js@v=dc90522c"></script>
-<script src="../_static/scripts/furo.js@v=5fa4622c"></script>
+<script src="../_static/doctools.js@v=fd6eb6e6"></script>
+<script src="../_static/sphinx_highlight.js@v=6ffebe34"></script>
+<script src="../_static/scripts/furo.js@v=46bd48cc"></script>
 <script src="../_static/clipboard.min.js@v=a7894cd8"></script>
 <script src="../_static/copybutton.js@v=f281be69"></script>
-<script src="../_static/katex.min.js@v=1ff01101"></script>
-<script src="../_static/auto-render.min.js@v=8b9f325c"></script>
+<script src="../_static/katex.min.js@v=5cc8ed51"></script>
+<script src="../_static/auto-render.min.js@v=af98beb9"></script>
 <script src="../_static/katex_autorenderer.js@v=ae454eff"></script>
 <script src="../_static/design-tabs.js@v=f930bc37"></script>
-<script src="../_static/linenumbers.js@v=0c413467"></script>
+<script src="../_static/linenumbers.js@v=70458f8d"></script>
 <script src="../_static/onthispage_mjwarp.js@v=7109a5a0"></script>
 
 <div id="i18n-fab" style="position:fixed;right:16px;bottom:16px;z-index:9999;font:14px/1.4 sans-serif">

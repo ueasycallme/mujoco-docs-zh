@@ -8,16 +8,17 @@
 <link href="../_static/favicons/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180" type="image/png"/>
 <link href="../_static/favicons/favicon-180x180.png" rel="icon" sizes="180x180" type="image/png"/>
 <link href="../_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="../genindex.html" rel="index" title="Index"/><link href="../search.html" rel="search" title="Search"/><link href="api.html" rel="next" title="MuJoCo Warp API"/><link href="../mjx_api.html" rel="prev" title="MJX API"/>
-<!-- Generated with Sphinx 7.4.7 and Furo 2024.08.06 -->
+<link as="image" href="../_static/banner.svg" rel="prefetch"/>
+<!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
 <title>MuJoCo Warp (MJWarp) - MuJoCo 文档</title>
 <link href="../_static/pygments.css@v=b86133f3.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/styles/furo.css@v=354aac6f.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo.css@v=7bdb33bb.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/copybutton.css@v=76b2166b.css" rel="stylesheet" type="text/css"/>
-<link href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/katex-math.css@v=91adb8b6.css" rel="stylesheet" type="text/css"/>
+<link href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/katex-math.css@v=05624691.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/sphinx-design.min.css@v=95c83b7e.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/styles/furo-extensions.css@v=302659d7.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/theme_overrides.css@v=9b8f763b.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo-extensions.css@v=8dab3a3b.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/theme_overrides.css@v=8d83ad8c.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/theme_overrides_mjwarp.css@v=e08d3b36.css" rel="stylesheet" type="text/css"/>
 <style>
   body {
@@ -182,24 +183,33 @@
 </svg>
 </symbol>
 </svg>
-<input class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
-<input class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
-<label class="overlay sidebar-overlay" for="__navigation"><div class="visually-hidden">隐藏导航侧边栏</div></label>
-<label class="overlay toc-overlay" for="__toc"><div class="visually-hidden">隐藏目录侧边栏</div></label>
+<input aria-label="Toggle site navigation sidebar" class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
+<input aria-label="Toggle table of contents sidebar" class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
 <a class="skip-to-content muted-link" href="index.html#furo-main-content">Skip to content</a>
 <div class="page">
 <header class="mobile-header">
 <div class="header-left">
-<label class="nav-overlay-icon" for="__navigation"><div class="visually-hidden">切换站点导航侧边栏</div> <i class="icon"><svg><use href="#svg-menu"></use></svg></i></label>
+<label class="nav-overlay-icon" for="__navigation">
+<span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+</label>
 </div>
 <div class="header-center">
 <a href="../index.html"><div class="brand">MuJoCo Documentation</div></a>
 </div>
 <div class="header-right">
 <div class="theme-toggle-container theme-toggle-header">
-<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
+<svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+<svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+<svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+<svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+</button>
 </div>
-<label class="toc-overlay-icon toc-header-icon" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+<label class="toc-overlay-icon toc-header-icon" for="__toc">
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+</label>
 </div>
 </header>
 <aside class="sidebar-drawer">
@@ -215,40 +225,52 @@
 <input name="area" type="hidden" value="default"/>
 </form>
 <div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
-<ul class="current">
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="../overview.html">概览</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../computation/index.html">计算</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">切换“计算”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../computation/index.html">计算</a><input aria-label="Toggle navigation of Computation" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../computation/fluid.html">流体力</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../computation/speculative.html">推测接触</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../modeling.html">建模</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../XMLreference.html">XML 参考</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../programming/index.html">编程</a><input class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><div class="visually-hidden">切换“编程”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../programming/index.html">编程</a><input aria-label="Toggle navigation of Programming" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../programming/simulation.html">仿真</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../programming/visualization.html">可视化</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../programming/rendering.html">渲染</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../programming/ui.html">用户界面</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../programming/modeledit.html">模型编辑</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../programming/samples.html">代码示例</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../programming/extension.html">扩展</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../APIreference/index.html">API 参考</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">切换“API 参考”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../APIreference/index.html">API 参考</a><input aria-label="Toggle navigation of API Reference" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APItypes.html">类型</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APIfunctions.html">函数</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APIglobals.html">全局变量</a></li>
 </ul>
 </li>
+</ul>
+<ul class="current">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../studio/index.html">Studio</a><input aria-label="Toggle navigation of Studio" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../studio/web_viewers.html">Web 查看器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/native_viewers.html">原生查看器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/architecture.html">架构</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/python_plugins.html">Python 插件</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/cpp.html">C++</a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="../python.html">Python</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../mjx.html">MuJoCo XLA</a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">切换“MuJoCo XLA”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjx.html">MuJoCo XLA</a><input aria-label="Toggle navigation of MuJoCo XLA" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../mjx_api.html">API</a></li>
 </ul>
 </li>
-<li class="toctree-l1 current has-children current-page"><a class="current reference internal" href="index.html#">MuJoCo Warp</a><input checked="" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><div class="visually-hidden">切换“MuJoCo Warp”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 current has-children current-page"><a class="current reference internal" href="index.html#">MuJoCo Warp</a><input aria-label="Toggle navigation of MuJoCo Warp" checked="" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="api.html">API</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../unity.html">Unity 插件</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../OpenUSD/index.html">OpenUSD</a><input class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><div class="visually-hidden">切换“OpenUSD”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../OpenUSD/index.html">OpenUSD</a><input aria-label="Toggle navigation of OpenUSD" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/building.html">构建</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcPhysics.html">mjcPhysics</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcf_file_format_plugin.html">文件格式插件</a></li>
@@ -256,12 +278,16 @@
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/exporting.html">导出</a></li>
 </ul>
 </li>
+</ul>
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="../models.html">模型库</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../changelog.html">更新日志</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">链接</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/google-deepmind/mujoco">GitHub</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://mujoco.org">mujoco.org</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://playground.mujoco.org">MuJoCo Playground</a></li>
 </ul>
 </div>
 </div>
@@ -278,16 +304,17 @@
 <span>Back to top</span>
 </a>
 <div class="content-icon-container">
-<div class="view-this-page">
-<a class="muted-link" href="https://mujoco.readthedocs.io/en/stable/_sources/mjwarp/index.rst.txt" title="View this page">
-<svg><use href="#svg-eye"></use></svg>
-<span class="visually-hidden">View this page</span>
-</a>
-</div>
 <div class="theme-toggle-container theme-toggle-content">
-<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
+<svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+<svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+<svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+<svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+</button>
 </div>
-<label class="toc-overlay-icon toc-content-icon" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+<label class="toc-overlay-icon toc-content-icon" for="__toc">
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+</label>
 </div>
 <article id="furo-main-content" role="main">
 <section id="mujoco-warp-mjwarp">
@@ -331,6 +358,10 @@
 <div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span>mujoco-warp
 </pre></div>
 </div>
+<p>MJWarp 仅依赖核心 MuJoCo 绑定（<a class="reference internal" href="../python.html#pyinstallation"><span class="std std-ref">mujoco-core</span></a>）。<code class="docutils literal notranslate"><span class="pre">mjwarp-viewer</span></code> 和 <code class="docutils literal notranslate"><span class="pre">mjwarp-record</span></code> 工具需要 <code class="docutils literal notranslate"><span class="pre">viewer</span></code> 扩展：</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span><span class="s2">"mujoco-warp[viewer]"</span>
+</pre></div>
+</div>
 <p><strong>从源码安装：</strong></p>
 <div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/google-deepmind/mujoco_warp.git
 <span class="nb">cd</span><span class="w"> </span>mujoco_warp
@@ -357,7 +388,7 @@ uv<span class="w"> </span>sync<span class="w"> </span>--all-extras
 <p>这些 MJWarp 变体与对应的 MuJoCo 结构相似，但有几个关键区别：</p>
 <ol class="arabic simple">
 <li><p><a class="reference internal" href="api.html#mujoco_warp.Model" title="mujoco_warp.Model"><code class="xref py py-class docutils literal notranslate"><span class="pre">mjw.Model</span></code></a> 和 <a class="reference internal" href="api.html#mujoco_warp.Data" title="mujoco_warp.Data"><code class="xref py py-class docutils literal notranslate"><span class="pre">mjw.Data</span></code></a> 包含已复制到设备上的 Warp 数组。</p></li>
-<li><p>对于不受支持的功能，<a class="reference internal" href="api.html#mujoco_warp.Model" title="mujoco_warp.Model"><code class="xref py py-class docutils literal notranslate"><span class="pre">mjw.Model</span></code></a> 和 <a class="reference internal" href="api.html#mujoco_warp.Data" title="mujoco_warp.Data"><code class="xref py py-class docutils literal notranslate"><span class="pre">mjw.Data</span></code></a> 中缺少一些相应字段。</p></li>
+<li><p><a class="reference internal" href="api.html#mujoco_warp.Model" title="mujoco_warp.Model"><code class="xref py py-class docutils literal notranslate"><span class="pre">mjw.Model</span></code></a> 和 <a class="reference internal" href="api.html#mujoco_warp.Data" title="mujoco_warp.Data"><code class="xref py py-class docutils literal notranslate"><span class="pre">mjw.Data</span></code></a> 中缺少一些字段，这些字段对应的特性不受支持，或为了 GPU 性能而被省略（参见<a class="reference internal" href="index.html#differences-from-mujoco">与 MuJoCo 的差异</a>）。</p></li>
 </ol>
 </section>
 <section id="batch-sizes">
@@ -421,7 +452,7 @@ uv<span class="w"> </span>sync<span class="w"> </span>--all-extras
 <div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>mjwarp-testspeed<span class="w"> </span>benchmark/humanoid/humanoid.xml
 </pre></div>
 </div>
-<p id="mjwviewer">使用 MJWarp 进行交互式环境仿真</p>
+<p id="mjwviewer">使用 MJWarp 进行交互式环境仿真（需要 <code class="docutils literal notranslate"><span class="pre">mujoco-warp[viewer]</span></code>）</p>
 <div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>mjwarp-viewer<span class="w"> </span>benchmark/humanoid/humanoid.xml
 </pre></div>
 </div>
@@ -445,7 +476,7 @@ uv<span class="w"> </span>sync<span class="w"> </span>--all-extras
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">wp</span><span class="o">.</span><span class="n">capture_launch</span><span class="p">(</span><span class="n">capture</span><span class="o">.</span><span class="n">graph</span><span class="p">)</span>
 </pre></div>
 </div>
-<p>其速度通常比直接调用函数快得多。详情请参阅 <a class="reference external" href="https://nvidia.github.io/warp/modules/runtime.html#graph-api-reference">Warp Graph API 参考</a>。</p>
+<p>其速度通常比直接调用函数快得多。详情请参阅 <a class="reference external" href="https://nvidia.github.io/warp/stable/user_guide/execution_and_performance/concurrency.html#graph-launches">Warp Graph API 参考</a>。</p>
 </section>
 <section id="id1">
 <h3>批量大小<a class="headerlink" href="index.html#id1" title="Link to this heading">#</a></h3>
@@ -572,10 +603,11 @@ uv<span class="w"> </span>sync<span class="w"> </span>--all-extras
 </section>
 <section id="overflow-detection">
 <span id="mjwoverflow"></span><h3>溢出检测<a class="headerlink" href="index.html#overflow-detection" title="Link to this heading">#</a></h3>
-<p>MJWarp 依赖固定大小的缓冲区分配（<a class="reference internal" href="index.html#nconmax">nconmax</a> / <a class="reference internal" href="index.html#naconmax">naconmax</a>、<a class="reference internal" href="index.html#njmax">njmax</a>、<code class="docutils literal notranslate"><span class="pre">nccdmax</span></code> / <code class="docutils literal notranslate"><span class="pre">naccdmax</span></code>、<code class="docutils literal notranslate"><span class="pre">nvmax</span></code>、<a class="reference internal" href="api.html#mujoco_warp.Option.contact_sensor_maxmatch" title="mujoco_warp.Option.contact_sensor_maxmatch"><code class="xref py py-attr docutils literal notranslate"><span class="pre">Option.contact_sensor_maxmatch</span></code></a>）来实现高吞吐的 GPU 执行。当仿真需求超出这些预分配的上限时，就会发生溢出，导致未定义行为。</p>
+<p>MJWarp 依赖固定大小的缓冲区分配（<a class="reference internal" href="index.html#nconmax">nconmax</a> / <a class="reference internal" href="index.html#naconmax">naconmax</a>、<a class="reference internal" href="index.html#njmax">njmax</a>、<code class="docutils literal notranslate"><span class="pre">nccdmax</span></code> / <code class="docutils literal notranslate"><span class="pre">naccdmax</span></code>、<code class="docutils literal notranslate"><span class="pre">nvmax</span></code>、<a class="reference internal" href="api.html#mujoco_warp.Option.contact_sensor_maxmatch" title="mujoco_warp.Option.contact_sensor_maxmatch"><code class="xref py py-attr docutils literal notranslate"><span class="pre">Option.contact_sensor_maxmatch</span></code></a>）来实现高吞吐量的 GPU 执行。当仿真需求超出这些预分配上限时会发生溢出，导致未定义行为。MJWarp 还会检测加速度数值不稳定（<a class="reference internal" href="api.html#mujoco_warp.OverflowType.BADQACC" title="mujoco_warp.OverflowType.BADQACC"><code class="xref py py-attr docutils literal notranslate"><span class="pre">OverflowType.BADQACC</span></code></a>，即 <code class="docutils literal notranslate"><span class="pre">qacc</span></code> 为 <code class="docutils literal notranslate"><span class="pre">NaN</span></code>、<code class="docutils literal notranslate"><span class="pre">Inf</span></code>，或超过 <code class="docutils literal notranslate"><span class="pre">mjMAXVAL</span></code> 时）。</p>
+<p>与 MuJoCo (CPU) 不同，MJWarp 不会自动重置不稳定的世界：这些世界会继续积分，并传播 <code class="docutils literal notranslate"><span class="pre">NaN</span></code>/<code class="docutils literal notranslate"><span class="pre">Inf</span></code>，除非显式重置。</p>
 <p>MJWarp 在 <a class="reference internal" href="api.html#mujoco_warp.Data.overflow" title="mujoco_warp.Data.overflow"><code class="xref py py-attr docutils literal notranslate"><span class="pre">Data.overflow</span></code></a> 中按 world 记录溢出情况，它是形状为 <code class="docutils literal notranslate"><span class="pre">(nworld,)</span></code> 的一维 Warp 数组，存储 <a class="reference internal" href="api.html#mujoco_warp.OverflowType" title="mujoco_warp.OverflowType"><code class="xref py py-class docutils literal notranslate"><span class="pre">mjw.OverflowType</span></code></a> 的位掩码。</p>
 <p><a class="reference internal" href="api.html#mujoco_warp.Data.overflow" title="mujoco_warp.Data.overflow"><code class="xref py py-attr docutils literal notranslate"><span class="pre">Data.overflow</span></code></a> 在创建时初始化为零，并在调用 <a class="reference internal" href="api.html#mujoco_warp.reset_data" title="mujoco_warp.reset_data"><code class="xref py py-func docutils literal notranslate"><span class="pre">mjw.reset_data</span></code></a> 时清零。</p>
-<p class="rubric">以编程方式检查溢出</p>
+<p class="rubric">检查溢出并重置不稳定的世界</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">mjw</span><span class="o">.</span><span class="n">step</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="n">d</span><span class="p">)</span>
 
 <span class="c1"># device-to-host transfer</span>
@@ -584,8 +616,13 @@ uv<span class="w"> </span>sync<span class="w"> </span>--all-extras
 <span class="c1"># check worlds for any overflow</span>
 <span class="n">any_overflow</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">overflow</span> <span class="o">!=</span> <span class="mi">0</span><span class="p">)</span>
 
-<span class="c1"># check for each world for (narrowphase) contact overflow</span>
+<span class="c1"># check each world for (narrowphase) contact overflow</span>
 <span class="n">has_contact_overflow</span> <span class="o">=</span> <span class="p">(</span><span class="n">overflow</span> <span class="o">&amp;</span> <span class="n">mjw</span><span class="o">.</span><span class="n">OverflowType</span><span class="o">.</span><span class="n">NARROWPHASE</span><span class="p">)</span> <span class="o">!=</span> <span class="mi">0</span>
+
+<span class="c1"># auto-reset worlds that became numerically unstable</span>
+<span class="n">badqacc</span> <span class="o">=</span> <span class="p">(</span><span class="n">overflow</span> <span class="o">&amp;</span> <span class="nb">int</span><span class="p">(</span><span class="n">mjw</span><span class="o">.</span><span class="n">OverflowType</span><span class="o">.</span><span class="n">BADQACC</span><span class="p">))</span> <span class="o">!=</span> <span class="mi">0</span>
+<span class="k">if</span> <span class="n">np</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">badqacc</span><span class="p">):</span>
+  <span class="n">mjw</span><span class="o">.</span><span class="n">reset_data</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="n">d</span><span class="p">,</span> <span class="n">reset</span><span class="o">=</span><span class="n">wp</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">badqacc</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">bool</span><span class="p">))</span>
 </pre></div>
 </div>
 <p class="rubric">控制警告</p>
@@ -907,7 +944,7 @@ uv<span class="w"> </span>sync<span class="w"> </span>--all-extras
 </section>
 <section id="batch-rendering">
 <h2>批量渲染<a class="headerlink" href="index.html#batch-rendering" title="Link to this heading">#</a></h2>
-<p>MJWarp 提供了一个基于 <a class="reference external" href="https://nvidia.github.io/warp/api_reference/_generated/warp.Bvh.html#warp.Bvh">Warp 加速 BVH</a> 构建的高吞吐量光线追踪批量渲染器，可并行渲染带有多个相机的多个世界。</p>
+<p>MJWarp 提供了一个基于 <a class="reference external" href="https://nvidia.github.io/warp/stable/api_reference/_generated/warp.Bvh.html">Warp 加速 BVH</a> 构建的高吞吐量光线追踪批量渲染器，可并行渲染带有多个相机的多个世界。</p>
 <p>主要特性：</p>
 <ul class="simple">
 <li><p><strong>带纹理的网格渲染</strong>：BVH 加速的网格渲染，完整支持纹理。</p></li>
@@ -917,7 +954,7 @@ uv<span class="w"> </span>sync<span class="w"> </span>--all-extras
 <li><p><strong>光照与阴影</strong>：动态光照，阴影可配置；可进行域随机化的字段：<code class="docutils literal notranslate"><span class="pre">light_active</span></code>、<code class="docutils literal notranslate"><span class="pre">light_type</span></code>、<code class="docutils literal notranslate"><span class="pre">light_castshadow</span></code>、<code class="docutils literal notranslate"><span class="pre">light_xpos</span></code>、<code class="docutils literal notranslate"><span class="pre">light_xdir</span></code>。</p></li>
 <li><p><strong>异构多相机</strong>：每个世界可有多个相机，每个相机可以有不同的分辨率（<code class="docutils literal notranslate"><span class="pre">cam_resolution</span></code>）、视场角（<code class="docutils literal notranslate"><span class="pre">cam_fovy</span></code>、<code class="docutils literal notranslate"><span class="pre">cam_sensorsize</span></code>、<code class="docutils literal notranslate"><span class="pre">cam_intrinsic</span></code>）和输出模式（<code class="docutils literal notranslate"><span class="pre">cam_output</span></code>）。</p></li>
 <li><p><strong>域随机化</strong>：按世界设置的 <a class="reference internal" href="api.html#mujoco_warp.Model" title="mujoco_warp.Model"><code class="xref py py-class docutils literal notranslate"><span class="pre">mjw.Model</span></code></a> 字段（参见上文的<a class="reference internal" href="index.html#mjwbatch"><span class="std std-ref">批处理模型字段</span></a>）：<code class="docutils literal notranslate"><span class="pre">geom_matid</span></code>、<code class="docutils literal notranslate"><span class="pre">geom_size</span></code>、<code class="docutils literal notranslate"><span class="pre">geom_rgba</span></code>、<code class="docutils literal notranslate"><span class="pre">mat_texid</span></code>、<code class="docutils literal notranslate"><span class="pre">mat_texrepeat</span></code>、<code class="docutils literal notranslate"><span class="pre">mat_rgba</span></code>。</p></li>
-<li><p><strong>BVH 加速的光线/多光线 API</strong>：光线投射：通过 <a class="reference external" href="https://nvidia.github.io/warp/api_reference/_generated/warp.Bvh.html#warp.Bvh">Warp 的 BVH</a> 加速 <a class="reference internal" href="api.html#mujoco_warp.ray" title="mujoco_warp.ray"><code class="xref py py-func docutils literal notranslate"><span class="pre">mjw.ray</span></code></a>、<a class="reference internal" href="api.html#mujoco_warp.rays" title="mujoco_warp.rays"><code class="xref py py-func docutils literal notranslate"><span class="pre">mjw.rays</span></code></a> 和<a class="reference internal" href="../XMLreference.html#sensor-rangefinder"><span class="std std-ref">测距仪传感器</span></a>。</p></li>
+<li><p><strong>BVH 加速的光线/多光线 API</strong>：光线投射：通过 <a class="reference external" href="https://nvidia.github.io/warp/stable/api_reference/_generated/warp.Bvh.html">Warp 的 BVH</a> 加速 <a class="reference internal" href="api.html#mujoco_warp.ray" title="mujoco_warp.ray"><code class="xref py py-func docutils literal notranslate"><span class="pre">mjw.ray</span></code></a>、<a class="reference internal" href="api.html#mujoco_warp.rays" title="mujoco_warp.rays"><code class="xref py py-func docutils literal notranslate"><span class="pre">mjw.rays</span></code></a> 和<a class="reference internal" href="../XMLreference.html#sensor-rangefinder"><span class="std std-ref">测距仪传感器</span></a>。</p></li>
 </ul>
 <section id="id2">
 <h3>基本用法<a class="headerlink" href="index.html#id2" title="Link to this heading">#</a></h3>
@@ -939,6 +976,7 @@ uv<span class="w"> </span>sync<span class="w"> </span>--all-extras
     <span class="n">splat_rgba</span><span class="o">=</span><span class="n">rgba</span><span class="p">,</span>              <span class="c1"># Optional (nsplat, 4) 3DGS RGB color and opacity</span>
     <span class="n">splat_adr</span><span class="o">=</span><span class="n">adr</span><span class="p">,</span>                <span class="c1"># Optional (ngroup+1,) group offsets for per-world splats</span>
     <span class="n">splat_group_id</span><span class="o">=</span><span class="n">group_id</span><span class="p">,</span>      <span class="c1"># Optional (nworld,) splat group index per world</span>
+    <span class="n">backend</span><span class="o">=</span><span class="s2">"warp"</span><span class="p">,</span>               <span class="c1"># Ray-casting backend ("warp" or "optix")</span>
 <span class="p">)</span>
 </pre></div>
 </div>
@@ -961,6 +999,14 @@ uv<span class="w"> </span>sync<span class="w"> </span>--all-extras
 </pre></div>
 </div>
 <p>完整示例可参见 MJWarp 教程 <a class="reference external" href="https://github.com/google-deepmind/mujoco_warp/blob/main/notebooks/tutorial.ipynb">[notebook]</a> <a class="reference external" href="https://colab.research.google.com/github/google-deepmind/mujoco_warp/blob/main/notebooks/tutorial.ipynb">[open in colab]</a>。</p>
+</section>
+<section id="optix-backend">
+<h3>OptiX 后端<a class="headerlink" href="index.html#optix-backend" title="Link to this heading">#</a></h3>
+<p>在 NVIDIA RTX GPU 上，可使用基于 <a class="reference external" href="https://github.com/NVIDIA/warp-optix">warp-optix</a> 构建的可选硬件加速光线投射后端。安装方式：</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span><span class="s2">"mujoco-warp[optix]"</span>
+</pre></div>
+</div>
+<p>将 <code class="docutils literal notranslate"><span class="pre">backend="optix"</span></code> 传给 <a class="reference internal" href="api.html#mujoco_warp.create_render_context" title="mujoco_warp.create_render_context"><code class="xref py py-func docutils literal notranslate"><span class="pre">mjw.create_render_context</span></code></a>（或将 <code class="docutils literal notranslate"><span class="pre">--render_backend=optix</span></code> 传给 <a class="reference internal" href="index.html#testspeed">testspeed</a>）。如果 OptiX 不可用，或场景使用了不受支持的特性（如 flex 或 3D Gaussian splat），MJWarp 会发出警告并回退到 <code class="docutils literal notranslate"><span class="pre">backend="warp"</span></code>。OptiX 渲染无法录制到 CUDA 图（<code class="docutils literal notranslate"><span class="pre">wp.ScopedCapture</span></code>）中，并且 <a class="reference internal" href="api.html#mujoco_warp.ray" title="mujoco_warp.ray"><code class="xref py py-func docutils literal notranslate"><span class="pre">mjw.ray</span></code></a> / <a class="reference internal" href="api.html#mujoco_warp.rays" title="mujoco_warp.rays"><code class="xref py py-func docutils literal notranslate"><span class="pre">mjw.rays</span></code></a> 需要 <code class="docutils literal notranslate"><span class="pre">backend="warp"</span></code>。</p>
 </section>
 <section id="benchmarks">
 <h3>基准测试<a class="headerlink" href="index.html#benchmarks" title="Link to this heading">#</a></h3>
@@ -1055,27 +1101,59 @@ mjwarp-render<span class="w"> </span>scene.xml<span class="w"> </span>--splat<sp
 </ul>
 </section>
 </section>
+<section id="determinism">
+<span id="mjwdeterminism"></span><h2>确定性<a class="headerlink" href="index.html#determinism" title="Link to this heading">#</a></h2>
+<p>默认情况下，MJWarp 中的 GPU 执行是非确定性的（<a class="reference internal" href="api.html#mujoco_warp.DeterminismType.NONE" title="mujoco_warp.DeterminismType.NONE"><code class="xref py py-attr docutils literal notranslate"><span class="pre">DeterminismType.NONE</span></code></a>），以获得最大吞吐量，因为并行线程分配接触、约束和原子归约的顺序是不确定的。可以通过 <a class="reference internal" href="api.html#mujoco_warp.Option.deterministic" title="mujoco_warp.Option.deterministic"><code class="xref py py-attr docutils literal notranslate"><span class="pre">Option.deterministic</span></code></a> 并使用 <a class="reference internal" href="api.html#mujoco_warp.DeterminismType" title="mujoco_warp.DeterminismType"><code class="xref py py-class docutils literal notranslate"><span class="pre">mjw.DeterminismType</span></code></a> 来配置 GPU 上逐位的多次运行可复现性：</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">NONE</span></code>：默认的非确定性执行，以获得最大吞吐量。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">CONTACTS</span></code>：对检测到的接触（<code class="docutils literal notranslate"><span class="pre">Data.contact</span></code>）进行规范的 GPU 排序。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">CONSTRAINT</span></code>：对约束行（<code class="docutils literal notranslate"><span class="pre">Data.efc</span></code>）及相关的约束索引进行规范的 GPU 排序。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">ATOMICS</span></code>：跨内核的确定性浮点原子归约和有序计数器预留。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">ALL</span></code>：<code class="docutils literal notranslate"><span class="pre">CONTACTS</span> <span class="pre">|</span> <span class="pre">CONSTRAINT</span> <span class="pre">|</span> <span class="pre">ATOMICS</span></code>，用于实现 GPU 仿真逐位（bitwise）的多次运行可复现。</p></li>
+</ul>
+<p>设置 <code class="docutils literal notranslate"><span class="pre">m.opt.deterministic</span> <span class="pre">=</span> <span class="pre">True</span></code> 会启用 <a class="reference internal" href="api.html#mujoco_warp.DeterminismType.ALL" title="mujoco_warp.DeterminismType.ALL"><code class="xref py py-attr docutils literal notranslate"><span class="pre">DeterminismType.ALL</span></code></a>（<code class="docutils literal notranslate"><span class="pre">False</span></code> 则设置为 <a class="reference internal" href="api.html#mujoco_warp.DeterminismType.NONE" title="mujoco_warp.DeterminismType.NONE"><code class="xref py py-attr docutils literal notranslate"><span class="pre">DeterminismType.NONE</span></code></a>），也可以将各个标志组合为位掩码：</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">m</span> <span class="o">=</span> <span class="n">mjw</span><span class="o">.</span><span class="n">put_model</span><span class="p">(</span><span class="n">mjm</span><span class="p">)</span>
+<span class="n">m</span><span class="o">.</span><span class="n">opt</span><span class="o">.</span><span class="n">deterministic</span> <span class="o">=</span> <span class="kc">True</span>  <span class="c1"># shorthand for mjw.DeterminismType.ALL</span>
+
+<span class="c1"># or enable specific stages</span>
+<span class="n">m</span><span class="o">.</span><span class="n">opt</span><span class="o">.</span><span class="n">deterministic</span> <span class="o">=</span> <span class="n">mjw</span><span class="o">.</span><span class="n">DeterminismType</span><span class="o">.</span><span class="n">CONTACTS</span> <span class="o">|</span> <span class="n">mjw</span><span class="o">.</span><span class="n">DeterminismType</span><span class="o">.</span><span class="n">CONSTRAINT</span>
+
+<span class="k">with</span> <span class="n">wp</span><span class="o">.</span><span class="n">ScopedCapture</span><span class="p">()</span> <span class="k">as</span> <span class="n">capture</span><span class="p">:</span>
+  <span class="n">mjw</span><span class="o">.</span><span class="n">step</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="n">d</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>命令行工具（<a class="reference internal" href="index.html#testspeed">testspeed</a>、<code class="docutils literal notranslate"><span class="pre">mjwarp-viewer</span></code>）支持 <code class="docutils literal notranslate"><span class="pre">--override="opt.deterministic=True"</span></code>，也支持位掩码形式，例如 <code class="docutils literal notranslate"><span class="pre">--override="opt.deterministic=CONTACTS|CONSTRAINT"</span></code>。对于可变形 <a class="reference internal" href="../XMLreference.html#deformable-flex"><span class="std std-ref">flex</span></a> 网格的批量渲染，请向 <a class="reference internal" href="api.html#mujoco_warp.create_render_context" title="mujoco_warp.create_render_context"><code class="xref py py-func docutils literal notranslate"><span class="pre">mjw.create_render_context</span></code></a> 传入 <code class="docutils literal notranslate"><span class="pre">deterministic=True</span></code>，以便在创建上下文时启用确定性的 flex BVH 顶点法线累加（<a class="reference internal" href="api.html#mujoco_warp.refit_bvh" title="mujoco_warp.refit_bvh"><code class="xref py py-func docutils literal notranslate"><span class="pre">mjw.refit_bvh</span></code></a> 使用 <code class="docutils literal notranslate"><span class="pre">m.opt.deterministic</span></code>）。</p>
+<p class="rubric">适用范围与性能</p>
+<ul class="simple">
+<li><p><strong>开销</strong>：接触和约束的排序以及确定性原子操作会增加 GPU 内存和 kernel 开销，因此默认值仍为 <code class="docutils literal notranslate"><span class="pre">DeterminismType.NONE</span></code>。</p></li>
+<li><p><strong>可复现性保证</strong>：在同一 GPU 上且 <code class="docutils literal notranslate"><span class="pre">nworld</span></code> 相同的情况下，<code class="docutils literal notranslate"><span class="pre">DeterminismType.ALL</span></code> 可提供逐位的多次运行可复现性（包括 <a class="reference internal" href="index.html#mjwgc"><span class="std std-ref">CUDA graph capture</span></a> 及其重放），前提是接触和约束缓冲区没有<a class="reference internal" href="index.html#mjwoverflow"><span class="std std-ref">溢出</span></a>。更改 <code class="docutils literal notranslate"><span class="pre">nworld</span></code> 或 GPU 架构可能会改变线程调度和归约分组。CPU 执行（<code class="docutils literal notranslate"><span class="pre">wp.set_device("cpu")</span></code>）默认即为确定性的。</p></li>
+</ul>
+<div class="note admonition">
+<p class="admonition-title">热启动状态</p>
+<p>求解器热启动会将原始加速度存储在 <a class="reference internal" href="api.html#mujoco_warp.Data.qacc_warmstart" title="mujoco_warp.Data.qacc_warmstart"><code class="xref py py-attr docutils literal notranslate"><span class="pre">Data.qacc_warmstart</span></code></a> 中。在重置 world 或重放状态以实现逐位可复现时，请将 <code class="docutils literal notranslate"><span class="pre">qacc_warmstart</span></code> 与 <code class="docutils literal notranslate"><span class="pre">qpos</span></code> 和 <code class="docutils literal notranslate"><span class="pre">qvel</span></code> 一并重置或恢复（例如通过 <a class="reference internal" href="api.html#mujoco_warp.reset_data" title="mujoco_warp.reset_data"><code class="xref py py-func docutils literal notranslate"><span class="pre">mjw.reset_data</span></code></a> 或带有 <a class="reference internal" href="../APIreference/APItypes.html#mjtstate"><span class="std std-ref">mjSTATE_INTEGRATION</span></a> 的 <a class="reference internal" href="api.html#mujoco_warp.set_state" title="mujoco_warp.set_state"><code class="xref py py-func docutils literal notranslate"><span class="pre">mjw.set_state</span></code></a>），除非热启动已被<a class="reference internal" href="../XMLreference.html#option-flag-warmstart"><span class="std std-ref">禁用</span></a>。</p>
+</div>
+</section>
 <section id="frequently-asked-questions">
 <span id="mjwfaq"></span><h2>常见问题<a class="headerlink" href="index.html#frequently-asked-questions" title="Link to this heading">#</a></h2>
 <section id="learning-frameworks">
 <h3>学习框架<a class="headerlink" href="index.html#learning-frameworks" title="Link to this heading">#</a></h3>
 <p><strong>MJWarp 能与 JAX 配合使用吗？</strong></p>
-<p>可以。MJWarp 可与 <a class="reference external" href="https://jax.readthedocs.io/">JAX</a> 互操作。详情请参阅 <a class="reference external" href="https://nvidia.github.io/warp/modules/interoperability.html#jax">Warp 互操作性</a>文档。</p>
+<p>可以。MJWarp 可与 <a class="reference external" href="https://jax.readthedocs.io/">JAX</a> 互操作。详情请参阅 <a class="reference external" href="https://nvidia.github.io/warp/stable/user_guide/interoperability/jax.html">Warp 互操作性</a>文档。</p>
 <p>此外，<a class="reference internal" href="../mjx.html#mjx"><span class="std std-ref">MJX</span></a> 为 MJWarp 的部分 <a class="reference internal" href="api.html"><span class="doc">API</span></a> 提供了 JAX API。实现方式通过 <code class="docutils literal notranslate"><span class="pre">impl='warp'</span></code> 指定。</p>
 <p><strong>MJWarp 能与 PyTorch 配合使用吗？</strong></p>
-<p>可以。MJWarp 可与 <a class="reference external" href="https://pytorch.org">PyTorch</a> 互操作。详情请参阅 <a class="reference external" href="https://nvidia.github.io/warp/modules/interoperability.html#pytorch">Warp 互操作性</a>文档。</p>
+<p>可以。MJWarp 可与 <a class="reference external" href="https://pytorch.org">PyTorch</a> 互操作。详情请参阅 <a class="reference external" href="https://nvidia.github.io/warp/stable/user_guide/interoperability/pytorch.html">Warp 互操作性</a>文档。</p>
 <p><strong>如何使用 MJWarp 物理引擎训练策略？</strong></p>
 <p>有关使用 MJWarp 物理引擎训练策略的示例，请参阅：</p>
 <ul class="simple">
-<li><p><a class="reference external" href="https://github.com/isaac-sim/IsaacLab/tree/feature/newton">Isaac Lab</a>：通过 <a class="reference external" href="https://github.com/newton-physics/newton">Newton API</a> 训练。</p></li>
+<li><p><a class="reference external" href="https://playground.mujoco.org">MuJoCo Playground</a>：使用 PyTorch 和 <a class="reference external" href="https://reaf-sim.readthedocs.io">reaf-sim</a> 直接基于 MJWarp 进行训练（或在 <a class="reference external" href="https://github.com/google-deepmind/mujoco_playground/tree/main/rss2025">rss2025</a> 中通过 <a class="reference internal" href="../mjx.html#mjx"><span class="std std-ref">MJX</span></a> 进行训练）。</p></li>
+<li><p><a class="reference external" href="https://github.com/isaac-sim/IsaacLab">Isaac Lab</a>：通过 <a class="reference external" href="https://github.com/newton-physics/newton">Newton API</a> 训练。</p></li>
 <li><p><a class="reference external" href="https://github.com/mujocolab/mjlab">mjlab</a>：使用 PyTorch 直接基于 MJWarp 训练。</p></li>
-<li><p><a class="reference external" href="https://github.com/google-deepmind/mujoco_playground">MuJoCo Playground</a>：通过 <a class="reference internal" href="../mjx.html#mjx"><span class="std std-ref">MJX API</span></a> 训练。</p></li>
 </ul>
 </section>
 <section id="features">
 <h3>特性<a class="headerlink" href="index.html#features" title="Link to this heading">#</a></h3>
 <p id="mjwdiff"><strong>MJWarp 是否可微分？</strong></p>
-<p>不可以。MJWarp 目前无法通过 Warp 的<a class="reference external" href="https://nvidia.github.io/warp/modules/differentiability.html#differentiability">自动微分</a>功能实现微分。团队关于为 MJWarp 启用自动微分的最新进展，会在这个 <a class="reference external" href="https://github.com/google-deepmind/mujoco_warp/issues/500">GitHub issue</a> 中跟踪。</p>
+<p>不可以。MJWarp 目前无法通过 Warp 的<a class="reference external" href="https://nvidia.github.io/warp/stable/user_guide/differentiability.html">自动微分</a>功能实现微分。团队关于为 MJWarp 启用自动微分的最新进展，会在这个 <a class="reference external" href="https://github.com/google-deepmind/mujoco_warp/issues/500">GitHub issue</a> 中跟踪。</p>
 <p><strong>MJWarp 支持多 GPU 吗？</strong></p>
 <p>支持。Warp 的 <code class="docutils literal notranslate"><span class="pre">wp.ScopedDevice</span></code> 可实现多 GPU 计算。</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># create a graph for each device</span>
@@ -1093,15 +1171,14 @@ mjwarp-render<span class="w"> </span>scene.xml<span class="w"> </span>--splat<sp
   <span class="n">wp</span><span class="o">.</span><span class="n">capture_launch</span><span class="p">(</span><span class="n">graph</span><span class="p">[</span><span class="n">device</span><span class="p">])</span>
 </pre></div>
 </div>
-<p>详情请参阅 <a class="reference external" href="https://nvidia.github.io/modules/devices.html#example-using-wp-scopeddevice-with-multiple-gpus">Warp 文档</a>；强化学习示例请参阅 <a class="reference external" href="https://mujocolab.github.io/mjlab/main/source/training/distributed_training.html">mjlab 分布式训练</a>。</p>
+<p>详情请参阅 <a class="reference external" href="https://nvidia.github.io/warp/stable/user_guide/execution_and_performance/concurrency.html">Warp 文档</a>；强化学习示例请参阅 <a class="reference external" href="https://mujocolab.github.io/mjlab/main/source/training/distributed_training.html">mjlab 分布式训练</a>。</p>
 <p><strong>MJWarp 在 GPU 上是确定性的吗？</strong></p>
-<p>不是。同一段代码的不同次执行所得结果之间，可能存在顺序或<em>微小的</em>数值差异，这是 GPU 上非确定性原子操作的特征。若要获得确定性结果，请通过 <code class="docutils literal notranslate"><span class="pre">wp.set_device("cpu")</span></code> 将设备设为 CPU。</p>
-<p>关于在 GPU 上实现确定性结果的进展，会在这个 <a class="reference external" href="https://github.com/google-deepmind/mujoco_warp/issues/562">GitHub issue</a> 中跟踪。</p>
+<p>默认不是，这是为了最大化 GPU 吞吐量；不过可以通过设置 <code class="docutils literal notranslate"><span class="pre">m.opt.deterministic</span> <span class="pre">=</span> <span class="pre">True</span></code>（即 <a class="reference internal" href="api.html#mujoco_warp.DeterminismType.ALL" title="mujoco_warp.DeterminismType.ALL"><code class="xref py py-attr docutils literal notranslate"><span class="pre">DeterminismType.ALL</span></code></a>）在 GPU 上启用逐位的多次运行可复现。配置选项和权衡请参阅<a class="reference internal" href="index.html#mjwdeterminism"><span class="std std-ref">确定性</span></a>。</p>
 <p><strong>姿态是如何表示的？</strong></p>
-<p>姿态用单位四元数表示，并遵循 <a class="reference internal" href="../programming/simulation.html#silayout"><span class="std std-ref">MuJoCo 的约定</span></a>：<code class="docutils literal notranslate"><span class="pre">w,</span> <span class="pre">x,</span> <span class="pre">y,</span> <span class="pre">z</span></code> 或 <code class="docutils literal notranslate"><span class="pre">scalar,</span> <span class="pre">vector</span></code>。</p>
+<p>朝向以单位四元数表示，并遵循 <a class="reference internal" href="../programming/simulation.html#silayout"><span class="std std-ref">MuJoCo 的约定</span></a>：<code class="docutils literal notranslate"><span class="pre">w,</span> <span class="pre">x,</span> <span class="pre">y,</span> <span class="pre">z</span></code> 或 <code class="docutils literal notranslate"><span class="pre">scalar,</span> <span class="pre">vector</span></code>。<a class="reference internal" href="api.html#mujoco_warp.Data" title="mujoco_warp.Data"><code class="xref py py-class docutils literal notranslate"><span class="pre">mjw.Data</span></code></a> 以四元数（<code class="docutils literal notranslate"><span class="pre">xquat</span></code>、<code class="docutils literal notranslate"><span class="pre">xiquat</span></code>、<code class="docutils literal notranslate"><span class="pre">geom_xquat</span></code>、<code class="docutils literal notranslate"><span class="pre">site_xquat</span></code>）存储刚体、刚体惯量、几何体和站点的笛卡尔朝向，并省略相应的旋转矩阵字段（<code class="docutils literal notranslate"><span class="pre">xmat</span></code>、<code class="docutils literal notranslate"><span class="pre">ximat</span></code>、<code class="docutils literal notranslate"><span class="pre">geom_xmat</span></code>、<code class="docutils literal notranslate"><span class="pre">site_xmat</span></code>）。</p>
 <div class="note admonition">
-<p class="admonition-title"><code class="docutils literal notranslate"><span class="pre">wp.quaternion</span></code></p>
-<p>MJWarp 使用 Warp 的<a class="reference external" href="https://nvidia.github.io/warp/modules/functions.html#warp.quaternion">内置类型</a> <code class="docutils literal notranslate"><span class="pre">wp.quaternion</span></code>。但需要注意，MJWarp 并不使用 Warp 的 <code class="docutils literal notranslate"><span class="pre">x,</span> <span class="pre">y,</span> <span class="pre">z,</span> <span class="pre">w</span></code> 四元数约定或运算，而是实现了遵循 MuJoCo 约定的四元数例程。具体实现请参见 <a class="reference external" href="https://github.com/google-deepmind/mujoco_warp/blob/main/mujoco_warp/_src/math.py">math.py</a>。</p>
+<p class="admonition-title"><code class="docutils literal notranslate"><span class="pre">wp.quat</span></code></p>
+<p>MJWarp 使用 Warp 的<a class="reference external" href="https://nvidia.github.io/warp/stable/api_reference/_generated/warp.quat.html">内置类型</a> <code class="docutils literal notranslate"><span class="pre">wp.quat</span></code>。但需要注意的是，MJWarp 并不使用 Warp 的 <code class="docutils literal notranslate"><span class="pre">x,</span> <span class="pre">y,</span> <span class="pre">z,</span> <span class="pre">w</span></code> 四元数约定或运算，而是实现了遵循 MuJoCo 约定的四元数例程。具体实现请参阅 <a class="reference external" href="https://github.com/google-deepmind/mujoco_warp/blob/main/mujoco_warp/_src/math.py">math.py</a>。</p>
 </div>
 <p><strong>MJWarp 是否有命名访问 API / bind？</strong></p>
 <p>没有。该功能的更新进展在此 <a class="reference external" href="https://github.com/google-deepmind/mujoco_warp/issues/884">GitHub issue</a> 中跟踪。</p>
@@ -1112,8 +1189,8 @@ mjwarp-render<span class="w"> </span>scene.xml<span class="w"> </span>--splat<sp
 <p>默认情况下，对于批量仿真，许多 <a class="reference internal" href="api.html#mujoco_warp.Data" title="mujoco_warp.Data"><code class="xref py py-class docutils literal notranslate"><span class="pre">mjw.Data</span></code></a> 字段带有一个大小为 <code class="docutils literal notranslate"><span class="pre">Data.nworld</span></code> 的前置批量维度。部分 <a class="reference internal" href="api.html#mujoco_warp.Model" title="mujoco_warp.Model"><code class="xref py py-class docutils literal notranslate"><span class="pre">mjw.Model</span></code></a> 字段带有一个大小为 <code class="docutils literal notranslate"><span class="pre">1</span></code> 的前置批量维度，表示该<a class="reference internal" href="index.html#mjwbatch"><span class="std std-ref">字段可以用一组批量参数数组覆盖，以实现域随机化</span></a>。</p>
 <p>此外，包括 <code class="docutils literal notranslate"><span class="pre">Model.M</span></code>、<code class="docutils literal notranslate"><span class="pre">Data.efc.J</span></code> 和 <code class="docutils literal notranslate"><span class="pre">Data.efc.D</span></code> 在内的某些字段经过了填充，以便在 GPU 上快速加载。</p>
 <p><strong>为什么 MJWarp 与 MuJoCo 的数值结果不同？</strong></p>
-<p>MJWarp 使用 <code class="docutils literal notranslate"><span class="pre">float</span> <span class="pre">&lt;https://nvidia.github.io/warp/modules/functions.html#warp.float32&gt;`__s</span> <span class="pre">in</span> <span class="pre">contrast</span> <span class="pre">to</span> <span class="pre">MuJoCo's</span> <span class="pre">default</span> <span class="pre">double</span> <span class="pre">representation</span> <span class="pre">for</span> <span class="pre">:ref:`mjtNum</span></code>，而 MuJoCo 默认使用双精度表示。求解器设置（包括迭代次数、碰撞检测和较小的摩擦值）可能对浮点表示的差异比较敏感。</p>
-<p>如果遇到意外结果（包括 NaN），请提交一个 GitHub issue。</p>
+<p>MJWarp 使用单精度 <a class="reference external" href="https://nvidia.github.io/warp/stable/api_reference/_generated/warp.float32.html">float32</a>，而 MuJoCo 对 <a class="reference internal" href="../APIreference/APItypes.html#mjtnum"><span class="std std-ref">mjtNum</span></a> 默认使用双精度（float64）表示。求解器设置（包括迭代次数）、碰撞检测以及较小的摩擦值可能对浮点表示的差异比较敏感。</p>
+<p>如果遇到意外结果（包括 NaN），请注意：除非设置了 <a class="reference internal" href="../APIreference/APItypes.html#mjtdisablebit"><span class="std std-ref">mjDSBL_AUTORESET</span></a>，否则 MuJoCo（CPU）会在出现 <code class="docutils literal notranslate"><span class="pre">mjWARN_BADQACC</span></code> 时自动重置 <code class="docutils literal notranslate"><span class="pre">mjData</span></code>；而 MJWarp 不会自动重置不稳定的 world（它会在 <a class="reference internal" href="api.html#mujoco_warp.Data.overflow" title="mujoco_warp.Data.overflow"><code class="xref py py-attr docutils literal notranslate"><span class="pre">Data.overflow</span></code></a> 中设置 <a class="reference internal" href="api.html#mujoco_warp.OverflowType.BADQACC" title="mujoco_warp.OverflowType.BADQACC"><code class="xref py py-attr docutils literal notranslate"><span class="pre">OverflowType.BADQACC</span></code></a> 并继续步进）。如果遇到意外的物理问题，请提交 GitHub issue。</p>
 <p><strong>如何修复仿真运行时警告？</strong></p>
 <p>当仿真期间的内存需求超出已有分配时，会给出警告：</p>
 <ul class="simple">
@@ -1135,19 +1212,27 @@ mjwarp-render<span class="w"> </span>scene.xml<span class="w"> </span>--splat<sp
 </pre></div>
 </div>
 <p><strong>是否可以提前编译 MJWarp，而不是在运行时编译？</strong></p>
-<p>可以。详情请参阅 Warp 的 <a class="reference external" href="https://nvidia.github.io/warp/codegen.html#ahead-of-time-compilation-workflows">提前编译工作流（Ahead-of-Time Compilation Workflows）</a> 文档。</p>
+<p>可以。详情请参阅 Warp 的 <a class="reference external" href="https://nvidia.github.io/warp/stable/user_guide/programming_model/code_generation.html#ahead-of-time-compilation-workflows">提前编译工作流（Ahead-of-Time Compilation Workflows）</a> 文档。</p>
 </section>
 </section>
 <section id="differences-from-mujoco">
 <h2>与 MuJoCo 的差异<a class="headerlink" href="index.html#differences-from-mujoco" title="Link to this heading">#</a></h2>
 <p>本节说明 MJWarp 与 MuJoCo 之间的差异。</p>
+<section id="orientations">
+<h3>朝向<a class="headerlink" href="index.html#orientations" title="Link to this heading">#</a></h3>
+<p>为降低 GPU 显存带宽，<a class="reference internal" href="api.html#mujoco_warp.Data" title="mujoco_warp.Data"><code class="xref py py-class docutils literal notranslate"><span class="pre">mjw.Data</span></code></a> 将刚体、刚体惯量、几何体和站点的笛卡尔朝向存储为单位四元数（<code class="docutils literal notranslate"><span class="pre">xquat</span></code>、<code class="docutils literal notranslate"><span class="pre">xiquat</span></code>、<code class="docutils literal notranslate"><span class="pre">geom_xquat</span></code> 和 <code class="docutils literal notranslate"><span class="pre">site_xquat</span></code>），并省略了 <a class="reference internal" href="../APIreference/APItypes.html#mjdata"><span class="std std-ref">mjData</span></a> 中的旋转矩阵字段（<code class="docutils literal notranslate"><span class="pre">xmat</span></code>、<code class="docutils literal notranslate"><span class="pre">ximat</span></code>、<code class="docutils literal notranslate"><span class="pre">geom_xmat</span></code> 和 <code class="docutils literal notranslate"><span class="pre">site_xmat</span></code>）。<a class="reference internal" href="api.html#mujoco_warp.get_data_into" title="mujoco_warp.get_data_into"><code class="xref py py-func docutils literal notranslate"><span class="pre">mjw.get_data_into</span></code></a> 在将数据复制到 <a class="reference internal" href="../APIreference/APItypes.html#mjdata"><span class="std std-ref">mjData</span></a> 时会填充这些旋转矩阵。</p>
+</section>
 <section id="warmstart">
 <h3>热启动<a class="headerlink" href="index.html#warmstart" title="Link to this heading">#</a></h3>
 <p>如果热启动未被<a class="reference internal" href="../XMLreference.html#option-flag-warmstart"><span class="std std-ref">禁用</span></a>，MJWarp 求解器的热启动始终使用 <code class="docutils literal notranslate"><span class="pre">qacc_warmstart</span></code> 来初始化加速度。相比之下，MuJoCo 会比较 <code class="docutils literal notranslate"><span class="pre">qacc_smooth</span></code> 和 <code class="docutils literal notranslate"><span class="pre">qacc_warmstart</span></code>，以确定使用其中哪一个进行初始化。</p>
 </section>
 <section id="inertia-matrix-factorization">
 <h3>惯性矩阵分解<a class="headerlink" href="index.html#inertia-matrix-factorization" title="Link to this heading">#</a></h3>
-<p>MJWarp 对惯性矩阵按每棵树分别进行分解，结果存储在 <code class="docutils literal notranslate"><span class="pre">qLD</span></code> 中；根据树的大小，会采用 Warp 的 <code class="docutils literal notranslate"><span class="pre">U'U</span></code> Cholesky 分解 <a class="reference external" href="https://nvidia.github.io/warp/language_reference/_generated/warp._src.lang.tile_cholesky.html">wp.tile_cholesky</a>、MuJoCo 的稀疏逆序 <code class="docutils literal notranslate"><span class="pre">L'DL</span></code> 例程，或简单的对角求逆例程。</p>
+<p>MJWarp 对惯量矩阵按树进行分解，结果存储在 <code class="docutils literal notranslate"><span class="pre">qLD</span></code> 中；根据树的大小，会选用 Warp 的 <code class="docutils literal notranslate"><span class="pre">U'U</span></code> Cholesky 分解 <a class="reference external" href="https://nvidia.github.io/warp/stable/language_reference/_generated/warp.tile_cholesky.html">wp.tile_cholesky</a>、MuJoCo 的稀疏逆序 <code class="docutils literal notranslate"><span class="pre">L'DL</span></code> 例程，或简单的对角求逆例程。</p>
+</section>
+<section id="discrete-smooth-solve">
+<h3>离散光滑求解<a class="headerlink" href="index.html#discrete-smooth-solve" title="Link to this heading">#</a></h3>
+<p>在 <code class="docutils literal notranslate"><span class="pre">integrator="discrete"</span></code> 且 <code class="docutils literal notranslate"><span class="pre">solver="Newton"</span></code> 的情况下，当 3x3 分块稀疏因子未覆盖该度量时，MuJoCo 会通过 Cholesky 分解直接求解无约束光滑加速度 <code class="docutils literal notranslate"><span class="pre">qacc_smooth</span></code>。对于未被覆盖的 3D 柔性体和铰接柔性体，MJWarp 在 <code class="docutils literal notranslate"><span class="pre">eff_solve</span></code> 中保留并行的 Jacobi 预条件 CG，因为在较大的 <code class="docutils literal notranslate"><span class="pre">nv</span></code> 上按世界串行分解或扫描的性能不如并行的 GPU 矩阵向量乘；两者都会在 <code class="docutils literal notranslate"><span class="pre">opt.tolerance</span></code> 范围内收敛到相同的 <code class="docutils literal notranslate"><span class="pre">qacc_smooth</span></code>。</p>
 </section>
 <section id="options">
 <h3>选项<a class="headerlink" href="index.html#options" title="Link to this heading">#</a></h3>
@@ -1160,13 +1245,14 @@ mjwarp-render<span class="w"> </span>scene.xml<span class="w"> </span>--splat<sp
 <p><a class="reference internal" href="../XMLreference.html#option-flag"><span class="std std-ref">disableflags</span></a> 有以下差异：</p>
 <ul class="simple">
 <li><p><a class="reference internal" href="../APIreference/APItypes.html#mjtdisablebit"><span class="std std-ref">mjDSBL_MIDPHASE</span></a> 不可用。</p></li>
-<li><p><a class="reference internal" href="../APIreference/APItypes.html#mjtdisablebit"><span class="std std-ref">mjDSBL_AUTORESET</span></a> 不可用。</p></li>
+<li><p><a class="reference internal" href="../APIreference/APItypes.html#mjtdisablebit"><span class="std std-ref">mjDSBL_AUTORESET</span></a> 不起作用：未实现不稳定时的自动重置，因此世界不会被自动重置。</p></li>
 <li><p><a class="reference internal" href="../APIreference/APItypes.html#mjtdisablebit"><span class="std std-ref">mjDSBL_NATIVECCD</span></a> 会将默认的 box-box 碰撞器从 CCD 改为基元碰撞器。</p></li>
 </ul>
 <p><a class="reference internal" href="../XMLreference.html#option-flag"><span class="std std-ref">enableflags</span></a> 有以下差异：</p>
 <ul class="simple">
 <li><p><a class="reference internal" href="../APIreference/APItypes.html#mjtenablebit"><span class="std std-ref">mjENBL_OVERRIDE</span></a> 不可用。</p></li>
 <li><p><a class="reference internal" href="../APIreference/APItypes.html#mjtenablebit"><span class="std std-ref">mjENBL_FWDINV</span></a> 不可用。</p></li>
+<li><p><a class="reference internal" href="../APIreference/APItypes.html#mjtenablebit"><span class="std std-ref">mjENBL_SPECULATIVE</span></a> 不可用。</p></li>
 </ul>
 <p>另外还提供以下仅限 MJWarp 的选项：</p>
 <ul class="simple">
@@ -1176,6 +1262,7 @@ mjwarp-render<span class="w"> </span>scene.xml<span class="w"> </span>--splat<sp
 <li><p><code class="docutils literal notranslate"><span class="pre">run_collision_detection</span></code>：使用碰撞检测例程</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">contact_sensor_maxmatch</span></code>：接触传感器匹配条件所允许的最大接触数</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">warn_overflow</span></code>：遇到仿真溢出时发出警告</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">deterministic</span></code>：<a class="reference internal" href="index.html#mjwdeterminism"><span class="std std-ref">确定性执行</span></a>的位掩码（<a class="reference internal" href="api.html#mujoco_warp.DeterminismType" title="mujoco_warp.DeterminismType"><code class="xref py py-class docutils literal notranslate"><span class="pre">mjw.DeterminismType</span></code></a>）</p></li>
 </ul>
 <div class="note admonition">
 <p class="admonition-title">流体模型</p>
@@ -1337,7 +1424,7 @@ mjwarp-render<span class="w"> </span>scene.xml<span class="w"> </span>--splat<sp
 </section>
 <section id="pair-wise-colliders">
 <span id="mjwpairwise"></span><h3>成对碰撞器（Pair-wise colliders）<a class="headerlink" href="index.html#pair-wise-colliders" title="Link to this heading">#</a></h3>
-<p>下表列出了 MJWarp 中不同几何体对所使用的碰撞器，以及生成的最大接触数。使用切换开关可查看在选项 <a class="reference internal" href="../XMLreference.html#option-flag-nativeccd"><span class="std std-ref">nativeccd</span></a>、<a class="reference internal" href="../XMLreference.html#option-flag-multiccd"><span class="std std-ref">multiccd</span></a> 和 <a class="reference internal" href="../XMLreference.html#body-geom-margin"><span class="std std-ref">margin</span></a> 下的最大接触数。</p>
+<p>下表给出了 MJWarp 中不同几何体对所使用的碰撞器以及生成的最大接触数量的信息。使用开关可查看在选项 <a class="reference internal" href="../XMLreference.html#option-flag-nativeccd"><span class="std std-ref">nativeccd</span></a> 和 <a class="reference internal" href="../XMLreference.html#option-flag-multiccd"><span class="std std-ref">multiccd</span></a> 下的最大接触数量。</p>
 <div class="pairwise-toggles">
 <div class="pairwise-toggle-item">
 <label class="pairwise-switch">
@@ -1352,13 +1439,6 @@ mjwarp-render<span class="w"> </span>scene.xml<span class="w"> </span>--splat<sp
 <span class="pairwise-slider"></span>
 </label>
 <span>multiccd</span>
-</div>
-<div class="pairwise-toggle-item">
-<label class="pairwise-switch">
-<input id="margin-checkbox" type="checkbox"/>
-<span class="pairwise-slider"></span>
-</label>
-<span>with margin</span>
 </div>
 </div><div class="table-wrapper colwidths-auto table-pairwise docutils container">
 <table class="table-pairwise docutils align-default">
@@ -1405,9 +1485,9 @@ mjwarp-render<span class="w"> </span>scene.xml<span class="w"> </span>--splat<sp
 <td></td>
 <td><div class="line-block"> <div class="line">primitive</div> <div class="line"><strong>2</strong></div> </div></td>
 <td><div class="line-block"> <div class="line">CCD</div> <div class="line"><strong>1</strong></div> </div></td>
-<td><div class="line-block"> <div class="line">CCD</div> <div class="line"><strong>1</strong></div> </div></td>
+<td><div class="line">CCD</div> <div class="line"><strong class="mjw-cap-ccd">2</strong></div></td>
 <td><div class="line-block"> <div class="line">primitive</div> <div class="line"><strong>2</strong></div> </div></td>
-<td><div class="line-block"> <div class="line">CCD</div> <div class="line"><strong>1</strong></div> </div></td>
+<td><div class="line">CCD</div> <div class="line"><strong class="mjw-cap-ccd">2</strong></div></td>
 <td><div class="line-block"> <div class="line">SDF</div> <div class="line"><a class="reference internal" href="../XMLreference.html#option-sdf-initpoints"><span class="std std-ref">sdf_initpoints</span></a></div> </div></td>
 </tr>
 <tr class="row-even"><th class="stub"><p>椭球体</p></th>
@@ -1434,7 +1514,7 @@ mjwarp-render<span class="w"> </span>scene.xml<span class="w"> </span>--splat<sp
 <td></td>
 <td></td>
 <td><div class="mjw-boxbox"> <div class="line">CCD</div> <div class="line"><strong>4</strong></div> </div></td>
-<td><div class="line">CCD</div> <div class="line"><span class="mjw-mesh-ccd"><strong>4</strong></span></div></td>
+<td><div class="line">CCD</div> <div class="line"><strong class="mjw-ccd">4</strong></div></td>
 <td><div class="line-block"> <div class="line">SDF</div> <div class="line"><a class="reference internal" href="../XMLreference.html#option-sdf-initpoints"><span class="std std-ref">sdf_initpoints</span></a></div> </div></td>
 </tr>
 <tr class="row-odd"><th class="stub"><p>网格</p></th>
@@ -1443,7 +1523,7 @@ mjwarp-render<span class="w"> </span>scene.xml<span class="w"> </span>--splat<sp
 <td></td>
 <td></td>
 <td></td>
-<td><div class="line">CCD</div> <div class="line"><span class="mjw-mesh-ccd"><strong>4</strong></span></div></td>
+<td><div class="line">CCD</div> <div class="line"><strong class="mjw-ccd">4</strong></div></td>
 <td><div class="line-block"> <div class="line">MeshSDF</div> <div class="line"><a class="reference internal" href="../XMLreference.html#option-sdf-initpoints"><span class="std std-ref">sdf_initpoints</span></a></div> </div></td>
 </tr>
 <tr class="row-even"><th class="stub"><p>SDF</p></th>
@@ -1462,34 +1542,28 @@ mjwarp-render<span class="w"> </span>scene.xml<span class="w"> </span>--splat<sp
   (() => {
     const nativeccd = document.getElementById('nativeccd-checkbox');
     const multiccd = document.getElementById('multiccd-checkbox');
-    const margin = document.getElementById('margin-checkbox');
 
     const update = () => {
       const isNative = nativeccd && nativeccd.checked;
       const isMulti = multiccd && multiccd.checked;
-      const isMargin = margin && margin.checked;
 
-      const ccdVal = (isMulti && !isMargin) ? '4' : '1';
+      const ccdVal = isMulti ? '4' : '1';
       document.querySelectorAll('.mjw-ccd').forEach(el => el.textContent = ccdVal);
 
-      const meshVal = (isMulti && isMargin)
-        ? '<a href="index.html#mjwccdmargin">not implemented</a>'
-        : `<strong>${ccdVal}</strong>`;
-      document.querySelectorAll('.mjw-mesh-ccd').forEach(el => el.innerHTML = meshVal);
+      const capVal = isMulti ? '2' : '1';
+      document.querySelectorAll('.mjw-cap-ccd').forEach(el => el.textContent = capVal);
 
       const boxbox = document.querySelector('.mjw-boxbox');
       if (boxbox) {
         if (!isNative) {
           boxbox.innerHTML = '<div class="line">primitive</div><div class="line"><strong>8</strong></div>';
-        } else if (isMargin) {
-          boxbox.innerHTML = '<div class="line">CCD</div><div class="line"><a href="index.html#mjwccdmargin">not implemented</a></div>';
         } else {
-          boxbox.innerHTML = `<div class="line">CCD</div><div class="line"><strong>${isMulti ? '4' : '1'}</strong></div>`;
+          boxbox.innerHTML = `<div class="line">CCD</div><div class="line"><strong>${ccdVal}</strong></div>`;
         }
       }
     };
 
-    [nativeccd, multiccd, margin].forEach(cb => cb && cb.addEventListener('change', update));
+    [nativeccd, multiccd].forEach(cb => cb && cb.addEventListener('change', update));
   })();
 </script></section>
 <section id="box-box-collisions">
@@ -1499,35 +1573,6 @@ mjwarp-render<span class="w"> </span>scene.xml<span class="w"> </span>--splat<sp
 </pre></div>
 </div>
 <p>专用碰撞器最多生成 8 个接触点，而凸体流水线最多生成 4 个，这可能会提升涉及箱体堆叠或操作的任务中的接触稳定性。</p>
-</section>
-<section id="ccd-margin">
-<span id="mjwccdmargin"></span><h3>CCD 边距<a class="headerlink" href="index.html#ccd-margin" title="Link to this heading">#</a></h3>
-<p>非零的<a class="reference internal" href="../XMLreference.html#body-geom-margin"><span class="std std-ref">几何体 margin</span></a> 或<a class="reference internal" href="../XMLreference.html#contact-pair-margin"><span class="std std-ref">几何体对 margin</span></a> 在某些 CCD 碰撞器中不受支持，调用 <a class="reference internal" href="api.html#mujoco_warp.put_model" title="mujoco_warp.put_model"><code class="xref py py-func docutils literal notranslate"><span class="pre">mjw.put_model</span></code></a> 时会抛出 <code class="docutils literal notranslate"><span class="pre">NotImplementedError</span></code>：</p>
-<div class="table-wrapper colwidths-given docutils container">
-<table class="docutils align-left" style="width: 90%">
-<colgroup>
-<col style="width: 30.0%"/>
-<col style="width: 30.0%"/>
-<col style="width: 40.0%"/>
-</colgroup>
-<thead>
-<tr class="row-odd"><th class="head"><p>几何体对</p></th>
-<th class="head"><p>场景</p></th>
-<th class="head"><p>解决方法</p></th>
-</tr>
-</thead>
-<tbody>
-<tr class="row-even"><td><p>box-box、box-mesh、mesh-mesh</p></td>
-<td><p>启用了 <a class="reference internal" href="../XMLreference.html#option-flag-multiccd"><span class="std std-ref">MULTICCD</span></a>（默认开启）</p></td>
-<td><p>将 margin 设为 <code class="docutils literal notranslate"><span class="pre">0</span></code>，或禁用 <code class="docutils literal notranslate"><span class="pre">MULTICCD</span></code></p></td>
-</tr>
-<tr class="row-odd"><td><p>box-box</p></td>
-<td><p>启用了 <a class="reference internal" href="../XMLreference.html#option-flag-nativeccd"><span class="std std-ref">NATIVECCD</span></a>（默认开启）</p></td>
-<td><p>将 margin 设为 <code class="docutils literal notranslate"><span class="pre">0</span></code>，或禁用 <code class="docutils literal notranslate"><span class="pre">NATIVECCD</span></code></p></td>
-</tr>
-</tbody>
-</table>
-</div>
 </section>
 <section id="rendering">
 <h3>渲染<a class="headerlink" href="index.html#rendering" title="Link to this heading">#</a></h3>
@@ -1637,6 +1682,7 @@ mjwarp-render<span class="w"> </span>scene.xml<span class="w"> </span>--splat<sp
 </li>
 <li><a class="reference internal" href="index.html#batch-rendering">批量渲染</a><ul>
 <li><a class="reference internal" href="index.html#id2">基本用法</a></li>
+<li><a class="reference internal" href="index.html#optix-backend">OptiX 后端</a></li>
 <li><a class="reference internal" href="index.html#benchmarks">基准测试</a></li>
 <li><a class="reference internal" href="index.html#d-gaussian-splatting-3dgs">3D 高斯泼溅（3D Gaussian Splatting，3DGS）</a><ul>
 <li><a class="reference internal" href="index.html#physical-occlusion">物理遮挡</a></li>
@@ -1650,6 +1696,7 @@ mjwarp-render<span class="w"> </span>scene.xml<span class="w"> </span>--splat<sp
 <li><a class="reference internal" href="index.html#notes">注意事项</a></li>
 </ul>
 </li>
+<li><a class="reference internal" href="index.html#determinism">确定性</a></li>
 <li><a class="reference internal" href="index.html#frequently-asked-questions">常见问题</a><ul>
 <li><a class="reference internal" href="index.html#learning-frameworks">学习框架</a></li>
 <li><a class="reference internal" href="index.html#features">特性</a></li>
@@ -1657,14 +1704,15 @@ mjwarp-render<span class="w"> </span>scene.xml<span class="w"> </span>--splat<sp
 </ul>
 </li>
 <li><a class="reference internal" href="index.html#differences-from-mujoco">与 MuJoCo 的差异</a><ul>
+<li><a class="reference internal" href="index.html#orientations">朝向</a></li>
 <li><a class="reference internal" href="index.html#warmstart">热启动</a></li>
 <li><a class="reference internal" href="index.html#inertia-matrix-factorization">惯性矩阵分解</a></li>
+<li><a class="reference internal" href="index.html#discrete-smooth-solve">离散光滑求解</a></li>
 <li><a class="reference internal" href="index.html#options">选项</a></li>
 <li><a class="reference internal" href="index.html#sdf-plugins">SDF 插件</a></li>
 <li><a class="reference internal" href="index.html#physics-callbacks">物理回调</a></li>
 <li><a class="reference internal" href="index.html#pair-wise-colliders">成对碰撞器（Pair-wise colliders）</a></li>
 <li><a class="reference internal" href="index.html#box-box-collisions">Box-box 碰撞</a></li>
-<li><a class="reference internal" href="index.html#ccd-margin">CCD margin</a></li>
 <li><a class="reference internal" href="index.html#rendering">渲染</a></li>
 </ul>
 </li>
@@ -1677,16 +1725,16 @@ mjwarp-render<span class="w"> </span>scene.xml<span class="w"> </span>--splat<sp
 </aside>
 </div>
 </div><script src="../_static/documentation_options.js@v=5929fcd5"></script>
-<script src="../_static/doctools.js@v=9a2dae69"></script>
-<script src="../_static/sphinx_highlight.js@v=dc90522c"></script>
-<script src="../_static/scripts/furo.js@v=5fa4622c"></script>
+<script src="../_static/doctools.js@v=fd6eb6e6"></script>
+<script src="../_static/sphinx_highlight.js@v=6ffebe34"></script>
+<script src="../_static/scripts/furo.js@v=46bd48cc"></script>
 <script src="../_static/clipboard.min.js@v=a7894cd8"></script>
 <script src="../_static/copybutton.js@v=f281be69"></script>
-<script src="../_static/katex.min.js@v=1ff01101"></script>
-<script src="../_static/auto-render.min.js@v=8b9f325c"></script>
+<script src="../_static/katex.min.js@v=5cc8ed51"></script>
+<script src="../_static/auto-render.min.js@v=af98beb9"></script>
 <script src="../_static/katex_autorenderer.js@v=ae454eff"></script>
 <script src="../_static/design-tabs.js@v=f930bc37"></script>
-<script src="../_static/linenumbers.js@v=0c413467"></script>
+<script src="../_static/linenumbers.js@v=70458f8d"></script>
 <script src="../_static/onthispage_mjwarp.js@v=7109a5a0"></script>
 
 <div id="i18n-fab" style="position:fixed;right:16px;bottom:16px;z-index:9999;font:14px/1.4 sans-serif">

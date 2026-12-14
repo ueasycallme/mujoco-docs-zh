@@ -8,16 +8,17 @@
 <link href="_static/favicons/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180" type="image/png"/>
 <link href="_static/favicons/favicon-180x180.png" rel="icon" sizes="180x180" type="image/png"/>
 <link href="_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="genindex.html" rel="index" title="Index"/><link href="search.html" rel="search" title="Search"/><link href="mjwarp/index.html" rel="next" title="MuJoCo Warp (MJWarp)"/><link href="mjx.html" rel="prev" title="MuJoCo XLA (MJX)"/>
-<!-- Generated with Sphinx 7.4.7 and Furo 2024.08.06 -->
+<link as="image" href="_static/banner.svg" rel="prefetch"/>
+<!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
 <title>MJX API - MuJoCo 文档</title>
 <link href="_static/pygments.css@v=b86133f3.css" rel="stylesheet" type="text/css"/>
-<link href="_static/styles/furo.css@v=354aac6f.css" rel="stylesheet" type="text/css"/>
+<link href="_static/styles/furo.css@v=7bdb33bb.css" rel="stylesheet" type="text/css"/>
 <link href="_static/copybutton.css@v=76b2166b.css" rel="stylesheet" type="text/css"/>
-<link href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css" rel="stylesheet" type="text/css"/>
-<link href="_static/katex-math.css@v=91adb8b6.css" rel="stylesheet" type="text/css"/>
+<link href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" rel="stylesheet" type="text/css"/>
+<link href="_static/katex-math.css@v=05624691.css" rel="stylesheet" type="text/css"/>
 <link href="_static/sphinx-design.min.css@v=95c83b7e.css" rel="stylesheet" type="text/css"/>
-<link href="_static/styles/furo-extensions.css@v=302659d7.css" rel="stylesheet" type="text/css"/>
-<link href="_static/theme_overrides.css@v=9b8f763b.css" rel="stylesheet" type="text/css"/>
+<link href="_static/styles/furo-extensions.css@v=8dab3a3b.css" rel="stylesheet" type="text/css"/>
+<link href="_static/theme_overrides.css@v=8d83ad8c.css" rel="stylesheet" type="text/css"/>
 <link href="_static/theme_overrides_mjwarp.css@v=e08d3b36.css" rel="stylesheet" type="text/css"/>
 <style>
   body {
@@ -182,24 +183,33 @@
 </svg>
 </symbol>
 </svg>
-<input class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
-<input class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
-<label class="overlay sidebar-overlay" for="__navigation"><div class="visually-hidden">隐藏导航侧边栏</div></label>
-<label class="overlay toc-overlay" for="__toc"><div class="visually-hidden">隐藏目录侧边栏</div></label>
+<input aria-label="Toggle site navigation sidebar" class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
+<input aria-label="Toggle table of contents sidebar" class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
 <a class="skip-to-content muted-link" href="mjx_api.html#furo-main-content">Skip to content</a>
 <div class="page">
 <header class="mobile-header">
 <div class="header-left">
-<label class="nav-overlay-icon" for="__navigation"><div class="visually-hidden">切换站点导航侧边栏</div> <i class="icon"><svg><use href="#svg-menu"></use></svg></i></label>
+<label class="nav-overlay-icon" for="__navigation">
+<span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+</label>
 </div>
 <div class="header-center">
 <a href="index.html"><div class="brand">MuJoCo Documentation</div></a>
 </div>
 <div class="header-right">
 <div class="theme-toggle-container theme-toggle-header">
-<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
+<svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+<svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+<svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+<svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+</button>
 </div>
-<label class="toc-overlay-icon toc-header-icon" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+<label class="toc-overlay-icon toc-header-icon" for="__toc">
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+</label>
 </div>
 </header>
 <aside class="sidebar-drawer">
@@ -215,40 +225,52 @@
 <input name="area" type="hidden" value="default"/>
 </form>
 <div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
-<ul class="current">
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="overview.html">概览</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="computation/index.html">计算</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">切换“计算”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="computation/index.html">计算</a><input aria-label="Toggle navigation of Computation" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="computation/fluid.html">流体力</a></li>
+<li class="toctree-l2"><a class="reference internal" href="computation/speculative.html">推测接触</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="modeling.html">建模</a></li>
 <li class="toctree-l1"><a class="reference internal" href="XMLreference.html">XML 参考</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="programming/index.html">编程</a><input class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><div class="visually-hidden">切换“编程”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="programming/index.html">编程</a><input aria-label="Toggle navigation of Programming" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="programming/simulation.html">仿真</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/visualization.html">可视化</a></li>
+<li class="toctree-l2"><a class="reference internal" href="programming/rendering.html">渲染</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/ui.html">用户界面</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/modeledit.html">模型编辑</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/samples.html">代码示例</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/extension.html">扩展</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="APIreference/index.html">API 参考</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">切换“API 参考”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="APIreference/index.html">API 参考</a><input aria-label="Toggle navigation of API Reference" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="APIreference/APItypes.html">类型</a></li>
 <li class="toctree-l2"><a class="reference internal" href="APIreference/APIfunctions.html">函数</a></li>
 <li class="toctree-l2"><a class="reference internal" href="APIreference/APIglobals.html">全局变量</a></li>
 </ul>
 </li>
+</ul>
+<ul class="current">
+<li class="toctree-l1 has-children"><a class="reference internal" href="studio/index.html">Studio</a><input aria-label="Toggle navigation of Studio" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="studio/web_viewers.html">Web 查看器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="studio/native_viewers.html">原生查看器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="studio/architecture.html">架构</a></li>
+<li class="toctree-l2"><a class="reference internal" href="studio/python_plugins.html">Python 插件</a></li>
+<li class="toctree-l2"><a class="reference internal" href="studio/cpp.html">C++</a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="python.html">Python</a></li>
-<li class="toctree-l1 current has-children"><a class="reference internal" href="mjx.html">MuJoCo XLA</a><input checked="" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">切换“MuJoCo XLA”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul class="current">
+<li class="toctree-l1 current has-children"><a class="reference internal" href="mjx.html">MuJoCo XLA</a><input aria-label="Toggle navigation of MuJoCo XLA" checked="" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
 <li class="toctree-l2 current current-page"><a class="current reference internal" href="mjx_api.html#">API</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="mjwarp/index.html">MuJoCo Warp</a><input class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><div class="visually-hidden">切换“MuJoCo Warp”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="mjwarp/index.html">MuJoCo Warp</a><input aria-label="Toggle navigation of MuJoCo Warp" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="mjwarp/api.html">API</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="unity.html">Unity 插件</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="OpenUSD/index.html">OpenUSD</a><input class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><div class="visually-hidden">切换“OpenUSD”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="OpenUSD/index.html">OpenUSD</a><input aria-label="Toggle navigation of OpenUSD" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="OpenUSD/building.html">构建</a></li>
 <li class="toctree-l2"><a class="reference internal" href="OpenUSD/mjcPhysics.html">mjcPhysics</a></li>
 <li class="toctree-l2"><a class="reference internal" href="OpenUSD/mjcf_file_format_plugin.html">文件格式插件</a></li>
@@ -256,12 +278,16 @@
 <li class="toctree-l2"><a class="reference internal" href="OpenUSD/exporting.html">导出</a></li>
 </ul>
 </li>
+</ul>
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="models.html">模型库</a></li>
 <li class="toctree-l1"><a class="reference internal" href="changelog.html">更新日志</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">链接</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/google-deepmind/mujoco">GitHub</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://mujoco.org">mujoco.org</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://playground.mujoco.org">MuJoCo Playground</a></li>
 </ul>
 </div>
 </div>
@@ -278,16 +304,17 @@
 <span>Back to top</span>
 </a>
 <div class="content-icon-container">
-<div class="view-this-page">
-<a class="muted-link" href="https://mujoco.readthedocs.io/en/stable/_sources/mjx_api.rst.txt" title="View this page">
-<svg><use href="#svg-eye"></use></svg>
-<span class="visually-hidden">View this page</span>
-</a>
-</div>
 <div class="theme-toggle-container theme-toggle-content">
-<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
+<svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+<svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+<svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+<svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+</button>
 </div>
-<label class="toc-overlay-icon toc-content-icon" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+<label class="toc-overlay-icon toc-content-icon" for="__toc">
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+</label>
 </div>
 <article id="furo-main-content" role="main">
 <section id="module-mujoco.mjx">
@@ -300,7 +327,7 @@
 </dd></dl>
 <dl class="py class">
 <dt class="sig sig-object py" id="mujoco.mjx.Model">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Model</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#Model"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.Model" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">Model</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#Model"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.Model" title="Link to this definition">#</a></dt>
 <dd><p>场景的静态模型，在每个物理步中保持不变。</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="mujoco.mjx.Model.nq">
@@ -753,6 +780,16 @@
 </dl>
 </dd></dl>
 <dl class="py attribute">
+<dt class="sig sig-object py" id="mujoco.mjx.Model.nplastic">
+<span class="sig-name descname"><span class="pre">nplastic</span></span><a class="headerlink" href="mjx_api.html#mujoco.mjx.Model.nplastic" title="Link to this definition">#</a></dt>
+<dd><p>塑性参考单元数量</p>
+<dl class="field-list simple">
+<dt class="field-odd">类型<span class="colon">:</span></dt>
+<dd class="field-odd"><p>int</p>
+</dd>
+</dl>
+</dd></dl>
+<dl class="py attribute">
 <dt class="sig sig-object py" id="mujoco.mjx.Model.opt">
 <span class="sig-name descname"><span class="pre">opt</span></span><a class="headerlink" href="mjx_api.html#mujoco.mjx.Model.opt" title="Link to this definition">#</a></dt>
 <dd><p>物理选项</p>
@@ -768,7 +805,7 @@
 <dd><p>模型统计信息</p>
 <dl class="field-list simple">
 <dt class="field-odd">类型<span class="colon">:</span></dt>
-<dd class="field-odd"><p><a class="reference internal" href="mjx_api.html#mujoco.mjx.Statistic" title="mujoco.mjx._src.types.Statistic">mujoco.mjx._src.types.Statistic</a> | <a class="reference internal" href="mjx_api.html#mujoco.mjx.StatisticWarp" title="mujoco.mjx._src.types.StatisticWarp">mujoco.mjx._src.types.StatisticWarp</a></p>
+<dd class="field-odd"><p><a class="reference internal" href="mjx_api.html#mujoco.mjx.Statistic" title="mujoco.mjx._src.types.Statistic">mujoco.mjx._src.types.Statistic</a></p>
 </dd>
 </dl>
 </dd></dl>
@@ -800,7 +837,7 @@
 </dd></dl>
 <dl class="py class">
 <dt class="sig sig-object py" id="mujoco.mjx.Data">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Data</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#Data"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.Data" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">Data</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#Data"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.Data" title="Link to this definition">#</a></dt>
 <dd><p>每一步都会更新的动态状态。</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="mujoco.mjx.Data.time">
@@ -866,6 +903,16 @@
 <dt class="sig sig-object py" id="mujoco.mjx.Data.plugin_state">
 <span class="sig-name descname"><span class="pre">plugin_state</span></span><a class="headerlink" href="mjx_api.html#mujoco.mjx.Data.plugin_state" title="Link to this definition">#</a></dt>
 <dd><p>插件状态值</p>
+<dl class="field-list simple">
+<dt class="field-odd">类型<span class="colon">:</span></dt>
+<dd class="field-odd"><p>jax.Array</p>
+</dd>
+</dl>
+</dd></dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="mujoco.mjx.Data.plastic">
+<span class="sig-name descname"><span class="pre">plastic</span></span><a class="headerlink" href="mjx_api.html#mujoco.mjx.Data.plastic" title="Link to this definition">#</a></dt>
+<dd><p>塑性弹簧参考值</p>
 <dl class="field-list simple">
 <dt class="field-odd">类型<span class="colon">:</span></dt>
 <dd class="field-odd"><p>jax.Array</p>
@@ -1784,7 +1831,7 @@
 </dd></dl>
 <dl class="py class">
 <dt class="sig sig-object py" id="mujoco.mjx.BiasType">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BiasType</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#BiasType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.BiasType" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">BiasType</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#BiasType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.BiasType" title="Link to this definition">#</a></dt>
 <dd><p>执行器偏置的类型。</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="mujoco.mjx.BiasType.NONE">
@@ -1804,7 +1851,7 @@
 </dd></dl>
 <dl class="py class">
 <dt class="sig sig-object py" id="mujoco.mjx.CamLightType">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CamLightType</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#CamLightType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.CamLightType" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">CamLightType</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#CamLightType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.CamLightType" title="Link to this definition">#</a></dt>
 <dd><p>相机光源的类型。</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="mujoco.mjx.CamLightType.FIXED">
@@ -1834,7 +1881,7 @@
 </dd></dl>
 <dl class="py class">
 <dt class="sig sig-object py" id="mujoco.mjx.ConeType">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ConeType</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#ConeType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.ConeType" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">ConeType</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#ConeType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.ConeType" title="Link to this definition">#</a></dt>
 <dd><p>摩擦锥的类型。</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="mujoco.mjx.ConeType.PYRAMIDAL">
@@ -1849,7 +1896,7 @@
 </dd></dl>
 <dl class="py class">
 <dt class="sig sig-object py" id="mujoco.mjx.ConstraintType">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ConstraintType</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#ConstraintType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.ConstraintType" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">ConstraintType</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#ConstraintType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.ConstraintType" title="Link to this definition">#</a></dt>
 <dd><p>约束的类型。</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="mujoco.mjx.ConstraintType.EQUALITY">
@@ -1879,7 +1926,7 @@
 </dd></dl>
 <dl class="py class">
 <dt class="sig sig-object py" id="mujoco.mjx.Contact">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Contact</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#Contact"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.Contact" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">Contact</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#Contact"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.Contact" title="Link to this definition">#</a></dt>
 <dd><p>碰撞检测函数的结果。</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="mujoco.mjx.Contact.dist">
@@ -2014,7 +2061,7 @@
 </dd></dl>
 <dl class="py class">
 <dt class="sig sig-object py" id="mujoco.mjx.ConvexMesh">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ConvexMesh</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#ConvexMesh"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.ConvexMesh" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">ConvexMesh</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#ConvexMesh"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.ConvexMesh" title="Link to this definition">#</a></dt>
 <dd><p>凸网格的几何体属性。</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="mujoco.mjx.ConvexMesh.vert">
@@ -2069,17 +2116,17 @@
 </dd></dl>
 <dl class="py class">
 <dt class="sig sig-object py" id="mujoco.mjx.DataCPP">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DataCPP</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#DataCPP"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.DataCPP" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">DataCPP</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#DataCPP"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.DataCPP" title="Link to this definition">#</a></dt>
 <dd><p>仅持有指针的最小化 Data 实现。</p>
 </dd></dl>
 <dl class="py class">
 <dt class="sig sig-object py" id="mujoco.mjx.DataJAX">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DataJAX</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#DataJAX"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.DataJAX" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">DataJAX</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#DataJAX"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.DataJAX" title="Link to this definition">#</a></dt>
 <dd><p>JAX 专用数据。</p>
 </dd></dl>
 <dl class="py class">
 <dt class="sig sig-object py" id="mujoco.mjx.DisableBit">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DisableBit</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#DisableBit"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.DisableBit" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">DisableBit</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#DisableBit"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.DisableBit" title="Link to this definition">#</a></dt>
 <dd><p>禁用默认功能的位标志。</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="mujoco.mjx.DisableBit.CONSTRAINT">
@@ -2149,7 +2196,7 @@
 </dd></dl>
 <dl class="py class">
 <dt class="sig sig-object py" id="mujoco.mjx.DynType">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DynType</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#DynType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.DynType" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">DynType</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#DynType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.DynType" title="Link to this definition">#</a></dt>
 <dd><p>执行器动力学的类型。</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="mujoco.mjx.DynType.NONE">
@@ -2179,7 +2226,7 @@
 </dd></dl>
 <dl class="py class">
 <dt class="sig sig-object py" id="mujoco.mjx.EnableBit">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">EnableBit</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#EnableBit"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.EnableBit" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">EnableBit</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#EnableBit"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.EnableBit" title="Link to this definition">#</a></dt>
 <dd><p>启用可选功能的位标志。</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="mujoco.mjx.EnableBit.INVDISCRETE">
@@ -2199,7 +2246,7 @@
 </dd></dl>
 <dl class="py class">
 <dt class="sig sig-object py" id="mujoco.mjx.EqType">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">EqType</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#EqType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.EqType" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">EqType</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#EqType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.EqType" title="Link to this definition">#</a></dt>
 <dd><p>等式约束的类型。</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="mujoco.mjx.EqType.CONNECT">
@@ -2223,8 +2270,28 @@
 </dd></dl>
 </dd></dl>
 <dl class="py class">
+<dt class="sig sig-object py" id="mujoco.mjx.FricMix">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">FricMix</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#FricMix"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.FricMix" title="Link to this definition">#</a></dt>
+<dd><p>同优先级接触的摩擦混合模式。</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="mujoco.mjx.FricMix.MAX">
+<span class="sig-name descname"><span class="pre">MAX</span></span><a class="headerlink" href="mjx_api.html#mujoco.mjx.FricMix.MAX" title="Link to this definition">#</a></dt>
+<dd><p>逐元素最大值</p>
+</dd></dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="mujoco.mjx.FricMix.GEOMETRIC">
+<span class="sig-name descname"><span class="pre">GEOMETRIC</span></span><a class="headerlink" href="mjx_api.html#mujoco.mjx.FricMix.GEOMETRIC" title="Link to this definition">#</a></dt>
+<dd><p>逐元素几何平均</p>
+</dd></dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="mujoco.mjx.FricMix.MIN">
+<span class="sig-name descname"><span class="pre">MIN</span></span><a class="headerlink" href="mjx_api.html#mujoco.mjx.FricMix.MIN" title="Link to this definition">#</a></dt>
+<dd><p>逐元素最小值</p>
+</dd></dl>
+</dd></dl>
+<dl class="py class">
 <dt class="sig sig-object py" id="mujoco.mjx.GainType">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">GainType</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#GainType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.GainType" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">GainType</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#GainType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.GainType" title="Link to this definition">#</a></dt>
 <dd><p>执行器增益的类型。</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="mujoco.mjx.GainType.FIXED">
@@ -2244,7 +2311,7 @@
 </dd></dl>
 <dl class="py class">
 <dt class="sig sig-object py" id="mujoco.mjx.GeomType">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">GeomType</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#GeomType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.GeomType" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">GeomType</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#GeomType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.GeomType" title="Link to this definition">#</a></dt>
 <dd><p>几何体的类型。</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="mujoco.mjx.GeomType.PLANE">
@@ -2294,12 +2361,12 @@
 </dd></dl>
 <dl class="py class">
 <dt class="sig sig-object py" id="mujoco.mjx.Impl">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Impl</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#Impl"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.Impl" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">Impl</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#Impl"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.Impl" title="Link to this definition">#</a></dt>
 <dd><p>要使用的实现。</p>
 </dd></dl>
 <dl class="py class">
 <dt class="sig sig-object py" id="mujoco.mjx.IntegratorType">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">IntegratorType</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#IntegratorType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.IntegratorType" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">IntegratorType</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#IntegratorType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.IntegratorType" title="Link to this definition">#</a></dt>
 <dd><p>积分器模式。</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="mujoco.mjx.IntegratorType.EULER">
@@ -2324,7 +2391,7 @@
 </dd></dl>
 <dl class="py class">
 <dt class="sig sig-object py" id="mujoco.mjx.JacobianType">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">JacobianType</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#JacobianType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.JacobianType" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">JacobianType</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#JacobianType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.JacobianType" title="Link to this definition">#</a></dt>
 <dd><p>约束雅可比矩阵的类型。</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="mujoco.mjx.JacobianType.DENSE">
@@ -2344,7 +2411,7 @@
 </dd></dl>
 <dl class="py class">
 <dt class="sig sig-object py" id="mujoco.mjx.JointType">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">JointType</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#JointType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.JointType" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">JointType</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#JointType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.JointType" title="Link to this definition">#</a></dt>
 <dd><p>自由度的类型。</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="mujoco.mjx.JointType.FREE">
@@ -2369,17 +2436,17 @@
 </dd></dl>
 <dl class="py class">
 <dt class="sig sig-object py" id="mujoco.mjx.ModelCPP">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ModelCPP</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#ModelCPP"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.ModelCPP" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">ModelCPP</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#ModelCPP"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.ModelCPP" title="Link to this definition">#</a></dt>
 <dd><p>仅持有指针的最小化 Model 实现。</p>
 </dd></dl>
 <dl class="py class">
 <dt class="sig sig-object py" id="mujoco.mjx.ModelJAX">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ModelJAX</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#ModelJAX"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.ModelJAX" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">ModelJAX</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#ModelJAX"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.ModelJAX" title="Link to this definition">#</a></dt>
 <dd><p>JAX 专用模型数据。</p>
 </dd></dl>
 <dl class="py class">
 <dt class="sig sig-object py" id="mujoco.mjx.ObjType">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ObjType</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#ObjType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.ObjType" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">ObjType</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#ObjType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.ObjType" title="Link to this definition">#</a></dt>
 <dd><p>对象的类型。</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="mujoco.mjx.ObjType.UNKNOWN">
@@ -2414,23 +2481,23 @@
 </dd></dl>
 <dl class="py class">
 <dt class="sig sig-object py" id="mujoco.mjx.Option">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Option</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#Option"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.Option" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">Option</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#Option"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.Option" title="Link to this definition">#</a></dt>
 <dd><p>物理选项。</p>
 </dd></dl>
 <dl class="py class">
 <dt class="sig sig-object py" id="mujoco.mjx.OptionJAX">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OptionJAX</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#OptionJAX"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.OptionJAX" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">OptionJAX</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#OptionJAX"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.OptionJAX" title="Link to this definition">#</a></dt>
 <dd><p>JAX 专用选项。</p>
 </dd></dl>
 <dl class="py class">
 <dt class="sig sig-object py" id="mujoco.mjx.PyTreeNode">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PyTreeNode</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/dataclasses.html#PyTreeNode"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.PyTreeNode" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">PyTreeNode</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/dataclasses.html#PyTreeNode"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.PyTreeNode" title="Link to this definition">#</a></dt>
 <dd><p>应表现为 JAX pytree 节点的数据类的基类。</p>
 <p>该基类还可在使用 PyType 时避免类型检查错误。</p>
 </dd></dl>
 <dl class="py class">
 <dt class="sig sig-object py" id="mujoco.mjx.SensorType">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SensorType</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#SensorType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.SensorType" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">SensorType</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#SensorType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.SensorType" title="Link to this definition">#</a></dt>
 <dd><p>传感器的类型。</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="mujoco.mjx.SensorType.MAGNETOMETER">
@@ -2604,8 +2671,23 @@
 </dd></dl>
 </dd></dl>
 <dl class="py class">
+<dt class="sig sig-object py" id="mujoco.mjx.SolMix">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">SolMix</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#SolMix"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.SolMix" title="Link to this definition">#</a></dt>
+<dd><p>优先级相同的接触对的求解器参数混合规则。</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="mujoco.mjx.SolMix.AVERAGE">
+<span class="sig-name descname"><span class="pre">AVERAGE</span></span><a class="headerlink" href="mjx_api.html#mujoco.mjx.SolMix.AVERAGE" title="Link to this definition">#</a></dt>
+<dd><p>旧版逐元素算术平均（对于 direct solref 取最小值）</p>
+</dd></dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="mujoco.mjx.SolMix.SERIES">
+<span class="sig-name descname"><span class="pre">SERIES</span></span><a class="headerlink" href="mjx_api.html#mujoco.mjx.SolMix.SERIES" title="Link to this definition">#</a></dt>
+<dd><p>粘弹性串联柔度（以较软者为主）</p>
+</dd></dl>
+</dd></dl>
+<dl class="py class">
 <dt class="sig sig-object py" id="mujoco.mjx.SolverType">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SolverType</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#SolverType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.SolverType" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">SolverType</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#SolverType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.SolverType" title="Link to this definition">#</a></dt>
 <dd><p>约束求解器算法。</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="mujoco.mjx.SolverType.CG">
@@ -2620,7 +2702,7 @@
 </dd></dl>
 <dl class="py class">
 <dt class="sig sig-object py" id="mujoco.mjx.Statistic">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Statistic</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#Statistic"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.Statistic" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">Statistic</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#Statistic"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.Statistic" title="Link to this definition">#</a></dt>
 <dd><p>模型统计信息（位于 qpos0）。</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="mujoco.mjx.Statistic.meaninertia">
@@ -2674,13 +2756,23 @@
 </dd></dl>
 </dd></dl>
 <dl class="py class">
-<dt class="sig sig-object py" id="mujoco.mjx.StatisticWarp">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">StatisticWarp</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#StatisticWarp"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.StatisticWarp" title="Link to this definition">#</a></dt>
-<dd><p>Warp 专用模型统计信息。</p>
+<dt class="sig sig-object py" id="mujoco.mjx.TendonType">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">TendonType</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#TendonType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.TendonType" title="Link to this definition">#</a></dt>
+<dd><p>肌腱类型。</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="mujoco.mjx.TendonType.FIXED">
+<span class="sig-name descname"><span class="pre">FIXED</span></span><a class="headerlink" href="mjx_api.html#mujoco.mjx.TendonType.FIXED" title="Link to this definition">#</a></dt>
+<dd><p>关节坐标的线性组合</p>
+</dd></dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="mujoco.mjx.TendonType.SPATIAL">
+<span class="sig-name descname"><span class="pre">SPATIAL</span></span><a class="headerlink" href="mjx_api.html#mujoco.mjx.TendonType.SPATIAL" title="Link to this definition">#</a></dt>
+<dd><p>经过站点、绕过几何体的路径</p>
+</dd></dl>
 </dd></dl>
 <dl class="py class">
 <dt class="sig sig-object py" id="mujoco.mjx.TrnType">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TrnType</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#TrnType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.TrnType" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">TrnType</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#TrnType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.TrnType" title="Link to this definition">#</a></dt>
 <dd><p>执行器传动机构的类型。</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="mujoco.mjx.TrnType.JOINT">
@@ -2705,7 +2797,7 @@
 </dd></dl>
 <dl class="py class">
 <dt class="sig sig-object py" id="mujoco.mjx.WrapType">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">WrapType</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#WrapType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.WrapType" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">WrapType</span></span><a class="reference internal" href="_modules/mujoco/mjx/_src/types.html#WrapType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="mjx_api.html#mujoco.mjx.WrapType" title="Link to this definition">#</a></dt>
 <dd><p>肌腱缠绕对象的类型。</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="mujoco.mjx.WrapType.JOINT">
@@ -2731,6 +2823,11 @@
 <dt class="sig sig-object py" id="mujoco.mjx.WrapType.CYLINDER">
 <span class="sig-name descname"><span class="pre">CYLINDER</span></span><a class="headerlink" href="mjx_api.html#mujoco.mjx.WrapType.CYLINDER" title="Link to this definition">#</a></dt>
 <dd><p>绕（无限）圆柱体缠绕</p>
+</dd></dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="mujoco.mjx.WrapType.SPOOL">
+<span class="sig-name descname"><span class="pre">SPOOL</span></span><a class="headerlink" href="mjx_api.html#mujoco.mjx.WrapType.SPOOL" title="Link to this definition">#</a></dt>
+<dd><p>缠绕在铰链上的圆柱体，可缠绕任意圈数</p>
 </dd></dl>
 </dd></dl>
 <dl class="py function">
@@ -2834,6 +2931,7 @@
 <li><a class="reference internal" href="mjx_api.html#mujoco.mjx.Model.nsensordata"><code class="docutils literal notranslate"><span class="pre">nsensordata</span></code></a></li>
 <li><a class="reference internal" href="mjx_api.html#mujoco.mjx.Model.npluginstate"><code class="docutils literal notranslate"><span class="pre">npluginstate</span></code></a></li>
 <li><a class="reference internal" href="mjx_api.html#mujoco.mjx.Model.nhistory"><code class="docutils literal notranslate"><span class="pre">nhistory</span></code></a></li>
+<li><a class="reference internal" href="mjx_api.html#mujoco.mjx.Model.nplastic"><code class="docutils literal notranslate"><span class="pre">nplastic</span></code></a></li>
 <li><a class="reference internal" href="mjx_api.html#mujoco.mjx.Model.opt"><code class="docutils literal notranslate"><span class="pre">opt</span></code></a></li>
 <li><a class="reference internal" href="mjx_api.html#mujoco.mjx.Model.stat"><code class="docutils literal notranslate"><span class="pre">stat</span></code></a></li>
 <li><a class="reference internal" href="mjx_api.html#mujoco.mjx.Model.qpos0"><code class="docutils literal notranslate"><span class="pre">qpos0</span></code></a></li>
@@ -2849,6 +2947,7 @@
 <li><a class="reference internal" href="mjx_api.html#mujoco.mjx.Data.history"><code class="docutils literal notranslate"><span class="pre">history</span></code></a></li>
 <li><a class="reference internal" href="mjx_api.html#mujoco.mjx.Data.qacc_warmstart"><code class="docutils literal notranslate"><span class="pre">qacc_warmstart</span></code></a></li>
 <li><a class="reference internal" href="mjx_api.html#mujoco.mjx.Data.plugin_state"><code class="docutils literal notranslate"><span class="pre">plugin_state</span></code></a></li>
+<li><a class="reference internal" href="mjx_api.html#mujoco.mjx.Data.plastic"><code class="docutils literal notranslate"><span class="pre">plastic</span></code></a></li>
 <li><a class="reference internal" href="mjx_api.html#mujoco.mjx.Data.ctrl"><code class="docutils literal notranslate"><span class="pre">ctrl</span></code></a></li>
 <li><a class="reference internal" href="mjx_api.html#mujoco.mjx.Data.qfrc_applied"><code class="docutils literal notranslate"><span class="pre">qfrc_applied</span></code></a></li>
 <li><a class="reference internal" href="mjx_api.html#mujoco.mjx.Data.xfrc_applied"><code class="docutils literal notranslate"><span class="pre">xfrc_applied</span></code></a></li>
@@ -3037,6 +3136,12 @@
 <li><a class="reference internal" href="mjx_api.html#mujoco.mjx.EqType.TENDON"><code class="docutils literal notranslate"><span class="pre">TENDON</span></code></a></li>
 </ul>
 </li>
+<li><a class="reference internal" href="mjx_api.html#mujoco.mjx.FricMix"><code class="docutils literal notranslate"><span class="pre">FricMix</span></code></a><ul>
+<li><a class="reference internal" href="mjx_api.html#mujoco.mjx.FricMix.MAX"><code class="docutils literal notranslate"><span class="pre">MAX</span></code></a></li>
+<li><a class="reference internal" href="mjx_api.html#mujoco.mjx.FricMix.GEOMETRIC"><code class="docutils literal notranslate"><span class="pre">GEOMETRIC</span></code></a></li>
+<li><a class="reference internal" href="mjx_api.html#mujoco.mjx.FricMix.MIN"><code class="docutils literal notranslate"><span class="pre">MIN</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="mjx_api.html#mujoco.mjx.GainType"><code class="docutils literal notranslate"><span class="pre">GainType</span></code></a><ul>
 <li><a class="reference internal" href="mjx_api.html#mujoco.mjx.GainType.FIXED"><code class="docutils literal notranslate"><span class="pre">FIXED</span></code></a></li>
 <li><a class="reference internal" href="mjx_api.html#mujoco.mjx.GainType.AFFINE"><code class="docutils literal notranslate"><span class="pre">AFFINE</span></code></a></li>
@@ -3127,6 +3232,11 @@
 <li><a class="reference internal" href="mjx_api.html#mujoco.mjx.SensorType.FRAMEANGACC"><code class="docutils literal notranslate"><span class="pre">FRAMEANGACC</span></code></a></li>
 </ul>
 </li>
+<li><a class="reference internal" href="mjx_api.html#mujoco.mjx.SolMix"><code class="docutils literal notranslate"><span class="pre">SolMix</span></code></a><ul>
+<li><a class="reference internal" href="mjx_api.html#mujoco.mjx.SolMix.AVERAGE"><code class="docutils literal notranslate"><span class="pre">AVERAGE</span></code></a></li>
+<li><a class="reference internal" href="mjx_api.html#mujoco.mjx.SolMix.SERIES"><code class="docutils literal notranslate"><span class="pre">SERIES</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="mjx_api.html#mujoco.mjx.SolverType"><code class="docutils literal notranslate"><span class="pre">SolverType</span></code></a><ul>
 <li><a class="reference internal" href="mjx_api.html#mujoco.mjx.SolverType.CG"><code class="docutils literal notranslate"><span class="pre">CG</span></code></a></li>
 <li><a class="reference internal" href="mjx_api.html#mujoco.mjx.SolverType.NEWTON"><code class="docutils literal notranslate"><span class="pre">NEWTON</span></code></a></li>
@@ -3140,7 +3250,11 @@
 <li><a class="reference internal" href="mjx_api.html#mujoco.mjx.Statistic.center"><code class="docutils literal notranslate"><span class="pre">center</span></code></a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="mjx_api.html#mujoco.mjx.StatisticWarp"><code class="docutils literal notranslate"><span class="pre">StatisticWarp</span></code></a></li>
+<li><a class="reference internal" href="mjx_api.html#mujoco.mjx.TendonType"><code class="docutils literal notranslate"><span class="pre">TendonType</span></code></a><ul>
+<li><a class="reference internal" href="mjx_api.html#mujoco.mjx.TendonType.FIXED"><code class="docutils literal notranslate"><span class="pre">FIXED</span></code></a></li>
+<li><a class="reference internal" href="mjx_api.html#mujoco.mjx.TendonType.SPATIAL"><code class="docutils literal notranslate"><span class="pre">SPATIAL</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="mjx_api.html#mujoco.mjx.TrnType"><code class="docutils literal notranslate"><span class="pre">TrnType</span></code></a><ul>
 <li><a class="reference internal" href="mjx_api.html#mujoco.mjx.TrnType.JOINT"><code class="docutils literal notranslate"><span class="pre">JOINT</span></code></a></li>
 <li><a class="reference internal" href="mjx_api.html#mujoco.mjx.TrnType.JOINTINPARENT"><code class="docutils literal notranslate"><span class="pre">JOINTINPARENT</span></code></a></li>
@@ -3154,6 +3268,7 @@
 <li><a class="reference internal" href="mjx_api.html#mujoco.mjx.WrapType.SITE"><code class="docutils literal notranslate"><span class="pre">SITE</span></code></a></li>
 <li><a class="reference internal" href="mjx_api.html#mujoco.mjx.WrapType.SPHERE"><code class="docutils literal notranslate"><span class="pre">SPHERE</span></code></a></li>
 <li><a class="reference internal" href="mjx_api.html#mujoco.mjx.WrapType.CYLINDER"><code class="docutils literal notranslate"><span class="pre">CYLINDER</span></code></a></li>
+<li><a class="reference internal" href="mjx_api.html#mujoco.mjx.WrapType.SPOOL"><code class="docutils literal notranslate"><span class="pre">SPOOL</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="mjx_api.html#mujoco.mjx.tree_path_to_attr_str"><code class="docutils literal notranslate"><span class="pre">tree_path_to_attr_str()</span></code></a></li>
@@ -3166,16 +3281,16 @@
 </aside>
 </div>
 </div><script src="_static/documentation_options.js@v=5929fcd5"></script>
-<script src="_static/doctools.js@v=9a2dae69"></script>
-<script src="_static/sphinx_highlight.js@v=dc90522c"></script>
-<script src="_static/scripts/furo.js@v=5fa4622c"></script>
+<script src="_static/doctools.js@v=fd6eb6e6"></script>
+<script src="_static/sphinx_highlight.js@v=6ffebe34"></script>
+<script src="_static/scripts/furo.js@v=46bd48cc"></script>
 <script src="_static/clipboard.min.js@v=a7894cd8"></script>
 <script src="_static/copybutton.js@v=f281be69"></script>
-<script src="_static/katex.min.js@v=1ff01101"></script>
-<script src="_static/auto-render.min.js@v=8b9f325c"></script>
+<script src="_static/katex.min.js@v=5cc8ed51"></script>
+<script src="_static/auto-render.min.js@v=af98beb9"></script>
 <script src="_static/katex_autorenderer.js@v=ae454eff"></script>
 <script src="_static/design-tabs.js@v=f930bc37"></script>
-<script src="_static/linenumbers.js@v=0c413467"></script>
+<script src="_static/linenumbers.js@v=70458f8d"></script>
 <script src="_static/onthispage_mjwarp.js@v=7109a5a0"></script>
 
 <div id="i18n-fab" style="position:fixed;right:16px;bottom:16px;z-index:9999;font:14px/1.4 sans-serif">

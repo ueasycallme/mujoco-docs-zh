@@ -8,16 +8,17 @@
 <link href="_static/favicons/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180" type="image/png"/>
 <link href="_static/favicons/favicon-180x180.png" rel="icon" sizes="180x180" type="image/png"/>
 <link href="_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="genindex.html" rel="index" title="Index"/><link href="search.html" rel="search" title="Search"/><link href="computation/index.html" rel="next" title="Computation"/><link href="index.html" rel="prev" title="&lt;no title&gt;"/>
-<!-- Generated with Sphinx 7.4.7 and Furo 2024.08.06 -->
+<link as="image" href="_static/banner.svg" rel="prefetch"/>
+<!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
 <title>概述 - MuJoCo Documentation</title>
 <link href="_static/pygments.css@v=b86133f3.css" rel="stylesheet" type="text/css"/>
-<link href="_static/styles/furo.css@v=354aac6f.css" rel="stylesheet" type="text/css"/>
+<link href="_static/styles/furo.css@v=7bdb33bb.css" rel="stylesheet" type="text/css"/>
 <link href="_static/copybutton.css@v=76b2166b.css" rel="stylesheet" type="text/css"/>
-<link href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css" rel="stylesheet" type="text/css"/>
-<link href="_static/katex-math.css@v=91adb8b6.css" rel="stylesheet" type="text/css"/>
+<link href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" rel="stylesheet" type="text/css"/>
+<link href="_static/katex-math.css@v=05624691.css" rel="stylesheet" type="text/css"/>
 <link href="_static/sphinx-design.min.css@v=95c83b7e.css" rel="stylesheet" type="text/css"/>
-<link href="_static/styles/furo-extensions.css@v=302659d7.css" rel="stylesheet" type="text/css"/>
-<link href="_static/theme_overrides.css@v=9b8f763b.css" rel="stylesheet" type="text/css"/>
+<link href="_static/styles/furo-extensions.css@v=8dab3a3b.css" rel="stylesheet" type="text/css"/>
+<link href="_static/theme_overrides.css@v=8d83ad8c.css" rel="stylesheet" type="text/css"/>
 <link href="_static/theme_overrides_mjwarp.css@v=e08d3b36.css" rel="stylesheet" type="text/css"/>
 <style>
   body {
@@ -182,24 +183,33 @@
 </svg>
 </symbol>
 </svg>
-<input class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
-<input class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
-<label class="overlay sidebar-overlay" for="__navigation"><div class="visually-hidden">隐藏导航侧边栏</div></label>
-<label class="overlay toc-overlay" for="__toc"><div class="visually-hidden">隐藏目录侧边栏</div></label>
+<input aria-label="Toggle site navigation sidebar" class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
+<input aria-label="Toggle table of contents sidebar" class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
 <a class="skip-to-content muted-link" href="overview.html#furo-main-content">Skip to content</a>
 <div class="page">
 <header class="mobile-header">
 <div class="header-left">
-<label class="nav-overlay-icon" for="__navigation"><div class="visually-hidden">切换站点导航侧边栏</div> <i class="icon"><svg><use href="#svg-menu"></use></svg></i></label>
+<label class="nav-overlay-icon" for="__navigation">
+<span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+</label>
 </div>
 <div class="header-center">
 <a href="index.html"><div class="brand">MuJoCo Documentation</div></a>
 </div>
 <div class="header-right">
 <div class="theme-toggle-container theme-toggle-header">
-<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
+<svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+<svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+<svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+<svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+</button>
 </div>
-<label class="toc-overlay-icon toc-header-icon" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+<label class="toc-overlay-icon toc-header-icon" for="__toc">
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+</label>
 </div>
 </header>
 <aside class="sidebar-drawer">
@@ -217,38 +227,50 @@
 <div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
 <ul class="current">
 <li class="toctree-l1 current current-page"><a class="current reference internal" href="overview.html#">概览</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="computation/index.html">计算</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">切换“计算”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="computation/index.html">计算</a><input aria-label="Toggle navigation of Computation" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="computation/fluid.html">流体力</a></li>
+<li class="toctree-l2"><a class="reference internal" href="computation/speculative.html">推测接触</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="modeling.html">建模</a></li>
 <li class="toctree-l1"><a class="reference internal" href="XMLreference.html">XML 参考</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="programming/index.html">编程</a><input class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><div class="visually-hidden">切换“编程”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="programming/index.html">编程</a><input aria-label="Toggle navigation of Programming" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="programming/simulation.html">仿真</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/visualization.html">可视化</a></li>
+<li class="toctree-l2"><a class="reference internal" href="programming/rendering.html">渲染</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/ui.html">用户界面</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/modeledit.html">模型编辑</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/samples.html">代码示例</a></li>
 <li class="toctree-l2"><a class="reference internal" href="programming/extension.html">扩展</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="APIreference/index.html">API 参考</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">切换“API 参考”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="APIreference/index.html">API 参考</a><input aria-label="Toggle navigation of API Reference" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="APIreference/APItypes.html">类型</a></li>
 <li class="toctree-l2"><a class="reference internal" href="APIreference/APIfunctions.html">函数</a></li>
 <li class="toctree-l2"><a class="reference internal" href="APIreference/APIglobals.html">全局变量</a></li>
 </ul>
 </li>
+</ul>
+<ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="studio/index.html">Studio</a><input aria-label="Toggle navigation of Studio" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="studio/web_viewers.html">Web 查看器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="studio/native_viewers.html">原生查看器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="studio/architecture.html">架构</a></li>
+<li class="toctree-l2"><a class="reference internal" href="studio/python_plugins.html">Python 插件</a></li>
+<li class="toctree-l2"><a class="reference internal" href="studio/cpp.html">C++</a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="python.html">Python</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="mjx.html">MuJoCo XLA</a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">切换“MuJoCo XLA”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="mjx.html">MuJoCo XLA</a><input aria-label="Toggle navigation of MuJoCo XLA" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="mjx_api.html">API</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="mjwarp/index.html">MuJoCo Warp</a><input class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><div class="visually-hidden">切换“MuJoCo Warp”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="mjwarp/index.html">MuJoCo Warp</a><input aria-label="Toggle navigation of MuJoCo Warp" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="mjwarp/api.html">API</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="unity.html">Unity 插件</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="OpenUSD/index.html">OpenUSD</a><input class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><div class="visually-hidden">切换“OpenUSD”导航</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="OpenUSD/index.html">OpenUSD</a><input aria-label="Toggle navigation of OpenUSD" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="OpenUSD/building.html">构建</a></li>
 <li class="toctree-l2"><a class="reference internal" href="OpenUSD/mjcPhysics.html">mjcPhysics</a></li>
 <li class="toctree-l2"><a class="reference internal" href="OpenUSD/mjcf_file_format_plugin.html">文件格式插件</a></li>
@@ -256,12 +278,16 @@
 <li class="toctree-l2"><a class="reference internal" href="OpenUSD/exporting.html">导出</a></li>
 </ul>
 </li>
+</ul>
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="models.html">模型库</a></li>
 <li class="toctree-l1"><a class="reference internal" href="changelog.html">更新日志</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">链接</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/google-deepmind/mujoco">GitHub</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://mujoco.org">mujoco.org</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://playground.mujoco.org">MuJoCo Playground</a></li>
 </ul>
 </div>
 </div>
@@ -278,16 +304,17 @@
 <span>Back to top</span>
 </a>
 <div class="content-icon-container">
-<div class="view-this-page">
-<a class="muted-link" href="https://mujoco.readthedocs.io/en/stable/_sources/overview.rst.txt" title="View this page">
-<svg><use href="#svg-eye"></use></svg>
-<span class="visually-hidden">View this page</span>
-</a>
-</div>
 <div class="theme-toggle-container theme-toggle-content">
-<button class="theme-toggle"><div class="visually-hidden">切换浅色 / 深色 / 自动配色主题</div> <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg> <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg> <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg> <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg></button>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
+<svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+<svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+<svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+<svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+</button>
 </div>
-<label class="toc-overlay-icon toc-content-icon" for="__toc"><div class="visually-hidden">切换目录侧边栏</div> <i class="icon"><svg><use href="#svg-toc"></use></svg></i></label>
+<label class="toc-overlay-icon toc-content-icon" for="__toc">
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+</label>
 </div>
 <article id="furo-main-content" role="main">
 <section id="overview">
@@ -295,7 +322,8 @@
 <section id="introduction">
 <h2>简介<a class="headerlink" href="overview.html#introduction" title="Link to this heading">#</a></h2>
 <p><strong>MuJoCo</strong> 是 <strong>Mu</strong>lti-<strong>Jo</strong>int dynamics with <strong>Co</strong>ntact（带接触的多关节动力学）的缩写。它是一个通用物理引擎，旨在促进机器人学、生物力学、图形与动画、机器学习以及其他需要对与环境交互的关节结构进行快速、精确仿真的领域的研究与开发。它最初由 Roboti LLC 开发，于 2021 年 10 月被 Google DeepMind 收购并<a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/LICENSE">免费提供</a>，并于 2022 年 5 月开源。MuJoCo 代码库位于 GitHub 上的 <a class="reference external" href="https://github.com/google-deepmind/mujoco">google-deepmind/mujoco</a> 仓库。</p>
-<p>MuJoCo 是一个带有 C API 的 C/C++ 库，面向研究人员和开发者。运行时仿真模块经过调优以最大化性能，并在由内置 XML 解析器和编译器预先分配的底层数据结构上运行。用户使用原生的 MJCF 场景描述语言来定义模型——这是一种旨在尽可能便于人类阅读和编辑的 XML 文件格式。也可以加载 URDF 模型文件。该库包含基于 OpenGL 渲染的原生 GUI 交互式可视化，并提供大量用于计算物理相关量的实用函数。</p>
+<p>若想无需安装即可在浏览器中体验 MuJoCo，请访问 <a class="reference external" href="https://mujoco.org">mujoco.org</a>。若要在浏览器中检查或拖放你自己的模型，请打开 <a class="reference external" href="https://live.mujoco.org">live.mujoco.org</a>，它运行 <a class="reference internal" href="studio/index.html#studio"><span class="std std-ref">MuJoCo Studio</span></a> 应用的 WebAssembly 版本（便于免安装检查，但比原生 C 慢）。</p>
+<p>MuJoCo 是一个带有 C API 的 C/C++ 库，面向研究人员和开发者。运行时仿真模块经过调优以实现最高性能，并对由内置 XML 解析器和编译器预先分配的底层数据结构进行操作。用户使用原生 MJCF 场景描述语言来定义模型——这是一种旨在尽可能便于人类阅读和编辑的 XML 文件格式。也可以加载 URDF 模型文件。该库包含在原生桌面窗口和 Web 浏览器中运行的<a class="reference internal" href="studio/index.html#studio"><span class="std std-ref">交互式可视化</span></a>。MuJoCo 还提供了大量用于计算物理相关量的实用函数。</p>
 <p>MuJoCo 可用于实现基于模型的计算，例如控制综合、状态估计、系统辨识、机构设计、通过逆向动力学进行数据分析，以及面向机器学习应用的并行采样。它也可以作为更传统的仿真器使用，包括用于游戏和交互式虚拟环境。</p>
 <section id="key-features">
 <span id="features"></span><h3>主要特性<a class="headerlink" href="overview.html#key-features" title="Link to this heading">#</a></h3>
@@ -327,11 +355,12 @@
 </dd>
 <dt>性能</dt><dd><p>MuJoCo 的运行时在初始化之后不进行任何内存分配——所有工作内存都预先分配在 <code class="docutils literal notranslate"><span class="pre">mjData</span></code> 中。单个仿真步默认是单线程的，但<a class="reference internal" href="computation/index.html#soisland"><span class="std std-ref">约束岛</span></a>可以在一步之内实现按岛并行。大规模数据并行采样则通过创建多个共享同一个 <code class="docutils literal notranslate"><span class="pre">mjModel</span></code> 的 <code class="docutils literal notranslate"><span class="pre">mjData</span></code> 实例并在不同线程上运行来实现；参见<a class="reference internal" href="programming/simulation.html#simultithread"><span class="std std-ref">多线程</span></a>。</p>
 </dd>
-<dt>交互式仿真与可视化</dt><dd><p>原生 <a class="reference internal" href="programming/visualization.html#visualization"><span class="std std-ref">3D 可视化器</span></a>支持渲染网格和几何图元、纹理、反射、阴影、雾、透明度、线框、天空盒，以及立体可视化（需要显卡支持四缓冲 OpenGL）。该功能用于生成 3D 渲染，帮助用户深入了解物理仿真，包括各种可视化辅助信息，如自动生成的模型骨架、等效惯量盒、接触位置和法线、可分解为法向和切向分量的接触力、外部扰动力、局部坐标系、关节和执行器轴线，以及文本标签。可视化器只需要一个带有 OpenGL 渲染上下文的通用窗口，因此用户可以选用自己喜欢的 GUI 库。随 MuJoCo 一起发布的代码示例 <a class="reference internal" href="programming/samples.html#sasimulate"><span class="std std-ref">simulate.cc</span></a> 展示了如何使用 GLFW 库来实现这一点。一个相关的易用性功能是可以“伸手进入”仿真中，推动物体并观察物理响应。用户选择要施加外力和力矩的刚体，即可实时看到扰动及其动力学结果的渲染。这可用于直观地调试模型、测试反馈控制器的响应，或将模型配置到期望的姿态。</p>
+<dt>交互式仿真与可视化</dt><dd><p><a class="reference internal" href="studio/index.html#studio"><span class="std std-ref">MuJoCo Studio</span></a> 是 MuJoCo 面向 C++ 和 Python 的现代可视化 SDK，结合了基于物理的 <a class="reference internal" href="programming/rendering.html#filamentrendering"><span class="std std-ref">Filament 渲染</span></a>、<a class="reference external" href="https://github.com/ocornut/imgui">Dear ImGui</a> 面板和模块化插件。Studio 应用既可在桌面原生运行（<a class="reference internal" href="studio/native_viewers.html#studioapp"><span class="std std-ref">独立应用</span></a>），也可通过 WebAssembly 在浏览器中运行，地址为 <a class="reference external" href="https://live.mujoco.org">live.mujoco.org</a>（<a class="reference internal" href="studio/web_viewers.html#studiolive"><span class="std std-ref">浏览器构建版本</span></a>）；Python 仿真可以挂接<a class="reference internal" href="studio/native_viewers.html#studiopythonnative"><span class="std std-ref">原生窗口</span></a>或无头的 <a class="reference internal" href="studio/web_viewers.html#studiowebviewer"><span class="std std-ref">Web 查看器</span></a>。</p>
+<p>MuJoCo 还包含一个经典的 <a class="reference internal" href="programming/rendering.html#classicrendering"><span class="std std-ref">OpenGL 渲染器</span></a>（由 <a class="reference internal" href="programming/samples.html#sasimulate"><span class="std std-ref">simulate.cc</span></a> 示例使用），可渲染网格和几何基元、纹理、反射、阴影、雾、透明度、线框、天空盒以及立体视觉可视化（需要显卡支持四缓冲 OpenGL）。Studio 和 <code class="docutils literal notranslate"><span class="pre">simulate</span></code> 都构建于<a class="reference internal" href="programming/visualization.html#visualization"><span class="std std-ref">抽象 3D 可视化器</span></a>之上，通过自动生成的模型骨架、等效惯性盒、接触位置和法线、分解为法向和切向分量的接触力、外部扰动力、局部坐标系、关节和执行器轴以及文本标签等视觉辅助手段，帮助用户深入了解物理仿真。一个相关的易用性功能是能够“深入”仿真内部，推动物体并观察物理响应：用户选择要施加外力和力矩的刚体，即可实时看到扰动的渲染效果及其动力学后果。这可用于直观地调试模型、测试反馈控制器的响应，或将模型配置为所需姿态。</p>
 </dd>
 <dt>强大而直观的建模语言</dt><dd><p>MuJoCo 有自己的建模语言，称为 MJCF。MJCF 的目标是开放 MuJoCo 的全部计算能力，同时让用户能够快速开发新模型并进行实验。这一目标很大程度上得益于一套完善的<a class="reference internal" href="modeling.html#cdefault"><span class="std std-ref">默认设置</span></a>机制，它类似于内嵌在 HTML 中的层叠样式表（CSS）。虽然 MJCF 有许多元素和属性，但在任何给定的模型中，用户需要设置的却出奇地少。这使得 MJCF 文件比许多其他格式更短、更易读。</p>
 </dd>
-<dt>复合柔性物体的自动生成</dt><dd><p>MuJoCo 的软约束可用于对绳索、布料和可变形 3D 物体建模。这需要大量常规刚体、关节、肌腱和约束协同工作。建模语言提供了高级宏，由模型编译器自动展开为所需的标准模型元素集合。重要的是，生成的这些柔性物体能够与仿真的其余部分完全交互。</p>
+<dt>可变形物体与自动生成</dt><dd><p>MuJoCo 通过 <a class="reference internal" href="XMLreference.html#deformable-flex"><span class="std std-ref">flex</span></a> 元素原生建模可变形的 1D 杆和缆绳、2D 布料和壳体以及 3D 软体，该元素将运动顶点与可拉伸的几何元素、连续体和离散杆弹性以及可变形碰撞检测结合在一起。高层的 <a class="reference internal" href="XMLreference.html#body-flexcomp"><span class="std std-ref">flexcomp</span></a> 宏会自动将网格、栅格和参数化形状展开为底层的刚体、关节、约束和 flex 元素，它们与仿真的其余部分完全交互。</p>
 </dd>
 <dt>约束岛与休眠</dt><dd><p>约束求解器会自动发现独立的<a class="reference internal" href="computation/index.html#soisland"><span class="std std-ref">约束岛</span></a>——即由约束耦合在一起、可以独立求解的一组刚体。这样既可以实现按岛并行，又能避免过度求解：每个岛按自身所需的迭代次数收敛，无约束的自由度则被完全跳过。此外，<a class="reference internal" href="computation/index.html#sleeping"><span class="std std-ref">岛休眠</span></a>可以冻结静止的岛，当场景的某些部分处于静止状态时，能大幅减少计算量。</p>
 </dd>
@@ -513,7 +542,7 @@
 </section>
 <section id="skin">
 <h4>蒙皮<a class="headerlink" href="overview.html#skin" title="Link to this heading">#</a></h4>
-<p>蒙皮网格（或称蒙皮）是形状可以在运行时变形的网格。其顶点附着在刚体上（此处称为骨骼），每个顶点可以属于多个骨骼，从而使蒙皮产生平滑的变形。蒙皮纯粹是可视化对象，不影响物理仿真，但仍能显著增强视觉真实感。与网格类似，蒙皮可以从自定义二进制文件加载，也可以直接嵌入 XML 中。自动生成复合柔性物体时，模型编译器也会为这些物体生成蒙皮。</p>
+<p>蒙皮网格（或称蒙皮）是形状可在运行时变形的网格。其顶点附着在刚体（在此语境下称为骨骼）上，每个顶点可以属于多个骨骼，从而使蒙皮产生平滑的变形。蒙皮纯粹是可视化对象，不影响物理，但仍可显著增强视觉真实感。与网格类似，蒙皮可以从自定义二进制文件加载，也可以直接嵌入 XML 中。</p>
 </section>
 <section id="height-field">
 <h4>高度场<a class="headerlink" href="overview.html#height-field" title="Link to this heading">#</a></h4>
@@ -571,7 +600,7 @@
 </section>
 <section id="light">
 <span id="elemlight"></span><h4>灯光（Light）<a class="headerlink" href="overview.html#light" title="Link to this heading">#</a></h4>
-<p>灯光可以固定在世界刚体上，也可以附加在运动的刚体上。可视化器提供对 OpenGL（固定功能）完整光照模型的访问，包括环境光、漫反射和镜面反射分量、衰减和截止、位置光和方向光，以及雾。灯光，或者更准确地说是被灯光照亮的物体，也可以投射阴影。不过，与材质反射类似，每个投射阴影的灯光都会增加一次渲染过程，因此应谨慎使用该功能。本章不对光照模型进行详细说明，请参阅 <a class="reference external" href="http://www.glprogramming.com/red/chapter05.html">OpenGL 文档</a>。请注意，除了用户在运动学树中定义的灯光之外，还有一个随相机移动的默认头灯。其属性通过 mjVisual 选项进行调整。灯光的数量由 <code class="docutils literal notranslate"><span class="pre">mjModel.nlight</span></code> 给出。</p>
+<p>灯光可以固定在世界刚体上，也可以附着在运动的刚体上。可视化器提供对 OpenGL（固定功能）完整光照模型的访问，包括环境光、漫反射和镜面反射分量、衰减和截止、位置光和方向光、雾。灯光（更准确地说是被其照亮的物体）也可以投射阴影。但是，与材质反射类似，每个投射阴影的灯光都会增加一次渲染通道，因此应谨慎使用此功能。详细说明光照模型超出了本章的范围；请参阅 <a class="reference external" href="http://www.glprogramming.com/red/chapter05.html">OpenGL 文档</a>。请注意，除了用户在运动学树中定义的灯光外，还有一个随相机移动的内置头灯，在光线不足的条件下检查模型时很有用。其属性通过 mjVisual 选项调整，默认为“auto”，以便由运行时决定是否启用。（为了向后兼容，旧版渲染器假定“auto”头灯是开启的。）灯光数量由 <code class="docutils literal notranslate"><span class="pre">mjModel.nlight</span></code> 给出。</p>
 </section>
 </section>
 <section id="stand-alone">
@@ -857,16 +886,16 @@
 </aside>
 </div>
 </div><script src="_static/documentation_options.js@v=5929fcd5"></script>
-<script src="_static/doctools.js@v=9a2dae69"></script>
-<script src="_static/sphinx_highlight.js@v=dc90522c"></script>
-<script src="_static/scripts/furo.js@v=5fa4622c"></script>
+<script src="_static/doctools.js@v=fd6eb6e6"></script>
+<script src="_static/sphinx_highlight.js@v=6ffebe34"></script>
+<script src="_static/scripts/furo.js@v=46bd48cc"></script>
 <script src="_static/clipboard.min.js@v=a7894cd8"></script>
 <script src="_static/copybutton.js@v=f281be69"></script>
-<script src="_static/katex.min.js@v=1ff01101"></script>
-<script src="_static/auto-render.min.js@v=8b9f325c"></script>
+<script src="_static/katex.min.js@v=5cc8ed51"></script>
+<script src="_static/auto-render.min.js@v=af98beb9"></script>
 <script src="_static/katex_autorenderer.js@v=ae454eff"></script>
 <script src="_static/design-tabs.js@v=f930bc37"></script>
-<script src="_static/linenumbers.js@v=0c413467"></script>
+<script src="_static/linenumbers.js@v=70458f8d"></script>
 <script src="_static/onthispage_mjwarp.js@v=7109a5a0"></script>
 
 <div id="i18n-fab" style="position:fixed;right:16px;bottom:16px;z-index:9999;font:14px/1.4 sans-serif">

@@ -8,16 +8,17 @@
 <link href="../_static/favicons/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180" type="image/png"/>
 <link href="../_static/favicons/favicon-180x180.png" rel="icon" sizes="180x180" type="image/png"/>
 <link href="../_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="../genindex.html" rel="index" title="Index"/><link href="../search.html" rel="search" title="Search"/><link href="fluid.html" rel="next" title="Fluid forces"/><link href="../overview.html" rel="prev" title="Overview"/>
-<!-- Generated with Sphinx 7.4.7 and Furo 2024.08.06 -->
+<link as="image" href="../_static/banner.svg" rel="prefetch"/>
+<!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
 <title>Computation - MuJoCo Documentation</title>
 <link href="../_static/pygments.css@v=b86133f3.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/styles/furo.css@v=354aac6f.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo.css@v=7bdb33bb.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/copybutton.css@v=76b2166b.css" rel="stylesheet" type="text/css"/>
-<link href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/katex-math.css@v=91adb8b6.css" rel="stylesheet" type="text/css"/>
+<link href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/katex-math.css@v=05624691.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/sphinx-design.min.css@v=95c83b7e.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/styles/furo-extensions.css@v=302659d7.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/theme_overrides.css@v=9b8f763b.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo-extensions.css@v=8dab3a3b.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/theme_overrides.css@v=8d83ad8c.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/theme_overrides_mjwarp.css@v=e08d3b36.css" rel="stylesheet" type="text/css"/>
 <style>
   body {
@@ -182,21 +183,16 @@
 </svg>
 </symbol>
 </svg>
-<input class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
-<input class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
-<label class="overlay sidebar-overlay" for="__navigation">
-<div class="visually-hidden">Hide navigation sidebar</div>
-</label>
-<label class="overlay toc-overlay" for="__toc">
-<div class="visually-hidden">Hide table of contents sidebar</div>
-</label>
+<input aria-label="Toggle site navigation sidebar" class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
+<input aria-label="Toggle table of contents sidebar" class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
 <a class="skip-to-content muted-link" href="index.html#furo-main-content">Skip to content</a>
 <div class="page">
 <header class="mobile-header">
 <div class="header-left">
 <label class="nav-overlay-icon" for="__navigation">
-<div class="visually-hidden">Toggle site navigation sidebar</div>
-<i class="icon"><svg><use href="#svg-menu"></use></svg></i>
+<span class="icon"><svg><use href="#svg-menu"></use></svg></span>
 </label>
 </div>
 <div class="header-center">
@@ -204,8 +200,7 @@
 </div>
 <div class="header-right">
 <div class="theme-toggle-container theme-toggle-header">
-<button class="theme-toggle">
-<div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
 <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
 <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
 <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -213,8 +208,7 @@
 </button>
 </div>
 <label class="toc-overlay-icon toc-header-icon" for="__toc">
-<div class="visually-hidden">Toggle table of contents sidebar</div>
-<i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
 </label>
 </div>
 </header>
@@ -233,38 +227,50 @@
 <div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
 <ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="../overview.html">Overview</a></li>
-<li class="toctree-l1 current has-children current-page"><a class="current reference internal" href="index.html#">Computation</a><input checked="" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">Toggle navigation of Computation</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 current has-children current-page"><a class="current reference internal" href="index.html#">Computation</a><input aria-label="Toggle navigation of Computation" checked="" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="fluid.html">Fluid forces</a></li>
+<li class="toctree-l2"><a class="reference internal" href="speculative.html">Speculative contacts</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../modeling.html">Modeling</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../XMLreference.html">XML Reference</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../programming/index.html">Programming</a><input class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><div class="visually-hidden">Toggle navigation of Programming</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../programming/index.html">Programming</a><input aria-label="Toggle navigation of Programming" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../programming/simulation.html">Simulation</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../programming/visualization.html">Visualization</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../programming/rendering.html">Rendering</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../programming/ui.html">User Interface</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../programming/modeledit.html">Model Editing</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../programming/samples.html">Code samples</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../programming/extension.html">Extensions</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../APIreference/index.html">API Reference</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">Toggle navigation of API Reference</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../APIreference/index.html">API Reference</a><input aria-label="Toggle navigation of API Reference" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APItypes.html">Types</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APIfunctions.html">Functions</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APIglobals.html">Globals</a></li>
 </ul>
 </li>
+</ul>
+<ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../studio/index.html">Studio</a><input aria-label="Toggle navigation of Studio" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../studio/web_viewers.html">Web Viewers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/native_viewers.html">Native Viewers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/architecture.html">Architecture</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/python_plugins.html">Python Plugins</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/cpp.html">C++</a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="../python.html">Python</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../mjx.html">MuJoCo XLA</a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">Toggle navigation of MuJoCo XLA</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjx.html">MuJoCo XLA</a><input aria-label="Toggle navigation of MuJoCo XLA" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../mjx_api.html">API</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../mjwarp/index.html">MuJoCo Warp</a><input class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><div class="visually-hidden">Toggle navigation of MuJoCo Warp</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjwarp/index.html">MuJoCo Warp</a><input aria-label="Toggle navigation of MuJoCo Warp" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../mjwarp/api.html">API</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../unity.html">Unity Plug-in</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../OpenUSD/index.html">OpenUSD</a><input class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><div class="visually-hidden">Toggle navigation of OpenUSD</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../OpenUSD/index.html">OpenUSD</a><input aria-label="Toggle navigation of OpenUSD" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/building.html">Building</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcPhysics.html">mjcPhysics</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcf_file_format_plugin.html">File Format Plugin</a></li>
@@ -272,12 +278,16 @@
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/exporting.html">Exporting</a></li>
 </ul>
 </li>
+</ul>
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="../models.html">Model Gallery</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../changelog.html">Changelog</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Links</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/google-deepmind/mujoco">GitHub</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://mujoco.org">mujoco.org</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://playground.mujoco.org">MuJoCo Playground</a></li>
 </ul>
 </div>
 </div>
@@ -294,15 +304,8 @@
 <span>Back to top</span>
 </a>
 <div class="content-icon-container">
-<div class="view-this-page">
-<a class="muted-link" href="https://mujoco.readthedocs.io/en/stable/_sources/computation/index.rst.txt" title="View this page">
-<svg><use href="#svg-eye"></use></svg>
-<span class="visually-hidden">View this page</span>
-</a>
-</div>
 <div class="theme-toggle-container theme-toggle-content">
-<button class="theme-toggle">
-<div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
 <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
 <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
 <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -310,8 +313,7 @@
 </button>
 </div>
 <label class="toc-overlay-icon toc-content-icon" for="__toc">
-<div class="visually-hidden">Toggle table of contents sidebar</div>
-<i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
 </label>
 </div>
 <article id="furo-main-content" role="main">
@@ -777,6 +779,42 @@ A future breaking change of the C-API may unify the linear and higher-order coef
 </dd>
 </dl>
 </section>
+<section id="cables">
+<span id="gecable"></span><h4>Cables<a class="headerlink" href="index.html#cables" title="Link to this heading">#</a></h4>
+<p>A <a class="reference internal" href="../XMLreference.html#tendon-spatial"><span class="std std-ref">spatial</span></a> tendon with <a class="reference internal" href="../XMLreference.html#tendon-spatial-springlength"><span class="std std-ref">springlength</span></a> <span class="at-val">“0 L”</span>,
+<span class="math">\(L &gt; 0\)</span>, is a <em>cable</em>: an elastic, pull-only tendon (distinct from 1D deformable <a class="reference internal" href="../XMLreference.html#deformable-flex"><span class="std std-ref">flex</span></a>
+rods such as <code class="docutils literal notranslate"><span class="pre">model/flex/cable.xml</span></code>) that pulls when stretched beyond <span class="math">\(L\)</span> and applies no force when slack;
+<a class="reference internal" href="../XMLreference.html#tendon-fixed"><span class="std std-ref">fixed</span></a> tendons are never cables. Its spring and damper are combined into a single pull-only
+tension. Let <span class="math">\(x = l - L\)</span> be the stretch, <span class="math">\(S = f_s(x)\)</span> the spring force magnitude for <span class="math">\(x &gt; 0\)</span>
+(including the stiffness <a class="reference internal" href="index.html#gepolynomial"><span class="std std-ref">polynomial</span></a>), and <span class="math">\(D = f_d(v)\)</span> the damper force (including the
+damping polynomial and the damping of actuators acting on the tendon), positive when the cable lengthens. The tension is</p>
+<div class="math-wrapper docutils container">
+<div class="math">
+\[T = \begin{cases}
+  0 &amp; x \leq 0 \ \textrm{or} \ S \leq 0 \\
+  S \left(1 + \dfrac{D}{\sqrt{S^2 + D^2}}\right) &amp; D \leq 0 \\
+  S \left(1 + \dfrac{2D}{\sqrt{4S^2 + D^2}}\right) &amp; D &gt; 0
+\end{cases}
+
+\]</div>
+</div>
+<p>and the force along the tendon is <span class="math">\(-T\)</span>. The tension is never negative (the cable never pushes), is bounded by
+<span class="math">\(3S\)</span>, vanishes continuously as <span class="math">\(x \to 0\)</span>, and is twice continuously differentiable across <span class="math">\(D = 0\)</span>. For
+small <span class="math">\(|D|\)</span> it equals the usual <span class="math">\(S + D\)</span>. The spring part is reported in <code class="docutils literal notranslate"><span class="pre">mjData.qfrc_spring</span></code> (<span class="math">\(-S\)</span>)
+and the rest in <code class="docutils literal notranslate"><span class="pre">mjData.qfrc_damper</span></code> (<span class="math">\(-(T - S)\)</span>). Disabling springs (<a class="reference internal" href="../XMLreference.html#option-flag-spring"><span class="std std-ref">spring</span></a>)
+removes the force entirely; disabling dampers (<a class="reference internal" href="../XMLreference.html#option-flag-damper"><span class="std std-ref">damper</span></a>) gives <span class="math">\(T = S\)</span>.</p>
+<ul class="simple">
+<li><p>A cable with zero stiffness applies no force, including from its damping or from actuator damping on the tendon;
+the compiler warns when such damping is present.</p></li>
+<li><p>If a non-monotone stiffness polynomial gives a non-positive spring force <span class="math">\(S \leq 0\)</span>, the cable tension is zero
+while the reported potential energy (<code class="docutils literal notranslate"><span class="pre">mjData.energy[0]</span></code>) still integrates the polynomial.</p></li>
+<li><p>Damping does not act on a slack cable, and bounding the tension by <span class="math">\(3S\)</span> limits how much damping can act on a
+taut one: heavy damping buys nothing beyond a damping ratio of about 1.</p></li>
+<li><p>Prefer <a class="reference internal" href="../XMLreference.html#option-integrator"><span class="std std-ref">integrator</span></a> <code class="docutils literal notranslate"><span class="pre">discrete</span></code>. With coarse time steps, keep the damping ratio of each
+cable below about 3, and lower for antagonist cables acting on the same body, to avoid a step-to-step tension
+oscillation.</p></li>
+</ul>
+</section>
 </section>
 <section id="numerical-integration">
 <span id="geintegration"></span><h3>Numerical integration<a class="headerlink" href="index.html#numerical-integration" title="Link to this heading">#</a></h3>
@@ -956,13 +994,14 @@ the end of the step and folded into the row’s impedance and reference. Constra
 <span class="at">solref</span> at any timestep. A contact or limit row whose spring is stiffer than the timestep can resolve
 (<span class="at">timeconst</span> <span class="math">\(\times\)</span> <span class="at">dampratio</span> <span class="math">\(&lt; h\)</span>) would however rebound on impact, so under this
 integrator the <a class="reference internal" href="../XMLreference.html#option-flag-refsafe"><span class="std std-ref">refsafe</span></a> flag replaces such rows by the resolved row: the stiffest
-zero-restitution spring for the timestep at the authored damping ratio.
-Rows with <span class="at">timeconst</span> <span class="math">\(\times\)</span> <span class="at">dampratio</span> <span class="math">\(\ge h\)</span> and equality rows are left as authored; with
-<span class="at">refsafe</span> disabled, every row is honored and <span class="at">timeconst</span> <span class="math">\(\to 0\)</span> approaches the rigid-constraint limit
-(the violation is removed in one step) rather than an instability. The row’s effective impedance is capped at the
-maximum impedance <code class="docutils literal notranslate"><span class="pre">mjMAXIMP</span></code>, which keeps the constraint weights well-conditioned. The cost is extra damping of the
-constraint response, growing with <span class="math">\(h/\mathtt{timeconst}\)</span>; the specified damping ratio is recovered as
-<span class="math">\(h \to 0\)</span>.</p>
+zero-restitution spring for the timestep at the authored damping ratio. (For elliptic contacts, tangential friction
+rows evaluate their regularizing impedance prior to this normal-row replacement, preserving their authored stiction
+stiffness even when the normal row is clamped.) Rows with <span class="at">timeconst</span> <span class="math">\(\times\)</span> <span class="at">dampratio</span>
+<span class="math">\(\ge h\)</span> and equality rows are left as authored; with <span class="at">refsafe</span> disabled, every row is honored and
+<span class="at">timeconst</span> <span class="math">\(\to 0\)</span> approaches the rigid-constraint limit (the violation is removed in one step) rather
+than an instability. The row’s effective impedance is capped at the maximum impedance <code class="docutils literal notranslate"><span class="pre">mjMAXIMP</span></code>, which keeps the
+constraint weights well-conditioned. The cost is extra damping of the constraint response, growing with
+<span class="math">\(h/\mathtt{timeconst}\)</span>; the specified damping ratio is recovered as <span class="math">\(h \to 0\)</span>.</p>
 <p>The <span class="math">\(h^2K\)</span> term makes <code class="docutils literal notranslate"><span class="pre">discrete</span></code> the only integrator which is implicit in <em>position</em>: joint, tendon and flex
 stiffness and actuator position feedback are stable at timesteps far beyond the explicit stability limit
 <span class="math">\(h \lesssim 2/\omega_{\max}\)</span>, where <span class="math">\(\omega_{\max}\)</span> is the highest natural frequency in the model.</p>
@@ -970,10 +1009,12 @@ stiffness and actuator position feedback are stable at timesteps far beyond the 
 gains (clamped to the stabilizing sign), flex elasticity and damping, and the dissipative drag component of fluid
 forces. Terms which fit inside the sparsity pattern of <span class="math">\(M\)</span> (the joint diagonals, the fluid drag blocks) join
 its tree-structured factorization with no fill-in and add no cost to the solve; the couplings introduced by tendon,
-actuator and flex terms are applied matrix-free inside the iterative solvers. This split determines solver support:
-<code class="docutils literal notranslate"><span class="pre">CG</span></code> is matrix-free and requires only products with <span class="math">\(\widehat{M}\)</span>, and <code class="docutils literal notranslate"><span class="pre">Newton</span></code> merges the metric directly
-into its Hessian, while the dual <code class="docutils literal notranslate"><span class="pre">PGS</span></code> and <a class="reference internal" href="../XMLreference.html#option-noslip-iterations"><span class="std std-ref">noslip</span></a> solvers require an explicit
-factorization.</p>
+actuator and flex terms are applied matrix-free inside the iterative solvers. This split determines solver behavior
+for both the unconstrained smooth solve (<code class="docutils literal notranslate"><span class="pre">qacc_smooth</span></code>) and the constraint solve: <code class="docutils literal notranslate"><span class="pre">CG</span></code> stays iterative and
+matrix-free (requiring only products with <span class="math">\(\widehat{M}\)</span> and a cheap preconditioner, such as block-SGS on 3D
+flexes), whereas <code class="docutils literal notranslate"><span class="pre">Newton</span></code> solves <code class="docutils literal notranslate"><span class="pre">qacc_smooth</span></code> directly by Cholesky (using a 3x3-block sparse factor on covered
+1D/2D flexes and general sparse or dense Cholesky otherwise) and merges the metric directly into its Hessian. The
+dual <code class="docutils literal notranslate"><span class="pre">PGS</span></code> and <a class="reference internal" href="../XMLreference.html#option-noslip-iterations"><span class="std std-ref">noslip</span></a> solvers require an explicit factorization.</p>
 <p>Under <code class="docutils literal notranslate"><span class="pre">PGS</span></code>, tendon and actuator terms are therefore excluded from the metric and their forces integrate
 explicitly, like the sparsity-pattern restriction of <code class="docutils literal notranslate"><span class="pre">implicit</span></code> above. Noslip post-processing under a primal solver
 splits the metric: the main solve runs in the full <span class="math">\(\widehat{M}\)</span>, while the post-pass consumes the factored
@@ -996,17 +1037,16 @@ dynamics are derivatives of the discrete transition, with no discretization gap 
 <ul class="simple">
 <li><p>Models with flex elasticity or passive flex contact under the <code class="docutils literal notranslate"><span class="pre">PGS</span></code> <a class="reference internal" href="../XMLreference.html#option-solver"><span class="std std-ref">solver</span></a> or with
 <a class="reference internal" href="../XMLreference.html#option-noslip-iterations"><span class="std std-ref">noslip</span></a> post-processing.</p></li>
+<li><p>Flex <a class="reference internal" href="../XMLreference.html#flex-edge-stiffness"><span class="std std-ref">edge stiffness</span></a> or <a class="reference internal" href="../XMLreference.html#flex-edge-damping"><span class="std std-ref">damping</span></a> (use
+<a class="reference internal" href="../XMLreference.html#flex-elasticity"><span class="std std-ref">elasticity</span></a> or <a class="reference internal" href="../XMLreference.html#flexcomp-edge-equality"><span class="std std-ref">edge equality</span></a> instead).</p></li>
 <li><p><a class="reference internal" href="../XMLreference.html#option-flag-sleep"><span class="std std-ref">Sleep</span></a> without <a class="reference internal" href="../XMLreference.html#option-flag-island"><span class="std std-ref">islands</span></a> (island grouping is required
-to keep metric-coupled trees awake or asleep together), and sleep combined with flex.</p></li>
-<li><p>Interpolated flexes (e.g. flexcomp <code class="docutils literal notranslate"><span class="pre">dof="trilinear"</span></code>) whose nodes are attached to arbitrary moving bodies
-under the <code class="docutils literal notranslate"><span class="pre">Newton</span></code> solver (these models require the <code class="docutils literal notranslate"><span class="pre">CG</span></code> solver).</p></li>
+to keep metric-coupled trees awake or asleep together).</p></li>
 </ul>
 <p>The following approximations and fallbacks apply under <code class="docutils literal notranslate"><span class="pre">discrete</span></code>:</p>
 <ul class="simple">
 <li><p>Under <code class="docutils literal notranslate"><span class="pre">PGS</span></code>, tendon and actuator metric terms are excluded and their forces integrate explicitly.</p></li>
 <li><p>Under primal solvers (<code class="docutils literal notranslate"><span class="pre">CG</span></code>, <code class="docutils literal notranslate"><span class="pre">Newton</span></code>), <code class="docutils literal notranslate"><span class="pre">noslip</span></code> post-processing approximates the Delassus operator
 from the backbone metric factor alone, omitting tendon and actuator couplings.</p></li>
-<li><p>Models with flex currently fall back to a monolithic solve across islands.</p></li>
 </ul>
 </div>
 </dd>
@@ -1020,7 +1060,7 @@ chosen single-step method integrates those forces implicitly, single-step method
 than RK4.</p>
 </dd>
 </dl>
-<div class="tip admonition">
+<div class="tip admonition" id="gechoosingtimestepintegrator">
 <p class="admonition-title">Choosing timestep and integrator</p>
 <dl>
 <dt><a class="reference internal" href="../XMLreference.html#option-timestep"><span class="std std-ref">timestep</span></a></dt><dd><p>The accuracy and stability of all integrators can be improved by reducing the time step <span class="math">\(h\)</span>.
@@ -1271,9 +1311,9 @@ This is useful for action-at-a-distance effects, for example by <a class="refere
 <p>Each geom has a <code class="docutils literal notranslate"><span class="pre">margin</span></code> and a <code class="docutils literal notranslate"><span class="pre">gap</span></code> parameter, defined in the table above. The values for both parameters are
 <a class="reference internal" href="../modeling.html#ccontact"><span class="std std-ref">summed</span></a> when considering contact between the two geoms. Together they define three regimes of contact
 detection and force generation, illustrated in the figure below.</p>
-<a class="only-light reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/margin_gap_light.svg"><img alt="../_images/margin_gap_light.svg" class="only-light align-center" src="https://mujoco.readthedocs.io/en/stable/_images/margin_gap_light.svg" style="width: 90%;"/>
+<a class="only-light reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/margin_gap_light.svg"><img alt="../_images/margin_gap_light.svg" class="align-center only-light" src="https://mujoco.readthedocs.io/en/stable/_images/margin_gap_light.svg" style="width: 90%;"/>
 </a>
-<a class="only-dark reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/margin_gap_dark.svg"><img alt="../_images/margin_gap_dark.svg" class="only-dark align-center" src="https://mujoco.readthedocs.io/en/stable/_images/margin_gap_dark.svg" style="width: 90%;"/>
+<a class="only-dark reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/margin_gap_dark.svg"><img alt="../_images/margin_gap_dark.svg" class="align-center only-dark" src="https://mujoco.readthedocs.io/en/stable/_images/margin_gap_dark.svg" style="width: 90%;"/>
 </a>
 <p>The distance between two geom surfaces determines which regime applies:</p>
 <ul class="simple">
@@ -1345,9 +1385,9 @@ individual contacts as defined here.</p>
 each component of <span class="math">\(f\)</span>. The basis vectors are spatial vectors: 3D force followed by 3D torque. Arranging the basis
 vectors into the columns of a matrix <span class="math">\(E\)</span>, the force/torque generated by the constraint force in the contact frame
 is <span class="math">\(E f\)</span>. The matrix of basis vectors is constructed as follows.</p>
-<a class="only-light reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/contact_frame.svg"><img alt="../_images/contact_frame.svg" class="only-light align-center" src="https://mujoco.readthedocs.io/en/stable/_images/contact_frame.svg" style="width: 700px;"/>
+<a class="only-light reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/contact_frame.svg"><img alt="../_images/contact_frame.svg" class="align-center only-light" src="https://mujoco.readthedocs.io/en/stable/_images/contact_frame.svg" style="width: 700px;"/>
 </a>
-<a class="only-dark reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/contact_frame_dark.svg"><img alt="../_images/contact_frame_dark.svg" class="only-dark align-center" src="https://mujoco.readthedocs.io/en/stable/_images/contact_frame_dark.svg" style="width: 700px;"/>
+<a class="only-dark reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/contact_frame_dark.svg"><img alt="../_images/contact_frame_dark.svg" class="align-center only-dark" src="https://mujoco.readthedocs.io/en/stable/_images/contact_frame_dark.svg" style="width: 700px;"/>
 </a>
 <p>The figure illustrates the full basis set corresponding to the case <span class="math">\(n = 6\)</span>. Otherwise we use only the first
 <span class="math">\(n\)</span> or <span class="math">\(2(n-1)\)</span> columns depending on the cone type. Elliptic cones are easier to understand. Since the
@@ -1715,12 +1755,15 @@ exact, using Newton’s method in one dimension with analytical second derivativ
 cost. CG has no setup cost.</p>
 </dd>
 <dt><strong>Newton</strong><span class="classifier">Newton’s method</span></dt><dd><p>This algorithm implements the exact Newton method, with analytical second-order derivatives and Cholesky
-factorization of the Hessian. The line-search is the same as in the CG method. When constraint states change between
-iterations (e.g., a constraint transitions from quadratic to linear), the Hessian factorization is updated
-incrementally via rank-1 Cholesky updates, avoiding full refactorization. Early termination is triggered when any of
-three quantities falls below <a class="reference internal" href="../XMLreference.html#option-tolerance"><span class="std std-ref">tolerance</span></a>: the cost improvement of the last iteration, the
-gradient norm, and the Newton decrement <span class="math">\(\tfrac{1}{2} g^T H^{-1} g\)</span> – the predicted cost improvement of the
-next iteration. It is the default solver.</p>
+factorization of the Hessian. In sparse mode, the Hessian <span class="math">\(H = \widehat{M} + J^T D J\)</span> is factorized as
+<span class="math">\(L^T L\)</span> by eliminating rows in reverse order (<span class="math">\(\nv - 1\)</span> down to <span class="math">\(0\)</span>, leaves to root); this gives
+zero fill-in on the kinematic tree <span class="math">\(\widehat{M}\)</span>, though off-tree constraints can introduce fill-in depending
+on <a class="reference internal" href="../modeling.html#cbodyordering"><span class="std std-ref">body ordering</span></a>. The line-search is the same as in the CG method. When constraint states
+change between iterations (e.g., a constraint transitions from quadratic to linear), the Hessian factorization is
+updated incrementally via rank-1 Cholesky updates, avoiding full refactorization. Early termination is triggered when
+any of three quantities falls below <a class="reference internal" href="../XMLreference.html#option-tolerance"><span class="std std-ref">tolerance</span></a>: the cost improvement of the last iteration,
+the gradient norm, and the Newton decrement <span class="math">\(\tfrac{1}{2} g^T H^{-1} g\)</span> – the predicted cost improvement of
+the next iteration. It is the default solver.</p>
 </dd>
 <dt><strong>PGS</strong><span class="classifier">Projected Gauss-Seidel method</span></dt><dd><p>This is the most common algorithm used in physics simulators, and used to be the default in MuJoCo, until we
 developed the Newton method which appears to be better in every way. PGS uses the dual formulation. Unlike
@@ -1728,9 +1771,9 @@ gradient-based methods which improve the solution along oblique directions, Gaus
 at a time, and sets it to its optimal value given the current values of all other components. One sweep of PGS has
 the computational complexity of one matrix-vector multiplication (although the constants are larger). It has
 first-order convergence but nevertheless makes rapid progress in a few iterations.</p>
-<a class="only-light reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/gPGS.svg"><img alt="../_images/gPGS.svg" class="only-light align-center" src="https://mujoco.readthedocs.io/en/stable/_images/gPGS.svg" style="width: 500px;"/>
+<a class="only-light reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/gPGS.svg"><img alt="../_images/gPGS.svg" class="align-center only-light" src="https://mujoco.readthedocs.io/en/stable/_images/gPGS.svg" style="width: 500px;"/>
 </a>
-<a class="only-dark reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/gPGS_dark.svg"><img alt="../_images/gPGS_dark.svg" class="only-dark align-center" src="https://mujoco.readthedocs.io/en/stable/_images/gPGS_dark.svg" style="width: 500px;"/>
+<a class="only-dark reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/gPGS_dark.svg"><img alt="../_images/gPGS_dark.svg" class="align-center only-dark" src="https://mujoco.readthedocs.io/en/stable/_images/gPGS_dark.svg" style="width: 500px;"/>
 </a>
 <p>When using pyramidal friction cones, the problem involves box constraints to which PGS has traditionally been
 applied. If we applied PGS directly to the conic constraints resulting from elliptic friction cones, it would get
@@ -1869,11 +1912,11 @@ parameterized by <em>damping</em> and <em>stiffness</em> coefficients element-wi
 the indexing notation refers to one component of the projected velocity vector. For friction loss and friction
 dimensions of elliptic cones, <span class="math">\(r \equiv 0\)</span> and therefore <span class="math">\(k=0\)</span>, so the reference acceleration reduces to
 pure damping: <span class="math">\(\ari = -b_i (J v)_i\)</span>. More detail is given in the <a class="reference internal" href="../modeling.html#csolverfriction"><span class="std std-ref">Friction</span></a> section of the
-Modeling chapter. For the tangential rows of contacts whose geoms specify a
-<a class="reference internal" href="../XMLreference.html#body-geom-surfacevel"><span class="std std-ref">surface velocity</span></a>, the projected velocity <span class="math">\((J v)_i\)</span> is biased by the relative
-velocity of the surface material, so that the reference acceleration drives the contact toward moving <em>with</em> the
-surface; this is how conveyor belts and turntables are implemented, and it is also the quantity reported in the
-contact rows of <code class="docutils literal notranslate"><span class="pre">mjData.efc_vel</span></code>.</p>
+Modeling chapter. For the tangential and torsional rows of contacts with nonzero
+<a class="reference internal" href="../XMLreference.html#body-geom-surfacevel"><span class="std std-ref">surface velocity</span></a> (stored per contact in <code class="docutils literal notranslate"><span class="pre">mjContact.surfacevel</span></code>), the projected velocity
+<span class="math">\((J v)_i\)</span> is biased by the relative velocity of the surface material, so that the reference acceleration drives
+the contact toward moving <em>with</em> the surface; this is how conveyor belts and turntables are implemented, and it is also
+the quantity reported in the contact rows of <code class="docutils literal notranslate"><span class="pre">mjData.efc_vel</span></code>.</p>
 <dl id="soadhesion">
 <dt>Adhesion</dt><dd><p>Contacts of geoms with nonzero <a class="reference internal" href="../XMLreference.html#body-geom-adhesion"><span class="std std-ref">adhesion</span></a> force <span class="math">\(\delta\)</span> can pull: the feasible force
 set is the friction cone <em>translated down the contact normal</em> by <span class="math">\(\delta\)</span>. This is implemented with an exact
@@ -1932,9 +1975,9 @@ contours of the penalty/shadow for the pyramidal (red) and elliptic (dashed blue
 coefficients varying from left to right. Mathematically, the penalty in the pyramidal case is a quadratic spline, while
 the penalty in the elliptic case contains pieces that are quadratics minus square roots of quadratics – allowing
 circular contours around the tip of the cone.</p>
-<a class="only-light reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/softcontact.png"><img alt="../_images/softcontact.png" class="only-light align-center" src="https://mujoco.readthedocs.io/en/stable/_images/softcontact.png" style="width: 600px;"/>
+<a class="only-light reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/softcontact.png"><img alt="../_images/softcontact.png" class="align-center only-light" src="https://mujoco.readthedocs.io/en/stable/_images/softcontact.png" style="width: 600px;"/>
 </a>
-<a class="only-dark reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/softcontact_dark.png"><img alt="../_images/softcontact_dark.png" class="only-dark align-center" src="https://mujoco.readthedocs.io/en/stable/_images/softcontact_dark.png" style="width: 600px;"/>
+<a class="only-dark reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/softcontact_dark.png"><img alt="../_images/softcontact_dark.png" class="align-center only-dark" src="https://mujoco.readthedocs.io/en/stable/_images/softcontact_dark.png" style="width: 600px;"/>
 </a>
 <p>In summary, elliptic and pyramidal friction cones define different soft-contact dynamics (although they are usually very
 close). The elliptic model is more principled and more consistent with physical intuition, and the corresponding solvers
@@ -1945,7 +1988,8 @@ are quite efficient, but depending on the model may not be as efficient as the p
 <span id="collision"></span><h2>Collision detection<a class="headerlink" href="index.html#collision-detection" title="Link to this heading">#</a></h2>
 <p>Collision detection operates on geoms, which are geometric entities rigidly attached to the underlying bodies. The
 output of collision detection is the list of active contacts, defined as having contact distance smaller than their
-margin parameter. They are stored in the global array <code class="docutils literal notranslate"><span class="pre">mjData.contact</span></code> which is then used to construct the constraint
+margin parameter or, when <a class="reference internal" href="index.html#cospeculative"><span class="std std-ref">speculative contacts</span></a> are enabled, predicted to occur within the next
+timestep. They are stored in the global array <code class="docutils literal notranslate"><span class="pre">mjData.contact</span></code> which is then used to construct the constraint
 Jacobian and compute the constraint force. Below we explain how geom pairs are selected for collision checking, how
 collision checking is done, and how the parameters of the resulting contact are determined.</p>
 <section id="selection">
@@ -1976,8 +2020,9 @@ those filters by specifying geom pairs explicitly.</p>
 check. This is usually the case but there are exceptions (for example plane-plane collisions are not supported),
 and furthermore the user may override the default table of collision functions with NULL pointers, effectively
 disabling collisions between certain geom types.</p></li>
-<li><p>A bounding sphere test is applied, taking into account the contact margin. If one of the geoms in the pair is a
-plane, this becomes a plane-sphere test.</p></li>
+<li><p>A bounding sphere test is applied, taking into account the contact margin (and the geoms’ motion over the timestep
+when <a class="reference internal" href="../XMLreference.html#option-flag-speculative"><span class="std std-ref">speculative</span></a> is enabled). If one of the geoms in the pair is a plane, this
+becomes a plane-sphere test.</p></li>
 <li><p>The two geoms cannot belong to the same body. Furthermore, they cannot belong to a parent and a child body, unless
 the parent is the world body. The motivation is to avoid permanent contacts within bodies and joints. Note that if
 several bodies are welded together in the sense that there are no joints between them, they are treated as a
@@ -2041,18 +2086,34 @@ return multiple points per contacting pair (“multiccd”). This behavior is co
 <dt>multi-run pipeline (legacy)</dt><dd><p>Multiple contact points are found by rotating the two geoms by ±1e-3 radians around the tangential axes and
 re-running the collision routine. If a new contact is detected it is added, allowing for up to 4 additional contact
 points. This method is effective, but increases the cost of each collision call by a factor of 5.  This method is
-used when the <a class="reference internal" href="../XMLreference.html#option-flag-nativeccd"><span class="std std-ref">nativeccd</span></a> flag is disabled, and for geom collisions involving capsules
-or with <a class="reference internal" href="../XMLreference.html#body-geom-margin"><span class="std std-ref">positive contact margins</span></a>.</p>
+used when the <a class="reference internal" href="../XMLreference.html#option-flag-nativeccd"><span class="std std-ref">nativeccd</span></a> flag is disabled.</p>
 </dd>
 <dt>single-shot pipeline</dt><dd><p>The single-shot pipeline is used in conjunction with the native CCD pipeline, i.e., when the
 <a class="reference internal" href="../XMLreference.html#option-flag-nativeccd"><span class="std std-ref">nativeccd</span></a> flag is enabled. As this pipeline is one-shot and most of the geom analysis
-is done at compilation time, there is very little performance overhead. Supported geoms are boxes, cylinders, and meshes
-without <a class="reference internal" href="../XMLreference.html#body-geom-margin"><span class="std std-ref">positive contact margins</span></a>.</p>
+is done at compilation time, there is very little performance overhead. Supported geoms are capsules, cylinders,
+boxes, and meshes.</p>
 </dd>
 </dl>
-<a class="only-light reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/ccd_light.gif" id="codistance"><img alt="../_images/ccd_light.gif" class="only-light align-right" id="codistance" src="https://mujoco.readthedocs.io/en/stable/_images/ccd_light.gif" style="width: 25%;"/>
+</section>
+<section id="speculative-contacts">
+<span id="cospeculative"></span><h4>Speculative contacts<a class="headerlink" href="index.html#speculative-contacts" title="Link to this heading">#</a></h4>
+<p>Fast-moving or thin objects can pass completely through each other within a single timestep without overlapping at the
+discrete evaluation points, an artifact known as <em>tunneling</em>. Enabling the <a class="reference internal" href="../XMLreference.html#option-flag-speculative"><span class="std std-ref">speculative</span></a>
+flag prevents tunneling by sweeping geoms along their pre-step linear and angular velocities over the timestep to detect
+upcoming collisions and adding speculative contacts before penetration occurs. Broadphase AABBs and the bounding-sphere
+filter are expanded to account for each fast geom’s motion over the step, and narrowphase uses conservative advancement
+with GJK to find the normalized time of impact (TOI) <span class="math">\(t \in [0, 1]\)</span> along with a raycast between the <span class="math">\(t = 0\)</span>
+witness points to reject contacts occluded by intervening geometry. Speculative contacts are populated in
+<code class="docutils literal notranslate"><span class="pre">mjData.contact</span></code> prior to surface contact with an effective <code class="docutils literal notranslate"><span class="pre">dist</span></code> obtained by inverting the reference acceleration
+equation <a class="reference internal" href="index.html#equation-eq-aref">(13)</a> so that the constraint solver arrests <span class="math">\((1 - t)\)</span> of the relative normal velocity and lands
+the geom on the contact surface at the end of the step (which means contact and touch sensors can trigger a step early).
+See the <a class="reference internal" href="speculative.html"><span class="doc">Speculative contacts</span></a> chapter for further details. This feature requires the
+<a class="reference internal" href="../XMLreference.html#option-flag-nativeccd"><span class="std std-ref">nativeccd</span></a> pipeline and supports planes, spheres, capsules, ellipsoids, cylinders, boxes,
+and convex meshes (as well as <a class="reference internal" href="../XMLreference.html#option-flag-multiccd"><span class="std std-ref">multiccd</span></a> for multi-point surface contacts); height fields,
+SDFs, and flexes are not supported.</p>
+<a class="only-light reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/ccd_light.gif" id="codistance"><img alt="../_images/ccd_light.gif" class="align-right only-light" id="codistance" src="https://mujoco.readthedocs.io/en/stable/_images/ccd_light.gif" style="width: 25%;"/>
 </a>
-<a class="only-dark reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/ccd_dark.gif"><img alt="../_images/ccd_dark.gif" class="only-dark align-right" src="https://mujoco.readthedocs.io/en/stable/_images/ccd_dark.gif" style="width: 25%;"/>
+<a class="only-dark reference internal image-reference" href="https://mujoco.readthedocs.io/en/stable/_images/ccd_dark.gif"><img alt="../_images/ccd_dark.gif" class="align-right only-dark" src="https://mujoco.readthedocs.io/en/stable/_images/ccd_dark.gif" style="width: 25%;"/>
 </a>
 </section>
 <section id="geom-distance">
@@ -2069,18 +2130,18 @@ contrast, the GJK-based native pipeline (bottom), computes the correct values at
 height fields) are <a class="reference internal" href="../programming/extension.html#exsdf"><span class="std std-ref">Signed Distance Functions</span></a> (see documentation therein), which in certain cases (e.g.,
 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/plugin/sdf/README.md#gear">analytic SDFs</a>) can be efficient, but
 have other requirements and limitations.</p>
-<p>Open source mesh-decomposition tools like the <a class="reference external" href="https://github.com/SarahWeiii/CoACD">CoACD library</a> can be used
-outside MuJoCo to automate this process. Finally, all built-in collision functions can be replaced with custom
-callbacks. This can be used to incorporate a general-purpose “triangle soup” collision detector for example. However we
-do not recommend such an approach. Pre-processing the geometry and representing it as a union of convex geoms takes some
-work, but it pays off at runtime and yields both faster and more stable simulation.</p>
+<p>Open-source tools like <a class="reference external" href="https://github.com/SarahWeiii/CoACD">CoACD</a> (for general approximate mesh decomposition) and
+<a class="reference external" href="https://github.com/younghyopark/mjfit">mjfit</a> (for exact convex assemblies such as pegs and holes, threads, and
+gears) can be used outside MuJoCo to automate this process. Finally, all built-in collision functions can be replaced
+with custom callbacks. This can be used to incorporate a general-purpose “triangle soup” collision detector for example.
+However we do not recommend such an approach. Pre-processing the geometry and representing it as a union of convex geoms
+takes some work, but it pays off at runtime and yields both faster and more stable simulation.</p>
 </section>
 <section id="pair-wise-colliders">
 <span id="copairwise"></span><h4>Pair-wise colliders<a class="headerlink" href="index.html#pair-wise-colliders" title="Link to this heading">#</a></h4>
 <p>The table below provides information about the colliders used for different geom pairs. These values can be computed
 dynamically by the <a class="reference internal" href="../APIreference/APIfunctions.html#mj-maxcontact"><span class="std std-ref">mj_maxContact</span></a> function. Use the toggles to see the max number of contacts returned with the
-parameters <a class="reference internal" href="../XMLreference.html#option-flag-nativeccd"><span class="std std-ref">nativeccd</span></a>, <a class="reference internal" href="../XMLreference.html#option-flag-multiccd"><span class="std std-ref">multiccd</span></a>, and
-<a class="reference internal" href="../XMLreference.html#body-geom-margin"><span class="std std-ref">margin</span></a>.</p>
+parameters <a class="reference internal" href="../XMLreference.html#option-flag-nativeccd"><span class="std std-ref">nativeccd</span></a> and <a class="reference internal" href="../XMLreference.html#option-flag-multiccd"><span class="std std-ref">multiccd</span></a>.</p>
 <div class="pairwise-toggles">
 <div class="pairwise-toggle-item">
 <label class="pairwise-switch">
@@ -2095,13 +2156,6 @@ parameters <a class="reference internal" href="../XMLreference.html#option-flag-
 <span class="pairwise-slider"></span>
 </label>
 <span>multiccd</span>
-</div>
-<div class="pairwise-toggle-item">
-<label class="pairwise-switch">
-<input id="margin-checkbox" type="checkbox"/>
-<span class="pairwise-slider"></span>
-</label>
-<span>with margin</span>
 </div>
 </div><div class="table-wrapper colwidths-auto table-pairwise docutils container">
 <table class="table-pairwise docutils align-default">
@@ -2243,7 +2297,7 @@ parameters <a class="reference internal" href="../XMLreference.html#option-flag-
 <td><div class="line">CCD</div>
 <div class="line">
 <div class="multiccd-off"><strong>1</strong></div>
-<div class="multiccd-native"><strong>5</strong></div>
+<div class="multiccd-native"><strong>2</strong></div>
 <div class="multiccd-legacy"><strong>5</strong></div>
 </div></td>
 <td><div class="line-block">
@@ -2254,7 +2308,7 @@ parameters <a class="reference internal" href="../XMLreference.html#option-flag-
 <td><div class="line">CCD</div>
 <div class="line">
 <div class="multiccd-off"><strong>1</strong></div>
-<div class="multiccd-native"><strong>5</strong></div>
+<div class="multiccd-native"><strong>2</strong></div>
 <div class="multiccd-legacy"><strong>5</strong></div>
 </div></td>
 <td><div class="line-block">
@@ -2381,8 +2435,7 @@ parameters <a class="reference internal" href="../XMLreference.html#option-flag-
     const table = document.querySelector('.table-pairwise');
     const toggles = [
       {id: 'nativeccd-checkbox', cls: 'nativeccd-enabled'},
-      {id: 'multiccd-checkbox', cls: 'multiccd-enabled'},
-      {id: 'margin-checkbox', cls: 'margin-enabled'}
+      {id: 'multiccd-checkbox', cls: 'multiccd-enabled'}
     ];
 
     toggles.forEach(toggle => {
@@ -2407,7 +2460,7 @@ number of passive objects. The smallest unit which can be asleep or awake is a <
 trees are always put to sleep together with other trees to which they are connected by constraints, hence the term
 “sleeping <a class="reference internal" href="index.html#soisland"><span class="std std-ref">islands</span></a>”.</p>
 <div class="video_wrapper align-right" style="padding-bottom: 28.125000%; padding-top: 30px; position: relative; text-align: right; width: 50%">
-<iframe allowfullscreen="true" src="https://www.youtube.com/embed/vct493lGQ8Q" style="border: 0; height: 100%; left: 0; position: absolute; top: 0; width: 100%">
+<iframe allowfullscreen="true" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/vct493lGQ8Q" style="border: 0; height: 100%; left: 0; position: absolute; top: 0; width: 100%">
 </iframe></div><p>The video on the right demonstrates several aspects of sleeping. First we show the <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/model/sleep/dominos.xml">dominos</a> model, which simulates a traditional
 “chain reaction” of falling domino bricks. All bricks except one are in a stable equilibrium and quickly go to sleep,
 but the first brick, which is unstable, remains awake and starts falling. Every time a contact is made between awake and
@@ -2832,6 +2885,7 @@ dry frictional contacts. PhD Thesis, Umea University, 2007.</p>
 </li>
 <li><a class="reference internal" href="index.html#passive-forces">Passive forces</a><ul>
 <li><a class="reference internal" href="index.html#polynomial-forces">Polynomial forces</a></li>
+<li><a class="reference internal" href="index.html#cables">Cables</a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="index.html#numerical-integration">Numerical integration</a><ul>
@@ -2868,6 +2922,7 @@ dry frictional contacts. PhD Thesis, Umea University, 2007.</p>
 <li><a class="reference internal" href="index.html#checking">Checking</a><ul>
 <li><a class="reference internal" href="index.html#convex-collisions">Convex collisions</a></li>
 <li><a class="reference internal" href="index.html#multiple-contacts">Multiple contacts</a></li>
+<li><a class="reference internal" href="index.html#speculative-contacts">Speculative contacts</a></li>
 <li><a class="reference internal" href="index.html#geom-distance">Geom distance</a></li>
 <li><a class="reference internal" href="index.html#convex-decomposition">Convex decomposition</a></li>
 <li><a class="reference internal" href="index.html#pair-wise-colliders">Pair-wise colliders</a></li>
@@ -2904,16 +2959,16 @@ dry frictional contacts. PhD Thesis, Umea University, 2007.</p>
 </aside>
 </div>
 </div><script src="../_static/documentation_options.js@v=5929fcd5"></script>
-<script src="../_static/doctools.js@v=9a2dae69"></script>
-<script src="../_static/sphinx_highlight.js@v=dc90522c"></script>
-<script src="../_static/scripts/furo.js@v=5fa4622c"></script>
+<script src="../_static/doctools.js@v=fd6eb6e6"></script>
+<script src="../_static/sphinx_highlight.js@v=6ffebe34"></script>
+<script src="../_static/scripts/furo.js@v=46bd48cc"></script>
 <script src="../_static/clipboard.min.js@v=a7894cd8"></script>
 <script src="../_static/copybutton.js@v=f281be69"></script>
-<script src="../_static/katex.min.js@v=1ff01101"></script>
-<script src="../_static/auto-render.min.js@v=8b9f325c"></script>
+<script src="../_static/katex.min.js@v=5cc8ed51"></script>
+<script src="../_static/auto-render.min.js@v=af98beb9"></script>
 <script src="../_static/katex_autorenderer.js@v=ae454eff"></script>
 <script src="../_static/design-tabs.js@v=f930bc37"></script>
-<script src="../_static/linenumbers.js@v=0c413467"></script>
+<script src="../_static/linenumbers.js@v=70458f8d"></script>
 <script src="../_static/onthispage_mjwarp.js@v=7109a5a0"></script>
 
 <div id="i18n-fab" style="position:fixed;right:16px;bottom:16px;z-index:9999;font:14px/1.4 sans-serif">

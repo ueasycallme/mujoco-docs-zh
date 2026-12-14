@@ -8,16 +8,17 @@
 <link href="../_static/favicons/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180" type="image/png"/>
 <link href="../_static/favicons/favicon-180x180.png" rel="icon" sizes="180x180" type="image/png"/>
 <link href="../_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="../genindex.html" rel="index" title="Index"/><link href="../search.html" rel="search" title="Search"/><link href="extension.html" rel="next" title="Extensions"/><link href="modeledit.html" rel="prev" title="Model Editing"/>
-<!-- Generated with Sphinx 7.4.7 and Furo 2024.08.06 -->
+<link as="image" href="../_static/banner.svg" rel="prefetch"/>
+<!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
 <title>Code samples - MuJoCo Documentation</title>
 <link href="../_static/pygments.css@v=b86133f3.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/styles/furo.css@v=354aac6f.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo.css@v=7bdb33bb.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/copybutton.css@v=76b2166b.css" rel="stylesheet" type="text/css"/>
-<link href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/katex-math.css@v=91adb8b6.css" rel="stylesheet" type="text/css"/>
+<link href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/katex-math.css@v=05624691.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/sphinx-design.min.css@v=95c83b7e.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/styles/furo-extensions.css@v=302659d7.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/theme_overrides.css@v=9b8f763b.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo-extensions.css@v=8dab3a3b.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/theme_overrides.css@v=8d83ad8c.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/theme_overrides_mjwarp.css@v=e08d3b36.css" rel="stylesheet" type="text/css"/>
 <style>
   body {
@@ -182,21 +183,16 @@
 </svg>
 </symbol>
 </svg>
-<input class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
-<input class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
-<label class="overlay sidebar-overlay" for="__navigation">
-<div class="visually-hidden">Hide navigation sidebar</div>
-</label>
-<label class="overlay toc-overlay" for="__toc">
-<div class="visually-hidden">Hide table of contents sidebar</div>
-</label>
+<input aria-label="Toggle site navigation sidebar" class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
+<input aria-label="Toggle table of contents sidebar" class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
 <a class="skip-to-content muted-link" href="samples.html#furo-main-content">Skip to content</a>
 <div class="page">
 <header class="mobile-header">
 <div class="header-left">
 <label class="nav-overlay-icon" for="__navigation">
-<div class="visually-hidden">Toggle site navigation sidebar</div>
-<i class="icon"><svg><use href="#svg-menu"></use></svg></i>
+<span class="icon"><svg><use href="#svg-menu"></use></svg></span>
 </label>
 </div>
 <div class="header-center">
@@ -204,8 +200,7 @@
 </div>
 <div class="header-right">
 <div class="theme-toggle-container theme-toggle-header">
-<button class="theme-toggle">
-<div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
 <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
 <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
 <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -213,8 +208,7 @@
 </button>
 </div>
 <label class="toc-overlay-icon toc-header-icon" for="__toc">
-<div class="visually-hidden">Toggle table of contents sidebar</div>
-<i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
 </label>
 </div>
 </header>
@@ -233,38 +227,50 @@
 <div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
 <ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="../overview.html">Overview</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../computation/index.html">Computation</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">Toggle navigation of Computation</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../computation/index.html">Computation</a><input aria-label="Toggle navigation of Computation" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../computation/fluid.html">Fluid forces</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../computation/speculative.html">Speculative contacts</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../modeling.html">Modeling</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../XMLreference.html">XML Reference</a></li>
-<li class="toctree-l1 current has-children"><a class="reference internal" href="index.html">Programming</a><input checked="" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><div class="visually-hidden">Toggle navigation of Programming</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul class="current">
+<li class="toctree-l1 current has-children"><a class="reference internal" href="index.html">Programming</a><input aria-label="Toggle navigation of Programming" checked="" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
 <li class="toctree-l2"><a class="reference internal" href="simulation.html">Simulation</a></li>
 <li class="toctree-l2"><a class="reference internal" href="visualization.html">Visualization</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rendering.html">Rendering</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ui.html">User Interface</a></li>
 <li class="toctree-l2"><a class="reference internal" href="modeledit.html">Model Editing</a></li>
 <li class="toctree-l2 current current-page"><a class="current reference internal" href="samples.html#">Code samples</a></li>
 <li class="toctree-l2"><a class="reference internal" href="extension.html">Extensions</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../APIreference/index.html">API Reference</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">Toggle navigation of API Reference</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../APIreference/index.html">API Reference</a><input aria-label="Toggle navigation of API Reference" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APItypes.html">Types</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APIfunctions.html">Functions</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APIglobals.html">Globals</a></li>
 </ul>
 </li>
+</ul>
+<ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../studio/index.html">Studio</a><input aria-label="Toggle navigation of Studio" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../studio/web_viewers.html">Web Viewers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/native_viewers.html">Native Viewers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/architecture.html">Architecture</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/python_plugins.html">Python Plugins</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/cpp.html">C++</a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="../python.html">Python</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../mjx.html">MuJoCo XLA</a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">Toggle navigation of MuJoCo XLA</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjx.html">MuJoCo XLA</a><input aria-label="Toggle navigation of MuJoCo XLA" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../mjx_api.html">API</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../mjwarp/index.html">MuJoCo Warp</a><input class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><div class="visually-hidden">Toggle navigation of MuJoCo Warp</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjwarp/index.html">MuJoCo Warp</a><input aria-label="Toggle navigation of MuJoCo Warp" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../mjwarp/api.html">API</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../unity.html">Unity Plug-in</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../OpenUSD/index.html">OpenUSD</a><input class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><div class="visually-hidden">Toggle navigation of OpenUSD</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../OpenUSD/index.html">OpenUSD</a><input aria-label="Toggle navigation of OpenUSD" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/building.html">Building</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcPhysics.html">mjcPhysics</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcf_file_format_plugin.html">File Format Plugin</a></li>
@@ -272,12 +278,16 @@
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/exporting.html">Exporting</a></li>
 </ul>
 </li>
+</ul>
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="../models.html">Model Gallery</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../changelog.html">Changelog</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Links</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/google-deepmind/mujoco">GitHub</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://mujoco.org">mujoco.org</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://playground.mujoco.org">MuJoCo Playground</a></li>
 </ul>
 </div>
 </div>
@@ -294,15 +304,8 @@
 <span>Back to top</span>
 </a>
 <div class="content-icon-container">
-<div class="view-this-page">
-<a class="muted-link" href="https://mujoco.readthedocs.io/en/stable/_sources/programming/samples.rst.txt" title="View this page">
-<svg><use href="#svg-eye"></use></svg>
-<span class="visually-hidden">View this page</span>
-</a>
-</div>
 <div class="theme-toggle-container theme-toggle-content">
-<button class="theme-toggle">
-<div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
 <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
 <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
 <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -310,8 +313,7 @@
 </button>
 </div>
 <label class="toc-overlay-icon toc-content-icon" for="__toc">
-<div class="visually-hidden">Toggle table of contents sidebar</div>
-<i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
 </label>
 </div>
 <article id="furo-main-content" role="main">
@@ -367,7 +369,7 @@ the console. To simulate controlled dynamics instead of passive dynamics one can
 </tr>
 <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--nenginethread=N</span></code></p></td>
 <td><p>0</p></td>
-<td><p>number of threads in engine-internal threadpool</p></td>
+<td><p>number of worker threads in engine-internal threadpool</p></td>
 </tr>
 <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--solver=S</span></code></p></td>
 <td><p>Newton</p></td>
@@ -383,7 +385,7 @@ the console. To simulate controlled dynamics instead of passive dynamics one can
 </tr>
 <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--integrator=I</span></code></p></td>
 <td><p>Euler</p></td>
-<td><p>override integration mode (Euler, RK4, Implicit, ImplicitFast)</p></td>
+<td><p>override integration mode (Euler, RK4, Implicit, ImplicitFast, Discrete)</p></td>
 </tr>
 <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--iterations=N</span></code></p></td>
 <td><p>100</p></td>
@@ -401,11 +403,23 @@ the console. To simulate controlled dynamics instead of passive dynamics one can
 <td><p>0</p></td>
 <td><p>override noslip solver iterations limit</p></td>
 </tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--ctrl=PATH</span></code></p></td>
+<td><p>(none)</p></td>
+<td><p>replay control trajectory from file instead of pseudo-random noise</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--format=F</span></code></p></td>
+<td><p>text</p></td>
+<td><p>output format (text, json)</p></td>
+</tr>
 </tbody>
 </table>
 </div>
 <p><strong>Notes:</strong></p>
 <ul class="simple">
+<li><p>When <code class="docutils literal notranslate"><span class="pre">--ctrl=PATH</span></code> is specified, control signals are read from a plain-text file with one row of <code class="docutils literal notranslate"><span class="pre">nu</span></code> whitespace-
+or comma-separated numbers per timestep (empty lines and <code class="docutils literal notranslate"><span class="pre">#</span></code> comments are ignored), bypassing <code class="docutils literal notranslate"><span class="pre">noisestd</span></code> and
+<code class="docutils literal notranslate"><span class="pre">noiserate</span></code>. If <code class="docutils literal notranslate"><span class="pre">--nstep</span></code> is omitted, <code class="docutils literal notranslate"><span class="pre">nstep</span></code> defaults to the number of rows in the file; if <code class="docutils literal notranslate"><span class="pre">--nstep</span></code> exceeds
+the row count, the last row is held constant for the remaining steps.</p></li>
 <li><p>When <code class="docutils literal notranslate"><span class="pre">nthread</span> <span class="pre">&gt;</span> <span class="pre">1</span></code> is specified, the code allocates a single mjModel and per-thread mjData, and runs <code class="docutils literal notranslate"><span class="pre">nthread</span></code>
 identical simulations in parallel. This tests performance with all cores active, as in Reinforcement
 Learning scenarios where samples are collected in parallel. The optimal <code class="docutils literal notranslate"><span class="pre">nthread</span></code> usually equals the number of
@@ -416,10 +430,10 @@ keyframe named “test” is present in the model, it is used as the initial sta
 specified on the command line; otherwise, the model options configured in the XML file are preserved.</p></li>
 <li><p>The control noise arguments (<code class="docutils literal notranslate"><span class="pre">noisestd</span></code> and <code class="docutils literal notranslate"><span class="pre">noiserate</span></code>) prevent models from settling into a static state where,
 due to warmstarts, one can measure artificially faster simulation.</p></li>
-<li><p>When <code class="docutils literal notranslate"><span class="pre">nenginethread</span> <span class="pre">&gt;</span> <span class="pre">1</span></code> is specified, an engine-internal thread pool is created with the specified number of
-threads, to speed up simulation of large scenes. Note that while it is possible to use both <code class="docutils literal notranslate"><span class="pre">nthread</span></code> and
-<code class="docutils literal notranslate"><span class="pre">nenginethread</span></code>, the scenarios for which one would want these different types of multithreading are usually mutually
-exclusive.</p></li>
+<li><p>When <code class="docutils literal notranslate"><span class="pre">nenginethread</span> <span class="pre">&gt;</span> <span class="pre">0</span></code> is specified, an engine-internal thread pool is created with the specified number of
+worker threads (in addition to the calling thread), to speed up simulation of large scenes. Note that while it is
+possible to use both <code class="docutils literal notranslate"><span class="pre">nthread</span></code> and <code class="docutils literal notranslate"><span class="pre">nenginethread</span></code>, the scenarios for which one would want these different types
+of multithreading are usually mutually exclusive.</p></li>
 <li><p>For more repeatable performance statistics, run the tool with the <code class="docutils literal notranslate"><span class="pre">performance</span></code>
 <a class="reference external" href="https://www.kernel.org/doc/Documentation/cpu-freq/governors.txt">governor</a> on Linux, or the
 <code class="docutils literal notranslate"><span class="pre">High</span> <span class="pre">Performance</span></code> power plan on Windows, to reduce noise from CPU scaling.</p></li>
@@ -438,7 +452,7 @@ data plots. The model file can be specified as a command-line argument, or loade
 functionality. This code sample uses the native UI to render various controls, and provides an
 illustration of how the new UI framework is intended to be used. Below is a screen-capture of <code class="docutils literal notranslate"><span class="pre">simulate</span></code> in action:</p>
 <div class="video_wrapper align-center" style="padding-bottom: 53.437500%; padding-top: 30px; position: relative; text-align: center; width: 95%">
-<iframe allowfullscreen="true" src="https://www.youtube.com/embed/P83tKA1iz2Y" style="border: 0; height: 100%; left: 0; position: absolute; top: 0; width: 100%">
+<iframe allowfullscreen="true" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/P83tKA1iz2Y" style="border: 0; height: 100%; left: 0; position: absolute; top: 0; width: 100%">
 </iframe></div><p>Interaction is done with the mouse; built-in help with a summary of available commands is available by pressing the
 <code class="docutils literal notranslate"><span class="pre">F1</span></code> key. Briefly, an object is selected by left-double-click. The user can then apply forces and torques on the
 selected object by holding Ctrl and dragging the mouse. Dragging the mouse alone (without Ctrl) moves the camera. There
@@ -797,8 +811,11 @@ Windows power plan so that the minimum processor state is 100%.</p>
 <section id="sacompile">
 <span id="id3"></span><h2><a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/sample/compile.cc">compile</a><a class="headerlink" href="samples.html#sacompile" title="Link to this heading">#</a></h2>
 <p>This code sample invokes the built-in parser and compiler. It implements all possible model conversions from (MJCF,
-URDF, MJB) format to (MJCF, MJB, TXT) format. Models saved as MJCF use a canonical subset of our format as described in
-the <a class="reference internal" href="../modeling.html"><span class="doc">Modeling</span></a> chapter, and therefore MJCF-to-MJCF conversion will generally result in a different file.
+URDF, MJB) format to (MJCF, MJB, TXT) format. Models are saved as MJCF as <a class="reference internal" href="modeledit.html#mesaving"><span class="std std-ref">Model Encoding &amp; Saving</span></a>
+describes: by default with the values which compilation made of them, in a canonical subset of the format, so that
+MJCF-to-MJCF conversion will generally result in a different file; with <a class="reference internal" href="../XMLreference.html#compiler-savecompiled"><span class="std std-ref">savecompiled</span></a>
+“false”, as they are written, which keeps their notation but not their comments, <a class="reference internal" href="../XMLreference.html#include"><span class="std std-ref">include</span></a> elements and
+the elements which the parser expands.
 The TXT format is a human-readable road-map to the model. It cannot be loaded by MuJoCo, but can be a very useful aid
 during model development. It is in one-to-one correspondence with the compiled mjModel. Note also that one can use the
 function <a class="reference internal" href="../APIreference/APIfunctions.html#mj-printdata"><span class="std std-ref">mj_printData</span></a> to create a text file which is in one-to-one correspondence
@@ -819,85 +836,12 @@ horizontal plane, scroll or middle drag to zoom.</p>
 <p>The <a class="reference internal" href="visualization.html#visualization"><span class="std std-ref">Visualization</span></a> programming guide below explains how visualization works. This code sample is a minimal
 illustration of the concepts in that guide.</p>
 </section>
-<section id="sarecord">
-<span id="id5"></span><h2><a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/sample/record.cc">record</a><a class="headerlink" href="samples.html#sarecord" title="Link to this heading">#</a></h2>
-<p>This code sample simulates the passive dynamics of a given model, renders it offscreen, reads the color and depth pixel
-values, and saves them into a raw data file that can then be converted into a movie file with tools such as ffmpeg. The
-rendering is simplified compared to <a class="reference internal" href="samples.html#sasimulate"><span class="std std-ref">simulate.cc</span></a> because there is no user interaction, visualization
-options or timing; instead we simply render with the default settings as fast as possible. The dimensions and number of
-multi-samples for the offscreen buffer are specified in the MuJoCo model with the visual/global/{<a class="reference external" href="../XMLreference.html#visual-global-offwidth">offwidth</a>, <a class="reference external" href="../XMLreference.html#visual-global-offheight">offheight</a>} and visual/quality/<a class="reference external" href="../XMLreference.html#visual-quality-offsamples">offsamples</a> attributes, while the simulation
-duration, frames-per-second to be rendered (usually much less than the physics simulation rate), and output file name
-are specified as command-line arguments.</p>
-<div class="highlight-Shell notranslate"><div class="highlight"><pre><span></span>record<span class="w"> </span>modelfile<span class="w"> </span>duration<span class="w"> </span>fps<span class="w"> </span>rgbfile<span class="w"> </span><span class="o">[</span>adddepth<span class="o">]</span>
-</pre></div>
-</div>
-<p>Where the command line arguments are</p>
-<div class="table-wrapper colwidths-given docutils container">
-<table class="docutils align-left" style="width: 95%">
-<colgroup>
-<col style="width: 14.3%"/>
-<col style="width: 14.3%"/>
-<col style="width: 71.4%"/>
-</colgroup>
-<thead>
-<tr class="row-odd"><th class="head"><p>Argument</p></th>
-<th class="head"><p>Default</p></th>
-<th class="head"><p>Meaning</p></th>
-</tr>
-</thead>
-<tbody>
-<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">modelfile</span></code></p></td>
-<td><p>(required)</p></td>
-<td><p>path to model</p></td>
-</tr>
-<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">duration</span></code></p></td>
-<td><p>(required)</p></td>
-<td><p>duration of the recording in seconds</p></td>
-</tr>
-<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">fps</span></code></p></td>
-<td><p>(required)</p></td>
-<td><p>number of frames per second</p></td>
-</tr>
-<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">rgbfile</span></code></p></td>
-<td><p>(required)</p></td>
-<td><p>path to raw recording file</p></td>
-</tr>
-<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">adddepth</span></code></p></td>
-<td><p>1</p></td>
-<td><p>overlay depth image in the lower left corner (0: none)</p></td>
-</tr>
-</tbody>
-</table>
-</div>
-<p>For example, a 5 second animation at 60 frames per second is created with:</p>
-<div class="highlight-Shell notranslate"><div class="highlight"><pre><span></span>record<span class="w"> </span>humanoid.xml<span class="w"> </span><span class="m">5</span><span class="w"> </span><span class="m">60</span><span class="w"> </span>rgb.out
-</pre></div>
-</div>
-<p>The default <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/model/humanoid/humanoid.xml">humanoid.xml</a> model
-specifies offscreen rendering with 2560x1440 resolution. With this information in hand, we can compress the (large) raw
-data file into a playable movie file:</p>
-<div class="highlight-Shell notranslate"><div class="highlight"><pre><span></span>ffmpeg<span class="w"> </span>-f<span class="w"> </span>rawvideo<span class="w"> </span>-pixel_format<span class="w"> </span>rgb24<span class="w"> </span>-video_size<span class="w"> </span>2560x1440
-<span class="w">       </span>-framerate<span class="w"> </span><span class="m">60</span><span class="w"> </span>-i<span class="w"> </span>rgb.out<span class="w"> </span>-vf<span class="w"> </span><span class="s2">"vflip,format=yuv420p"</span><span class="w"> </span>video.mp4
-</pre></div>
-</div>
-<p>Note that the offscreen rendering resolution of the model and ffmpeg’s video_size must be identical.</p>
-<p>This sample can be compiled in three ways which differ in how the OpenGL context is created: using GLFW with an
-invisible window, using OSMesa, or using EGL. The latter two options are only available on Linux and are invoked by
-defining the symbols MJ_OSMESA or MJ_EGL when compiling record.cc. The functions <code class="docutils literal notranslate"><span class="pre">initOpenGL</span></code> and <code class="docutils literal notranslate"><span class="pre">closeOpenGL</span></code>
-create and close the OpenGL context in three different ways depending on which of the above symbols is defined.</p>
-<p>Note that the MuJoCo rendering code does not depend on how the OpenGL context was created. This is the beauty of
-OpenGL: it leaves context creation to the platform, and the actual rendering is then standard and works in the same
-way on all platforms. In retrospect, the decision to leave context creation out of the standard has led to unnecessary
-proliferation of overlapping technologies, which differ not only between platforms but also within a platform in the
-case of Linux. The addition of a couple of extra functions (such as those provided by OSMesa for example) could have
-avoided a lot of confusion. EGL is a newer standard from Khronos which aims to do this, and it is gaining popularity.
-But we cannot yet assume that all users have it installed.</p>
-</section>
 <section id="sarender">
-<span id="id6"></span><h2><a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/sample/render.cc">render</a><a class="headerlink" href="samples.html#sarender" title="Link to this heading">#</a></h2>
-<p>This code sample renders a model configuration offscreen and saves the result directly to a PNG image file. It supports
-both the modern Filament rendering backend (<a class="reference internal" href="../APIreference/APIfunctions.html#filamentrenderingapi"><span class="std std-ref">mjrf</span></a>) with physically-based rendering (PBR),
-and the classic OpenGL renderer (<a class="reference internal" href="../APIreference/APItypes.html#mjrcontext"><span class="std std-ref">mjrContext</span></a>). The rendering runs headless without creating an interactive window.</p>
+<span id="id5"></span><h2><a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/sample/render.cc">render</a><a class="headerlink" href="samples.html#sarender" title="Link to this heading">#</a></h2>
+<p>This code sample renders a model offscreen into either a single PNG image or a multi-frame stream of raw RGB24 frames
+that can be saved to a <code class="docutils literal notranslate"><span class="pre">.rgb</span></code> file or piped directly to tools such as <code class="docutils literal notranslate"><span class="pre">ffmpeg</span></code>. It supports both the modern
+Filament rendering backend (<a class="reference internal" href="../APIreference/APIfunctions.html#filamentrenderingapi"><span class="std std-ref">mjrf</span></a>) with physically-based rendering (PBR) and the classic
+OpenGL renderer (<a class="reference internal" href="../APIreference/APItypes.html#mjrcontext"><span class="std std-ref">mjrContext</span></a>), running headless without creating an interactive window.</p>
 <div class="highlight-Shell notranslate"><div class="highlight"><pre><span></span>render<span class="w"> </span>model<span class="w"> </span><span class="o">[</span>output<span class="o">]</span><span class="w"> </span><span class="o">[</span>options<span class="o">]</span>
 </pre></div>
 </div>
@@ -922,7 +866,8 @@ and the classic OpenGL renderer (<a class="reference internal" href="../APIrefer
 </tr>
 <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">output</span></code></p></td>
 <td><p>(default)</p></td>
-<td><p>path to output image file (positional argument, default: <code class="docutils literal notranslate"><span class="pre">&lt;model&gt;.png</span></code>)</p></td>
+<td><p>output path (positional argument: <code class="docutils literal notranslate"><span class="pre">.png</span></code>, <code class="docutils literal notranslate"><span class="pre">.rgb</span></code>, or <code class="docutils literal notranslate"><span class="pre">-</span></code> for stdout; defaults to <code class="docutils literal notranslate"><span class="pre">&lt;model&gt;.png</span></code>, or
+<code class="docutils literal notranslate"><span class="pre">&lt;model&gt;.rgb</span></code> when <code class="docutils literal notranslate"><span class="pre">--duration</span> <span class="pre">&gt;</span> <span class="pre">0</span></code>)</p></td>
 </tr>
 <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--backend=B</span></code></p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">filament</span></code></p></td>
@@ -935,6 +880,14 @@ and the classic OpenGL renderer (<a class="reference internal" href="../APIrefer
 <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--height=N</span></code></p></td>
 <td><p>480</p></td>
 <td><p>image height in pixels</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--duration=T</span></code></p></td>
+<td><p>0</p></td>
+<td><p>recording duration in seconds (<code class="docutils literal notranslate"><span class="pre">0</span></code> renders a single frame)</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--fps=F</span></code></p></td>
+<td><p>60</p></td>
+<td><p>frames per second when <code class="docutils literal notranslate"><span class="pre">--duration</span> <span class="pre">&gt;</span> <span class="pre">0</span></code></p></td>
 </tr>
 <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--camera=C</span></code></p></td>
 <td><p>(free)</p></td>
@@ -991,23 +944,33 @@ and the classic OpenGL renderer (<a class="reference internal" href="../APIrefer
 </tbody>
 </table>
 </div>
+<p>For example, a 5-second video at 60 frames per second can be piped directly into <code class="docutils literal notranslate"><span class="pre">ffmpeg</span></code> without writing raw frames
+to disk:</p>
+<div class="highlight-Shell notranslate"><div class="highlight"><pre><span></span>render<span class="w"> </span>humanoid.xml<span class="w"> </span>-<span class="w"> </span>--duration<span class="o">=</span><span class="m">5</span><span class="w"> </span>--fps<span class="o">=</span><span class="m">60</span><span class="w"> </span>--width<span class="o">=</span><span class="m">1280</span><span class="w"> </span>--height<span class="o">=</span><span class="m">720</span><span class="w"> </span><span class="p">|</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>ffmpeg<span class="w"> </span>-f<span class="w"> </span>rawvideo<span class="w"> </span>-pixel_format<span class="w"> </span>rgb24<span class="w"> </span>-video_size<span class="w"> </span>1280x720<span class="w"> </span>-framerate<span class="w"> </span><span class="m">60</span><span class="w"> </span><span class="se">\</span>
+<span class="w">         </span>-i<span class="w"> </span>-<span class="w"> </span>-pix_fmt<span class="w"> </span>yuv420p<span class="w"> </span>video.mp4
+</pre></div>
+</div>
 <p><strong>Notes:</strong></p>
 <ul class="simple">
 <li><p>Running <code class="docutils literal notranslate"><span class="pre">render</span></code> with no arguments (or with <code class="docutils literal notranslate"><span class="pre">--help</span></code> / <code class="docutils literal notranslate"><span class="pre">-h</span></code>) prints the help message.</p></li>
-<li><p>The non-optional <code class="docutils literal notranslate"><span class="pre">model</span></code> path and optional <code class="docutils literal notranslate"><span class="pre">output</span></code> path are positional arguments. If <code class="docutils literal notranslate"><span class="pre">output</span></code> is
-omitted, the output filename is derived from the model filename with the <code class="docutils literal notranslate"><span class="pre">.png</span></code> extension (e.g.
-<code class="docutils literal notranslate"><span class="pre">humanoid.xml</span></code> becomes <code class="docutils literal notranslate"><span class="pre">humanoid.png</span></code>).</p></li>
+<li><p>The non-optional <code class="docutils literal notranslate"><span class="pre">model</span></code> path and optional <code class="docutils literal notranslate"><span class="pre">output</span></code> path are positional arguments. If <code class="docutils literal notranslate"><span class="pre">output</span></code> is omitted, the
+output filename is derived from the model filename with <code class="docutils literal notranslate"><span class="pre">.png</span></code> for single-frame renders (<code class="docutils literal notranslate"><span class="pre">--duration=0</span></code>) or
+<code class="docutils literal notranslate"><span class="pre">.rgb</span></code> for multi-frame recordings (<code class="docutils literal notranslate"><span class="pre">--duration</span> <span class="pre">&gt;</span> <span class="pre">0</span></code>). Passing <code class="docutils literal notranslate"><span class="pre">-</span></code> as <code class="docutils literal notranslate"><span class="pre">output</span></code> streams raw RGB24 frames to
+standard output and sends status messages to standard error.</p></li>
+<li><p>Both <code class="docutils literal notranslate"><span class="pre">--backend=filament</span></code> and <code class="docutils literal notranslate"><span class="pre">--backend=classic</span></code> emit top-down RGB24 frames (row 0 at the top), so <code class="docutils literal notranslate"><span class="pre">ffmpeg</span></code>
+does not require a <code class="docutils literal notranslate"><span class="pre">vflip</span></code> filter.</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">--backend=filament</span></code> uses MuJoCo’s Filament C API to configure a scene from the model, setting up lighting,
 materials, and textures, and rendering via Filament’s offscreen pipeline. <code class="docutils literal notranslate"><span class="pre">--backend=classic</span></code> uses standard OpenGL
-offscreen rendering with an EGL context.</p></li>
+offscreen rendering.</p></li>
 <li><p>The default camera is the model’s free camera looking at the center of the scene. Specifying <code class="docutils literal notranslate"><span class="pre">--camera=name</span></code> selects
 a named camera defined in the model XML, while integer indices <code class="docutils literal notranslate"><span class="pre">0,</span> <span class="pre">1,</span> <span class="pre">...</span></code> select fixed cameras in order of definition.
 When using the free camera, its viewpoint can be adjusted via <code class="docutils literal notranslate"><span class="pre">--lookat=x,y,z</span></code>, <code class="docutils literal notranslate"><span class="pre">--distance=d</span></code>, <code class="docutils literal notranslate"><span class="pre">--azimuth=a</span></code>,
 and <code class="docutils literal notranslate"><span class="pre">--elevation=e</span></code>.</p></li>
 <li><p>If a keyframe is specified via <code class="docutils literal notranslate"><span class="pre">--key</span></code>, the model state is reset to that keyframe before evaluating kinematics and
 rendering. If no keyframe is specified and a keyframe named <code class="docutils literal notranslate"><span class="pre">test</span></code> exists in the model, it is used by default.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">--steps=N</span></code> advances the simulation by <code class="docutils literal notranslate"><span class="pre">N</span></code> steps (after any keyframe reset) before rendering, so a state reached by
-simulating can be captured rather than only the initial or keyframe pose.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">--steps=N</span></code> advances the simulation by <code class="docutils literal notranslate"><span class="pre">N</span></code> steps (after any keyframe reset) before rendering or starting a
+<code class="docutils literal notranslate"><span class="pre">--duration</span></code> recording, so a state or segment reached by simulating can be captured directly.</p></li>
 <li><p>Visualization and rendering flags can be individually toggled using normalized flag names from <a class="reference internal" href="../APIreference/APIglobals.html#mjvisstring"><span class="std std-ref">mjVISSTRING</span></a>
 and <a class="reference internal" href="../APIreference/APIglobals.html#mjrndstring"><span class="std std-ref">mjRNDSTRING</span></a>.</p></li>
 <li><p>Labels can be enabled using <code class="docutils literal notranslate"><span class="pre">--label=L</span></code> where <code class="docutils literal notranslate"><span class="pre">L</span></code> is a label type name from <a class="reference internal" href="../APIreference/APIglobals.html#mjlabelstring"><span class="std std-ref">mjLABELSTRING</span></a> (e.g. <code class="docutils literal notranslate"><span class="pre">geom</span></code>,
@@ -1080,7 +1043,6 @@ and <a class="reference internal" href="../APIreference/APIglobals.html#mjrndstr
 </li>
 <li><a class="reference internal" href="samples.html#sacompile">compile</a></li>
 <li><a class="reference internal" href="samples.html#sabasic">basic</a></li>
-<li><a class="reference internal" href="samples.html#sarecord">record</a></li>
 <li><a class="reference internal" href="samples.html#sarender">render</a></li>
 </ul>
 </li>
@@ -1091,16 +1053,16 @@ and <a class="reference internal" href="../APIreference/APIglobals.html#mjrndstr
 </aside>
 </div>
 </div><script src="../_static/documentation_options.js@v=5929fcd5"></script>
-<script src="../_static/doctools.js@v=9a2dae69"></script>
-<script src="../_static/sphinx_highlight.js@v=dc90522c"></script>
-<script src="../_static/scripts/furo.js@v=5fa4622c"></script>
+<script src="../_static/doctools.js@v=fd6eb6e6"></script>
+<script src="../_static/sphinx_highlight.js@v=6ffebe34"></script>
+<script src="../_static/scripts/furo.js@v=46bd48cc"></script>
 <script src="../_static/clipboard.min.js@v=a7894cd8"></script>
 <script src="../_static/copybutton.js@v=f281be69"></script>
-<script src="../_static/katex.min.js@v=1ff01101"></script>
-<script src="../_static/auto-render.min.js@v=8b9f325c"></script>
+<script src="../_static/katex.min.js@v=5cc8ed51"></script>
+<script src="../_static/auto-render.min.js@v=af98beb9"></script>
 <script src="../_static/katex_autorenderer.js@v=ae454eff"></script>
 <script src="../_static/design-tabs.js@v=f930bc37"></script>
-<script src="../_static/linenumbers.js@v=0c413467"></script>
+<script src="../_static/linenumbers.js@v=70458f8d"></script>
 <script src="../_static/onthispage_mjwarp.js@v=7109a5a0"></script>
 
 <div id="i18n-fab" style="position:fixed;right:16px;bottom:16px;z-index:9999;font:14px/1.4 sans-serif">

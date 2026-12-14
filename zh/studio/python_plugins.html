@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html class="no-js" data-content_root="../" lang="zh-CN">
+<head><meta content="noindex, nofollow" name="robots"/><meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="light dark" name="color-scheme"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="../_static/favicons/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="../_static/favicons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="../_static/favicons/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180" type="image/png"/>
+<link href="../_static/favicons/favicon-180x180.png" rel="icon" sizes="180x180" type="image/png"/>
+<link href="../_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="../genindex.html" rel="index" title="Index"/><link href="../search.html" rel="search" title="Search"/><link href="cpp.html" rel="next" title="C++"/><link href="architecture.html" rel="prev" title="Architecture"/>
+<link as="image" href="../_static/banner.svg" rel="prefetch"/>
+<!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
+<title>Python 插件 - MuJoCo 文档</title>
+<link href="../_static/pygments.css@v=b86133f3.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo.css@v=7bdb33bb.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/copybutton.css@v=76b2166b.css" rel="stylesheet" type="text/css"/>
+<link href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/katex-math.css@v=05624691.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/sphinx-design.min.css@v=95c83b7e.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo-extensions.css@v=8dab3a3b.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/theme_overrides.css@v=8d83ad8c.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/theme_overrides_mjwarp.css@v=e08d3b36.css" rel="stylesheet" type="text/css"/>
+<style>
+  body {
+    --color-code-background: #f8f8f8;
+  --color-code-foreground: black;
+  --color-brand-visited: var(--color-brand-content);
+  --font-stack--monospace: Inconsolata,Consolas,ui-monospace,monospace;
+  --at-color: #830b2b;
+  --at-val-color: #bc103e;
+  --body-color: #14234b;
+  --color-highlight-on-target: #e5e8ed;
+  --primary-header-color: #0053d6;
+  --row-odd-background-color: #f0f3f7;
+  --rst-content-a-color: #2980b9;
+  --secondary-header-color: #123693;
+  --wy-menu-vertical-background-color: #0053d6;
+  --wy-menu-vertical-color: white;
+  --wy-nav-side-background-color: #0053d6;
+  --admonition-font-size: 1rem;
+  --admonition-title-font-size: 1rem;
+  --sidebar-item-font-size: 130%;
+  
+  }
+  @media not print {
+    body[data-theme="dark"] {
+      --color-code-background: #272822;
+  --color-code-foreground: #f8f8f2;
+  --color-brand-visited: var(--color-brand-content);
+  --at-color: #ffaab7;
+  --at-val-color: #ff95a6;
+  --body-color: #14234b;
+  --color-admonition-background: #1e1e21;
+  --color-highlight-on-target: #3d4045;
+  --primary-header-color: #a8caff;
+  --row-odd-background-color: #222326;
+  --rst-content-a-color: #2980b9;
+  --secondary-header-color: #458dff;
+  --wy-menu-vertical-background-color: #0053d6;
+  --wy-menu-vertical-color: white;
+  --wy-nav-side-background-color: #0053d6;
+  --admonition-font-size: 1rem;
+  --admonition-title-font-size: 1rem;
+  --sidebar-item-font-size: 130%;
+  
+    }
+    @media (prefers-color-scheme: dark) {
+      body:not([data-theme="light"]) {
+        --color-code-background: #272822;
+  --color-code-foreground: #f8f8f2;
+  --color-brand-visited: var(--color-brand-content);
+  --at-color: #ffaab7;
+  --at-val-color: #ff95a6;
+  --body-color: #14234b;
+  --color-admonition-background: #1e1e21;
+  --color-highlight-on-target: #3d4045;
+  --primary-header-color: #a8caff;
+  --row-odd-background-color: #222326;
+  --rst-content-a-color: #2980b9;
+  --secondary-header-color: #458dff;
+  --wy-menu-vertical-background-color: #0053d6;
+  --wy-menu-vertical-color: white;
+  --wy-nav-side-background-color: #0053d6;
+  --admonition-font-size: 1rem;
+  --admonition-title-font-size: 1rem;
+  --sidebar-item-font-size: 130%;
+  
+      }
+    }
+  }
+</style><meta content="mujoco" name="readthedocs-project-slug"/><meta content="stable" name="readthedocs-version-slug"/><meta content="/studio/python_plugins.html" name="readthedocs-resolver-filename"/><meta content="200" name="readthedocs-http-status"/></head>
+<body>
+<script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+<svg style="display: none;" xmlns="http://www.w3.org/2000/svg">
+<symbol id="svg-toc" viewbox="0 0 24 24">
+<title>Contents</title>
+<svg fill="currentColor" stroke="currentColor" stroke-width="0" viewbox="0 0 1024 1024">
+<path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"></path>
+</svg>
+</symbol>
+<symbol id="svg-menu" viewbox="0 0 24 24">
+<title>Menu</title>
+<svg class="feather-menu" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<line x1="3" x2="21" y1="12" y2="12"></line>
+<line x1="3" x2="21" y1="6" y2="6"></line>
+<line x1="3" x2="21" y1="18" y2="18"></line>
+</svg>
+</symbol>
+<symbol id="svg-arrow-right" viewbox="0 0 24 24">
+<title>Expand</title>
+<svg class="feather-chevron-right" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<polyline points="9 18 15 12 9 6"></polyline>
+</svg>
+</symbol>
+<symbol id="svg-sun" viewbox="0 0 24 24">
+<title>Light mode</title>
+<svg class="feather-sun" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<circle cx="12" cy="12" r="5"></circle>
+<line x1="12" x2="12" y1="1" y2="3"></line>
+<line x1="12" x2="12" y1="21" y2="23"></line>
+<line x1="4.22" x2="5.64" y1="4.22" y2="5.64"></line>
+<line x1="18.36" x2="19.78" y1="18.36" y2="19.78"></line>
+<line x1="1" x2="3" y1="12" y2="12"></line>
+<line x1="21" x2="23" y1="12" y2="12"></line>
+<line x1="4.22" x2="5.64" y1="19.78" y2="18.36"></line>
+<line x1="18.36" x2="19.78" y1="5.64" y2="4.22"></line>
+</svg>
+</symbol>
+<symbol id="svg-moon" viewbox="0 0 24 24">
+<title>Dark mode</title>
+<svg class="icon-tabler-moon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z"></path>
+</svg>
+</symbol>
+<symbol id="svg-sun-with-moon" viewbox="0 0 24 24">
+<title>Auto light/dark, in light mode</title>
+<svg class="icon-custom-derived-from-feather-sun-and-tabler-moon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z" style="opacity: 50%"></path>
+<line x1="14.5" x2="14.5" y1="3.25" y2="1.25"></line>
+<line x1="14.5" x2="14.5" y1="15.85" y2="17.85"></line>
+<line x1="10.044" x2="8.63" y1="5.094" y2="3.68"></line>
+<line x1="19" x2="20.414" y1="14.05" y2="15.464"></line>
+<line x1="8.2" x2="6.2" y1="9.55" y2="9.55"></line>
+<line x1="20.8" x2="22.8" y1="9.55" y2="9.55"></line>
+<line x1="10.044" x2="8.63" y1="14.006" y2="15.42"></line>
+<line x1="19" x2="20.414" y1="5.05" y2="3.636"></line>
+<circle cx="14.5" cy="9.55" r="3.6"></circle>
+</svg>
+</symbol>
+<symbol id="svg-moon-with-sun" viewbox="0 0 24 24">
+<title>Auto light/dark, in dark mode</title>
+<svg class="icon-custom-derived-from-feather-sun-and-tabler-moon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"></path>
+<line style="opacity: 50%" x1="18" x2="18" y1="3.705" y2="2.5"></line>
+<line style="opacity: 50%" x1="18" x2="18" y1="11.295" y2="12.5"></line>
+<line style="opacity: 50%" x1="15.316" x2="14.464" y1="4.816" y2="3.964"></line>
+<line style="opacity: 50%" x1="20.711" x2="21.563" y1="10.212" y2="11.063"></line>
+<line style="opacity: 50%" x1="14.205" x2="13.001" y1="7.5" y2="7.5"></line>
+<line style="opacity: 50%" x1="21.795" x2="23" y1="7.5" y2="7.5"></line>
+<line style="opacity: 50%" x1="15.316" x2="14.464" y1="10.184" y2="11.036"></line>
+<line style="opacity: 50%" x1="20.711" x2="21.563" y1="4.789" y2="3.937"></line>
+<circle cx="18" cy="7.5" r="2.169" style="opacity: 50%"></circle>
+</svg>
+</symbol>
+<symbol id="svg-pencil" viewbox="0 0 24 24">
+<svg class="icon-tabler-pencil-code" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4"></path>
+<path d="M13.5 6.5l4 4"></path>
+<path d="M20 21l2 -2l-2 -2"></path>
+<path d="M17 17l-2 2l2 2"></path>
+</svg>
+</symbol>
+<symbol id="svg-eye" viewbox="0 0 24 24">
+<svg class="icon-tabler-eye-code" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0"></path>
+<path d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008"></path>
+<path d="M20 21l2 -2l-2 -2"></path>
+<path d="M17 17l-2 2l2 2"></path>
+</svg>
+</symbol>
+</svg>
+<input aria-label="Toggle site navigation sidebar" class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
+<input aria-label="Toggle table of contents sidebar" class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
+<a class="skip-to-content muted-link" href="python_plugins.html#furo-main-content">Skip to content</a>
+<div class="page">
+<header class="mobile-header">
+<div class="header-left">
+<label class="nav-overlay-icon" for="__navigation">
+<span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+</label>
+</div>
+<div class="header-center">
+<a href="../index.html"><div class="brand">MuJoCo Documentation</div></a>
+</div>
+<div class="header-right">
+<div class="theme-toggle-container theme-toggle-header">
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
+<svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+<svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+<svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+<svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+</button>
+</div>
+<label class="toc-overlay-icon toc-header-icon" for="__toc">
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+</label>
+</div>
+</header>
+<aside class="sidebar-drawer">
+<div class="sidebar-container">
+<div class="sidebar-sticky"><a class="sidebar-brand" href="../index.html">
+<div class="sidebar-logo-container">
+<img alt="Logo" class="sidebar-logo" src="../_static/banner.svg"/>
+</div>
+<span class="sidebar-brand-text">MuJoCo Documentation</span>
+</a><form action="../search.html" class="sidebar-search-container" method="get" role="search">
+<input aria-label="Search" class="sidebar-search" name="q" placeholder="Search"/>
+<input name="check_keywords" type="hidden" value="yes"/>
+<input name="area" type="hidden" value="default"/>
+</form>
+<div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../overview.html">概览</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../computation/index.html">计算</a><input aria-label="Toggle navigation of Computation" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../computation/fluid.html">流体力</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../computation/speculative.html">推测接触</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../modeling.html">建模</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../XMLreference.html">XML 参考</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../programming/index.html">编程</a><input aria-label="Toggle navigation of Programming" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../programming/simulation.html">仿真</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../programming/visualization.html">可视化</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../programming/rendering.html">渲染</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../programming/ui.html">用户界面</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../programming/modeledit.html">模型编辑</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../programming/samples.html">代码示例</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../programming/extension.html">扩展</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../APIreference/index.html">API 参考</a><input aria-label="Toggle navigation of API Reference" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../APIreference/APItypes.html">类型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../APIreference/APIfunctions.html">函数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../APIreference/APIglobals.html">全局变量</a></li>
+</ul>
+</li>
+</ul>
+<ul class="current">
+<li class="toctree-l1 current has-children"><a class="reference internal" href="index.html">Studio</a><input aria-label="Toggle navigation of Studio" checked="" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="web_viewers.html">Web 查看器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="native_viewers.html">原生查看器</a></li>
+<li class="toctree-l2"><a class="reference internal" href="architecture.html">架构</a></li>
+<li class="toctree-l2 current current-page"><a class="current reference internal" href="python_plugins.html#">Python 插件</a></li>
+<li class="toctree-l2"><a class="reference internal" href="cpp.html">C++</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../python.html">Python</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjx.html">MuJoCo XLA</a><input aria-label="Toggle navigation of MuJoCo XLA" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../mjx_api.html">API</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjwarp/index.html">MuJoCo Warp</a><input aria-label="Toggle navigation of MuJoCo Warp" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../mjwarp/api.html">API</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../unity.html">Unity 插件</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../OpenUSD/index.html">OpenUSD</a><input aria-label="Toggle navigation of OpenUSD" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../OpenUSD/building.html">构建</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcPhysics.html">mjcPhysics</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcf_file_format_plugin.html">文件格式插件</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../OpenUSD/importing.html">导入</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../OpenUSD/exporting.html">导出</a></li>
+</ul>
+</li>
+</ul>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../models.html">模型库</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../changelog.html">更新日志</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">链接</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/google-deepmind/mujoco">GitHub</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://mujoco.org">mujoco.org</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://playground.mujoco.org">MuJoCo Playground</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</aside>
+<div class="main">
+<div class="content">
+<div class="article-container">
+<a class="back-to-top muted-link" href="python_plugins.html#">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+</svg>
+<span>Back to top</span>
+</a>
+<div class="content-icon-container">
+<div class="theme-toggle-container theme-toggle-content">
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
+<svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+<svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+<svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+<svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+</button>
+</div>
+<label class="toc-overlay-icon toc-content-icon" for="__toc">
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+</label>
+</div>
+<article id="furo-main-content" role="main">
+<section id="python-plugins">
+<span id="studiocomposition"></span><span id="studiopythonplugins"></span><h1>Python 插件<a class="headerlink" href="python_plugins.html#python-plugins" title="Link to this heading">#</a></h1>
+<p>Python 插件（<a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/python/mujoco/studio/plugin.py">plugin.py</a>）通过在以下两个基类之一上使用 <code class="docutils literal notranslate"><span class="pre">@messages.handler</span></code> 装饰方法来扩展 Studio：</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">plugin.ViewerPlugin</span></code>：运行在查看器线程上（<code class="docutils literal notranslate"><span class="pre">NativeViewer</span></code> 或 <code class="docutils literal notranslate"><span class="pre">WebViewer</span></code>），用于自定义 Dear ImGui 面板、输入处理和 3D 叠加层。它提供 <code class="docutils literal notranslate"><span class="pre">self.viewer</span></code>，用于读取查看器本地的 <code class="docutils literal notranslate"><span class="pre">model</span></code> 和 <code class="docutils literal notranslate"><span class="pre">data</span></code>，并通过 <code class="docutils literal notranslate"><span class="pre">self.viewer.send_to_sim(...)</span></code> 向仿真发送消息。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">plugin.SimPlugin</span></code>：在 <code class="docutils literal notranslate"><span class="pre">ViewerHandle</span></code> 内的仿真线程上运行，用于物理步进、控制器以及模型或状态的修改。它提供 <code class="docutils literal notranslate"><span class="pre">self.handle</span></code>，用于修改权威的 <code class="docutils literal notranslate"><span class="pre">model</span></code> 和 <code class="docutils literal notranslate"><span class="pre">data</span></code>，通过 <code class="docutils literal notranslate"><span class="pre">self.handle.set_model(...)</span></code> 发布新模型，并通过 <code class="docutils literal notranslate"><span class="pre">self.handle.send_to_viewer(...)</span></code> 向查看器发送消息。</p></li>
+</ul>
+<p>在 Python 中通过 <code class="docutils literal notranslate"><span class="pre">plugins=[...]</span></code> 配合 <code class="docutils literal notranslate"><span class="pre">launch_native</span></code> 或 <code class="docutils literal notranslate"><span class="pre">launch_web</span></code> 传入插件实例，或者直接从命令行加载 <code class="docutils literal notranslate"><span class="pre">.py</span></code> 文件并启用<a class="reference internal" href="python_plugins.html#studiohotreload"><span class="std std-ref">实时热重载</span></a>：</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>-m<span class="w"> </span>mujoco.studio.viewer<span class="w"> </span>--model<span class="o">=</span>humanoid.xml<span class="w"> </span>--plugins<span class="o">=</span>my_plugin.py<span class="w"> </span>--hot_reload<span class="o">=</span>all
+</pre></div>
+</div>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">mujoco.studio.dear_imgui</span><span class="w"> </span><span class="kn">import</span> <span class="n">dear_imgui</span> <span class="k">as</span> <span class="n">imgui</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">mujoco.studio</span><span class="w"> </span><span class="kn">import</span> <span class="n">messages</span><span class="p">,</span> <span class="n">plugin</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">StatusWindow</span><span class="p">(</span><span class="n">plugin</span><span class="o">.</span><span class="n">ViewerPlugin</span><span class="p">):</span>
+
+  <span class="nd">@messages</span><span class="o">.</span><span class="n">handler</span>
+  <span class="k">def</span><span class="w"> </span><span class="nf">on_build_gui</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">_</span><span class="p">:</span> <span class="n">messages</span><span class="o">.</span><span class="n">BuildGuiEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+    <span class="k">if</span> <span class="n">imgui</span><span class="o">.</span><span class="n">Begin</span><span class="p">(</span><span class="s1">'Simulation Time'</span><span class="p">):</span>
+      <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">viewer</span><span class="o">.</span><span class="n">data</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">imgui</span><span class="o">.</span><span class="n">TextUnformatted</span><span class="p">(</span><span class="sa">f</span><span class="s1">'t = </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">viewer</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">time</span><span class="si">:</span><span class="s1">.3f</span><span class="si">}</span><span class="s1"> s'</span><span class="p">)</span>
+    <span class="n">imgui</span><span class="o">.</span><span class="n">End</span><span class="p">()</span>
+</pre></div>
+</div>
+<p>应用程序可以混合搭配内置插件和自定义插件，以适应不同的工作流：</p>
+<ul class="simple">
+<li><p><strong>带自定义叠加层的完整 Studio UI</strong>：加载查看器应用的默认插件——<code class="docutils literal notranslate"><span class="pre">studio_app.App()</span></code> 和 <code class="docutils literal notranslate"><span class="pre">*studio_app.SIM_PLUGINS</span></code>（<a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/python/mujoco/studio/viewer.py">viewer.py</a>）——并配合自定义查看器或仿真插件，在保留所有标准 <code class="docutils literal notranslate"><span class="pre">studio_app.App</span></code> 功能的同时，添加可停靠的图表、控制面板或 3D 叠加层。</p></li>
+<li><p><strong>极简视口</strong>：省略 <code class="docutils literal notranslate"><span class="pre">studio_app.App</span></code>，仅注册自定义的 <code class="docutils literal notranslate"><span class="pre">plugin.ViewerPlugin</span></code>，即可获得简洁的 3D 视口和自定义控制面板。</p></li>
+<li><p><strong>自定义步进后端</strong>：用自定义的 <code class="docutils literal notranslate"><span class="pre">plugin.SimPlugin</span></code> 替换 <code class="docutils literal notranslate"><span class="pre">step_control.StepControl()</span></code>，即可用 GPU 仿真（如 <a class="reference internal" href="../mjx.html#mjx"><span class="std std-ref">MuJoCo XLA</span></a> 或 <a class="reference internal" href="../mjwarp/index.html#mjw"><span class="std std-ref">MuJoCo Warp</span></a>）、强化学习环境或录制的轨迹来驱动查看器，同时保留 <code class="docutils literal notranslate"><span class="pre">studio_app.App()</span></code> 和 <code class="docutils literal notranslate"><span class="pre">sim_history.SimHistory()</span></code>，用于检查和时间线拖动。</p></li>
+</ul>
+<p>有关演示这些模式的示例应用程序，请参阅 <a class="reference external" href="https://github.com/google-deepmind/mujoco/tree/main/python/mujoco/sample/studio">python/mujoco/sample/studio/</a>。</p>
+<div class="admonition note">
+<p class="admonition-title">注意</p>
+<p>Python 插件使用消息处理器接口，这与目前 <a class="reference internal" href="cpp.html#studiocppplugins"><span class="std std-ref">C++ 插件</span></a>所用的回调结构体 API 不同；未来将统一这两套插件系统。</p>
+</div>
+<section id="viewer-plugins">
+<span id="studioviewerplugins"></span><h2>查看器插件<a class="headerlink" href="python_plugins.html#viewer-plugins" title="Link to this heading">#</a></h2>
+<p>查看器插件负责用户界面、键盘和鼠标交互、相机控制以及 3D 场景叠加层。</p>
+<section id="studio-app-app">
+<h3>studio_app.App<a class="headerlink" href="python_plugins.html#studio-app-app" title="Link to this heading">#</a></h3>
+<p>Studio 插件框架独立于任何特定的用户界面，并且不赋予 <code class="docutils literal notranslate"><span class="pre">studio_app.App</span></code>（<a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/python/mujoco/studio/app/plugins.py">app/plugins.py</a>）任何特权——它只是一个普通的 <code class="docutils literal notranslate"><span class="pre">ViewerPlugin</span></code>，您可以省略它，或完全替换为自己的 UI。<code class="docutils literal notranslate"><span class="pre">studio_app.App</span></code> 将 MuJoCo 经典的 <a class="reference internal" href="../programming/samples.html#sasimulate"><span class="std std-ref">simulate</span></a> 应用移植到了 Dear ImGui，通常与仿真端的 <code class="docutils literal notranslate"><span class="pre">*studio_app.SIM_PLUGINS</span></code> 搭配使用。当它被包含在 <code class="docutils literal notranslate"><span class="pre">plugins</span></code> 中时，会添加菜单栏、模型层级结构与属性检查器、可视化选项面板、仿真分析器、时间线拖动条、状态栏，以及一个集成的 Studio Console，用于捕获 MuJoCo 日志消息、Python <code class="docutils literal notranslate"><span class="pre">logging</span></code> 记录、<code class="docutils literal notranslate"><span class="pre">warnings.warn</span></code> 调用以及未捕获的线程异常。点击状态栏中的计数可切换 Console，或在其中右键单击以清除、复制或配置引擎日志。</p>
+</section>
+<section id="d-scene-overlays">
+<span id="studiosceneoverlays"></span><h3>3D 场景叠加层<a class="headerlink" href="python_plugins.html#d-scene-overlays" title="Link to this heading">#</a></h3>
+<p>查看器插件可以在不修改 <a class="reference internal" href="../APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a> 的情况下，向渲染场景中注入自定义的 3D 装饰几何体，例如指令箭头、力矢量、轨迹标记或幽灵刚体。在 <code class="docutils literal notranslate"><span class="pre">UpdateEvent</span></code> 期间，清空 <code class="docutils literal notranslate"><span class="pre">self.viewer.extra_geoms</span></code> 并用 <code class="docutils literal notranslate"><span class="pre">mujoco.MjvGeom</span></code> 实例填充它，这些实例通过 <a class="reference internal" href="../APIreference/APIfunctions.html#mjv-initgeom"><span class="std std-ref">mjv_initGeom</span></a> 和 <a class="reference internal" href="../APIreference/APIfunctions.html#mjv-connector"><span class="std std-ref">mjv_connector</span></a> 初始化。例如，在训练或调试运动策略时，查看器插件可以在机器人躯干上方绘制期望速度矢量：</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">mujoco</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">mujoco.studio</span><span class="w"> </span><span class="kn">import</span> <span class="n">messages</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">mujoco.studio</span><span class="w"> </span><span class="kn">import</span> <span class="n">plugin</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">VelocityCommandOverlay</span><span class="p">(</span><span class="n">plugin</span><span class="o">.</span><span class="n">ViewerPlugin</span><span class="p">):</span>
+<span class="w">  </span><span class="sd">"""Draws a 3D arrow above the torso showing the desired XY velocity."""</span>
+
+  <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">cmd_vel</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="mf">1.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">))</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">cmd_vel</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">cmd_vel</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">cmd_vel</span><span class="p">[</span><span class="mi">1</span><span class="p">],</span> <span class="mf">0.0</span><span class="p">])</span>
+
+  <span class="nd">@messages</span><span class="o">.</span><span class="n">handler</span>
+  <span class="k">def</span><span class="w"> </span><span class="nf">on_update</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">_</span><span class="p">:</span> <span class="n">messages</span><span class="o">.</span><span class="n">UpdateEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">viewer</span><span class="o">.</span><span class="n">extra_geoms</span><span class="o">.</span><span class="n">clear</span><span class="p">()</span>
+    <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">viewer</span><span class="o">.</span><span class="n">data</span> <span class="ow">is</span> <span class="kc">None</span> <span class="ow">or</span> <span class="bp">self</span><span class="o">.</span><span class="n">viewer</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">nbody</span> <span class="o">&lt;</span> <span class="mi">2</span><span class="p">:</span>
+      <span class="k">return</span>
+
+    <span class="n">origin</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">viewer</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">xpos</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">+</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mf">0.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="mf">0.3</span><span class="p">])</span>
+    <span class="n">geom</span> <span class="o">=</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">MjvGeom</span><span class="p">()</span>
+    <span class="n">mujoco</span><span class="o">.</span><span class="n">mjv_initGeom</span><span class="p">(</span>
+        <span class="n">geom</span><span class="p">,</span>
+        <span class="nb">int</span><span class="p">(</span><span class="n">mujoco</span><span class="o">.</span><span class="n">mjtGeom</span><span class="o">.</span><span class="n">mjGEOM_ARROW</span><span class="p">),</span>
+        <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="mi">3</span><span class="p">),</span>
+        <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="mi">3</span><span class="p">),</span>
+        <span class="n">np</span><span class="o">.</span><span class="n">eye</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span><span class="o">.</span><span class="n">flatten</span><span class="p">(),</span>
+        <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mf">0.2</span><span class="p">,</span> <span class="mf">0.8</span><span class="p">,</span> <span class="mf">0.3</span><span class="p">,</span> <span class="mf">0.9</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">float32</span><span class="p">),</span>
+    <span class="p">)</span>
+    <span class="n">mujoco</span><span class="o">.</span><span class="n">mjv_connector</span><span class="p">(</span>
+        <span class="n">geom</span><span class="p">,</span>
+        <span class="nb">int</span><span class="p">(</span><span class="n">mujoco</span><span class="o">.</span><span class="n">mjtGeom</span><span class="o">.</span><span class="n">mjGEOM_ARROW</span><span class="p">),</span>
+        <span class="mf">0.02</span><span class="p">,</span>
+        <span class="n">origin</span><span class="p">,</span>
+        <span class="n">origin</span> <span class="o">+</span> <span class="mf">0.5</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">cmd_vel</span><span class="p">,</span>
+    <span class="p">)</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">viewer</span><span class="o">.</span><span class="n">extra_geoms</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">geom</span><span class="p">)</span>
+</pre></div>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">NativeViewer</span></code> 和 <code class="docutils literal notranslate"><span class="pre">WebViewer</span></code> 都会在每一帧自动将 <code class="docutils literal notranslate"><span class="pre">viewer.extra_geoms</span></code> 转发给底层渲染器。完整的延迟幽灵刚体示例请参阅 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/python/mujoco/sample/studio/ghost.py">ghost.py</a>。</p>
+<div class="admonition note">
+<p class="admonition-title">注意</p>
+<p><code class="docutils literal notranslate"><span class="pre">viewer.extra_geoms</span></code> 通过 <a class="reference internal" href="../APIreference/APItypes.html#mjvgeom"><span class="std std-ref">mjvGeom</span></a> 提供临时的逐帧装饰叠加层；持久的场景对象则直接通过 <a class="reference internal" href="../programming/rendering.html#filamentrendering"><span class="std std-ref">mujoco.mjrf</span></a> 管理。</p>
+</div>
+</section>
+<section id="custom-ui-panels">
+<span id="studiouiplugins"></span><h3>自定义 UI 面板<a class="headerlink" href="python_plugins.html#custom-ui-panels" title="Link to this heading">#</a></h3>
+<p>自定义查看器插件通过处理 <code class="docutils literal notranslate"><span class="pre">BuildGuiEvent</span></code> 并调用 MuJoCo 的 Python 绑定来使用 <a class="reference external" href="https://github.com/ocornut/imgui">Dear ImGui</a>，从而构建用户界面。</p>
+</section>
+<section id="best-practices">
+<span id="studioimguitips"></span><span id="studioviewerbestpractices"></span><h3>最佳实践<a class="headerlink" href="python_plugins.html#best-practices" title="Link to this heading">#</a></h3>
+<p>编写<a class="reference internal" href="python_plugins.html#studioviewerplugins"><span class="std std-ref">查看器插件</span></a>时：</p>
+<ul class="simple">
+<li><p><strong>只读的查看器状态</strong>：将 <code class="docutils literal notranslate"><span class="pre">self.viewer.model</span></code> 和 <code class="docutils literal notranslate"><span class="pre">self.viewer.data</span></code> 视为只读，并在 <code class="docutils literal notranslate"><span class="pre">PostModelEvent</span></code> 时重置与模型相关的查看器缓冲区。</p></li>
+<li><p><strong>切勿在查看器线程上加载或编译模型</strong>：权威的模型加载、<a class="reference internal" href="../APIreference/APItypes.html#mjspec"><span class="std std-ref">mjSpec</span></a> 编译以及状态变更都应在仿真线程中进行。请通过 <code class="docutils literal notranslate"><span class="pre">self.viewer.send_to_sim(...)</span></code> 分发 <code class="docutils literal notranslate"><span class="pre">LoadModelEvent</span></code> 或自定义 <code class="docutils literal notranslate"><span class="pre">Event</span></code>，由 <code class="docutils literal notranslate"><span class="pre">plugin.SimPlugin</span></code> 加载或编译模型，并通过 <code class="docutils literal notranslate"><span class="pre">self.handle.set_model(...)</span></code> 发布。</p></li>
+<li><p><strong>让查看器线程保持 60 Hz 运行</strong>：将文件 I/O、网络请求或繁重计算转移到后台工作线程或仿真线程。拖慢 <code class="docutils literal notranslate"><span class="pre">UpdateEvent</span></code> 或 <code class="docutils literal notranslate"><span class="pre">BuildGuiEvent</span></code> 会降低 <code class="docutils literal notranslate"><span class="pre">NativeViewer</span></code> 的帧率，并使 <a class="reference internal" href="web_viewers.html#studiowebviewer"><span class="std std-ref">WebViewer</span></a> 中 <code class="docutils literal notranslate"><span class="pre">/ui</span></code> 和 <code class="docutils literal notranslate"><span class="pre">/state</span></code> 的 WebSocket 心跳停滞，导致浏览器客户端显示断开连接的横幅。</p></li>
+<li><p><strong>将 WebViewer 主机到浏览器的协议视为固定不变</strong>：用户代码应严格以 <code class="docutils literal notranslate"><span class="pre">plugin.ViewerPlugin</span></code> 和 <code class="docutils literal notranslate"><span class="pre">plugin.SimPlugin</span></code> 类的形式编写。使用 <code class="docutils literal notranslate"><span class="pre">WebViewer</span></code> 时，您不应需要修改 Python 查看器线程与 WebAssembly 浏览器客户端之间的通信协议——如果其中缺少某项功能，应将其设计为同样适用于其他应用的通用功能，因此可以考虑向上游提交 pull request。</p></li>
+<li><p><strong>自定义视口拖拽工具，位于</strong> <code class="docutils literal notranslate"><span class="pre">WebViewer</span></code>：控制端浏览器会自行移动相机，只有在拖拽开始时宿主的 Dear ImGui 想要捕获鼠标（<code class="docutils literal notranslate"><span class="pre">io.WantCaptureMouse</span></code>）的情况下，才会不去处理该拖拽。因此，视口拖拽工具必须让宿主捕获指针：在该区域上提交一个窗口，并在窗口内放置一个 <code class="docutils literal notranslate"><span class="pre">imgui.InvisibleButton</span></code> 作为拖拽表面，或者调用 <code class="docutils literal notranslate"><span class="pre">imgui.SetNextFrameWantCaptureMouse(True)</span></code>。浏览器无法更改相机模式（<code class="docutils literal notranslate"><span class="pre">ClientCameraSync</span></code> 会丢弃此类消息），因此请在插件中通过设置 <code class="docutils literal notranslate"><span class="pre">self.viewer.camera</span></code> 来切换模式。</p></li>
+</ul>
+<p>MuJoCo 提供了自己的 <a class="reference external" href="https://github.com/google-deepmind/mujoco/tree/main/python/mujoco/studio/dear_imgui">Dear ImGui Python 绑定</a>，它与 C++ API 一一对应，并共享查看器当前活动的 Dear ImGui 上下文。要了解 Dear ImGui 的功能并浏览可用控件及其代码，可以试用交互式<a class="reference external" href="https://pthom.github.io/imgui_explorer/?lib=imgui">在线演示</a>，或在 <code class="docutils literal notranslate"><span class="pre">BuildGuiEvent</span></code> 处理函数中调用 <code class="docutils literal notranslate"><span class="pre">imgui.ShowDemoWindow()</span></code>。构建用户界面时，请参阅<a class="reference external" href="https://github.com/ocornut/imgui/wiki/Getting-Started">入门指南</a>、上游的 <a class="reference external" href="https://github.com/ocornut/imgui/tree/master/docs">docs/ 文件夹</a>和 <a class="reference external" href="https://github.com/ocornut/imgui/blob/master/docs/FAQ.md">FAQ</a>，以及 <a class="reference external" href="https://github.com/ocornut/imgui/blob/master/imgui.cpp">imgui.cpp</a> 顶部头部注释中的 <code class="docutils literal notranslate"><span class="pre">CONTROLS</span> <span class="pre">GUIDE</span></code> 和 <code class="docutils literal notranslate"><span class="pre">PROGRAMMER</span> <span class="pre">GUIDE</span></code>：</p>
+<ul class="simple">
+<li><p><strong>窗口粒度与停靠</strong>：将每个查看器插件实现为一个或两个 <code class="docutils literal notranslate"><span class="pre">imgui.Begin(...)</span></code> 窗口，以便面板能与内置工具一起整齐地停靠到 <code class="docutils literal notranslate"><span class="pre">studio_app.App</span></code> 的停靠空间中。</p></li>
+<li><p><strong>将数据准备与布局分离</strong>（<code class="docutils literal notranslate"><span class="pre">UpdateEvent</span></code> <strong>与</strong> <code class="docutils literal notranslate"><span class="pre">BuildGuiEvent</span></code>）：Dear ImGui 构建的是绘制命令列表，而不是直接光栅化像素。请在 <code class="docutils literal notranslate"><span class="pre">UpdateEvent</span></code> 期间准备绘图缓冲区，或通过 <code class="docutils literal notranslate"><span class="pre">self.viewer.upload_image(...)</span></code> 上传 GUI 纹理，并让 <code class="docutils literal notranslate"><span class="pre">BuildGuiEvent</span></code> 严格只负责提交控件，布局方法应命名为 <code class="docutils literal notranslate"><span class="pre">build_gui</span></code> 或 <code class="docutils literal notranslate"><span class="pre">build_*_gui</span></code>，而不是 <code class="docutils literal notranslate"><span class="pre">render</span></code> 或 <code class="docutils literal notranslate"><span class="pre">draw</span></code>。切勿在 GUI 方法中运行仿真步骤、文件 I/O 或阻塞调用。</p></li>
+<li><p><strong>运行时 ID</strong>（<code class="docutils literal notranslate"><span class="pre">##</span></code> <strong>与</strong> <code class="docutils literal notranslate"><span class="pre">###</span></code>）：Dear ImGui 会基于当前 ID 栈种子对每个窗口或控件的标签字符串进行哈希；<code class="docutils literal notranslate"><span class="pre">##</span></code> 或 <code class="docutils literal notranslate"><span class="pre">###</span></code> 之后的任何文本都不会显示在屏幕上：</p>
+<ul>
+<li><p><strong>区分重复标签</strong>（<code class="docutils literal notranslate"><span class="pre">##</span></code>）：<code class="docutils literal notranslate"><span class="pre">Label##Suffix</span></code> 会对整个字符串进行哈希，而只显示 <code class="docutils literal notranslate"><span class="pre">Label</span></code>。当重复出现的按钮或 <code class="docutils literal notranslate"><span class="pre">imgui.Selectable</span></code> 行具有相同的可见文本时，请追加 <code class="docutils literal notranslate"><span class="pre">##{i}</span></code>，或将循环迭代包在 <code class="docutils literal notranslate"><span class="pre">imgui.PushID(i)</span></code> / <code class="docutils literal notranslate"><span class="pre">imgui.PopID()</span></code> 中。</p></li>
+<li><p><strong>跨动态标签的持久 ID</strong>（<code class="docutils literal notranslate"><span class="pre">###</span></code>）：<code class="docutils literal notranslate"><span class="pre">Dynamic</span> <span class="pre">Text###ConstantId</span></code> 会重置哈希种子，并且<em>仅</em>对 <code class="docutils literal notranslate"><span class="pre">ConstantId</span></code> 进行哈希。当窗口标题在各帧之间变化时，请追加 <code class="docutils literal notranslate"><span class="pre">###ConstantId</span></code>——例如，<code class="docutils literal notranslate"><span class="pre">f'Bodies</span> <span class="pre">({n})###Bodies'</span></code> 可以保留其停靠位置、焦点和折叠状态——或者为仅有图标的按钮提供可读的 ID（如 <code class="docutils literal notranslate"><span class="pre">f'{ICON_FA_PLAY}###Play'</span></code>），以便进行 UI 测试自动化。</p></li>
+</ul>
+</li>
+<li><p><strong>使用 Tables API 进行网格对齐</strong>：对于键值检查器和多列布局，请优先使用带有 <code class="docutils literal notranslate"><span class="pre">imgui.BeginTable</span></code> 的 <code class="docutils literal notranslate"><span class="pre">TableColumnFlags.WidthFixed</span></code> 和 <code class="docutils literal notranslate"><span class="pre">WidthStretch</span></code>，而不是手动设置 <code class="docutils literal notranslate"><span class="pre">SameLine()</span></code> 像素偏移或使用旧版 <code class="docutils literal notranslate"><span class="pre">Columns()</span></code>。</p></li>
+<li><p><strong>使用</strong> <code class="docutils literal notranslate"><span class="pre">imgui.ListClipper</span></code> <strong>对大型列表进行虚拟化</strong>：请将长列表、日志视图或表格包裹在 <code class="docutils literal notranslate"><span class="pre">clipper</span> <span class="pre">=</span> <span class="pre">imgui.ListClipper();</span> <span class="pre">clipper.Begin(len(items))</span></code> 中，这样 Dear ImGui 只会提交可见的行；未裁剪的表格会为每个屏幕外的条目生成顶点，可能会占满 <a class="reference internal" href="web_viewers.html#studiowebviewer"><span class="std std-ref">WebViewer</span></a> 的 WebSocket 带宽。对于只读字符串，请使用 <code class="docutils literal notranslate"><span class="pre">imgui.TextUnformatted</span></code>，以避免格式化和复制开销。</p></li>
+<li><p><strong>感知主题的颜色与键盘捕获</strong>：请通过 <code class="docutils literal notranslate"><span class="pre">imgui.GetStyleColorVec4(imgui.Col.Text)</span></code> 查询语义化主题颜色，而不是在 <code class="docutils literal notranslate"><span class="pre">PushStyleColor</span></code> 中硬编码 RGB 值，这样自定义控件在深色和浅色主题下都能保持清晰可读。处理自定义键盘快捷键时，请检查 <code class="docutils literal notranslate"><span class="pre">not</span> <span class="pre">imgui.GetIO().WantCaptureKeyboard</span></code>，以便在活动的 <code class="docutils literal notranslate"><span class="pre">InputText</span></code> 或过滤框中输入时不会触发仿真操作。</p></li>
+<li><p><strong>Dear ImGui 技能指南</strong>：有关 C++ 和 Python Dear ImGui 的详细约定，以及 <code class="docutils literal notranslate"><span class="pre">#</span> <span class="pre">Good:</span></code> 与 <code class="docutils literal notranslate"><span class="pre">#</span> <span class="pre">Avoid:</span></code> 示例，请参阅 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/doc/skills/gui/SKILL.md">mujoco-gui 技能文件</a>。</p></li>
+</ul>
+</section>
+</section>
+<section id="simulation-plugins">
+<span id="studiosplitplugins"></span><span id="studiosimplugins"></span><h2>仿真插件<a class="headerlink" href="python_plugins.html#simulation-plugins" title="Link to this heading">#</a></h2>
+<p>仿真插件负责物理步进、实时节奏控制、轨迹历史缓冲区，以及对 <a class="reference internal" href="../APIreference/APItypes.html#mjmodel"><span class="std std-ref">mjModel</span></a>、<a class="reference internal" href="../APIreference/APItypes.html#mjdata"><span class="std std-ref">mjData</span></a> 和 <a class="reference internal" href="../APIreference/APItypes.html#mjspec"><span class="std std-ref">mjSpec</span></a> 的权威修改。当某个功能既需要交互式 UI 控件，又需要修改仿真或模型时，请在同一个 <code class="docutils literal notranslate"><span class="pre">.py</span></code> 文件中将 <code class="docutils literal notranslate"><span class="pre">plugin.ViewerPlugin</span></code> 与 <code class="docutils literal notranslate"><span class="pre">plugin.SimPlugin</span></code> 配对使用：查看器插件构建控件，并通过 <code class="docutils literal notranslate"><span class="pre">self.viewer.send_to_sim(...)</span></code> 发送自定义的 <code class="docutils literal notranslate"><span class="pre">*Snapshot</span></code> 或 <code class="docutils literal notranslate"><span class="pre">*Event</span></code> 消息，仿真插件处理这些消息以修改状态，或通过 <code class="docutils literal notranslate"><span class="pre">self.handle.set_model(...)</span></code> 重新编译并发布新模型。</p>
+<section id="python-scenes">
+<span id="studiopythonscenes"></span><h3>Python 场景<a class="headerlink" href="python_plugins.html#python-scenes" title="Link to this heading">#</a></h3>
+<p>使用 <a class="reference internal" href="../APIreference/APItypes.html#mjspec"><span class="std std-ref">mjSpec</span></a> 在 Python 中构建的场景是一个 <code class="docutils literal notranslate"><span class="pre">plugin.SimPlugin</span></code>：它处理 <code class="docutils literal notranslate"><span class="pre">LoadModelEvent</span></code>，调用 <code class="docutils literal notranslate"><span class="pre">self.handle.set_model(spec)</span></code>，并返回 <code class="docutils literal notranslate"><span class="pre">True</span></code>，从而在 <code class="docutils literal notranslate"><span class="pre">ViewerHandle</span></code> 的文件加载器运行之前消费该事件；处理 <code class="docutils literal notranslate"><span class="pre">HotReloadEvent</span></code> 并调用 <code class="docutils literal notranslate"><span class="pre">self.handle.reload()</span></code>，即可在插件模块或从同一目录导入的辅助模块被保存时就地重建场景，同时保留相机位姿、暂停状态和播放速度：</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">mujoco</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">mujoco.studio</span><span class="w"> </span><span class="kn">import</span> <span class="n">messages</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">mujoco.studio</span><span class="w"> </span><span class="kn">import</span> <span class="n">plugin</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">MyScene</span><span class="p">(</span><span class="n">plugin</span><span class="o">.</span><span class="n">SimPlugin</span><span class="p">):</span>
+  <span class="n">height</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">5</span>
+
+  <span class="nd">@messages</span><span class="o">.</span><span class="n">handler</span>
+  <span class="k">def</span><span class="w"> </span><span class="nf">on_load_model</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">:</span> <span class="n">messages</span><span class="o">.</span><span class="n">LoadModelEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+    <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">path</span><span class="p">:</span>
+      <span class="k">return</span> <span class="kc">False</span>  <span class="c1"># Let ViewerHandle load --model or dropped files.</span>
+    <span class="n">spec</span> <span class="o">=</span> <span class="n">mujoco</span><span class="o">.</span><span class="n">MjSpec</span><span class="p">()</span>
+    <span class="o">...</span>  <span class="c1"># Populate spec from self.height.</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">handle</span><span class="o">.</span><span class="n">set_model</span><span class="p">(</span><span class="n">spec</span><span class="p">)</span>
+    <span class="k">return</span> <span class="kc">True</span>
+
+  <span class="nd">@messages</span><span class="o">.</span><span class="n">handler</span>
+  <span class="k">def</span><span class="w"> </span><span class="nf">on_hot_reload</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">:</span> <span class="n">messages</span><span class="o">.</span><span class="n">HotReloadEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+    <span class="k">if</span> <span class="bp">self</span> <span class="ow">in</span> <span class="n">event</span><span class="o">.</span><span class="n">plugins</span><span class="p">:</span>
+      <span class="bp">self</span><span class="o">.</span><span class="n">handle</span><span class="o">.</span><span class="n">reload</span><span class="p">()</span>
+</pre></div>
+</div>
+<p>当 Python 场景还会读取基础 XML 文件时——例如通过 <code class="docutils literal notranslate"><span class="pre">mujoco.MjSpec.from_file('robot.xml')</span></code>——请通过 <code class="docutils literal notranslate"><span class="pre">self.handle.set_model(spec,</span> <span class="pre">watch=['robot.xml'])</span></code> 传入这些文件，这样保存这些 XML 文件，或其 <code class="docutils literal notranslate"><span class="pre">&lt;include&gt;</span></code> 文件和网格资源时，也会触发 <code class="docutils literal notranslate"><span class="pre">reload()</span></code>。完整的参数化场景及其配套的 Dear ImGui 控制面板，请参见 <a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/python/mujoco/sample/studio/python_scene.py">python_scene.py</a>。</p>
+</section>
+<section id="built-in-plugins">
+<h3>内置插件<a class="headerlink" href="python_plugins.html#built-in-plugins" title="Link to this heading">#</a></h3>
+<p><code class="docutils literal notranslate"><span class="pre">studio_app.SIM_PLUGINS</span></code> 打包了 Studio 的两个标准仿真插件，因此可以通过 <code class="docutils literal notranslate"><span class="pre">plugins=[studio_app.App(),</span> <span class="pre">*studio_app.SIM_PLUGINS]</span></code> 将它们与 <code class="docutils literal notranslate"><span class="pre">studio_app.App()</span></code> 一起解包，或者在替换其中一个时单独传入：</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">step_control.StepControl</span></code>（<a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/python/mujoco/studio/step_control.py">step_control.py</a>）：在 <code class="docutils literal notranslate"><span class="pre">StepEvent</span></code> 期间以实时墙钟节奏步进 CPU 物理（<a class="reference internal" href="../APIreference/APIfunctions.html#mj-step"><span class="std std-ref">mj_step</span></a>），应用从 UI 配置的控制噪声（<code class="docutils literal notranslate"><span class="pre">StepControlSnapshot</span></code>），并处理暂停（<code class="docutils literal notranslate"><span class="pre">RequestPauseEvent</span></code>）和单步（<code class="docutils literal notranslate"><span class="pre">SingleStepEvent</span></code>）请求。每当设置发生变化时，它都会向查看器报告其设置；每当速度的变化超过死区范围时，它也会报告所达到的速度。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">sim_history.SimHistory</span></code>（<a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/python/mujoco/studio/sim_history.py">sim_history.py</a>）：在每个物理步之后（<code class="docutils literal notranslate"><span class="pre">PostStepEvent</span></code>）将一帧记录到权威环形缓冲区中，通过 <code class="docutils literal notranslate"><span class="pre">SimHistorySnapshot</span></code> 向查看器广播缓冲区元数据，并在用户于 <code class="docutils literal notranslate"><span class="pre">studio_app.App</span></code> 中拖动时间轴时加载历史帧。<code class="docutils literal notranslate"><span class="pre">studio_app.App</span></code> 与 <code class="docutils literal notranslate"><span class="pre">sim_history.SimHistory</span></code> 相互解耦：<code class="docutils literal notranslate"><span class="pre">SimHistorySnapshot</span></code> 是二者之间唯一的契约。缓冲区容纳的帧数有限；<code class="docutils literal notranslate"><span class="pre">SimHistory(min_seconds=10.0)</span></code> 则改为每隔 N 步记录一次，N 根据模型选取，使缓冲区至少覆盖相应时长的仿真时间。</p></li>
+</ul>
+</section>
+<section id="stepping-control">
+<h3>步进与控制<a class="headerlink" href="python_plugins.html#stepping-control" title="Link to this heading">#</a></h3>
+<p>若要在每个物理步之前注入自定义控制律，请处理 <code class="docutils literal notranslate"><span class="pre">PreStepEvent</span></code>。若要替换 CPU 物理步进（例如步进 <a class="reference internal" href="../mjx.html#mjx"><span class="std std-ref">MuJoCo XLA</span></a> 或 <a class="reference internal" href="../mjwarp/index.html#mjw"><span class="std std-ref">MuJoCo Warp</span></a> 批量仿真，或强化学习环境），请省略 <code class="docutils literal notranslate"><span class="pre">step_control.StepControl()</span></code>，或以更高优先级消费 <code class="docutils literal notranslate"><span class="pre">StepEvent</span></code>，并在你自己的 <code class="docutils literal notranslate"><span class="pre">StepEvent</span></code> 处理函数中推进并控制 <code class="docutils literal notranslate"><span class="pre">event.data</span></code> 的节奏：</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">time</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">mujoco</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">mujoco.studio</span><span class="w"> </span><span class="kn">import</span> <span class="n">messages</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">mujoco.studio</span><span class="w"> </span><span class="kn">import</span> <span class="n">plugin</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">CustomStepperPlugin</span><span class="p">(</span><span class="n">plugin</span><span class="o">.</span><span class="n">SimPlugin</span><span class="p">):</span>
+<span class="w">  </span><span class="sd">"""Applies PD joint torques and replaces default StepControl stepping."""</span>
+
+  <span class="n">kp</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">50.0</span>
+  <span class="n">kd</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">5.0</span>
+
+  <span class="nd">@messages</span><span class="o">.</span><span class="n">handler</span>
+  <span class="k">def</span><span class="w"> </span><span class="nf">on_pre_step</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">:</span> <span class="n">messages</span><span class="o">.</span><span class="n">PreStepEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+    <span class="n">qpos_err</span> <span class="o">=</span> <span class="o">-</span><span class="n">event</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">qpos</span><span class="p">[:</span> <span class="n">event</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">nu</span><span class="p">]</span>
+    <span class="n">qvel_err</span> <span class="o">=</span> <span class="o">-</span><span class="n">event</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">qvel</span><span class="p">[:</span> <span class="n">event</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">nu</span><span class="p">]</span>
+    <span class="n">event</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">ctrl</span><span class="p">[:]</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">kp</span> <span class="o">*</span> <span class="n">qpos_err</span> <span class="o">+</span> <span class="bp">self</span><span class="o">.</span><span class="n">kd</span> <span class="o">*</span> <span class="n">qvel_err</span>
+
+  <span class="nd">@messages</span><span class="o">.</span><span class="n">handler</span><span class="p">(</span><span class="n">priority</span><span class="o">=</span><span class="n">messages</span><span class="o">.</span><span class="n">Priority</span><span class="o">.</span><span class="n">USER</span><span class="p">)</span>
+  <span class="k">def</span><span class="w"> </span><span class="nf">on_step</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">:</span> <span class="n">messages</span><span class="o">.</span><span class="n">StepEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+    <span class="c1"># Runs before StepControl (Priority.INTERNAL); returning True consumes StepEvent.</span>
+    <span class="n">mujoco</span><span class="o">.</span><span class="n">mj_step</span><span class="p">(</span><span class="n">event</span><span class="o">.</span><span class="n">model</span><span class="p">,</span> <span class="n">event</span><span class="o">.</span><span class="n">data</span><span class="p">)</span>
+    <span class="n">time</span><span class="o">.</span><span class="n">sleep</span><span class="p">(</span><span class="n">event</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">opt</span><span class="o">.</span><span class="n">timestep</span><span class="p">)</span>
+    <span class="k">return</span> <span class="kc">True</span>
+</pre></div>
+</div>
+</section>
+<section id="studiobestpractices">
+<span id="id1"></span><h3>最佳实践<a class="headerlink" href="python_plugins.html#studiobestpractices" title="Link to this heading">#</a></h3>
+<p>编写<a class="reference internal" href="python_plugins.html#studiosimplugins"><span class="std std-ref">仿真插件</span></a>时：</p>
+<ul class="simple">
+<li><p><strong>自有的权威状态与模型重新加载</strong>：只能在仿真线程上修改 <code class="docutils literal notranslate"><span class="pre">self.handle.model</span></code> 和 <code class="docutils literal notranslate"><span class="pre">self.handle.data</span></code>；对于结构性的或非 <code class="docutils literal notranslate"><span class="pre">opt</span></code> 的模型更改，请通过 <code class="docutils literal notranslate"><span class="pre">self.handle.set_model(new_model,</span> <span class="pre">path=self.handle.model_path)</span></code> 重新发布；并在 <code class="docutils literal notranslate"><span class="pre">PostModelEvent</span></code> 时重置依赖模型的缓冲区。</p></li>
+<li><p><strong>Edit</strong> <code class="docutils literal notranslate"><span class="pre">model.opt</span></code> <strong>and</strong> <code class="docutils literal notranslate"><span class="pre">data</span></code> <strong>inside step-event handlers</strong>: <code class="docutils literal notranslate"><span class="pre">ViewerHandle.sync()</span></code> tracks <code class="docutils literal notranslate"><span class="pre">model.opt</span></code>
+diffs across <code class="docutils literal notranslate"><span class="pre">PreStepEvent</span></code>, <code class="docutils literal notranslate"><span class="pre">StepEvent</span></code>, and <code class="docutils literal notranslate"><span class="pre">PostStepEvent</span></code> via <code class="docutils literal notranslate"><span class="pre">send_if_changes</span></code>, and applies incoming
+viewer resets, <code class="docutils literal notranslate"><span class="pre">StateEvent</span></code> overrides, and <code class="docutils literal notranslate"><span class="pre">PerturbSnapshot</span></code> forces <em>before</em> <code class="docutils literal notranslate"><span class="pre">PreStepEvent</span></code>. Edits outside
+those handlers are not synced and may be overwritten in the same call.</p></li>
+<li><p><strong>仿真循环节奏控制与纯查看器</strong>：<code class="docutils literal notranslate"><span class="pre">handle.sync()</span></code> 从不休眠；<code class="docutils literal notranslate"><span class="pre">step_control.StepControl</span></code> 会按墙上时钟时间控制节奏，并在暂停时让出 <code class="docutils literal notranslate"><span class="pre">1</span> <span class="pre">ms</span></code>，以免循环空转占满 100% 的 CPU。如果您为自定义物理步进器或不调用 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-step"><span class="std std-ref">mj_step</span></a> 的纯模型查看器而省略了 <code class="docutils literal notranslate"><span class="pre">step_control.StepControl</span></code>，则您的 <code class="docutils literal notranslate"><span class="pre">StepEvent</span></code> 插件或外层循环必须自行控制每次迭代的节奏。</p></li>
+<li><p><strong>记录历史时请复制 NumPy 视图</strong>：<a class="reference internal" href="../APIreference/APItypes.html#mjdata"><span class="std std-ref">mjData</span></a> 数组的切片，例如 <code class="docutils literal notranslate"><span class="pre">data.xpos[body_id]</span></code>、<code class="docutils literal notranslate"><span class="pre">data.geom_xpos</span></code> 或 <code class="docutils literal notranslate"><span class="pre">data.qpos</span></code>，是由 MuJoCo 的 C 缓冲区支持的零拷贝 NumPy 视图，会在下一步或下一次调用 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-forward"><span class="std std-ref">mj_forward</span></a> 时被原地覆盖。跨帧存储切片之前，务必先调用 <code class="docutils literal notranslate"><span class="pre">.copy()</span></code>。</p></li>
+<li><p><strong>处理函数返回值</strong>：从 <code class="docutils literal notranslate"><span class="pre">@messages.handler</span></code> 方法返回 <code class="docutils literal notranslate"><span class="pre">True</span></code> 会消费该消息，并跳过优先级更低的处理函数。除非有意覆盖某条消息，否则请返回 <code class="docutils literal notranslate"><span class="pre">None</span></code> 或 <code class="docutils literal notranslate"><span class="pre">False</span></code>，并且绝不要从 <code class="docutils literal notranslate"><span class="pre">ExitEvent</span></code> 返回 <code class="docutils literal notranslate"><span class="pre">True</span></code>。</p></li>
+</ul>
+</section>
+</section>
+<section id="lifecycle-events">
+<span id="studiolifecycle"></span><h2>生命周期事件<a class="headerlink" href="python_plugins.html#lifecycle-events" title="Link to this heading">#</a></h2>
+<section id="viewer-thread">
+<h3>查看器线程<a class="headerlink" href="python_plugins.html#viewer-thread" title="Link to this heading">#</a></h3>
+<p><a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/python/mujoco/studio/viewer_protocol.py">viewer_protocol.py</a> 中的查看器循环按时间顺序将生命周期事件分发给 <code class="docutils literal notranslate"><span class="pre">ViewerPlugin</span></code> 实例：</p>
+<div class="table-wrapper colwidths-given docutils container">
+<table class="docutils align-default">
+<colgroup>
+<col style="width: 34.0%"/>
+<col style="width: 66.0%"/>
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>事件类型</p></th>
+<th class="head"><p>描述</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">ViewerInitEvent(viewer)</span></code></p></td>
+<td><p>启动时分发一次。<code class="docutils literal notranslate"><span class="pre">ViewerPlugin</span></code> 会在子类处理函数运行之前，以高于 <code class="docutils literal notranslate"><span class="pre">Priority.CRITICAL</span></code> 的优先级自动缓存 <code class="docutils literal notranslate"><span class="pre">self.viewer</span></code>。</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">ModelEvent(model,</span> <span class="pre">path)</span></code></p></td>
+<td><p>在仿真发布模型时接收；<code class="docutils literal notranslate"><span class="pre">Viewer</span></code> 会深拷贝 <code class="docutils literal notranslate"><span class="pre">viewer.model</span></code>，创建 <code class="docutils literal notranslate"><span class="pre">viewer.data</span></code>，记录 <code class="docutils literal notranslate"><span class="pre">viewer.model_path</span></code>，运行 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-forward"><span class="std std-ref">mj_forward</span></a>，清空 <code class="docutils literal notranslate"><span class="pre">viewer.extra_geoms</span></code>，并分发 <code class="docutils literal notranslate"><span class="pre">PostModelEvent</span></code>。</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">PostModelEvent(model,</span> <span class="pre">data,</span> <span class="pre">path)</span></code></p></td>
+<td><p>在 <code class="docutils literal notranslate"><span class="pre">viewer.model</span></code> 和 <code class="docutils literal notranslate"><span class="pre">viewer.data</span></code> 初始化完成后在本地分发。请在此处订阅而不是订阅 <code class="docutils literal notranslate"><span class="pre">ModelEvent</span></code> 来重置查看器插件状态；重新加载相同的 <code class="docutils literal notranslate"><span class="pre">path</span></code> 会在 <code class="docutils literal notranslate"><span class="pre">studio_app.App</span></code> 中保留相机、暂停和播放速度。</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">PreloadModelEvent(model)</span></code></p></td>
+<td><p>来自仿真插件的提示：<code class="docutils literal notranslate"><span class="pre">model</span></code> 可能很快成为当前模型，例如播放列表的下一个场景。查看器可以忽略该提示；<a class="reference internal" href="web_viewers.html#studiowebviewers"><span class="std std-ref">Web 查看器</span></a>会序列化该模型，并让已连接的浏览器在后台下载，这样之后的 <code class="docutils literal notranslate"><span class="pre">ModelEvent</span></code> 切换时就无需再下载。</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">HotReloadEvent(plugins)</span></code></p></td>
+<td><p>当<a class="reference internal" href="python_plugins.html#studiohotreload"><span class="std std-ref">热重载</span></a>替换已修改的插件类时，在帧之间分发。</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">UpdateEvent()</span></code></p></td>
+<td><p>在每个活动帧中，于应用传入的仿真事件和快照之后分发，用于更新可视化内容、填充 <code class="docutils literal notranslate"><span class="pre">viewer.extra_geoms</span></code>、准备 GUI 数据，或通过 <code class="docutils literal notranslate"><span class="pre">viewer.upload_image</span></code> 上传纹理。</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">BuildGuiEvent()</span></code></p></td>
+<td><p>在每个活动帧中，紧接 <code class="docutils literal notranslate"><span class="pre">UpdateEvent</span></code> 之后分发，用于提交 Dear ImGui 控件。</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">ExitEvent(reason)</span></code></p></td>
+<td><p>查看器关闭时分发一次。请在此处释放资源；切勿返回 <code class="docutils literal notranslate"><span class="pre">True</span></code>，以便清理流程能够到达每个插件。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>当 <code class="docutils literal notranslate"><span class="pre">studio_app.App</span></code> 包含在 <code class="docutils literal notranslate"><span class="pre">plugins</span></code> 中时，它还会在启动期间分发一次 <code class="docutils literal notranslate"><span class="pre">studio_app.InitEvent(app)</span></code>，以便配套的查看器插件缓存 <code class="docutils literal notranslate"><span class="pre">event.app</span></code>。</p>
+</section>
+<section id="simulation-thread">
+<h3>仿真线程<a class="headerlink" href="python_plugins.html#simulation-thread" title="Link to this heading">#</a></h3>
+<p><code class="docutils literal notranslate"><span class="pre">ViewerHandle</span></code>（<a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/python/mujoco/studio/viewer_handle.py">viewer_handle.py</a>）按时间顺序向 <code class="docutils literal notranslate"><span class="pre">SimPlugin</span></code> 实例分发生命周期事件：</p>
+<div class="table-wrapper colwidths-given docutils container">
+<table class="docutils align-default">
+<colgroup>
+<col style="width: 34.0%"/>
+<col style="width: 66.0%"/>
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>事件类型</p></th>
+<th class="head"><p>描述</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">SimInitEvent(handle)</span></code></p></td>
+<td><p>由 <code class="docutils literal notranslate"><span class="pre">ViewerHandle.__init__</span></code> 分发一次。<code class="docutils literal notranslate"><span class="pre">SimPlugin</span></code> 会在子类处理器运行之前，对高于 <code class="docutils literal notranslate"><span class="pre">Priority.CRITICAL</span></code> 的优先级自动缓存 <code class="docutils literal notranslate"><span class="pre">self.handle</span></code>。</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">LoadModelEvent(path)</span></code></p></td>
+<td><p>在启动、UI 重新加载、模型文件热重载或文件拖放时分发。<code class="docutils literal notranslate"><span class="pre">SimPlugin</span></code> 可以构建一个 <a class="reference internal" href="python_plugins.html#studiopythonscenes"><span class="std std-ref">Python 场景</span></a>，调用 <code class="docutils literal notranslate"><span class="pre">handle.set_model(spec)</span></code>，并返回 <code class="docutils literal notranslate"><span class="pre">True</span></code> 以消费该事件；否则，当 <code class="docutils literal notranslate"><span class="pre">path</span></code> 非空时，<code class="docutils literal notranslate"><span class="pre">ViewerHandle</span></code> 会加载它，若加载失败则保留之前的模型。</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">ModelEvent(model,</span> <span class="pre">path)</span></code></p></td>
+<td><p>当 <code class="docutils literal notranslate"><span class="pre">handle.set_model(...)</span></code> 发布模型，或 <code class="docutils literal notranslate"><span class="pre">handle.sync(model,</span> <span class="pre">data)</span></code> 发现新的模型对象时分发，紧随其后的是 <code class="docutils literal notranslate"><span class="pre">PostModelEvent</span></code>。</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">PostModelEvent(model,</span> <span class="pre">data,</span> <span class="pre">path)</span></code></p></td>
+<td><p>在 <code class="docutils literal notranslate"><span class="pre">handle.model</span></code> 和 <code class="docutils literal notranslate"><span class="pre">handle.data</span></code> 安装并转发完成后在本地分发。要重置仿真插件状态，请订阅此事件而不是 <code class="docutils literal notranslate"><span class="pre">ModelEvent</span></code>；重新加载相同的 <code class="docutils literal notranslate"><span class="pre">path</span></code> 会保留 <code class="docutils literal notranslate"><span class="pre">StepControl</span></code> 的暂停、速度和噪声设置。</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">HotReloadEvent(plugins)</span></code></p></td>
+<td><p>当<a class="reference internal" href="python_plugins.html#studiohotreload"><span class="std std-ref">热重载</span></a>替换已修改的仿真插件类时，会在 <code class="docutils literal notranslate"><span class="pre">handle.sync()</span></code> 内部被分发。</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">PreStepEvent(model,</span> <span class="pre">data)</span></code></p></td>
+<td><p>在每次 <code class="docutils literal notranslate"><span class="pre">handle.sync()</span></code> 时，于应用传入的查看器重置、状态覆盖和扰动之后、物理推进之前分发。请在此处写入控制量、外力或 <code class="docutils literal notranslate"><span class="pre">model.opt</span></code> 的修改，或调用 <code class="docutils literal notranslate"><span class="pre">handle.set_model</span></code>。</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">StepEvent(model,</span> <span class="pre">data)</span></code></p></td>
+<td><p>紧接 <code class="docutils literal notranslate"><span class="pre">PreStepEvent</span></code> 之后分发，用于推进物理；<code class="docutils literal notranslate"><span class="pre">StepControl</span></code> 在此以实时节奏步进 CPU 物理。</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">PostStepEvent(model,</span> <span class="pre">data)</span></code></p></td>
+<td><p>紧接 <code class="docutils literal notranslate"><span class="pre">StepEvent</span></code> 之后、<code class="docutils literal notranslate"><span class="pre">StateSnapshot</span></code> 发送到查看器之前分发；<code class="docutils literal notranslate"><span class="pre">SimHistory</span></code> 在此记录步进后的状态。</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">ExitEvent(reason)</span></code></p></td>
+<td><p>在每条退出路径上由 <code class="docutils literal notranslate"><span class="pre">ViewerHandle.close()</span></code> 分发一次。请在此处释放资源；切勿返回 <code class="docutils literal notranslate"><span class="pre">True</span></code>。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="diff-based-sync">
+<span id="studiodiffsync"></span><h3>基于差异的同步<a class="headerlink" href="python_plugins.html#diff-based-sync" title="Link to this heading">#</a></h3>
+<p>双向<a class="reference internal" href="architecture.html#studiomessaging"><span class="std std-ref">快照</span></a>（如 <code class="docutils literal notranslate"><span class="pre">MjOptionSnapshot</span></code> 和 <code class="docutils literal notranslate"><span class="pre">StepControlSnapshot</span></code>）只能由修改了该值的一方发送，这样任何一方都不会把收到的快照回传，从而覆盖另一方的修改。<code class="docutils literal notranslate"><span class="pre">Viewer</span></code> 和 <code class="docutils literal notranslate"><span class="pre">ViewerHandle</span></code> 都提供 <code class="docutils literal notranslate"><span class="pre">send_if_changes(*make_messages)</span></code> 上下文管理器，它会在 <code class="docutils literal notranslate"><span class="pre">with</span></code> 代码块前后分别调用每个无参 lambda，并且只发送值发生变化的消息：</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="bp">self</span><span class="o">.</span><span class="n">viewer</span><span class="o">.</span><span class="n">send_if_changes</span><span class="p">(</span>
+    <span class="k">lambda</span><span class="p">:</span> <span class="n">messages</span><span class="o">.</span><span class="n">StepControlSnapshot</span><span class="o">.</span><span class="n">from_step_control</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">step_control_state</span><span class="p">),</span>
+    <span class="k">lambda</span><span class="p">:</span> <span class="n">messages</span><span class="o">.</span><span class="n">MjOptionSnapshot</span><span class="p">(</span><span class="n">opt</span><span class="o">=</span><span class="n">copy</span><span class="o">.</span><span class="n">deepcopy</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">opt</span><span class="p">)),</span>
+<span class="p">):</span>
+  <span class="n">ux</span><span class="o">.</span><span class="n">build_options_gui</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">model</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">viewer</span><span class="o">.</span><span class="n">vis_options</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>传入的快照在 <code class="docutils literal notranslate"><span class="pre">send_if_changes</span></code> 代码块之外应用，因此不会被回传。在仿真端，<code class="docutils literal notranslate"><span class="pre">ViewerHandle.sync()</span></code> 会针对 <code class="docutils literal notranslate"><span class="pre">model.opt</span></code>，用 <code class="docutils literal notranslate"><span class="pre">send_if_changes</span></code> 包裹 <code class="docutils literal notranslate"><span class="pre">PreStepEvent</span></code>、<code class="docutils literal notranslate"><span class="pre">StepEvent</span></code> 和 <code class="docutils literal notranslate"><span class="pre">PostStepEvent</span></code>——因此应在步进事件处理器内部修改 <code class="docutils literal notranslate"><span class="pre">model.opt</span></code>，而不是在 <code class="docutils literal notranslate"><span class="pre">sync()</span></code> 调用之间的外层循环中修改；并且应通过分发其可处理的事件（如 <code class="docutils literal notranslate"><span class="pre">RequestPauseEvent</span></code>）来改变其他插件的状态，而不是直接修改它。</p>
+</section>
+</section>
+<section id="handler-priorities">
+<span id="studiopriorities"></span><h2>处理器优先级<a class="headerlink" href="python_plugins.html#handler-priorities" title="Link to this heading">#</a></h2>
+<div class="admonition note">
+<p class="admonition-title">注意</p>
+<p>处理器优先级是一项高级功能。大多数插件只需使用默认 <code class="docutils literal notranslate"><span class="pre">Priority.USER</span></code> 级别的普通 <code class="docutils literal notranslate"><span class="pre">@messages.handler</span></code>，并配合显式的生命周期钩子，例如 <code class="docutils literal notranslate"><span class="pre">PostModelEvent</span></code>、<code class="docutils literal notranslate"><span class="pre">PreStepEvent</span></code>、<code class="docutils literal notranslate"><span class="pre">StepEvent</span></code> 和 <code class="docutils literal notranslate"><span class="pre">PostStepEvent</span></code>。</p>
+</div>
+<p>插件方法使用 <code class="docutils literal notranslate"><span class="pre">@messages.handler</span></code> 或 <code class="docutils literal notranslate"><span class="pre">@messages.handler(priority=...)</span></code> 装饰。<code class="docutils literal notranslate"><span class="pre">PluginRegistry</span></code> 会检查每个被装饰方法的类型注解，以确定它处理哪个 <code class="docutils literal notranslate"><span class="pre">Event</span></code> 或 <code class="docutils literal notranslate"><span class="pre">Snapshot</span></code> 子类：</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">mujoco.studio</span><span class="w"> </span><span class="kn">import</span> <span class="n">messages</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">mujoco.studio</span><span class="w"> </span><span class="kn">import</span> <span class="n">plugin</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">CustomSimPlugin</span><span class="p">(</span><span class="n">plugin</span><span class="o">.</span><span class="n">SimPlugin</span><span class="p">):</span>
+
+  <span class="nd">@messages</span><span class="o">.</span><span class="n">handler</span><span class="p">(</span><span class="n">priority</span><span class="o">=</span><span class="n">messages</span><span class="o">.</span><span class="n">Priority</span><span class="o">.</span><span class="n">CRITICAL</span><span class="p">)</span>
+  <span class="k">def</span><span class="w"> </span><span class="nf">on_pre_step</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">:</span> <span class="n">messages</span><span class="o">.</span><span class="n">PreStepEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+    <span class="c1"># Run before standard Priority.USER PreStepEvent handlers.</span>
+    <span class="n">event</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">ctrl</span><span class="p">[:]</span> <span class="o">=</span> <span class="mf">0.0</span>
+</pre></div>
+</div>
+<p>同一消息类型的处理器按 <code class="docutils literal notranslate"><span class="pre">Priority</span></code> 数值从<strong>最高</strong>到最低依次执行：</p>
+<div class="table-wrapper colwidths-given docutils container">
+<table class="docutils align-default">
+<colgroup>
+<col style="width: 28.0%"/>
+<col style="width: 14.0%"/>
+<col style="width: 58.0%"/>
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>优先级常量</p></th>
+<th class="head"><p>值</p></th>
+<th class="head"><p>预期用途</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">Priority.CRITICAL</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">1000</span></code></p></td>
+<td><p>必须先于其他所有处理器运行的处理器，例如核心查看器状态更新和 <code class="docutils literal notranslate"><span class="pre">studio_app.App</span></code> 布局。</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">Priority.USER</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">100</span></code></p></td>
+<td><p>未带参数使用 <code class="docutils literal notranslate"><span class="pre">@messages.handler</span></code> 时，用户插件的默认优先级。</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">Priority.LIBRARY</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">10</span></code></p></td>
+<td><p>可复用的库扩展，默认在用户插件之后运行。</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">Priority.INTERNAL</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">1</span></code></p></td>
+<td><p>内置框架处理器：<code class="docutils literal notranslate"><span class="pre">StepControl</span></code>、<code class="docutils literal notranslate"><span class="pre">SimHistory</span></code>、<code class="docutils literal notranslate"><span class="pre">Viewer</span></code> 和 <code class="docutils literal notranslate"><span class="pre">ViewerHandle</span></code>。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>停止传播：如果处理器返回 <code class="docutils literal notranslate"><span class="pre">True</span></code>，该消息的分发会立即停止，优先级较低的处理器将被跳过。由于内置处理器以 <code class="docutils literal notranslate"><span class="pre">Priority.INTERNAL</span></code>（<code class="docutils literal notranslate"><span class="pre">1</span></code>）的优先级运行，位于 <code class="docutils literal notranslate"><span class="pre">Priority.USER</span></code>（<code class="docutils literal notranslate"><span class="pre">100</span></code>）的用户插件可以通过返回 <code class="docutils literal notranslate"><span class="pre">True</span></code> 来覆盖针对特定消息的内置行为，也可以通过返回 <code class="docutils literal notranslate"><span class="pre">None</span></code> 或 <code class="docutils literal notranslate"><span class="pre">False</span></code> 来对其进行扩充。切勿在 <code class="docutils literal notranslate"><span class="pre">ExitEvent</span></code> 处理器中返回 <code class="docutils literal notranslate"><span class="pre">True</span></code>。</p>
+<section id="events-vs-priority">
+<h3>事件与优先级<a class="headerlink" href="python_plugins.html#events-vs-priority" title="Link to this heading">#</a></h3>
+<p>Studio 同时提供显式的 <code class="docutils literal notranslate"><span class="pre">Pre*</span></code> / <code class="docutils literal notranslate"><span class="pre">Post*</span></code> 生命周期事件和处理器优先级：</p>
+<ul class="simple">
+<li><p><strong>优先使用生命周期阶段事件</strong>，例如 <code class="docutils literal notranslate"><span class="pre">PostModelEvent</span></code>、<code class="docutils literal notranslate"><span class="pre">PreStepEvent</span></code>、<code class="docutils literal notranslate"><span class="pre">StepEvent</span></code>、<code class="docutils literal notranslate"><span class="pre">PostStepEvent</span></code>、<code class="docutils literal notranslate"><span class="pre">UpdateEvent</span></code> 和 <code class="docutils literal notranslate"><span class="pre">BuildGuiEvent</span></code>，并配合不带参数的 <code class="docutils literal notranslate"><span class="pre">@messages.handler</span></code> 装饰器。通过 <code class="docutils literal notranslate"><span class="pre">Priority</span></code> 对 <code class="docutils literal notranslate"><span class="pre">ModelEvent</span></code> 或 <code class="docutils literal notranslate"><span class="pre">StepEvent</span></code> 的不同生命周期阶段进行排序，可能会在 <a class="reference internal" href="../APIreference/APIfunctions.html#mj-forward"><span class="std std-ref">mj_forward</span></a> 运行之前暴露未初始化的 <code class="docutils literal notranslate"><span class="pre">MjData</span></code>，或者在 <code class="docutils literal notranslate"><span class="pre">handle.set_model()</span></code> 之后让正在执行的 <code class="docutils literal notranslate"><span class="pre">StepEvent</span></code> 持有过期的 <code class="docutils literal notranslate"><span class="pre">model</span></code>/<code class="docutils literal notranslate"><span class="pre">data</span></code> 引用。</p></li>
+<li><p><strong>仅在</strong>多个处理器针对<em>完全相同</em>的事件阶段，且某个处理器必须在后备处理器运行之前通过返回 <code class="docutils literal notranslate"><span class="pre">True</span></code> 来覆盖或消费该消息时，才<strong>保留</strong>使用 <code class="docutils literal notranslate"><span class="pre">Priority</span></code>。</p></li>
+</ul>
+</section>
+</section>
+<section id="hot-reload">
+<span id="studiohotreload"></span><h2>热重载<a class="headerlink" href="python_plugins.html#hot-reload" title="Link to this heading">#</a></h2>
+<div class="admonition tip">
+<p class="admonition-title">提示</p>
+<p>使用 <code class="docutils literal notranslate"><span class="pre">--hot_reload=all</span></code> 开发 Dear ImGui 面板和 3D 叠加层时，每次保存文件都会更新正在运行的查看器，同时保持运行中的仿真、相机位姿和停靠的窗口布局不变。已编译的 C++ 插件和 <code class="docutils literal notranslate"><span class="pre">pybind11</span></code> 扩展无法在不重新构建并重启进程的情况下热重载，而 MuJoCo 的 Python <code class="docutils literal notranslate"><span class="pre">dear_imgui</span></code> 绑定直接对应 C++ 的 <code class="docutils literal notranslate"><span class="pre">ImGui::</span></code> API。因此，先用 Python 配合热重载原型化 UI，待布局确定后再移植到 C++，也是构建 C++ Studio 组件最快的方式。</p>
+</div>
+<p>向 <code class="docutils literal notranslate"><span class="pre">viewer.py</span></code> 传入 <code class="docutils literal notranslate"><span class="pre">--hot_reload=all</span></code>，或设置 <code class="docutils literal notranslate"><span class="pre">ViewerConfig(hot_reload='all')</span></code>，即可在不重启进程的情况下启用实时重载（<a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/python/mujoco/studio/hot_reload.py">hot_reload.py</a>）：</p>
+<ul class="simple">
+<li><p><strong>范围</strong>：接受 <code class="docutils literal notranslate"><span class="pre">'all'</span></code>（表示插件模块和当前活动的模型文件）、<code class="docutils literal notranslate"><span class="pre">'plugins'</span></code>、<code class="docutils literal notranslate"><span class="pre">'model'</span></code>，或以逗号分隔的插件类名，例如 <code class="docutils literal notranslate"><span class="pre">'VelocityCommandOverlay'</span></code> 或 <code class="docutils literal notranslate"><span class="pre">'model,App'</span></code>。</p></li>
+<li><p><strong>实时类替换</strong>：保存已注册插件的 <code class="docutils literal notranslate"><span class="pre">.py</span></code> 文件，或从同一目录导入的辅助模块时，会重新加载该模块，并原地替换 <code class="docutils literal notranslate"><span class="pre">plugin.__class__</span></code>——保留现有实例属性、相机位姿、UI 停靠布局以及 <code class="docutils literal notranslate"><span class="pre">WebViewer</span></code> 浏览器连接——同时分发 <code class="docutils literal notranslate"><span class="pre">HotReloadEvent(plugins=...)</span></code>，以便被替换的插件协调状态或调用 <code class="docutils literal notranslate"><span class="pre">self.handle.reload()</span></code>。保存当前活动的 XML/URDF 模型文件、传给 <code class="docutils literal notranslate"><span class="pre">handle.set_model(...,</span> <span class="pre">watch=[...])</span></code> 的文件，或其 <code class="docutils literal notranslate"><span class="pre">&lt;include&gt;</span></code> 文件及网格资源时，会自动触发 <code class="docutils literal notranslate"><span class="pre">handle.reload()</span></code>。</p></li>
+<li><p><strong>固定边界与错误恢复</strong>：框架模块、<code class="docutils literal notranslate"><span class="pre">__main__</span></code>、C++ 二进制文件以及已注册的插件实例集合在重新加载期间保持固定。语法、导入或模型编译错误会让之前的代码和模型继续运行，并在下次保存时重试；被替换插件的处理函数抛出的异常只会在 Studio Console 中记录一次，而不会终止循环。</p></li>
+</ul>
+</section>
+</section>
+<p class="i18n-notice" style="margin:2.5rem 0 1rem;padding:.5rem .8rem;border-left:3px solid var(--color-brand-primary,#0a4bff);font-size:.85rem;opacity:.8">本页为 MuJoCo 官方文档的非官方中文翻译，内容以<a href="https://mujoco.readthedocs.io/en/stable/studio/python_plugins.html" rel="noopener" target="_blank">官方原文</a>为准。 原文 © DeepMind Technologies Limited，依 <a href="https://www.apache.org/licenses/LICENSE-2.0" rel="noopener" target="_blank">Apache License 2.0</a> 发布；本页为翻译修改后的版本。</p></article>
+</div>
+<footer>
+<div class="related-pages">
+<a class="next-page" href="cpp.html">
+<div class="page-info">
+<div class="context">
+<span>Next</span>
+</div>
+<div class="title">C++</div>
+</div>
+<svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+</a>
+<a class="prev-page" href="architecture.html">
+<svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+<div class="page-info">
+<div class="context">
+<span>Previous</span>
+</div>
+<div class="title">Architecture</div>
+</div>
+</a>
+</div>
+<div class="bottom-of-page">
+<div class="left-details">
+<div class="copyright">
+                Copyright © DeepMind Technologies Limited
+            </div>
+            Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a class="muted-link" href="https://pradyunsg.me">@pradyunsg</a>'s
+            
+            <a href="https://github.com/pradyunsg/furo">Furo</a>
+</div>
+<div class="right-details">
+</div>
+</div>
+</footer>
+</div>
+<aside class="toc-drawer">
+<div class="toc-sticky toc-scroll">
+<div class="toc-title-container">
+<span class="toc-title">
+            On this page
+          </span>
+</div>
+<div class="toc-tree-container">
+<div class="toc-tree">
+<ul>
+<li><a class="reference internal" href="python_plugins.html#">Python 插件</a><ul>
+<li><a class="reference internal" href="python_plugins.html#viewer-plugins">查看器插件</a><ul>
+<li><a class="reference internal" href="python_plugins.html#studio-app-app">studio_app.App</a></li>
+<li><a class="reference internal" href="python_plugins.html#d-scene-overlays">3D 场景叠加层</a></li>
+<li><a class="reference internal" href="python_plugins.html#custom-ui-panels">自定义 UI 面板</a></li>
+<li><a class="reference internal" href="python_plugins.html#best-practices">最佳实践</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="python_plugins.html#simulation-plugins">仿真插件</a><ul>
+<li><a class="reference internal" href="python_plugins.html#python-scenes">Python 场景</a></li>
+<li><a class="reference internal" href="python_plugins.html#built-in-plugins">内置插件</a></li>
+<li><a class="reference internal" href="python_plugins.html#stepping-control">步进与控制</a></li>
+<li><a class="reference internal" href="python_plugins.html#studiobestpractices">最佳实践</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="python_plugins.html#lifecycle-events">生命周期事件</a><ul>
+<li><a class="reference internal" href="python_plugins.html#viewer-thread">查看器线程</a></li>
+<li><a class="reference internal" href="python_plugins.html#simulation-thread">仿真线程</a></li>
+<li><a class="reference internal" href="python_plugins.html#diff-based-sync">基于差异的同步</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="python_plugins.html#handler-priorities">处理函数优先级</a><ul>
+<li><a class="reference internal" href="python_plugins.html#events-vs-priority">事件与优先级</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="python_plugins.html#hot-reload">热重载</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</div><script src="../_static/documentation_options.js@v=5929fcd5"></script>
+<script src="../_static/doctools.js@v=fd6eb6e6"></script>
+<script src="../_static/sphinx_highlight.js@v=6ffebe34"></script>
+<script src="../_static/scripts/furo.js@v=46bd48cc"></script>
+<script src="../_static/clipboard.min.js@v=a7894cd8"></script>
+<script src="../_static/copybutton.js@v=f281be69"></script>
+<script src="../_static/katex.min.js@v=5cc8ed51"></script>
+<script src="../_static/auto-render.min.js@v=af98beb9"></script>
+<script src="../_static/katex_autorenderer.js@v=ae454eff"></script>
+<script src="../_static/design-tabs.js@v=f930bc37"></script>
+<script src="../_static/linenumbers.js@v=70458f8d"></script>
+<script src="../_static/onthispage_mjwarp.js@v=7109a5a0"></script>
+
+<div id="i18n-fab" style="position:fixed;right:16px;bottom:16px;z-index:9999;font:14px/1.4 sans-serif">
+<div id="i18n-menu" role="menu" hidden style="position:absolute;min-width:150px;padding:4px;border-radius:8px;
+ background:var(--color-background-primary,var(--pst-color-surface,#fff));color:var(--color-foreground-primary,var(--pst-color-text-base,#222));
+ box-shadow:0 4px 16px rgba(0,0,0,.25);border:1px solid var(--color-background-border,var(--pst-color-border,#ddd))">
+<a id="i18n-toggle" role="menuitem" href="#" style="display:block;padding:6px 10px;border-radius:6px;color:inherit;text-decoration:none">切换到英文</a>
+<a id="i18n-src" role="menuitem" href="https://mujoco.readthedocs.io/en/stable/studio/python_plugins.html" target="_blank" rel="noopener" style="display:block;padding:6px 10px;border-radius:6px;color:inherit;text-decoration:none">查看官方原文</a></div>
+<button id="i18n-fab-btn" type="button" title="语言 / 官方原文（可拖动）" aria-haspopup="menu" aria-expanded="false"
+ style="width:44px;height:44px;border-radius:50%;border:none;background:var(--color-brand-primary,#0a4bff);color:#fff;font-weight:600;
+ box-shadow:0 2px 8px rgba(0,0,0,.3);cursor:grab;touch-action:none;user-select:none;opacity:.85">中</button>
+</div>
+<style>#i18n-menu a:hover{background:var(--color-background-hover,rgba(128,128,128,.15))} #i18n-fab-btn:hover{opacity:1}</style><script>(function(){
+var fab=document.getElementById("i18n-fab"), btn=document.getElementById("i18n-fab-btn"),
+    menu=document.getElementById("i18n-menu"), STORE="i18n-fab-pos", M=8;
+if(!fab||!btn) return;
+function clamp(v,lo,hi){return Math.max(lo,Math.min(hi,v));}
+function place(x,y){  /* x,y 为左上角像素，限制在视口内 */
+  var w=fab.offsetWidth, h=fab.offsetHeight;
+  x=clamp(x,M,window.innerWidth-w-M); y=clamp(y,M,window.innerHeight-h-M);
+  fab.style.left=x+"px"; fab.style.top=y+"px"; fab.style.right="auto"; fab.style.bottom="auto";
+}
+function save(){try{var r=fab.getBoundingClientRect();
+  localStorage.setItem(STORE,JSON.stringify({xr:r.left/Math.max(1,window.innerWidth-r.width),
+                                             yr:r.top/Math.max(1,window.innerHeight-r.height)}));}catch(e){}}
+function restore(){try{var p=JSON.parse(localStorage.getItem(STORE)||"null");
+  if(p) place(p.xr*(window.innerWidth-fab.offsetWidth), p.yr*(window.innerHeight-fab.offsetHeight));}catch(e){}}
+restore();
+window.addEventListener("resize",function(){if(fab.style.left){var r=fab.getBoundingClientRect(); place(r.left,r.top);}});
+/* 拖动：移动超过 5px 才算拖动，否则算点击 */
+var sx,sy,ox,oy,dragging=false,pressed=false,suppress=false;
+btn.addEventListener("pointerdown",function(e){if(e.button!==0)return; pressed=true; dragging=false;
+  var r=fab.getBoundingClientRect(); sx=e.clientX; sy=e.clientY; ox=r.left; oy=r.top; btn.setPointerCapture(e.pointerId);});
+btn.addEventListener("pointermove",function(e){if(!pressed)return;
+  var dx=e.clientX-sx, dy=e.clientY-sy;
+  if(!dragging&&Math.abs(dx)+Math.abs(dy)>5){dragging=true; close(); btn.style.cursor="grabbing";}
+  if(dragging) place(ox+dx,oy+dy);});
+btn.addEventListener("pointerup",function(){if(!pressed)return; pressed=false; btn.style.cursor="grab";
+  if(dragging){suppress=true; save();}});
+/* 菜单：朝有空间的方向展开 */
+function open(){var r=btn.getBoundingClientRect(); menu.hidden=false; btn.setAttribute("aria-expanded","true");
+  var up=r.top>window.innerHeight/2, right=r.left>window.innerWidth/2;
+  menu.style.top=up?"auto":"52px"; menu.style.bottom=up?"52px":"auto";
+  menu.style.left=right?"auto":"0"; menu.style.right=right?"0":"auto";}
+function close(){menu.hidden=true; btn.setAttribute("aria-expanded","false");}
+btn.addEventListener("click",function(){if(suppress){suppress=false;return;} menu.hidden?open():close();});
+document.addEventListener("click",function(e){if(!fab.contains(e.target))close();});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")close();});
+})();</script><script>(function(){
+var OFF=90, KEY="_pos", link=document.getElementById("i18n-toggle");
+if(!link) return;
+function target(){
+  /* 当前屏幕顶部所在的锚点：小节 / API 条目 / 标签。中英文页面锚点一致 */
+  var els=document.querySelectorAll("article section[id],article dt[id],article span[id]") /* ADAPTER: 正文锚点选择器 */, best=null, ratio=0;
+  for(var i=0;i<els.length;i++){var r=els[i].getBoundingClientRect(); if(r.top<=OFF){best=els[i];}}
+  if(best){var r=best.getBoundingClientRect(); ratio=r.height>0?Math.min(1,Math.max(0,(OFF-r.top)/r.height)):0;}
+  var q=new URLSearchParams(location.search); q.delete(KEY);
+  if(best) q.set(KEY, ratio.toFixed(3));
+  var qs=q.toString();
+  return location.pathname.replace("/zh/","/en/")+(qs?"?"+qs:"")+(best?"#"+encodeURIComponent(best.id):"");
+}
+link.href=location.pathname.replace("/zh/","/en/");
+link.addEventListener("mousedown",function(){link.href=target();});
+link.addEventListener("click",function(){link.href=target();});
+/* 从另一种语言切过来：定位到同一锚点，再按比例滚到节内相同位置 */
+var q=new URLSearchParams(location.search), pos=parseFloat(q.get(KEY));
+if(!isNaN(pos)&&location.hash){
+  var go=function(){var el=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if(el){var r=el.getBoundingClientRect(); window.scrollTo(0, window.scrollY+r.top+pos*r.height-OFF+1);}};
+  window.addEventListener("load",function(){go(); setTimeout(go,300);});
+  q.delete(KEY); var qs=q.toString();
+  history.replaceState(null,"",location.pathname+(qs?"?"+qs:"")+location.hash);
+}
+})();</script></body>
+</html>

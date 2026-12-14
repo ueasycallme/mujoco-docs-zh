@@ -7,17 +7,18 @@
 <link href="../_static/favicons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="../_static/favicons/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180" type="image/png"/>
 <link href="../_static/favicons/favicon-180x180.png" rel="icon" sizes="180x180" type="image/png"/>
-<link href="../_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="../genindex.html" rel="index" title="Index"/><link href="../search.html" rel="search" title="Search"/><link href="ui.html" rel="next" title="User Interface"/><link href="simulation.html" rel="prev" title="Simulation"/>
-<!-- Generated with Sphinx 7.4.7 and Furo 2024.08.06 -->
+<link href="../_static/favicons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/><link href="../genindex.html" rel="index" title="Index"/><link href="../search.html" rel="search" title="Search"/><link href="rendering.html" rel="next" title="Rendering"/><link href="simulation.html" rel="prev" title="Simulation"/>
+<link as="image" href="../_static/banner.svg" rel="prefetch"/>
+<!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
 <title>Visualization - MuJoCo Documentation</title>
 <link href="../_static/pygments.css@v=b86133f3.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/styles/furo.css@v=354aac6f.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo.css@v=7bdb33bb.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/copybutton.css@v=76b2166b.css" rel="stylesheet" type="text/css"/>
-<link href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/katex-math.css@v=91adb8b6.css" rel="stylesheet" type="text/css"/>
+<link href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/katex-math.css@v=05624691.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/sphinx-design.min.css@v=95c83b7e.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/styles/furo-extensions.css@v=302659d7.css" rel="stylesheet" type="text/css"/>
-<link href="../_static/theme_overrides.css@v=9b8f763b.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/styles/furo-extensions.css@v=8dab3a3b.css" rel="stylesheet" type="text/css"/>
+<link href="../_static/theme_overrides.css@v=8d83ad8c.css" rel="stylesheet" type="text/css"/>
 <link href="../_static/theme_overrides_mjwarp.css@v=e08d3b36.css" rel="stylesheet" type="text/css"/>
 <style>
   body {
@@ -182,21 +183,16 @@
 </svg>
 </symbol>
 </svg>
-<input class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
-<input class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
-<label class="overlay sidebar-overlay" for="__navigation">
-<div class="visually-hidden">Hide navigation sidebar</div>
-</label>
-<label class="overlay toc-overlay" for="__toc">
-<div class="visually-hidden">Hide table of contents sidebar</div>
-</label>
+<input aria-label="Toggle site navigation sidebar" class="sidebar-toggle" id="__navigation" name="__navigation" type="checkbox"/>
+<input aria-label="Toggle table of contents sidebar" class="sidebar-toggle" id="__toc" name="__toc" type="checkbox"/>
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
 <a class="skip-to-content muted-link" href="visualization.html#furo-main-content">Skip to content</a>
 <div class="page">
 <header class="mobile-header">
 <div class="header-left">
 <label class="nav-overlay-icon" for="__navigation">
-<div class="visually-hidden">Toggle site navigation sidebar</div>
-<i class="icon"><svg><use href="#svg-menu"></use></svg></i>
+<span class="icon"><svg><use href="#svg-menu"></use></svg></span>
 </label>
 </div>
 <div class="header-center">
@@ -204,8 +200,7 @@
 </div>
 <div class="header-right">
 <div class="theme-toggle-container theme-toggle-header">
-<button class="theme-toggle">
-<div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
 <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
 <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
 <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -213,8 +208,7 @@
 </button>
 </div>
 <label class="toc-overlay-icon toc-header-icon" for="__toc">
-<div class="visually-hidden">Toggle table of contents sidebar</div>
-<i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
 </label>
 </div>
 </header>
@@ -233,38 +227,50 @@
 <div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
 <ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="../overview.html">Overview</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../computation/index.html">Computation</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">Toggle navigation of Computation</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../computation/index.html">Computation</a><input aria-label="Toggle navigation of Computation" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../computation/fluid.html">Fluid forces</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../computation/speculative.html">Speculative contacts</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../modeling.html">Modeling</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../XMLreference.html">XML Reference</a></li>
-<li class="toctree-l1 current has-children"><a class="reference internal" href="index.html">Programming</a><input checked="" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><div class="visually-hidden">Toggle navigation of Programming</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul class="current">
+<li class="toctree-l1 current has-children"><a class="reference internal" href="index.html">Programming</a><input aria-label="Toggle navigation of Programming" checked="" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
 <li class="toctree-l2"><a class="reference internal" href="simulation.html">Simulation</a></li>
 <li class="toctree-l2 current current-page"><a class="current reference internal" href="visualization.html#">Visualization</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rendering.html">Rendering</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ui.html">User Interface</a></li>
 <li class="toctree-l2"><a class="reference internal" href="modeledit.html">Model Editing</a></li>
 <li class="toctree-l2"><a class="reference internal" href="samples.html">Code samples</a></li>
 <li class="toctree-l2"><a class="reference internal" href="extension.html">Extensions</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../APIreference/index.html">API Reference</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">Toggle navigation of API Reference</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../APIreference/index.html">API Reference</a><input aria-label="Toggle navigation of API Reference" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APItypes.html">Types</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APIfunctions.html">Functions</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../APIreference/APIglobals.html">Globals</a></li>
 </ul>
 </li>
+</ul>
+<ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../studio/index.html">Studio</a><input aria-label="Toggle navigation of Studio" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../studio/web_viewers.html">Web Viewers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/native_viewers.html">Native Viewers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/architecture.html">Architecture</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/python_plugins.html">Python Plugins</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../studio/cpp.html">C++</a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="../python.html">Python</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../mjx.html">MuJoCo XLA</a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">Toggle navigation of MuJoCo XLA</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjx.html">MuJoCo XLA</a><input aria-label="Toggle navigation of MuJoCo XLA" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../mjx_api.html">API</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../mjwarp/index.html">MuJoCo Warp</a><input class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><div class="visually-hidden">Toggle navigation of MuJoCo Warp</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mjwarp/index.html">MuJoCo Warp</a><input aria-label="Toggle navigation of MuJoCo Warp" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../mjwarp/api.html">API</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../unity.html">Unity Plug-in</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../OpenUSD/index.html">OpenUSD</a><input class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><div class="visually-hidden">Toggle navigation of OpenUSD</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../OpenUSD/index.html">OpenUSD</a><input aria-label="Toggle navigation of OpenUSD" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/building.html">Building</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcPhysics.html">mjcPhysics</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/mjcf_file_format_plugin.html">File Format Plugin</a></li>
@@ -272,12 +278,16 @@
 <li class="toctree-l2"><a class="reference internal" href="../OpenUSD/exporting.html">Exporting</a></li>
 </ul>
 </li>
+</ul>
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="../models.html">Model Gallery</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../changelog.html">Changelog</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Links</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference external" href="https://github.com/google-deepmind/mujoco">GitHub</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://mujoco.org">mujoco.org</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://playground.mujoco.org">MuJoCo Playground</a></li>
 </ul>
 </div>
 </div>
@@ -294,15 +304,8 @@
 <span>Back to top</span>
 </a>
 <div class="content-icon-container">
-<div class="view-this-page">
-<a class="muted-link" href="https://mujoco.readthedocs.io/en/stable/_sources/programming/visualization.rst.txt" title="View this page">
-<svg><use href="#svg-eye"></use></svg>
-<span class="visually-hidden">View this page</span>
-</a>
-</div>
 <div class="theme-toggle-container theme-toggle-content">
-<button class="theme-toggle">
-<div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+<button aria-label="Toggle Light / Dark / Auto color theme" class="theme-toggle">
 <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
 <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
 <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -310,123 +313,40 @@
 </button>
 </div>
 <label class="toc-overlay-icon toc-content-icon" for="__toc">
-<div class="visually-hidden">Toggle table of contents sidebar</div>
-<i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+<span class="icon"><svg><use href="#svg-toc"></use></svg></span>
 </label>
 </div>
 <article id="furo-main-content" role="main">
-<section id="visualization">
-<span id="id1"></span><h1>Visualization<a class="headerlink" href="visualization.html#visualization" title="Link to this heading">#</a></h1>
-<div class="note admonition">
-<p class="admonition-title">MuJoCo Studio</p>
-<p>We are actively developing a new visualizer platform called
-<a class="reference external" href="https://github.com/google-deepmind/mujoco/blob/main/src/experimental/studio">MuJoCo Studio</a>. We will update this
-section once it becomes more established.</p>
-</div>
-<p>MuJoCo has a native 3D visualizer. Its use is illustrated in the <a class="reference internal" href="samples.html#sasimulate"><span class="std std-ref">simulate.cc</span></a> code sample and in
-the simpler <a class="reference internal" href="samples.html#sabasic"><span class="std std-ref">basic.cc</span></a> code sample. While it is not a full-featured rendering engine, it is a
-convenient, efficient and reasonably good-looking visualizer that facilitates research and development. It renders not
-only the simulation state but also decorative elements such as contact points and forces, equivalent inertia boxes,
-convex hulls, kinematic trees, constraint violations, spatial frames, and text labels; these can provide insight into
-the physics simulation and help fine-tune the model.</p>
-<p>The visualizer is tightly integrated with the simulator and supports both onscreen and offscreen rendering, as
-illustrated in the <a class="reference internal" href="samples.html#sarecord"><span class="std std-ref">record.cc</span></a> code sample. This makes it suitable for synthetic computer vision and
-machine learning applications, especially in cloud environments. VR integration is also available, facilitating
-applications that utilize head-mounted displays.</p>
-<p>Visualization in MuJoCo is a two-stage process:</p>
-<dl class="simple">
-<dt>Abstract visualization and interaction</dt><dd><p>This stage populates the <a class="reference internal" href="../APIreference/APItypes.html#mjvscene"><span class="std std-ref">mjvScene</span></a> data structure with a list of geometric objects, lights, cameras, and
-everything else needed to produce a 3D rendering. It also provides abstract keyboard and mouse hooks for user
-interaction. The relevant data structure and function names have the prefix <code class="docutils literal notranslate"><span class="pre">mjv</span></code>.</p>
-</dd>
-<dt>OpenGL rendering</dt><dd><p>This stage takes the mjvScene data structure populated in the abstract visualization stage, and renders it. It also
-provides basic 2D drawing and framebuffer access, so that most applications would not need to call OpenGL directly.
-The relevant data structure and function names have the prefix <code class="docutils literal notranslate"><span class="pre">mjr</span></code>.</p>
-</dd>
-</dl>
-<p>There are several reasons for this separation. First, the two stages are conceptually different and separating them is
-good software design. Second, they have different dependencies, both internally and in terms of additional libraries;
-in particular, abstract visualization does not require any graphics libraries. Third, users who wish to integrate
-another rendering engine with MuJoCo can bypass the native OpenGL renderer but still take advantage of the abstract
-visualizer.</p>
-<p>Below is a mixture of C code and pseudo-code in comments, illustrating the structure of a MuJoCo application which
-does both simulation and rendering. This is a short version of the <a class="reference internal" href="samples.html#sabasic"><span class="std std-ref">basic.cc</span></a> code sample. For
-concreteness we assume that GLFW is used, although it can be replaced with a different window library such as GLUT or
-one of its derivatives.</p>
-<div class="highlight-C notranslate"><div class="highlight"><pre><span></span><span class="c1">// MuJoCo data structures</span>
-<span class="n">mjModel</span><span class="o">*</span><span class="w"> </span><span class="n">m</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">NULL</span><span class="p">;</span><span class="w">                  </span><span class="c1">// MuJoCo model</span>
-<span class="n">mjData</span><span class="o">*</span><span class="w"> </span><span class="n">d</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">NULL</span><span class="p">;</span><span class="w">                   </span><span class="c1">// MuJoCo data</span>
-<span class="n">mjvCamera</span><span class="w"> </span><span class="n">cam</span><span class="p">;</span><span class="w">                      </span><span class="c1">// abstract camera</span>
-<span class="n">mjvOption</span><span class="w"> </span><span class="n">opt</span><span class="p">;</span><span class="w">                      </span><span class="c1">// visualization options</span>
-<span class="n">mjvScene</span><span class="w"> </span><span class="n">scn</span><span class="p">;</span><span class="w">                       </span><span class="c1">// abstract scene</span>
-<span class="n">mjrContext</span><span class="w"> </span><span class="n">con</span><span class="p">;</span><span class="w">                     </span><span class="c1">// custom GPU context</span>
-
-<span class="c1">// ... load model and data</span>
-
-<span class="c1">// init GLFW, create window, make OpenGL context current, request v-sync</span>
-<span class="n">glfwInit</span><span class="p">();</span>
-<span class="n">GLFWwindow</span><span class="o">*</span><span class="w"> </span><span class="n">window</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">glfwCreateWindow</span><span class="p">(</span><span class="mi">1200</span><span class="p">,</span><span class="w"> </span><span class="mi">900</span><span class="p">,</span><span class="w"> </span><span class="s">"Demo"</span><span class="p">,</span><span class="w"> </span><span class="nb">NULL</span><span class="p">,</span><span class="w"> </span><span class="nb">NULL</span><span class="p">);</span>
-<span class="n">glfwMakeContextCurrent</span><span class="p">(</span><span class="n">window</span><span class="p">);</span>
-<span class="n">glfwSwapInterval</span><span class="p">(</span><span class="mi">1</span><span class="p">);</span>
-
-<span class="c1">// initialize visualization data structures</span>
-<span class="n">mjv_defaultCamera</span><span class="p">(</span><span class="o">&amp;</span><span class="n">cam</span><span class="p">);</span>
-<span class="n">mjv_defaultPerturb</span><span class="p">(</span><span class="o">&amp;</span><span class="n">pert</span><span class="p">);</span>
-<span class="n">mjv_defaultOption</span><span class="p">(</span><span class="o">&amp;</span><span class="n">opt</span><span class="p">);</span>
-<span class="n">mjr_defaultContext</span><span class="p">(</span><span class="o">&amp;</span><span class="n">con</span><span class="p">);</span>
-
-<span class="c1">// create scene and context</span>
-<span class="n">mjv_makeScene</span><span class="p">(</span><span class="n">m</span><span class="p">,</span><span class="w"> </span><span class="o">&amp;</span><span class="n">scn</span><span class="p">,</span><span class="w"> </span><span class="mi">1000</span><span class="p">);</span>
-<span class="n">mjr_makeContext</span><span class="p">(</span><span class="n">m</span><span class="p">,</span><span class="w"> </span><span class="o">&amp;</span><span class="n">con</span><span class="p">,</span><span class="w"> </span><span class="n">mjFONTSCALE_100</span><span class="p">);</span>
-
-<span class="c1">// ... install GLFW keyboard and mouse callbacks</span>
-
-<span class="c1">// run main loop, target real-time simulation and 60 fps rendering</span>
-<span class="k">while</span><span class="p">(</span><span class="w"> </span><span class="o">!</span><span class="n">glfwWindowShouldClose</span><span class="p">(</span><span class="n">window</span><span class="p">)</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<span class="w">  </span><span class="c1">// advance interactive simulation for 1/60 sec</span>
-<span class="w">  </span><span class="c1">//  Assuming MuJoCo can simulate faster than real-time, which it usually can,</span>
-<span class="w">  </span><span class="c1">//  this loop will finish on time for the next frame to be rendered at 60 fps.</span>
-<span class="w">  </span><span class="c1">//  Otherwise add a cpu timer and exit this loop when it is time to render.</span>
-<span class="w">  </span><span class="n">mjtNum</span><span class="w"> </span><span class="n">simstart</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">d</span><span class="o">-&gt;</span><span class="n">time</span><span class="p">;</span>
-<span class="w">  </span><span class="k">while</span><span class="p">(</span><span class="w"> </span><span class="n">d</span><span class="o">-&gt;</span><span class="n">time</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">simstart</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mf">1.0</span><span class="o">/</span><span class="mf">60.0</span><span class="w"> </span><span class="p">)</span>
-<span class="w">      </span><span class="n">mj_step</span><span class="p">(</span><span class="n">m</span><span class="p">,</span><span class="w"> </span><span class="n">d</span><span class="p">);</span>
-
-<span class="w">  </span><span class="c1">// get framebuffer viewport</span>
-<span class="w">  </span><span class="n">mjrRect</span><span class="w"> </span><span class="n">viewport</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">};</span>
-<span class="w">  </span><span class="n">glfwGetFramebufferSize</span><span class="p">(</span><span class="n">window</span><span class="p">,</span><span class="w"> </span><span class="o">&amp;</span><span class="n">viewport</span><span class="p">.</span><span class="n">width</span><span class="p">,</span><span class="w"> </span><span class="o">&amp;</span><span class="n">viewport</span><span class="p">.</span><span class="n">height</span><span class="p">);</span>
-
-<span class="w">  </span><span class="c1">// update scene and render</span>
-<span class="w">  </span><span class="n">mjv_updateScene</span><span class="p">(</span><span class="n">m</span><span class="p">,</span><span class="w"> </span><span class="n">d</span><span class="p">,</span><span class="w"> </span><span class="o">&amp;</span><span class="n">opt</span><span class="p">,</span><span class="w"> </span><span class="nb">NULL</span><span class="p">,</span><span class="w"> </span><span class="o">&amp;</span><span class="n">cam</span><span class="p">,</span><span class="w"> </span><span class="n">mjCAT_ALL</span><span class="p">,</span><span class="w"> </span><span class="o">&amp;</span><span class="n">scn</span><span class="p">);</span>
-<span class="w">  </span><span class="n">mjr_render</span><span class="p">(</span><span class="n">viewport</span><span class="p">,</span><span class="w"> </span><span class="o">&amp;</span><span class="n">scn</span><span class="p">,</span><span class="w"> </span><span class="o">&amp;</span><span class="n">con</span><span class="p">);</span>
-
-<span class="w">  </span><span class="c1">// swap OpenGL buffers (blocking call due to v-sync)</span>
-<span class="w">  </span><span class="n">glfwSwapBuffers</span><span class="p">(</span><span class="n">window</span><span class="p">);</span>
-
-<span class="w">  </span><span class="c1">// process pending GUI events, call GLFW callbacks</span>
-<span class="w">  </span><span class="n">glfwPollEvents</span><span class="p">();</span>
-<span class="p">}</span>
-
-<span class="c1">// close GLFW, free visualization storage</span>
-<span class="n">glfwTerminate</span><span class="p">();</span>
-<span class="n">mjv_freeScene</span><span class="p">(</span><span class="o">&amp;</span><span class="n">scn</span><span class="p">);</span>
-<span class="n">mjr_freeContext</span><span class="p">(</span><span class="o">&amp;</span><span class="n">con</span><span class="p">);</span>
-
-<span class="c1">// ... free MuJoCo model and data</span>
-</pre></div>
-</div>
-<section id="abstract-visualization-and-interaction">
-<span id="abstract"></span><h2>Abstract visualization and interaction<a class="headerlink" href="visualization.html#abstract-visualization-and-interaction" title="Link to this heading">#</a></h2>
-<p>This stage populates the <a class="reference internal" href="../APIreference/APItypes.html#mjvscene"><span class="std std-ref">mjvScene</span></a> data structure with a list of geometric objects,
-lights, cameras, and everything else needed to produce a 3D rendering. It also provides abstract keyboard and mouse
-hooks for user interaction.</p>
+<section id="abstract">
+<span id="visualization"></span><span id="id1"></span><h1>Visualization<a class="headerlink" href="visualization.html#abstract" title="Link to this heading">#</a></h1>
+<p>MuJoCo has a native 3D visualization layer that is independent of any graphics library. It provides interactive camera
+control, object picking via raycasting, mouse-driven force and pose perturbations, visualization options, and automatic
+generation of decorative and diagnostic geometry such as contact points and forces, equivalent inertia boxes, convex
+hulls, kinematic trees, constraint violations, spatial frames, and text labels. These elements provide insight into the
+physics simulation and help fine-tune models across both interactive viewers (<a class="reference internal" href="../studio/index.html#studio"><span class="std std-ref">MuJoCo Studio</span></a>,
+<a class="reference internal" href="samples.html#sasimulate"><span class="std std-ref">simulate.cc</span></a>) and offscreen rendering pipelines (<a class="reference internal" href="samples.html#sarender"><span class="std std-ref">render.cc</span></a>).</p>
+<p>All data structures and functions in the abstract visualization layer have the prefix <code class="docutils literal notranslate"><span class="pre">mjv</span></code> and are declared in
+<code class="docutils literal notranslate"><span class="pre">mjvisualize.h</span></code>:</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="../APIreference/APItypes.html#mjvcamera"><span class="std std-ref">mjvCamera</span></a> and <a class="reference internal" href="../APIreference/APItypes.html#mjvglcamera"><span class="std std-ref">mjvGLCamera</span></a> represent high-level interactive cameras and low-level frustum cameras.</p></li>
+<li><p><a class="reference internal" href="../APIreference/APItypes.html#mjvoption"><span class="std std-ref">mjvOption</span></a> controls which element categories, geom groups, and diagnostic overlays are visible.</p></li>
+<li><p><a class="reference internal" href="../APIreference/APItypes.html#mjvperturb"><span class="std std-ref">mjvPerturb</span></a> tracks interactive object selection and mouse-applied forces and torques.</p></li>
+<li><p><a class="reference internal" href="../APIreference/APItypes.html#mjvscene"><span class="std std-ref">mjvScene</span></a> and <a class="reference internal" href="../APIreference/APItypes.html#mjvgeom"><span class="std std-ref">mjvGeom</span></a> hold a complete per-frame geometric description of the 3D scene and its decorations.</p></li>
+</ul>
+<p>Separating abstract visualization from <a class="reference internal" href="rendering.html#rendering"><span class="std std-ref">rendering</span></a> keeps interaction and scene logic independent of
+graphics APIs and allows multiple rendering backends to share the same camera, selection, perturbation, and option
+mechanisms. The <a class="reference internal" href="rendering.html#classicrendering"><span class="std std-ref">classic OpenGL renderer</span></a> consumes the entire <a class="reference internal" href="../APIreference/APItypes.html#mjvscene"><span class="std std-ref">mjvScene</span></a> on every frame,
+while the <a class="reference internal" href="rendering.html#filamentrendering"><span class="std std-ref">Filament renderer</span></a> updates its own persistent scene from <a class="reference internal" href="../APIreference/APItypes.html#mjdata"><span class="std std-ref">mjData</span></a> and uses
+<code class="docutils literal notranslate"><span class="pre">mjvScene</span></code> only for transient decorations; see the <a class="reference internal" href="rendering.html#rendering"><span class="std std-ref">Rendering</span></a> chapter for a side-by-side comparison.
+Third-party renderers can also consume <code class="docutils literal notranslate"><span class="pre">mjvScene</span></code> directly.</p>
 <section id="cameras">
-<span id="vicamera"></span><h3>Cameras<a class="headerlink" href="visualization.html#cameras" title="Link to this heading">#</a></h3>
+<span id="vicamera"></span><h2>Cameras<a class="headerlink" href="visualization.html#cameras" title="Link to this heading">#</a></h2>
 <p>There are two types of camera objects: an abstract camera represented with the stand-alone data structure
-<a class="reference internal" href="../APIreference/APItypes.html#mjvcamera"><span class="std std-ref">mjvCamera</span></a>, and a low-level OpenGL camera represented with the data structure
-<a class="reference internal" href="../APIreference/APItypes.html#mjvglcamera"><span class="std std-ref">mjvGLCamera</span></a> which is embedded in mjvScene. When present, the abstract camera is
-used during scene update to automatically compute the OpenGL camera parameters, which are then used by the OpenGL
-renderer. Alternatively, the user can bypass the abstract camera mechanism and set the OpenGL camera parameters
-directly, as discussed in the Virtual Reality section below.</p>
+<a class="reference internal" href="../APIreference/APItypes.html#mjvcamera"><span class="std std-ref">mjvCamera</span></a>, and a low-level camera represented with the data structure <a class="reference internal" href="../APIreference/APItypes.html#mjvglcamera"><span class="std std-ref">mjvGLCamera</span></a> (also aliased as
+<code class="docutils literal notranslate"><span class="pre">mjrCamera</span></code>) which is embedded in <a class="reference internal" href="../APIreference/APItypes.html#mjvscene"><span class="std std-ref">mjvScene</span></a> or computed directly via <a class="reference internal" href="../APIreference/APIfunctions.html#mjv-camera2glcamera"><span class="std std-ref">mjv_camera2GLCamera</span></a>. When present,
+the abstract camera is used to automatically compute the low-level camera parameters consumed by the renderer.
+Alternatively, the user can bypass the abstract camera mechanism and set the low-level camera parameters directly, as
+discussed in the <a class="reference internal" href="visualization.html#vivr"><span class="std std-ref">Virtual reality</span></a> section below.</p>
 <p>The abstract camera can represent three different camera types as determined by mjvCamera.type. The possible settings
 are defined by the enum mjtCamera:</p>
 <dl class="simple">
@@ -465,7 +385,7 @@ from the camera-specific <code class="docutils literal notranslate"><span class=
 enabled, as determined by mjvScene.stereo, the camera data for the two eyes are internally averaged during rendering.</p>
 </section>
 <section id="selection">
-<span id="viselect"></span><h3>Selection<a class="headerlink" href="visualization.html#selection" title="Link to this heading">#</a></h3>
+<span id="viselect"></span><h2>Selection<a class="headerlink" href="visualization.html#selection" title="Link to this heading">#</a></h2>
 <p>In many applications we need to click on a point and determine the 3D object to which this point/pixel belongs. This is
 done with the function <a class="reference internal" href="../APIreference/APIfunctions.html#mjv-select"><span class="std std-ref">mjv_select</span></a>, which uses <a class="reference internal" href="../APIreference/APIfunctions.html#raycollisions"><span class="std std-ref">ray collisions</span></a>. Ray collisions functionality
 is engine-level and does not depend on the visualizer (indeed it is also used to simulate <a class="reference internal" href="../XMLreference.html#sensor-rangefinder"><span class="std std-ref">rangefinder</span></a> sensors independent of visualization), but the select function is implemented in the visualizer
@@ -478,7 +398,7 @@ custom selection mechanisms by calling these functions directly. In a VR applica
 use the hand-held controller as a “laser pointer” that can select objects.</p>
 </section>
 <section id="perturbations">
-<span id="viperturb"></span><h3>Perturbations<a class="headerlink" href="visualization.html#perturbations" title="Link to this heading">#</a></h3>
+<span id="viperturb"></span><h2>Perturbations<a class="headerlink" href="visualization.html#perturbations" title="Link to this heading">#</a></h2>
 <p>Interactive perturbations have proven very useful in exploring the model dynamics as well as probing closed-loop control
 systems. The user is free to implement any perturbation mechanism of their choice by setting <code class="docutils literal notranslate"><span class="pre">mjData.qfrc_applied</span></code> or
 <code class="docutils literal notranslate"><span class="pre">mjData.xfrc_applied</span></code> to suitable forces (in generalized and Cartesian coordinates respectively).</p>
@@ -501,24 +421,48 @@ rendered. This is done by adding a visual string to denote the positional differ
 the reference orientation of the selected body. The perturbation forces themselves can also be rendered when the
 corresponding visualization flag in <a class="reference internal" href="../APIreference/APItypes.html#mjvoption"><span class="std std-ref">mjvOption</span></a> is enabled.</p>
 </section>
+<section id="visualization-options">
+<span id="vioption"></span><h2>Visualization options<a class="headerlink" href="visualization.html#visualization-options" title="Link to this heading">#</a></h2>
+<p>The data structure <a class="reference internal" href="../APIreference/APItypes.html#mjvoption"><span class="std std-ref">mjvOption</span></a> controls what is shown, independently of how it is rendered. It is consumed by
+<a class="reference internal" href="../APIreference/APIfunctions.html#mjv-updatescene"><span class="std std-ref">mjv_updateScene</span></a> when populating <code class="docutils literal notranslate"><span class="pre">mjvScene</span></code> and read directly by the <a class="reference internal" href="rendering.html#filamentrendering"><span class="std std-ref">Filament renderer</span></a> to set the visibility of its persistent objects. Its fields are:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">flags</span></code>, indexed by <a class="reference internal" href="../APIreference/APItypes.html#mjtvisflag"><span class="std std-ref">mjtVisFlag</span></a>, enable the decorative and diagnostic elements: contact points and forces,
+joint and actuator axes, constraint violations, inertia boxes, convex hulls, skins, tendons, perturbation forces,
+and so on.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">geomgroup</span></code>, <code class="docutils literal notranslate"><span class="pre">sitegroup</span></code>, <code class="docutils literal notranslate"><span class="pre">jointgroup</span></code>, <code class="docutils literal notranslate"><span class="pre">tendongroup</span></code>, <code class="docutils literal notranslate"><span class="pre">actuatorgroup</span></code>, <code class="docutils literal notranslate"><span class="pre">flexgroup</span></code> and <code class="docutils literal notranslate"><span class="pre">skingroup</span></code>
+toggle the visibility of model elements by their <a class="reference internal" href="../XMLreference.html#body-geom-group"><span class="std std-ref">group</span></a> attribute.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">label</span></code> (<a class="reference internal" href="../APIreference/APItypes.html#mjtlabel"><span class="std std-ref">mjtLabel</span></a>) and <code class="docutils literal notranslate"><span class="pre">frame</span></code> (<a class="reference internal" href="../APIreference/APItypes.html#mjtframe"><span class="std std-ref">mjtFrame</span></a>) select which category of objects is labeled with text and
+which spatial frames are drawn.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">bvh_depth</span></code> and <code class="docutils literal notranslate"><span class="pre">flex_layer</span></code> select which level of the bounding volume hierarchy and which layer of 3D flex
+elements are shown, respectively.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">offset</span></code> adds a 3D translation to rendered positions, allowing several simulations of one model to be drawn side
+by side in a single scene.</p></li>
+</ul>
+<p>The function <a class="reference internal" href="../APIreference/APIfunctions.html#mjv-defaultoption"><span class="std std-ref">mjv_defaultOption</span></a> sets all fields to their defaults, in which groups 0, 1 and 2 are visible and
+flags take the defaults listed in <a class="reference internal" href="../APIreference/APIglobals.html#mjvisstring"><span class="std std-ref">mjVISSTRING</span></a>.</p>
+</section>
 <section id="scene-update">
-<span id="viupdate"></span><h3>Scene update<a class="headerlink" href="visualization.html#scene-update" title="Link to this heading">#</a></h3>
-<p>Finally, we bring all of the above elements together and explain how mjvScene is updated before being passed to the
-OpenGL rendering stage. This can be done with a single call to the function <a class="reference internal" href="../APIreference/APIfunctions.html#mjv-updatescene"><span class="std std-ref">mjv_updateScene</span></a> at each frame.
+<span id="viupdate"></span><h2>Scene update<a class="headerlink" href="visualization.html#scene-update" title="Link to this heading">#</a></h2>
+<p>Finally, we bring all of the above elements together and explain how <a class="reference internal" href="../APIreference/APItypes.html#mjvscene"><span class="std std-ref">mjvScene</span></a> is updated. In immediate-mode
+renderers such as the classic <a class="reference internal" href="rendering.html#classicrendering"><span class="std std-ref">OpenGL renderer</span></a>, <code class="docutils literal notranslate"><span class="pre">mjvScene</span></code> is the primary input to the
+rendering stage; in retained-mode renderers such as <a class="reference internal" href="rendering.html#filamentrendering"><span class="std std-ref">Filament</span></a>, model geometry is updated
+directly from <code class="docutils literal notranslate"><span class="pre">mjData</span></code> and <code class="docutils literal notranslate"><span class="pre">mjvScene</span></code> is used only for decorative elements (<code class="docutils literal notranslate"><span class="pre">mjCAT_DECOR</span></code>).</p>
+<p>Updating <code class="docutils literal notranslate"><span class="pre">mjvScene</span></code> can be done with a single call to the function <a class="reference internal" href="../APIreference/APIfunctions.html#mjv-updatescene"><span class="std std-ref">mjv_updateScene</span></a> at each frame.
 mjvCamera and mjvPerturb are arguments to this function, or they can be NULL pointers in which case the corresponding
 functionality is disabled. In VR applications the parameters of mjvScene.camera[n], n=0,1 must also be set at each
 frame; this is done by user code outside mjv_updateScene. The function mjv_updateScene examines mjModel and mjData,
 constructs all geoms that need to be rendered (according to the specified visualization options), and populates the
-array mjvScene.geom with <a class="reference internal" href="../APIreference/APItypes.html#mjvgeom"><span class="std std-ref">mjvGeom</span></a> objects. Note that mjvGeom is an abstract geom, and is not in one-to-one
+array mjvScene.geoms with <a class="reference internal" href="../APIreference/APItypes.html#mjvgeom"><span class="std std-ref">mjvGeom</span></a> objects. Note that mjvGeom is an abstract geom, and is not in one-to-one
 correspondence with the simulation geoms in mjModel and mjData. In particular, mjvGeom contains the geom pose, scale,
 shape (primitive or mesh index in mjModel), material properties, textures (index in mjModel), labeling, and everything
-else needed for specify how rendering should be done. mjvScene also contains up to eight OpenGL lights which are
-copied from the model, as well as a headlight which is in light position 0 when present.</p>
+else needed to specify how rendering should be done. mjvScene also contains up to <code class="docutils literal notranslate"><span class="pre">mjMAXLIGHT</span></code> lights copied from the
+model, as well as a headlight which is in light position 0 when present.</p>
 <p>The above procedure is the most common approach, and it updates the entire scene at each frame. In addition, we
 provide two functions for finer control. <a class="reference internal" href="../APIreference/APIfunctions.html#mjv-updatecamera"><span class="std std-ref">mjv_updateCamera</span></a> updates only the camera (i.e., maps the abstract
-mjvCamera to the low-level mjvGLCamera) but does not touch the geoms or lights. This is useful when the user is moving
-the camera rapidly but the simulation state has not changed - in that case there is no point in re-creating the lists
-of geoms and lights.</p>
+mjvCamera to the low-level mjvGLCamera) but does not touch the geoms or lights; alternatively,
+<a class="reference internal" href="../APIreference/APIfunctions.html#mjv-camera2glcamera"><span class="std std-ref">mjv_camera2GLCamera</span></a> returns a single <code class="docutils literal notranslate"><span class="pre">mjvGLCamera</span></code> directly without requiring an <code class="docutils literal notranslate"><span class="pre">mjvScene</span></code>. This is useful
+when the user is moving the camera rapidly while the simulation is paused, or when using the Filament renderer where
+camera parameters are passed via <a class="reference internal" href="../APIreference/APItypes.html#mjrfrenderrequest"><span class="std std-ref">mjrfRenderRequest</span></a>.</p>
 <p>More advanced rendering effects can be achieved by manipulating the list of abstract geoms. For example, the user can
 add custom geoms at the end of the list. Sometimes it is desirable to render a sequence of simulation states (i.e., a
 trajectory) and not just the current state. For this purpose, we have provided the function <a class="reference internal" href="../APIreference/APIfunctions.html#mjv-addgeoms"><span class="std std-ref">mjv_addGeoms</span></a> which
@@ -538,7 +482,7 @@ defined in the model.</p>
 </dd>
 </dl>
 <p>The main update function mjv_updateScene would normally be called with mjCAT_ALL. It clears the geom list and calls
-mjv_addGeom to add only the geoms for the current model state. If we want to render a trajectory, we have to be careful
+mjv_addGeoms to add only the geoms for the current model state. If we want to render a trajectory, we have to be careful
 to avoid visual clutter. So it makes sense to render one of the frames with mjCAT_ALL (usually the first or the last
 depending on the use case), and all other frames with mjCAT_DYNAMIC. Since the static/world objects are not moving,
 rendering them in each frame will only slow down the GPU and create visual aliasing. As for the decor elements, there
@@ -547,7 +491,7 @@ time. In summary, there is plenty of flexibility in how mjvScene is constructed.
 main use cases, but the user can also make programmatic changes as needed.</p>
 </section>
 <section id="virtual-reality">
-<span id="vivr"></span><h3>Virtual reality<a class="headerlink" href="visualization.html#virtual-reality" title="Link to this heading">#</a></h3>
+<span id="vivr"></span><h2>Virtual reality<a class="headerlink" href="visualization.html#virtual-reality" title="Link to this heading">#</a></h2>
 <p>In desktop applications it is convenient to use an abstract mjvCamera allowing intuitive mouse control, and then
 automatically map it to mjvGLCamera used for rendering. In VR applications the situation is very different. In that
 case the head/eyes of the user as well as the projection surface are being tracked, and therefore have physical
@@ -582,185 +526,16 @@ time-varying positions and orientations of the mocap bodies are stored in <code 
 </dl>
 </section>
 </section>
-<section id="opengl-rendering">
-<span id="rendering"></span><h2>OpenGL Rendering<a class="headerlink" href="visualization.html#opengl-rendering" title="Link to this heading">#</a></h2>
-<p>This stage takes the mjvScene data structure populated in the abstract visualization stage, and renders it. It also
-provides basic 2D drawing and framebuffer access, so that most applications would not need to call OpenGL directly.</p>
-<section id="using-opengl">
-<span id="reopengl"></span><h3>Using OpenGL<a class="headerlink" href="visualization.html#using-opengl" title="Link to this heading">#</a></h3>
-<p>MuJoCo uses OpenGL 1.5 in the compatibility profile with the <code class="docutils literal notranslate"><span class="pre">ARB_framebuffer_object</span></code> and <code class="docutils literal notranslate"><span class="pre">ARB_vertex_buffer_object</span></code>
-extensions. OpenGL symbols are loaded via <a class="reference external" href="https://github.com/Dav1dde/glad">GLAD</a> the first time the
-<a class="reference internal" href="../APIreference/APIfunctions.html#mjr-makecontext"><span class="std std-ref">mjr_makeContext</span></a> function is called. This means that the MuJoCo library itself does not have an explicit
-dependency on OpenGL and can be used on systems without OpenGL support, as long as <code class="docutils literal notranslate"><span class="pre">mjr_</span></code> functions are not called.</p>
-<p>Applications that use MuJoCo’s built-in rendering functionalities are responsible for linking against an appropriate
-OpenGL context creation library and for ensuring that there is an OpenGL context that is made current on the running
-thread. On Windows and macOS, there is a canonical OpenGL library provided by the operating system. On Linux, MuJoCo
-currently supports GLX for rendering to an X11 window, OSMesa for headless software rendering, and EGL for hardware
-accelerated headless rendering.</p>
-</section>
-<section id="context-and-gpu-resources">
-<span id="recontext"></span><h3>Context and GPU resources<a class="headerlink" href="visualization.html#context-and-gpu-resources" title="Link to this heading">#</a></h3>
-<p>The first step in the rendering process is to create the model-specific GPU context <a class="reference internal" href="../APIreference/APItypes.html#mjrcontext"><span class="std std-ref">mjrContext</span></a>. This is done by
-first clearing the data structure with the function <a class="reference internal" href="../APIreference/APIfunctions.html#mjr-defaultcontext"><span class="std std-ref">mjr_defaultContext</span></a>, and then calling the function
-<a class="reference internal" href="../APIreference/APIfunctions.html#mjr-makecontext"><span class="std std-ref">mjr_makeContext</span></a>. This was already illustrated earlier; the relevant code is:</p>
-<div class="highlight-C notranslate"><div class="highlight"><pre><span></span><span class="n">mjModel</span><span class="o">*</span><span class="w"> </span><span class="n">m</span><span class="p">;</span>
-<span class="n">mjrContext</span><span class="w"> </span><span class="n">con</span><span class="p">;</span>
-
-<span class="c1">// clear mjrContext only once before first use</span>
-<span class="n">mjr_defaultContext</span><span class="p">(</span><span class="o">&amp;</span><span class="n">con</span><span class="p">);</span>
-
-<span class="c1">// create window with OpenGL context, make it current</span>
-<span class="n">GLFWwindow</span><span class="o">*</span><span class="w"> </span><span class="n">window</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">glfwCreateWindow</span><span class="p">(</span><span class="mi">1200</span><span class="p">,</span><span class="w"> </span><span class="mi">900</span><span class="p">,</span><span class="w"> </span><span class="s">"Demo"</span><span class="p">,</span><span class="w"> </span><span class="nb">NULL</span><span class="p">,</span><span class="w"> </span><span class="nb">NULL</span><span class="p">);</span>
-<span class="n">glfwMakeContextCurrent</span><span class="p">(</span><span class="n">window</span><span class="p">);</span>
-
-<span class="c1">// ... load MuJoCo model</span>
-
-<span class="c1">// make model-specific mjrContext</span>
-<span class="n">mjr_makeContext</span><span class="p">(</span><span class="n">m</span><span class="p">,</span><span class="w"> </span><span class="o">&amp;</span><span class="n">con</span><span class="p">,</span><span class="w"> </span><span class="n">mjFONTSCALE_100</span><span class="p">);</span>
-
-<span class="c1">// ... load another MuJoCo model</span>
-
-<span class="c1">// make mjrContext for new model (old context freed automatically)</span>
-<span class="n">mjr_makeContext</span><span class="p">(</span><span class="n">m</span><span class="p">,</span><span class="w"> </span><span class="o">&amp;</span><span class="n">con</span><span class="p">,</span><span class="w"> </span><span class="n">mjFONTSCALE_100</span><span class="p">);</span>
-
-<span class="c1">// free context when done</span>
-<span class="n">mjr_freeContext</span><span class="p">(</span><span class="o">&amp;</span><span class="n">con</span><span class="p">);</span>
-</pre></div>
-</div>
-<p>How is mjrContext related to an OpenGL context? An OpenGL context is what enables the application to talk to the video
-driver and send rendering commands. It must exist and must be current in the calling thread before mjr_makeContext is
-called. GLFW and related libraries provide the necessary functions as shown above.</p>
-<p>mjrContext is specific to MuJoCo. After creation, it contains references (called “names” in OpenGL) to all the
-resources that were uploaded to the GPU by mjr_makeContext. These include model-specific resources such as meshes and
-textures, as well as generic resources such as font bitmaps for the specified font scale, framebuffer objects for
-shadow mapping and offscreen rendering, and associated renderbuffers. It also contains OpenGL-related options copied
-from <code class="docutils literal notranslate"><span class="pre">mjModel.vis</span></code>, capabilities of the default window framebuffer that are discovered automatically, and the
-currently active buffer for rendering; see <a class="reference internal" href="visualization.html#rebuffer"><span class="std std-ref">buffers</span></a> below. Note that even though MuJoCo uses
-fixed-function OpenGL, it avoids immediate mode rendering and instead uploads all resources to the GPU upfront. This
-makes it as efficient as a modern shader, and possibly more efficient, because fixed-function OpenGL is now implemented
-via internal shaders that have been written by the video driver developers and tuned extensively.</p>
-<p>Most of the fields of mjrContext remain constant after the call to mjr_makeContext. The only exception is
-mjrContext.currentBuffer which changes whenever the active buffer changes. Some of the GPU resources may also change
-because the user can upload modified resources with the functions <a class="reference internal" href="../APIreference/APIfunctions.html#mjr-uploadtexture"><span class="std std-ref">mjr_uploadTexture</span></a>, <a class="reference internal" href="../APIreference/APIfunctions.html#mjr-uploadmesh"><span class="std std-ref">mjr_uploadMesh</span></a>,
-<a class="reference internal" href="../APIreference/APIfunctions.html#mjr-uploadhfield"><span class="std std-ref">mjr_uploadHField</span></a>. This can be used to achieve dynamic effects such as inserting a video feed into the
-rendering, or modulating a terrain map. Such modifications affect the resources residing on the GPU, but their OpenGL
-names are reused; thus, the change is not actually visible in mjrContext.</p>
-<p>The user should <strong>never</strong> make changes to mjrContext directly. MuJoCo’s renderer assumes that only it can manage
-mjrContext. In fact this kind of object would normally be opaque and its internal structure would not be exposed to
-the user. We are exposing it because MuJoCo has an open design and also because users may want to interleave their own
-OpenGL code with MuJoCo’s renderer, in which case they may need read access to some fields of mjrContext. For example
-in VR applications the user needs to blit from MuJoCo’s offscreen buffer to a texture provided by a VR SDK.</p>
-<p>When a different MuJoCo model is loaded, mjr_makeContext must be called again. There is also the function
-<a class="reference internal" href="../APIreference/APIfunctions.html#mjr-freecontext"><span class="std std-ref">mjr_freeContext</span></a> which frees the GPU resources while preserving the initialization and capabilities flags. This
-function should be called when the application is about to exit. It is called automatically from within
-mjr_makeContext, so you do not need to call it directly when a different model is loaded, although it is not an error
-to do so. The function mjr_defaultContext must be called once before rendering starts, to clear the memory allocated
-for the data structure mjrContext. If you call it after calling mjr_makeContext, it will wipe out any record that GPU
-resources were allocated without freeing those resources, so don’t do that.</p>
-</section>
-<section id="buffers-for-rendering">
-<span id="rebuffer"></span><h3>Buffers for rendering<a class="headerlink" href="visualization.html#buffers-for-rendering" title="Link to this heading">#</a></h3>
-<p>In addition to the default window framebuffer, OpenGL can support unlimited framebuffer objects (FBOs) for custom
-rendering. In MuJoCo we provide systematic support for two framebuffers: the default window framebuffer, and one
-offscreen framebuffer. They are referred to by the constants in the enum type <a class="reference internal" href="../APIreference/APItypes.html#mjtframebuffer"><span class="std std-ref">mjtFramebuffer</span></a>, namely
-mjFB_WINDOW and mjFB_OFFSCREEN. At any time, one of these two buffers is active for the purposes of MuJoCo rendering,
-meaning that all subsequent commands are directed to it. There are two additional framebuffer objects referenced in
-mjrContext, needed for shadow mapping and resolving multi-sample buffers, but these are used internally and the user
-should not attempt to access them directly.</p>
-<p>The active buffer is set with the function <a class="reference internal" href="../APIreference/APIfunctions.html#mjr-setbuffer"><span class="std std-ref">mjr_setBuffer</span></a>. This sets the value of mjrContext.activeBuffer and
-configures the OpenGL state accordingly. When mjr_makeContext is called, internally it calls mjr_setBuffer with
-argument mjFB_WINDOW, so that rendering starts in the window buffer by default. If the specified buffer does not
-exist, mjr_setBuffer automatically defaults to the other buffer (note that when using headless rendering on Linux,
-there may be no window framebuffer).</p>
-<p>From the perspective of OpenGL, there are important differences between the window framebuffer and offscreen
-framebuffer, and these differences affect how the MuJoCo user interacts with the renderer. The window framebuffer is
-created and managed by the operating system and not by OpenGL. As a result, properties such as resolution,
-double-buffering, quad-buffered stereo, multi-samples, v-sync are set outside OpenGL; this is done by GLFW calls in our
-code samples. All OpenGL can do is detect these properties; we do this in mjr_makeContext and record the results in the
-various window capabilities fields of mjrContext. This is why such properties are not part of the MuJoCo model; they are
-session/software-specific and not model-specific. In contrast, the offscreen framebuffer is managed entirely by OpenGL,
-and so we can create that buffer with whatever properties we want, namely with the resolution and multi-sample
-properties specified in <code class="docutils literal notranslate"><span class="pre">mjModel.vis</span></code>.</p>
-<p>The user can directly access the pixels in the two buffers. This is done with the functions <a class="reference internal" href="../APIreference/APIfunctions.html#mjr-readpixels"><span class="std std-ref">mjr_readPixels</span></a>,
-<a class="reference internal" href="../APIreference/APIfunctions.html#mjr-drawpixels"><span class="std std-ref">mjr_drawPixels</span></a> and <a class="reference internal" href="../APIreference/APIfunctions.html#mjr-blitbuffer"><span class="std std-ref">mjr_blitBuffer</span></a>. Read/draw transfer pixels from/to the active buffer to/from the CPU.
-Blit transfers pixels between the two buffers on the GPU and is therefore much faster. The direction is from the
-active buffer to the buffer that is not active. Note that mjr_blitBuffer has source and destination viewports that can
-have different size, allowing the image to be scaled in the process.</p>
-</section>
-<section id="drawing-pixels">
-<span id="redraw"></span><h3>Drawing pixels<a class="headerlink" href="visualization.html#drawing-pixels" title="Link to this heading">#</a></h3>
-<p>The main rendering function is <a class="reference internal" href="../APIreference/APIfunctions.html#mjr-render"><span class="std std-ref">mjr_render</span></a>. Its arguments are a rectangular viewport for rendering, the mjvScene
-which was populated by the abstract visualizer, and the mjrContext which was created by mjr_makeContext. The viewport
-can be the entire active buffer, or part of it for custom effects. A viewport corresponding to the entire buffer can
-be obtained with the function <a class="reference internal" href="../APIreference/APIfunctions.html#mjr-maxviewport"><span class="std std-ref">mjr_maxViewport</span></a>. Note that while the offscreen buffer size does not change, the
-window buffer size changes whenever the user resizes or maximizes the window. Therefore user code should not assume
-fixed viewport size. In the code sample <a class="reference internal" href="samples.html#sasimulate"><span class="std std-ref">simulate.cc</span></a> we use a callback which is triggered whenever
-the window size changes, while in <a class="reference internal" href="samples.html#sabasic"><span class="std std-ref">basic.cc</span></a> we simply check the window size every time we render. On
-certain scaled displays (notably on MacOS) the window size and framebuffer size can be different. So if you are
-getting the size with GLFW functions, use glfwGetFramebufferSize rather than glfwGetWindowSize. On the other hand,
-mouse coordinates are returned by the operating system in window rather than framebuffer units; thus the mouse
-interaction functions discussed earlier should use glfwGetWindowSize to obtain the window height needed to normalize
-the mouse displacement data.</p>
-<p>mjr_render renders all mjvGeoms from the list mjvScene.geom. The abstract visualization options mjvOption are no
-longer relevant here; they are used by mjv_updateScene to determine which geoms to add, and as far as mjr_render is
-concerned these options are already baked-in. There is however another set of rendering options that are embedded in
-mjvScene, and these affect the OpenGL rendering process. The array mjvScene.flags contains flags indexed by the enum
-type <a class="reference internal" href="../APIreference/APItypes.html#mjtrndflag"><span class="std std-ref">mjtRndFlag</span></a> and include options for enabling and disabling wireframe mode, shadows, reflections, skyboxes
-and fog. Shadows and reflections involve additional rendering passes. MuJoCo’s renderer is very efficient, but
-depending on the model complexity and available GPU, it may be necessary to disable one or both of these effects in
-some cases.</p>
-<p>The parameter mjvScene.stereo determines the stereo mode. The possible values are given by the enum type
-<a class="reference internal" href="../APIreference/APItypes.html#mjtstereo"><span class="std std-ref">mjtStereo</span></a> and are as follows:</p>
-<dl class="simple">
-<dt>mjSTEREO_NONE</dt><dd><p>Stereo rendering is disabled. The average of the two OpenGL cameras in mjvScene is used. Note that the renderer
-always expects both cameras to be properly defined, even if stereo is not used.</p>
-</dd>
-<dt>mjSTEREO_QUADBUFFERED</dt><dd><p>This mode works only when the active buffer is the window, and the window supports quad-buffered OpenGL. This
-requires a professional video card. The code sample <a class="reference internal" href="samples.html#sasimulate"><span class="std std-ref">simulate.cc</span></a> attempts to open such a window.
-In this mode MuJoCo’s renderer uses the GL_BACK_LEFT and GL_BACK_RIGHT buffers to render the two views (as determined
-by the two OpenGL cameras in mjvScene) when the window is double-buffered, and GL_FRONT_LEFT and GL_FRONT_RIGHT
-otherwise. If the window does not support quad-buffered OpenGL or the active buffer is the offscreen buffer, the
-renderer reverts to the side-by-side mode described next.</p>
-</dd>
-<dt>mjSTEREO_SIDEBYSIDE</dt><dd><p>This stereo mode does not require special hardware and is always available. The viewport given to mjr_render is split
-in two equal rectangles side-by-side. The left view is rendered on the left side and the right view on the right
-side. In principle users can cross their eyes and see stereo on a regular monitor, but the goal here is to show it in
-a stereoscopic device. Most head-mounted displays support this stereo mode.</p>
-</dd>
-</dl>
-<p>In addition to the main mjr_render function, we provide several functions for “decorating” the image. These are 2D
-rendering functions and include <a class="reference internal" href="../APIreference/APIfunctions.html#mjr-overlay"><span class="std std-ref">mjr_overlay</span></a>, <a class="reference internal" href="../APIreference/APIfunctions.html#mjr-text"><span class="std std-ref">mjr_text</span></a>, <a class="reference internal" href="../APIreference/APIfunctions.html#mjr-rectangle"><span class="std std-ref">mjr_rectangle</span></a>, and <a class="reference internal" href="../APIreference/APIfunctions.html#mjr-figure"><span class="std std-ref">mjr_figure</span></a>. The
-user can draw additional decorations with their own OpenGL code. This should be done after mjr_render, because
-mjr_render clears the viewport.</p>
-<p>We also provide the functions <a class="reference internal" href="../APIreference/APIfunctions.html#mjr-finish"><span class="std std-ref">mjr_finish</span></a> and <a class="reference internal" href="../APIreference/APIfunctions.html#mjr-geterror"><span class="std std-ref">mjr_getError</span></a> for explicit synchronization with the GPU and
-for OpenGL error checking. They simply call glFinish and glGetError internally. This together with the basic 2d
-drawing functions above is meant to provide enough functionality so that most users will not need to write OpenGL
-code. Of course we cannot achieve this in all cases, short of providing wrappers for all of OpenGL.</p>
-</section>
-</section>
-<section id="filament-rendering">
-<span id="filamentrendering"></span><h2>Filament Rendering<a class="headerlink" href="visualization.html#filament-rendering" title="Link to this heading">#</a></h2>
-<p>MuJoCo also provides a <a class="reference external" href="https://github.com/google/filament">Filament</a> based renderer for 3D visualization of its
-simulations.</p>
-<p>Filament is a real-time physically based rendering (PBR) engine developed by Google. It is designed to be as small as
-possible and as efficient as possible, while still providing high-quality results. It works across all major platforms
-(Linux, Windows, macOS, Android, iOS, Web) and supports OpenGL, Vulkan, and Metal.</p>
-<p>MuJoCo’s current integration with the Filament renderer is done by setting <code class="docutils literal notranslate"><span class="pre">MUJOCO_USE_FILAMENT</span></code> to 1 in the CMake Build
-configuration. This effectively replaces the OpenGL-based <code class="docutils literal notranslate"><span class="pre">mjr</span></code> function implementations with Filament-based ones. It
-also makes the underlying Filament <code class="docutils literal notranslate"><span class="pre">mjrf</span></code> <a class="reference internal" href="../APIreference/APItypes.html#tyfilamentrenderstructure"><span class="std std-ref">types</span></a> and
-<a class="reference internal" href="../APIreference/APIfunctions.html#filamentrenderingapi"><span class="std std-ref">functions</span></a> available for use.</p>
-</section>
-</section>
 <p class="i18n-notice" style="margin:2.5rem 0 1rem;padding:.5rem .8rem;border-left:3px solid var(--color-brand-primary,#0a4bff);font-size:.85rem;opacity:.8">Unofficial copy of the MuJoCo documentation. See the <a href="https://mujoco.readthedocs.io/en/stable/programming/visualization.html" rel="noopener" target="_blank">official page</a>. Original © DeepMind Technologies Limited, licensed under the <a href="https://www.apache.org/licenses/LICENSE-2.0" rel="noopener" target="_blank">Apache License 2.0</a>.</p></article>
 </div>
 <footer>
 <div class="related-pages">
-<a class="next-page" href="ui.html">
+<a class="next-page" href="rendering.html">
 <div class="page-info">
 <div class="context">
 <span>Next</span>
 </div>
-<div class="title">User Interface</div>
+<div class="title">Rendering</div>
 </div>
 <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
 </a>
@@ -799,22 +574,12 @@ also makes the underlying Filament <code class="docutils literal notranslate"><s
 <div class="toc-tree">
 <ul>
 <li><a class="reference internal" href="visualization.html#">Visualization</a><ul>
-<li><a class="reference internal" href="visualization.html#abstract-visualization-and-interaction">Abstract visualization and interaction</a><ul>
 <li><a class="reference internal" href="visualization.html#cameras">Cameras</a></li>
 <li><a class="reference internal" href="visualization.html#selection">Selection</a></li>
 <li><a class="reference internal" href="visualization.html#perturbations">Perturbations</a></li>
+<li><a class="reference internal" href="visualization.html#visualization-options">Visualization options</a></li>
 <li><a class="reference internal" href="visualization.html#scene-update">Scene update</a></li>
 <li><a class="reference internal" href="visualization.html#virtual-reality">Virtual reality</a></li>
-</ul>
-</li>
-<li><a class="reference internal" href="visualization.html#opengl-rendering">OpenGL Rendering</a><ul>
-<li><a class="reference internal" href="visualization.html#using-opengl">Using OpenGL</a></li>
-<li><a class="reference internal" href="visualization.html#context-and-gpu-resources">Context and GPU resources</a></li>
-<li><a class="reference internal" href="visualization.html#buffers-for-rendering">Buffers for rendering</a></li>
-<li><a class="reference internal" href="visualization.html#drawing-pixels">Drawing pixels</a></li>
-</ul>
-</li>
-<li><a class="reference internal" href="visualization.html#filament-rendering">Filament Rendering</a></li>
 </ul>
 </li>
 </ul>
@@ -824,16 +589,16 @@ also makes the underlying Filament <code class="docutils literal notranslate"><s
 </aside>
 </div>
 </div><script src="../_static/documentation_options.js@v=5929fcd5"></script>
-<script src="../_static/doctools.js@v=9a2dae69"></script>
-<script src="../_static/sphinx_highlight.js@v=dc90522c"></script>
-<script src="../_static/scripts/furo.js@v=5fa4622c"></script>
+<script src="../_static/doctools.js@v=fd6eb6e6"></script>
+<script src="../_static/sphinx_highlight.js@v=6ffebe34"></script>
+<script src="../_static/scripts/furo.js@v=46bd48cc"></script>
 <script src="../_static/clipboard.min.js@v=a7894cd8"></script>
 <script src="../_static/copybutton.js@v=f281be69"></script>
-<script src="../_static/katex.min.js@v=1ff01101"></script>
-<script src="../_static/auto-render.min.js@v=8b9f325c"></script>
+<script src="../_static/katex.min.js@v=5cc8ed51"></script>
+<script src="../_static/auto-render.min.js@v=af98beb9"></script>
 <script src="../_static/katex_autorenderer.js@v=ae454eff"></script>
 <script src="../_static/design-tabs.js@v=f930bc37"></script>
-<script src="../_static/linenumbers.js@v=0c413467"></script>
+<script src="../_static/linenumbers.js@v=70458f8d"></script>
 <script src="../_static/onthispage_mjwarp.js@v=7109a5a0"></script>
 
 <div id="i18n-fab" style="position:fixed;right:16px;bottom:16px;z-index:9999;font:14px/1.4 sans-serif">
