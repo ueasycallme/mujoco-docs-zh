@@ -6532,12 +6532,89 @@
 <script src="../../../_static/linenumbers.js@v=70458f8d"></script>
 <script src="../../../_static/onthispage_mjwarp.js@v=7109a5a0"></script>
 
-<div id="i18n-fab" style="position:fixed;right:16px;bottom:16px;z-index:9999;font:14px/1.4 sans-serif">
+<style>
+.bi-mode .content{width:auto;flex:1 1 auto;min-width:0;max-width:none}
+.bi-mode .sidebar-drawer,.bi-mode .toc-drawer{flex-shrink:0}
+.bi-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:2em;align-items:start}
+.bi-row>div{min-width:0}
+.bi-en{color:var(--color-foreground-secondary);border-left:2px solid var(--color-background-border);padding-left:1em}
+.bi-en:empty,.bi-zh:empty{border:none}
+.bi-row pre,.bi-row .table-wrapper{overflow-x:auto;max-width:100%}
+.bi-row img,.bi-row video{max-width:100%;height:auto}
+@media (max-width:900px){
+  .bi-row{grid-template-columns:minmax(0,1fr)}
+  .bi-en{font-size:.92em;border-left:none;border-top:1px dashed var(--color-background-border);padding:.3em 0 0;margin-bottom:.6em}
+  .bi-same .bi-en{display:none}
+}
+</style><script>(function(){
+var link=document.getElementById("i18n-bilingual"), KEY="i18n-bilingual", SRC="/site_zh/", DST="/site_en/";
+var art=document.querySelector("article[role=main]");
+if(!link) return;
+if(!art||/\/_modules\/|\/(search|genindex)\.html$/.test(location.pathname)){link.style.display="none"; return;}
+function store(v){try{localStorage.setItem(KEY,v?"1":"0");}catch(e){}}
+function stored(){try{return localStorage.getItem(KEY)==="1";}catch(e){return false;}}
+var busy=false, on=false;
+function kids(el){var a=[]; for(var c=el.firstElementChild;c;c=c.nextElementSibling) a.push(c); return a;}
+/* 签名：有 id 就用 id（中英页 id 相同）；否则用第一个 class。页面脚本会在运行时追加 class（如 active），不能比完整 class */
+function sig(el){return el.tagName+(el.id?"#"+el.id:"."+(el.getAttribute("class")||"").trim().split(/\s+/)[0]);}
+function isAnchor(el){return !el.textContent.trim()&&!el.querySelector("img,video,iframe,svg,object");}
+function isContainer(el){
+  var t=el.tagName, c=" "+(el.getAttribute("class")||"")+" ";
+  if(t==="SECTION"||(t==="DIV"&&/ section /.test(c))) return true;
+  if(t==="DL"&&/ (py|cpp|c|js) /.test(c)) return true;           /* Sphinx API 对象描述 */
+  if(t==="DD"&&el.parentElement&&el.parentElement.tagName==="DL"&&/ (py|cpp|c|js) /.test(" "+(el.parentElement.getAttribute("class")||"")+" ")) return true;
+  return false;
+}
+function clean(en){
+  if(en.removeAttribute) en.removeAttribute("id");
+  en.querySelectorAll("[id]").forEach(function(x){x.removeAttribute("id");});
+  en.querySelectorAll("a.headerlink").forEach(function(x){x.remove();});
+  return en;
+}
+function row(zh,en){
+  var r=document.createElement("div"), a=document.createElement("div"), b=document.createElement("div");
+  r.className="bi-row"; a.className="bi-zh"; b.className="bi-en"; b.lang="en";
+  if(zh){zh.parentNode.insertBefore(r,zh); a.appendChild(zh);}
+  if(en) b.appendChild(clean(en));
+  if(zh&&en&&zh.textContent.trim()===en.textContent.trim()) r.classList.add("bi-same");  /* 代码、函数名等两边相同 */
+  r.appendChild(a); r.appendChild(b);
+  return r;
+}
+function pair(z,e){
+  var zc=kids(z), ec=kids(e), j=0;
+  for(var i=0;i<zc.length;i++){
+    var zi=zc[i];
+    var k=-1; for(var d=0;d<4&&j+d<ec.length;d++){ if(sig(ec[j+d])===sig(zi)){k=j+d;break;} }
+    if(k<0){ if(!isAnchor(zi)) row(zi,null); continue; }        /* 只有中文侧有：右格留空 */
+    for(;j<k;j++){ if(!isAnchor(ec[j])) z.insertBefore(row(null,ec[j]),zi); }   /* 只有英文侧有：左格留空 */
+    var ei=ec[j++];
+    if(isAnchor(zi)) continue;                                      /* 空锚点留在原处 */
+    if(isContainer(zi)) pair(zi,ei); else row(zi,ei);
+  }
+  for(;j<ec.length;j++){ if(!isAnchor(ec[j])) z.appendChild(row(null,ec[j])); }
+}
+function enable(){
+  if(busy||on) return; busy=true; var old=link.textContent; link.textContent="加载中…";
+  fetch(location.pathname.replace(SRC,DST)).then(function(r){ if(!r.ok) throw new Error(r.status); return r.text(); })
+  .then(function(html){
+    var doc=new DOMParser().parseFromString(html,"text/html"), ea=doc.querySelector("article[role=main]");
+    if(!ea) throw new Error("no article");
+    var en=document.importNode(ea,true);
+    if(window.renderMathInElement&&window.katex_options){ try{renderMathInElement(en,katex_options);}catch(e){} }
+    pair(art,en);
+    document.body.classList.add("bi-mode"); on=true; store(true); link.textContent="退出中英对照";
+  }).catch(function(err){ link.textContent=old; alert("加载英文原文失败："+err.message); })
+  .then(function(){busy=false;});
+}
+link.addEventListener("click",function(e){ e.preventDefault();
+  if(on){ store(false); location.reload(); } else enable(); });
+if(stored()){ if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",enable); else enable(); }
+})();</script><div id="i18n-fab" style="position:fixed;right:16px;bottom:16px;z-index:9999;font:14px/1.4 sans-serif">
 <div id="i18n-menu" role="menu" hidden style="position:absolute;min-width:150px;padding:4px;border-radius:8px;
  background:var(--color-background-primary,var(--pst-color-surface,#fff));color:var(--color-foreground-primary,var(--pst-color-text-base,#222));
  box-shadow:0 4px 16px rgba(0,0,0,.25);border:1px solid var(--color-background-border,var(--pst-color-border,#ddd))">
 <a id="i18n-toggle" role="menuitem" href="#" style="display:block;padding:6px 10px;border-radius:6px;color:inherit;text-decoration:none">切换到英文</a>
-<a id="i18n-src" role="menuitem" href="https://mujoco.readthedocs.io/en/stable/_modules/mujoco_warp/_src/smooth.html" target="_blank" rel="noopener" style="display:block;padding:6px 10px;border-radius:6px;color:inherit;text-decoration:none">查看官方原文</a></div>
+<a id="i18n-bilingual" role="menuitem" href="#" style="display:block;padding:6px 10px;border-radius:6px;color:inherit;text-decoration:none">中英对照</a><a id="i18n-src" role="menuitem" href="https://mujoco.readthedocs.io/en/stable/_modules/mujoco_warp/_src/smooth.html" target="_blank" rel="noopener" style="display:block;padding:6px 10px;border-radius:6px;color:inherit;text-decoration:none">查看官方原文</a></div>
 <button id="i18n-fab-btn" type="button" title="语言 / 官方原文（可拖动）" aria-haspopup="menu" aria-expanded="false"
  style="width:44px;height:44px;border-radius:50%;border:none;background:var(--color-brand-primary,#0a4bff);color:#fff;font-weight:600;
  box-shadow:0 2px 8px rgba(0,0,0,.3);cursor:grab;touch-action:none;user-select:none;opacity:.85">中</button>
@@ -6603,5 +6680,82 @@ if(!isNaN(pos)&&location.hash){
   q.delete(KEY); var qs=q.toString();
   history.replaceState(null,"",location.pathname+(qs?"?"+qs:"")+location.hash);
 }
+})();</script><style>
+.bi-mode .content{width:auto;flex:1 1 auto;min-width:0;max-width:none}
+.bi-mode .sidebar-drawer,.bi-mode .toc-drawer{flex-shrink:0}
+.bi-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:2em;align-items:start}
+.bi-row>div{min-width:0}
+.bi-en{color:var(--color-foreground-secondary);border-left:2px solid var(--color-background-border);padding-left:1em}
+.bi-en:empty,.bi-zh:empty{border:none}
+.bi-row pre,.bi-row .table-wrapper{overflow-x:auto;max-width:100%}
+.bi-row img,.bi-row video{max-width:100%;height:auto}
+@media (max-width:900px){
+  .bi-row{grid-template-columns:minmax(0,1fr)}
+  .bi-en{font-size:.92em;border-left:none;border-top:1px dashed var(--color-background-border);padding:.3em 0 0;margin-bottom:.6em}
+  .bi-same .bi-en{display:none}
+}
+</style><script>(function(){
+var link=document.getElementById("i18n-bilingual"), KEY="i18n-bilingual", SRC="/zh/", DST="/en/";
+var art=document.querySelector("article[role=main]");
+if(!link) return;
+if(!art||/\/_modules\/|\/(search|genindex)\.html$/.test(location.pathname)){link.style.display="none"; return;}
+function store(v){try{localStorage.setItem(KEY,v?"1":"0");}catch(e){}}
+function stored(){try{return localStorage.getItem(KEY)==="1";}catch(e){return false;}}
+var busy=false, on=false;
+function kids(el){var a=[]; for(var c=el.firstElementChild;c;c=c.nextElementSibling) a.push(c); return a;}
+/* 签名：有 id 就用 id（中英页 id 相同）；否则用第一个 class。页面脚本会在运行时追加 class（如 active），不能比完整 class */
+function sig(el){return el.tagName+(el.id?"#"+el.id:"."+(el.getAttribute("class")||"").trim().split(/\s+/)[0]);}
+function isAnchor(el){return !el.textContent.trim()&&!el.querySelector("img,video,iframe,svg,object");}
+function isContainer(el){
+  var t=el.tagName, c=" "+(el.getAttribute("class")||"")+" ";
+  if(t==="SECTION"||(t==="DIV"&&/ section /.test(c))) return true;
+  if(t==="DL"&&/ (py|cpp|c|js) /.test(c)) return true;           /* Sphinx API 对象描述 */
+  if(t==="DD"&&el.parentElement&&el.parentElement.tagName==="DL"&&/ (py|cpp|c|js) /.test(" "+(el.parentElement.getAttribute("class")||"")+" ")) return true;
+  return false;
+}
+function clean(en){
+  if(en.removeAttribute) en.removeAttribute("id");
+  en.querySelectorAll("[id]").forEach(function(x){x.removeAttribute("id");});
+  en.querySelectorAll("a.headerlink").forEach(function(x){x.remove();});
+  return en;
+}
+function row(zh,en){
+  var r=document.createElement("div"), a=document.createElement("div"), b=document.createElement("div");
+  r.className="bi-row"; a.className="bi-zh"; b.className="bi-en"; b.lang="en";
+  if(zh){zh.parentNode.insertBefore(r,zh); a.appendChild(zh);}
+  if(en) b.appendChild(clean(en));
+  if(zh&&en&&zh.textContent.trim()===en.textContent.trim()) r.classList.add("bi-same");  /* 代码、函数名等两边相同 */
+  r.appendChild(a); r.appendChild(b);
+  return r;
+}
+function pair(z,e){
+  var zc=kids(z), ec=kids(e), j=0;
+  for(var i=0;i<zc.length;i++){
+    var zi=zc[i];
+    var k=-1; for(var d=0;d<4&&j+d<ec.length;d++){ if(sig(ec[j+d])===sig(zi)){k=j+d;break;} }
+    if(k<0){ if(!isAnchor(zi)) row(zi,null); continue; }        /* 只有中文侧有：右格留空 */
+    for(;j<k;j++){ if(!isAnchor(ec[j])) z.insertBefore(row(null,ec[j]),zi); }   /* 只有英文侧有：左格留空 */
+    var ei=ec[j++];
+    if(isAnchor(zi)) continue;                                      /* 空锚点留在原处 */
+    if(isContainer(zi)) pair(zi,ei); else row(zi,ei);
+  }
+  for(;j<ec.length;j++){ if(!isAnchor(ec[j])) z.appendChild(row(null,ec[j])); }
+}
+function enable(){
+  if(busy||on) return; busy=true; var old=link.textContent; link.textContent="加载中…";
+  fetch(location.pathname.replace(SRC,DST)).then(function(r){ if(!r.ok) throw new Error(r.status); return r.text(); })
+  .then(function(html){
+    var doc=new DOMParser().parseFromString(html,"text/html"), ea=doc.querySelector("article[role=main]");
+    if(!ea) throw new Error("no article");
+    var en=document.importNode(ea,true);
+    if(window.renderMathInElement&&window.katex_options){ try{renderMathInElement(en,katex_options);}catch(e){} }
+    pair(art,en);
+    document.body.classList.add("bi-mode"); on=true; store(true); link.textContent="退出中英对照";
+  }).catch(function(err){ link.textContent=old; alert("加载英文原文失败："+err.message); })
+  .then(function(){busy=false;});
+}
+link.addEventListener("click",function(e){ e.preventDefault();
+  if(on){ store(false); location.reload(); } else enable(); });
+if(stored()){ if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",enable); else enable(); }
 })();</script></body>
 </html>
